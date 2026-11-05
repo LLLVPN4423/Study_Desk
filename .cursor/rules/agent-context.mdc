@@ -1,0 +1,17 @@
+---
+description: Always read CONTEXT.md first; append Changelog after every meaningful change
+alwaysApply: true
+---
+
+# Study Desk — agent context rule
+
+Before exploring the codebase or implementing, **read [`CONTEXT.md`](../../CONTEXT.md)** at the repo root. Treat it as the project brief. Prefer it over broad recursive searches.
+
+After finishing a meaningful task (feature, fix, docs, commit):
+
+1. Append a newest-first entry under **Changelog** in `CONTEXT.md` (date, why, files, gates, commit hash if any).
+2. Update **Last updated** and **HEAD at last note** at the top of `CONTEXT.md` when you create a commit.
+
+Do not skip the changelog for “tiny” code edits that affect behavior or public scripts. Pure conversation with no repo changes needs no entry.
+
+Safety reminders from `CONTEXT.md` still apply: no `git add .`; preserve fixtures listed there; Next 16 docs before inventing APIs; do not expand deferred scope unless the user asks.

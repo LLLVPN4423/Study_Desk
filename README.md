@@ -7,6 +7,7 @@ Personal study workspace for documents and audio, plus placement-driven **Japane
 - **Local app:** `D:\download\study-desk`
 - **GitHub:** https://github.com/LLLVPN4423/Study_Desk.git
 - **UI reference:** Figma Make export in [`docs/figma`](docs/figma)
+- **Agent context (read first):** [`CONTEXT.md`](CONTEXT.md) — living brief + changelog for Cursor agents
 
 ## Stack choice (Phase 1)
 
