@@ -3,7 +3,7 @@
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
 **Last updated:** 2026-11-05  
-**HEAD at last note:** `ce89a18` (Phase 6 on `master`)
+**HEAD at last note:** `1f21be5` (CONTEXT.md + agent rule on `master`)
 
 ---
 
@@ -95,7 +95,7 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 - **Why:** Reduce token spend; agents read a short living brief instead of re-exploring the whole tree; require change notes after work.
 - **Files:** `CONTEXT.md` (this file), `.cursor/rules/agent-context.mdc`
 - **Gates:** n/a (docs/rules only)
-- **Commit:** _(fill after commit)_
+- **Commit:** `1f21be5` — `docs: add living CONTEXT.md and always-on agent rule`
 
 ### 2026-10-30 — Phase 6 release
 - Playwright + `@axe-core/playwright`; `e2e/smoke.spec.ts`, `e2e/a11y.spec.ts`; Rooms hide LiveKit room-name when env unset; desk clock contrast AA.
