@@ -59,6 +59,7 @@ import {
   readAsDataUrl,
 } from "@/lib/desk-formats";
 import { FREE_LIMITS } from "@/lib/freemium";
+import { deskSearchSnippet, filterDeskFilesByQuery } from "@/lib/desk-search";
 import { useI18n, type Lang } from "@/lib/i18n";
 import type { WallpaperId } from "@/lib/storage-keys";
 import { THEME_SOLID } from "@/lib/storage-keys";
@@ -104,6 +105,7 @@ function DeskContent({ userName }: { userName: string }) {
   const [running, setRunning] = useState(false);
   const [uploadError, setUploadError] = useState<string | null>(null);
   const [folderFilter, setFolderFilter] = useState<string | "all">("all");
+  const [fileQuery, setFileQuery] = useState("");
   const [activeFileId, setActiveFileId] = useState<string | null>(null);
   const musicInputRef = useRef<HTMLInputElement>(null);
   const deskRef = useRef<DeskState | null>(null);
@@ -555,10 +557,11 @@ function DeskContent({ userName }: { userName: string }) {
     );
   }
 
-  const visibleFiles =
+  const folderFiles =
     folderFilter === "all"
       ? desk.files
       : desk.files.filter((f) => f.folderId === folderFilter);
+  const visibleFiles = filterDeskFilesByQuery(folderFiles, fileQuery);
 
   if (activeFileId) {
     return (
@@ -659,6 +662,21 @@ function DeskContent({ userName }: { userName: string }) {
             />
           </div>
 
+          <label className="desk-file-search">
+            <span className="sr-only">{lang === "en" ? "Search files" : "Tìm file"}</span>
+            <input
+              type="search"
+              value={fileQuery}
+              onChange={(e) => setFileQuery(e.target.value)}
+              placeholder={
+                lang === "en"
+                  ? "Search name, notes, note text…"
+                  : "Tìm tên, ghi chú, nội dung…"
+              }
+              aria-label={lang === "en" ? "Search files" : "Tìm file"}
+            />
+          </label>
+
           <div className="folder-row">
             <button
               type="button"
@@ -710,9 +728,17 @@ function DeskContent({ userName }: { userName: string }) {
 
           <div className="file-list">
             {visibleFiles.length === 0 ? (
-              <p className="empty-hint">{t("noFiles")}</p>
+              <p className="empty-hint">
+                {fileQuery.trim()
+                  ? lang === "en"
+                    ? "No files match this search."
+                    : "Không có file khớp tìm kiếm."
+                  : t("noFiles")}
+              </p>
             ) : (
-              visibleFiles.map((f) => (
+              visibleFiles.map((f) => {
+                const snip = deskSearchSnippet(f, fileQuery);
+                return (
                 <div key={f.id} className="file-row-wrap">
                   <button type="button" className="file-row" onClick={() => openStudio(f.id)}>
                     <span className={`file-icon ${fileIconClass(f.kind)}`}>
@@ -724,6 +750,7 @@ function DeskContent({ userName }: { userName: string }) {
                         {kindLabel(f.kind)} · {formatBytes(f.size)} ·{" "}
                         {new Date(f.updatedAt || f.createdAt).toLocaleDateString("vi-VN")}
                       </small>
+                      {snip ? <small className="desk-search-hit">{snip}</small> : null}
                     </span>
                     <span className="chip">{f.tag}</span>
                   </button>
@@ -747,7 +774,8 @@ function DeskContent({ userName }: { userName: string }) {
                     </button>
                   </div>
                 </div>
-              ))
+                );
+              })
             )}
           </div>
         </section>

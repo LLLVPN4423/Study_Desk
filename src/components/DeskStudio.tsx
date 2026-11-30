@@ -42,6 +42,7 @@ import {
   hasFileHandle,
   writeBlobToDisk,
 } from "@/lib/file-handles";
+import { filterDeskFilesByQuery } from "@/lib/desk-search";
 import { addManualCard, readLearn, type TrackId } from "@/lib/learn-store-core";
 import {
   normalizeQuote,
@@ -757,12 +758,11 @@ export function DeskStudio({
   }, []);
 
   const visibleSources = useMemo(() => {
-    const q = sourceQuery.trim().toLowerCase();
-    return desk.files.filter((f) => {
-      if (sourceFilter !== "all" && f.kind !== sourceFilter) return false;
-      if (q && !f.name.toLowerCase().includes(q)) return false;
-      return true;
-    });
+    const byKind =
+      sourceFilter === "all"
+        ? desk.files
+        : desk.files.filter((f) => f.kind === sourceFilter);
+    return filterDeskFilesByQuery(byKind, sourceQuery);
   }, [desk.files, sourceFilter, sourceQuery]);
 
   useEffect(() => {
@@ -1048,7 +1048,7 @@ export function DeskStudio({
                 <input
                   autoFocus
                   type="search"
-                  placeholder="Tìm file…"
+                  placeholder="Tìm tên, ghi chú, nội dung…"
                   value={sourceQuery}
                   onChange={(e) => setSourceQuery(e.target.value)}
                   onKeyDown={(e) => {

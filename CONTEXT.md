@@ -2,8 +2,8 @@
 
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
-**Last updated:** 2026-11-05  
-**HEAD at last note:** `1f21be5` (CONTEXT.md + agent rule on `master`)
+**Last updated:** 2026-11-30  
+**HEAD at last note:** _(fill after deploy commit)_
 
 ---
 
@@ -59,7 +59,9 @@ Personal study **web app**: Desk (files/PDF/notes/audio) + Learn (JP OpenJLPT / 
 | 5 | Culture → card `origin: culture` + `cultureItemId` | Shipped |
 | 6 | Playwright smoke + axe serious/critical; Rooms LiveKit dead control; clock contrast | Shipped (`ce89a18`) |
 
-**Deferred / backlog (not “next phase number”):** error notebook, Desk deep search, EN gloss/license matrix, Rooms LiveKit realtime, Neon/Better Auth, AI tutor bridge, full ESLint cleanup (~42 errors / many warnings baseline).
+**Deferred / backlog:** EN gloss/license matrix, Rooms LiveKit realtime, Neon/Better Auth, AI tutor bridge, full ESLint cleanup (~42 errors / many warnings baseline).
+
+**Shipped local UX (no backend):** Desk search (name/notes/content), Learn “Today” panel, Error notebook (`/learn/errors`).
 
 ---
 
@@ -90,6 +92,12 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 ---
 
 ## Changelog
+
+### 2026-11-30 — Local UX: Desk search + Today + Error notebook
+- **Why:** Improve convenience without backend/AI — find files faster, clearer daily review, revisit Again/Hard cards.
+- **Files:** `src/lib/desk-search.ts`, `src/lib/error-notebook.ts`, `src/app/desk/page.tsx`, `src/components/DeskStudio.tsx`, `src/app/learn/page.tsx`, `src/app/learn/errors/page.tsx`, `src/app/globals.css`, `scripts/smoke-local-ux.mjs`, `package.json`, `CONTEXT.md`
+- **Gates:** `smoke:local-ux` (+ tsc/smoke as run)
+- **Commit:** _(pending)_
 
 ### 2026-11-05 — Agent context file + always-on Cursor rule
 - **Why:** Reduce token spend; agents read a short living brief instead of re-exploring the whole tree; require change notes after work.

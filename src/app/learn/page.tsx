@@ -55,6 +55,7 @@ import {
   type TrackId,
 } from "@/lib/learn-store";
 import { freemiumUnlocked } from "@/lib/freemium";
+import { listWeakCards } from "@/lib/error-notebook";
 import { goalsLabel } from "@/lib/path-goals";
 import { useI18n } from "@/lib/i18n";
 
@@ -111,6 +112,9 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
   const track = state?.preferredTrack || "jp";
   const active = state ? (track === "jp" ? state.jp : state.en) : null;
   const due = state ? studyQueue(track, state).length : 0;
+  const weakCount = state
+    ? listWeakCards(track === "jp" ? state.jp.cards : state.en.cards, track).length
+    : 0;
   const progress = state ? pathOverallProgress(track, state) : 0;
   const weekIdx = state ? pathWeekIndex(track, state) : 0;
   const inv = active?.roadmap?.inventory;
@@ -307,6 +311,32 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
           {t("trackEn")}
         </button>
       </div>
+
+      <section className="learn-today-panel" aria-label={lang === "en" ? "Today" : "Hôm nay"}>
+        <div>
+          <h2>{lang === "en" ? "Today" : "Hôm nay"}</h2>
+          <p>
+            {lang === "en"
+              ? `${due} in queue · ${weakCount} weak (Again/Hard)`
+              : `${due} trong hàng ôn · ${weakCount} thẻ yếu (Lại/Khó)`}
+            {daily
+              ? lang === "en"
+                ? ` · new ${daily.newDoneToday}/${daily.newCap}`
+                : ` · mới ${daily.newDoneToday}/${daily.newCap}`
+              : ""}
+          </p>
+        </div>
+        <div className="learn-today-actions">
+          <Link href={`/learn/review?track=${track}`}>
+            <Button>{lang === "en" ? "Review now" : "Ôn ngay"}</Button>
+          </Link>
+          <Link href={`/learn/errors?track=${track}`}>
+            <Button variant="secondary">
+              {lang === "en" ? "Error notebook" : "Sổ lỗi"}
+            </Button>
+          </Link>
+        </div>
+      </section>
 
       <section className="active-path">
         <div>
