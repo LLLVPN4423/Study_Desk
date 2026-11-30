@@ -3,7 +3,7 @@
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
 **Last updated:** 2026-11-30  
-**HEAD at last note:** _(fill after deploy commit)_
+**HEAD at last note:** `1b1aa08`
 
 ---
 
@@ -97,7 +97,7 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 - **Why:** Improve convenience without backend/AI — find files faster, clearer daily review, revisit Again/Hard cards.
 - **Files:** `src/lib/desk-search.ts`, `src/lib/error-notebook.ts`, `src/app/desk/page.tsx`, `src/components/DeskStudio.tsx`, `src/app/learn/page.tsx`, `src/app/learn/errors/page.tsx`, `src/app/globals.css`, `scripts/smoke-local-ux.mjs`, `package.json`, `CONTEXT.md`
 - **Gates:** `smoke:local-ux` (+ tsc/smoke as run)
-- **Commit:** _(pending)_
+- **Commit:** `1b1aa08`
 
 ### 2026-11-05 — Agent context file + always-on Cursor rule
 - **Why:** Reduce token spend; agents read a short living brief instead of re-exploring the whole tree; require change notes after work.
