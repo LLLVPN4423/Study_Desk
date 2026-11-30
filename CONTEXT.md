@@ -2,7 +2,7 @@
 
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
-**Last updated:** 2026-11-30  
+**Last updated:** 2026-11-30
 **HEAD at last note:** `1b1aa08`
 
 ---
@@ -92,6 +92,12 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 ---
 
 ## Changelog
+
+### 2026-11-30 — Next.js security upgrade 16.4.3 → 16.4.6
+- **Why:** Address published Next.js security advisory (agentUpgrade security).
+- **Files:** `package.json`, `package-lock.json`, `next.config.ts` (`experimental.agentUpgrade`)
+- **Gates:** `tsc`, `npm run build`
+- **Commit:** _(this branch)_
 
 ### 2026-11-30 — Local UX: Desk search + Today + Error notebook
 - **Why:** Improve convenience without backend/AI — find files faster, clearer daily review, revisit Again/Hard cards.
