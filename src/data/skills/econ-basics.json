@@ -1,0 +1,1025 @@
+{
+  "id": "econ-basics",
+  "title": "Kinh tế quanh em",
+  "blurb": "Hiểu chọn lựa, tiền tiêu vặt, trao đổi và chia sẻ — qua chuyện ở nhà, trường và chợ.",
+  "readingAge": "10+",
+  "attribution": "Vietnamese original · Study Desk · local-only",
+  "units": [
+    {
+      "id": "muon-nhieu-co-it",
+      "title": "Muốn nhiều có ít",
+      "hook": "Một túi kẹo không thể vừa cho cả lớp ăn no — ta phải chọn ai được bao nhiêu.",
+      "story": "Chiều thứ Bảy, Ly mở tủ bếp thấy chỉ còn hai gói snack và ba chai sữa trong khi cả nhà đều đói. Mẹ nói: nguồn lực có hạn nghĩa là thứ ta dùng được không phải lúc nào cũng vô tận. Bố giải thích rằng muốn nhiều thứ cùng lúc không có nghĩa là ta có đủ cho tất cả. Ly muốn mời bạn sang chơi game, nhưng mạng nhà chỉ cho hai máy chạy mượt cùng lúc. Em trai Ly muốn xem hoạt hình trong khi Ly học — ti vi và máy tính đều cần băng thông. Cô giáo kể: phòng thí nghiệm chỉ có mười kính hiển vi nên mỗi nhóm phải xếp lịch. Khi thứ gì đó hiếm, người ta phải quyết định dùng vào việc quan trọng nhất trước. Ly ghi nhớ: kinh tế bắt đầu từ câu hỏi ai được dùng gì khi không đủ cho mọi người. Buổi tối cả nhà cùng chia snack và sữa theo lịch, không tranh giành một lúc. Ly hiểu muốn nhiều có ít không phải thiếu thốn đáng sợ, mà là lý do phải chọn khôn ngoan.",
+      "explain": [
+        "Nguồn lực là thứ ta dùng để làm việc hoặc thỏa mãn nhu cầu: thời gian, tiền, đồ ăn, chỗ ngồi.",
+        "Muốn nhiều có ít: nhu cầu và mong muốn thường nhiều hơn số lượng có sẵn.",
+        "Khi thiếu, ta không thể làm hết mọi việc cùng một lúc — phải ưu tiên.",
+        "Hiểu điều này giúp em bớt tức khi không được tất cả và tập cách chia hợp lý."
+      ],
+      "examples": [
+        "Lớp bạn chỉ có một sân bóng cho ba lớp tập — phải xếp ca.",
+        "Tiền tiêu vặt tuần này 50 ngàn — không đủ mua cả sách lẫn đồ chơi.",
+        "Pin điện thoại 10% — phải chọn gọi mẹ hay chơi thêm một level."
+      ],
+      "watchOut": [
+        "Đừng nghĩ hiếm là bất công tự thân — thường là do giới hạn chung cần chia.",
+        "Đừng giấu hết đồ hiếm một mình; nói rõ để cả nhà cùng quyết định."
+      ],
+      "idea": "Thứ ta muốn thường nhiều hơn thứ ta thật sự có.",
+      "tryToday": "Liệt kê ba thứ em muốn làm tối nay và một thứ phải bỏ vì thời gian không đủ.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Nguồn lực",
+          "back": "Thứ dùng được để làm việc hoặc đáp ứng nhu cầu.",
+          "hint": "Thời gian, tiền, đồ ăn…"
+        },
+        {
+          "id": "c2",
+          "front": "Muốn nhiều có ít",
+          "back": "Mong muốn nhiều hơn số lượng sẵn có.",
+          "hint": "Cả nhà cùng đói ít snack"
+        },
+        {
+          "id": "c3",
+          "front": "Ưu tiên",
+          "back": "Làm hoặc phân trước việc quan trọng nhất.",
+          "hint": "Gọi mẹ trước khi hết pin"
+        },
+        {
+          "id": "c4",
+          "front": "Giới hạn",
+          "back": "Mức tối đa ta không vượt qua được.",
+          "hint": "Hai máy cùng mạng"
+        },
+        {
+          "id": "c5",
+          "front": "Chia sẻ",
+          "back": "Chia phần cho nhiều người thay vì giành hết.",
+          "hint": "Xếp lịch dùng kính hiển vi"
+        },
+        {
+          "id": "c6",
+          "front": "Nhu cầu",
+          "back": "Thứ cần thiết để sống, học, an toàn.",
+          "hint": "Sữa cho bữa sáng"
+        },
+        {
+          "id": "c7",
+          "front": "Mong muốn",
+          "back": "Thứ thích nhưng không bắt buộc.",
+          "hint": "Thêm game sau bài tập"
+        },
+        {
+          "id": "c8",
+          "front": "Quyết định",
+          "back": "Chọn cách dùng nguồn lực khi không đủ.",
+          "hint": "Bỏ một hoạt động"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Vì sao cả lớp không thể cùng dùng mười kính hiển vi một lúc?",
+          "choices": [
+            "Vì thầy cấm",
+            "Vì nguồn lực có hạn",
+            "Vì học sinh lười",
+            "Vì không ai thích"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Đúng — máy có hạn nên phải xếp lịch.",
+          "feedbackWrong": "Không phải do thái độ; do số lượng có giới hạn."
+        },
+        {
+          "id": "q2",
+          "prompt": "Muốn nhiều có ít nghĩa là gì?",
+          "choices": [
+            "Luôn thiếu tiền",
+            "Mong muốn nhiều hơn sẵn có",
+            "Không được mua gì",
+            "Chỉ người giàu mới hiểu"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Chính xác — đó là chuyện chọn lựa bình thường.",
+          "feedbackWrong": "Hiểu nhầm thành nghèo hay cấm — không đúng."
+        },
+        {
+          "id": "q3",
+          "prompt": "Pin điện thoại còn ít, việc nên làm trước?",
+          "choices": [
+            "Chơi thêm game",
+            "Gọi mẹ về muộn",
+            "Ưu tiên việc quan trọng",
+            "Tắt máy không làm gì"
+          ],
+          "answer": 2,
+          "feedbackCorrect": "Đúng — dùng nguồn lực còn lại cho việc cần.",
+          "feedbackWrong": "Bỏ qua ưu tiên sẽ gặp rắc rối sau."
+        },
+        {
+          "id": "q4",
+          "prompt": "Snack ít, cả nhà đói — cách hợp lý?",
+          "choices": [
+            "Giấu hết",
+            "Chia theo lịch và thỏa thuận",
+            "Cho người lớn nhất",
+            "Vứt đi cho khỏi tranh"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Chia có quy tắc giúp công bằng hơn.",
+          "feedbackWrong": "Giấu hay vứt không giải quyết bài toán chia."
+        }
+      ]
+    },
+    {
+      "id": "chon-mot-bo-mot",
+      "title": "Chọn một = bỏ một",
+      "hook": "Đổi giờ chơi để học thêm — em vẫn 'trả giá' bằng thứ không còn làm được.",
+      "story": "Thứ Hai, Lan đứng trước quầy sách và quầy đồ chơi với 80 nghìn tiền tiêu vặt. Hai thứ cô thích đều đủ tiền, nhưng mua cả hai thì thiếu. Mẹ nói chọn một nghĩa là không lấy cái kia ngay bây giờ — đó là cái giá của lựa chọn. Lan chọn sách truyện khoa học và nhìn đồ lắp ráp biết tuần sau mới mua được. Ở sân trường, Khoa chọn tập bóng chiều nên không tham gia câu lạc bộ vẽ. Cô giáo giải thích: thời gian cũng như tiền — dùng vào việc này thì bỏ việc kia. Lan không buồn lâu vì đã biết trước mình đánh đổi điều gì. Tối đó Lan đọc truyện xong bài tập sớm, cảm thấy đáng với việc chờ đồ chơi. Bạn Lan hỏi sao không mua cả hai — Lan trả lời: tiền một tuần chỉ đủ một quyết định lớn. Lan ghi vào sổ: mỗi lần chọn, hãy ghi rõ mình bỏ gì để khỏi hối không rõ lý do.",
+      "explain": [
+        "Cơ hội bị bỏ qua là giá trị của lựa chọn tốt nhất mà ta từ bỏ khi chọn điều khác.",
+        "Mọi chọn đều có hai mặt: được gì và mất gì.",
+        "So sánh trước khi chọn giúp đỡ hối hận sau.",
+        "Không có lựa chọn miễn phí — kể cả 'không làm gì' cũng tốn thời gian."
+      ],
+      "examples": [
+        "Xem phim một giờ = một giờ không ôn bài.",
+        "Mua trà sữa = bỏ tiền tiết kiệm mua sách.",
+        "Ngủ muộn chơi game = sáng mệt, học kém tập trung."
+      ],
+      "watchOut": [
+        "Đừng chỉ nhìn phần được — hỏi thêm phần mất.",
+        "Đừng tưởng sau này làm hết được mà quên đang bỏ việc hiện tại."
+      ],
+      "idea": "Chọn A thường nghĩa là không chọn B (ít nhất là lúc này).",
+      "tryToday": "Khi chọn một việc chiều nay, viết một dòng: em đang bỏ việc gì.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Lựa chọn",
+          "back": "Quyết định lấy một trong các phương án.",
+          "hint": "Sách hoặc đồ chơi"
+        },
+        {
+          "id": "c2",
+          "front": "Cái giá",
+          "back": "Thứ phải trả hoặc từ bỏ để có lựa chọn.",
+          "hint": "Chờ tuần sau mua toy"
+        },
+        {
+          "id": "c3",
+          "front": "Đánh đổi",
+          "back": "Đổi thứ này lấy thứ kia.",
+          "hint": "Bóng thay vì vẽ"
+        },
+        {
+          "id": "c4",
+          "front": "Cơ hội bỏ qua",
+          "back": "Phương án tốt nhất bị bỏ khi chọn cách khác.",
+          "hint": "Không vào CLB vẽ"
+        },
+        {
+          "id": "c5",
+          "front": "Ngân sách",
+          "back": "Số tiền hoặc tài nguyên có thể dùng.",
+          "hint": "80 nghìn một tuần"
+        },
+        {
+          "id": "c6",
+          "front": "So sánh",
+          "back": "Đặt hai lựa chọn cạnh nhau trước khi quyết.",
+          "hint": "Đọc sách vs lắp ráp"
+        },
+        {
+          "id": "c7",
+          "front": "Hối hận",
+          "back": "Buồn vì không nghĩ tới phần mất.",
+          "hint": "Tránh bằng ghi chú"
+        },
+        {
+          "id": "c8",
+          "front": "Lùi lịch",
+          "back": "Làm việc kia sau thay vì bỏ hẳn.",
+          "hint": "Mua toy tuần sau"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Lan mua sách, không mua đồ lắp ráp — 'cái giá' ở đây là?",
+          "choices": [
+            "Tiền mất hết",
+            "Không được đồ chơi ngay",
+            "Bị phạt",
+            "Sách hỏng"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Đúng — phải chờ hoặc bỏ mua toy lúc đó.",
+          "feedbackWrong": "Tiền không mất hết; đổi sang món khác."
+        },
+        {
+          "id": "q2",
+          "prompt": "Khoa tập bóng thay vì vẽ — đang đánh đổi gì?",
+          "choices": [
+            "Tiền với thời gian",
+            "Thời gian CLB vẽ lấy tập bóng",
+            "Bạn với thầy",
+            "Điểm với kẹo"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Chính xác — cùng một buổi chiều.",
+          "feedbackWrong": "Không liên quan tiền hay điểm trong ví dụ."
+        },
+        {
+          "id": "q3",
+          "prompt": "Cách giảm hối hận khi chọn?",
+          "choices": [
+            "Không chọn gì",
+            "So sánh và ghi phần bỏ",
+            "Mua luôn cả hai",
+            "Hỏi bạn chọn hộ"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Biết trước phần mất giúp chấp nhận.",
+          "feedbackWrong": "Trốn chọn hoặc vượt ngân sách không giúp học."
+        },
+        {
+          "id": "q4",
+          "prompt": "Câu nào đúng về lựa chọn?",
+          "choices": [
+            "Chọn miễn phí",
+            "Luôn có thứ bỏ hoặc hoãn",
+            "Chỉ người lớn mới bỏ",
+            "Bỏ là thua cuộc"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Mọi chọn đều có phần mất hoặc hoãn.",
+          "feedbackWrong": "Không có chọn hoàn toàn 'free'."
+        }
+      ]
+    },
+    {
+      "id": "trao-doi-va-gia",
+      "title": "Trao đổi và giá",
+      "hook": "Tại sao một ly trà đá ở chợ mát mát rẻ hơn ly giống hệt ở quán view đẹp?",
+      "story": "Chủ nhật gia đình Minh đi chợ — Minh đổi tem thưởng lấy quyển vở, không dùng tiền mặt. Cô bán rau trả bằng rau, bác hàng thịt lấy tiền — nhiều cách trao đổi khác nhau. Minh hỏi bố vì sao hộp sữa A 22 nghìn, hộp B 25 nghìn dù nhìn giống nhau. Bố nói giá phản ánh người bán nghĩ khách chịu trả bao nhiêu cho lợi ích họ thấy. Ở góc chợ, hai bạn đổi thẻ bóng đá vì mỗi bạn thiếu một cầu thủ — trao đổi không cần tiền. Minh thấy quán nước ven hồ đắt hơn chợ vì chỗ ngồi, gió mát, nhân viên dọn bàn. Cô giáo dạy: khi nhiều người muốn mua ít hàng, giá có thể tăng; ngược lại có thể giảm. Minh và mẹ so giá ba cửa hàng trước khi mua pin — thời gian thêm nhưng tiết kiệm được. Minh hiểu trao đổi là đổi thứ ta có lấy thứ ta cần, tiền chỉ là cách trao đổi phổ biến. Tối về, Minh kể: giá không phải số ma thuật, mà thỏa thuận giữa người mua và bán.",
+      "explain": [
+        "Trao đổi: hai bên đổi hàng, dịch vụ hoặc quyền lợi cho nhau.",
+        "Tiền giúp trao đổi dễ hơn vì không cần tìm đúng người cần đúng thứ.",
+        "Giá là số tiền (hoặc giá trị) người bán hỏi và người mua có thể chấp nhận.",
+        "Giá thay đổi theo nơi bán, chất lượng, thời điểm và số người muốn mua."
+      ],
+      "examples": [
+        "Đổi tem lấy vở ở trường.",
+        "Trả 15 nghìn ly nước vì tiện gần cổng trường.",
+        "Chợ cuối ngày giảm giá rau vì bán nhanh."
+      ],
+      "watchOut": [
+        "Rẻ nhất chưa chắc đáng — xem thêm chất lượng và đi đường.",
+        "Đừng đổi đồ quý khi không biết giá trị hai bên."
+      ],
+      "idea": "Trao đổi là đổi thứ mình có lấy thứ mình cần; giá là dấu hiệu của thỏa thuận đó.",
+      "tryToday": "Trước khi mua nhỏ, hỏi: em trao đổi gì (tiền, thời gian đi) lấy gì?",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Trao đổi",
+          "back": "Đổi thứ này lấy thứ khác giữa hai bên.",
+          "hint": "Tem lấy vở"
+        },
+        {
+          "id": "c2",
+          "front": "Giá",
+          "back": "Mức người mua trả để có hàng hoặc dịch vụ.",
+          "hint": "22 nghìn hộp sữa"
+        },
+        {
+          "id": "c3",
+          "front": "Người mua",
+          "back": "Kẻ cần hàng và trả tiền hoặc đồ khác.",
+          "hint": "Minh mua pin"
+        },
+        {
+          "id": "c4",
+          "front": "Người bán",
+          "back": "Kẻ đưa hàng ra và nhận tiền.",
+          "hint": "Cô rau, bác thịt"
+        },
+        {
+          "id": "c5",
+          "front": "Cung",
+          "back": "Lượng hàng có để bán.",
+          "hint": "Ít hàng → giá có thể tăng"
+        },
+        {
+          "id": "c6",
+          "front": "Cầu",
+          "back": "Số người muốn mua.",
+          "hint": "Nhiều người xếp hàng"
+        },
+        {
+          "id": "c7",
+          "front": "So giá",
+          "back": "Xem nhiều nơi trước khi quyết.",
+          "hint": "Ba cửa hàng pin"
+        },
+        {
+          "id": "c8",
+          "front": "Giá trị",
+          "back": "Lợi ích ta cảm thấy từ thứ mua được.",
+          "hint": "Gió mát ở quán hồ"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Đổi thẻ bóng không dùng tiền — đây là?",
+          "choices": [
+            "Cho tặng",
+            "Trao đổi",
+            "Trộm",
+            "Vay"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Hai bên đổi thứ cho nhau.",
+          "feedbackWrong": "Có điều kiện đổi — không phải cho không."
+        },
+        {
+          "id": "q2",
+          "prompt": "Vì sao quán ven hồ đắt hơn chợ?",
+          "choices": [
+            "Vì lừa",
+            "Vì thêm dịch vụ và trải nghiệm",
+            "Vì ít người",
+            "Vì không có tiền"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Giá phản ánh thêm giá trị cảm nhận.",
+          "feedbackWrong": "Đắt không mặc định là lừa."
+        },
+        {
+          "id": "q3",
+          "prompt": "Nhiều người muốn mua ít hàng, giá thường?",
+          "choices": [
+            "Giảm mạnh",
+            "Có thể tăng",
+            "Luôn bằng 0",
+            "Không đổi"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Cầu cao, cung thấp — giá dễ lên.",
+          "feedbackWrong": "Ngược lại mới giảm."
+        },
+        {
+          "id": "q4",
+          "prompt": "Tiền giúp trao đổi vì?",
+          "choices": [
+            "In ra vô hạn",
+            "Ai cũng chấp nhận trung gian",
+            "Làm hàng miễn phí",
+            "Thay thế mọi đồ"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Không cần khớp đúng đồ hai bên cần.",
+          "feedbackWrong": "Tiền không in vô hạn hay miễn phí hàng."
+        }
+      ]
+    },
+    {
+      "id": "de-danh-va-cho",
+      "title": "Để dành và chờ",
+      "hook": "Heo đất không mập vì thần kỳ — vì mỗi tuần bỏ vào một ít và chờ đủ lâu.",
+      "story": "Hương muốn xe đạp mới nhưng tiền tiêu vặt mỗi tuần chỉ 30 nghìn. Bố gợi ý: để dành 20 nghìn, tiêu 10 nghìn — vài tháng sẽ đủ. Hương dán bảng tiến độ lên heo đất, mỗi Chủ nhật bỏ tiền và ghi số dư. Tuần có lễ, bạn mời ăn quà — Hương tiêu 10 nghìn nhưng vẫn giữ 20 để dành. Một hôm muốn mua sticker hot, Hương nhắc mình: sticker vui một tuần, xe đạp dùng cả năm. Ngân hàng trường em mô phỏng: gửi tiết kiệm ảo được 'lãi' nhỏ để hiểu chờ đợi có thêm. Hai tháng sau, heo đất đủ — cả nhà đi chọn xe, Hương tự trả phần mình để dành. Mẹ khen vì Hương không vặn heo giữa chừng khi thấy đồ sale. Bạn cùng lớp vay tiền mua snack và mất hết tuần sau — Hương thấy chờ khó nhưng an toàn hơn. Hương viết: để dành là trao quyền cho tương lai của chính mình.",
+      "explain": [
+        "Tiết kiệm là không tiêu hết ngay, giữ lại cho mục tiêu sau.",
+        "Chờ đợi đúng nghĩa: không đổi mục tiêu mỗi khi thấy đồ hấp dẫn khác.",
+        "Lãi suất (dù nhỏ) là phần thêm khi gửi tiền lâu — thưởng cho kiên nhẫn.",
+        "Mục tiêu rõ giúp chịu được cám dỗ ngắn hạn."
+      ],
+      "examples": [
+        "Bỏ 5 nghìn mỗi ngày vào ống, sau tháng mua sách.",
+        "Giữ tiền Tết để mua áo khoác thay vì kẹo liên tục.",
+        "Học bài trước, chơi sau — 'để dành' thời gian vui."
+      ],
+      "watchOut": [
+        "Đừng hứa để dành rồi lấy trộm giữa chừng — mất niềm tin với chính mình.",
+        "Chờ không có nghĩa mua đồ xấu; vẫn so giá khi đủ tiền."
+      ],
+      "idea": "Để dành hôm nay để có sức mua hoặc làm điều lớn hơn ngày mai.",
+      "tryToday": "Ghi một mục tiêu nhỏ và số tiền hoặc thời gian sẽ để dành mỗi tuần.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Tiết kiệm",
+          "back": "Giữ lại phần không tiêu ngay.",
+          "hint": "20/30 nghìn mỗi tuần"
+        },
+        {
+          "id": "c2",
+          "front": "Mục tiêu",
+          "back": "Thứ muốn đạt sau khi đủ tài nguyên.",
+          "hint": "Xe đạp mới"
+        },
+        {
+          "id": "c3",
+          "front": "Kiên nhẫn",
+          "back": "Chịu chờ không đổi ý liên tục.",
+          "hint": "Hai tháng heo đất"
+        },
+        {
+          "id": "c4",
+          "front": "Cám dỗ",
+          "back": "Thứ hấp dẫn ngắn hạn làm lệch kế hoạch.",
+          "hint": "Sticker hot"
+        },
+        {
+          "id": "c5",
+          "front": "Số dư",
+          "back": "Phần còn lại sau mỗi lần bỏ tiền.",
+          "hint": "Ghi Chủ nhật"
+        },
+        {
+          "id": "c6",
+          "front": "Lãi",
+          "back": "Phần thêm khi gửi tiền lâu (nếu có).",
+          "hint": "Ngân hàng trường"
+        },
+        {
+          "id": "c7",
+          "front": "Vay nhanh",
+          "back": "Lấy trước, trả sau — dễ thiếu tuần tới.",
+          "hint": "Snack mượn tiền"
+        },
+        {
+          "id": "c8",
+          "front": "Ưu tiên dài",
+          "back": "Chọn lợi ích lâu dài hơn vui tức thì.",
+          "hint": "Xe vs sticker"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Hương giữ 20 nghìn, tiêu 10 — mục đích?",
+          "choices": [
+            "Không thích tiền",
+            "Để dành cho xe đạp",
+            "Bị phạt",
+            "Mua kẹo"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Chia rõ phần tiết kiệm.",
+          "feedbackWrong": "Vẫn tiêu một phần hợp lý."
+        },
+        {
+          "id": "q2",
+          "prompt": "Sticker vs xe đạp — nên ưu tiên?",
+          "choices": [
+            "Sticker vì rẻ",
+            "Xe vì dùng lâu",
+            "Cả hai ngay",
+            "Không mua gì"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Mục tiêu lớn, lợi ích dài.",
+          "feedbackWrong": "Vui ngắn có thể chờ sau khi đủ kế hoạch."
+        },
+        {
+          "id": "q3",
+          "prompt": "Vay tiền snack mỗi ngày có rủi ro gì?",
+          "choices": [
+            "Không có",
+            "Tuần sau hết tiền",
+            "Được thưởng",
+            "Xe miễn phí"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Trả nợ làm thiếu ngân sách kế.",
+          "feedbackWrong": "Vay lặp dễ mắc nợ nhỏ."
+        },
+        {
+          "id": "q4",
+          "prompt": "Bảng tiến độ heo đất giúp?",
+          "choices": [
+            "In tiền",
+            "Theo dõi và giữ cam kết",
+            "Giảm giá xe",
+            "Không cần chờ"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Nhìn thấy tiến độ giúp kiên trì.",
+          "feedbackWrong": "Không thay thế thời gian chờ thật."
+        }
+      ]
+    },
+    {
+      "id": "ai-lam-viec-nao",
+      "title": "Ai làm việc nào",
+      "hook": "Một người không thể vừa nấu, vừa giao hàng, vừa may áo — nên người ta chia việc.",
+      "story": "Lớp Nam tổ chức hội chợ mini: có quầy bánh, quầy game, quầy trang trí. Ban đầu mỗi bạn làm tất cả một quầy — ai cũng vất vả và chậm. Cô gợi ý chia: nhóm giỏi vẽ làm trang trí, nhóm khéo tay làm bánh, nhóm nhanh tay quản game. Sau một tiếng, quầy đều gọn — vì mỗi người tập trung việc mình giỏi nhất. Nam nhớ chuyến picnic: bố lái xe, mẹ chuẩn bị đồ, Nam xếp ghế — cùng đi một chỗ nhanh hơn. Cô kể về xã hội: nông dân trồng lúa, thợ may may áo, tài xế chở hàng — đổi sản phẩm với nhau. Nam hỏi: nếu ai cũng làm y hệt thì sao? Cô đáp: lãng phí thời gian, ít đồ hơn. Một bạn muốn ôm hết việc nổi bật — nhóm nhắc chia lại để không ai kiệt sức. Hội chợ thành công, Nam hiểu chia việc không phải lười mà là cách làm nhiều hơn cùng nhau. Tối Nam viết: biết mình giỏi gì và nhờ người giỏi việc khác giúp cả nhóm tiến nhanh.",
+      "explain": [
+        "Phân công: mỗi người làm phần phù hợp kỹ năng và thời gian.",
+        "Chuyên môn hóa giúp làm nhanh, ít lỗi hơn làm một mình tất cả.",
+        "Trao đổi sau phân công: đổi sản phẩm hoặc công sức lấy thứ mình không tự làm được.",
+        "Trong nhóm, chia rõ trách nhiệm tránh trùng hoặc bỏ sót."
+      ],
+      "examples": [
+        "Nhóm học: một bạn tóm tắt, một bạn hỏi, một bạn kiểm tra bài.",
+        "Gia đình: anh rửa bát, em lau nhà cuối tuần.",
+        "Xưởng may và nông trại cung cấp cho nhau qua chợ."
+      ],
+      "watchOut": [
+        "Chia việc không có nghĩa một người không làm gì — cần công bằng.",
+        "Đừng chỉ làm phần thích mà bỏ phần cần thiết nhưng khó."
+      ],
+      "idea": "Chia việc theo điểm mạnh giúp cả nhóm có nhiều thứ hơn một người làm solo.",
+      "tryToday": "Trong một việc nhóm, ghi ai làm phần nào và vì sao hợp lý.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Phân công",
+          "back": "Chia việc cho từng người.",
+          "hint": "Ba quầy hội chợ"
+        },
+        {
+          "id": "c2",
+          "front": "Chuyên môn",
+          "back": "Tập trung làm giỏi một loại việc.",
+          "hint": "Nhóm vẽ trang trí"
+        },
+        {
+          "id": "c3",
+          "front": "Hiệu quả",
+          "back": "Làm được nhiều hơn với cùng thời gian.",
+          "hint": "Hội chợ gọn sau 1 giờ"
+        },
+        {
+          "id": "c4",
+          "front": "Trao đổi",
+          "back": "Đổi sản phẩm sau khi chia việc.",
+          "hint": "Nông dân và thợ may"
+        },
+        {
+          "id": "c5",
+          "front": "Điểm mạnh",
+          "back": "Kỹ năng mỗi người làm tốt nhất.",
+          "hint": "Khéo tay làm bánh"
+        },
+        {
+          "id": "c6",
+          "front": "Trách nhiệm",
+          "back": "Phần việc mình cam kết hoàn thành.",
+          "hint": "Không ôm hết việc nổi"
+        },
+        {
+          "id": "c7",
+          "front": "Lãng phí",
+          "back": "Tốn sức làm việc kém hiệu quả.",
+          "hint": "Một người làm cả 3 quầy"
+        },
+        {
+          "id": "c8",
+          "front": "Hợp tác",
+          "back": "Cùng nhau đạt mục tiêu chung.",
+          "hint": "Picnic chia nhiệm vụ"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Vì sao hội chợ nhanh hơn sau khi chia nhóm?",
+          "choices": [
+            "Ít người hơn",
+            "Mỗi người làm việc hợp kỹ năng",
+            "Không bán",
+            "Cô làm hết"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Chuyên môn tăng tốc.",
+          "feedbackWrong": "Vẫn cùng số người."
+        },
+        {
+          "id": "q2",
+          "prompt": "Nếu ai cũng tự may áo và trồng lúa một mình?",
+          "choices": [
+            "Nhiều hàng hơn",
+            "Ít hàng và tốn thời gian",
+            "Miễn phí",
+            "Không cần trao đổi"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Thiếu chia việc → kém hiệu quả.",
+          "feedbackWrong": "Ngược lại mới đúng."
+        },
+        {
+          "id": "q3",
+          "prompt": "Picnic: bố lái, mẹ nấu — ví dụ về?",
+          "choices": [
+            "Cạnh tranh",
+            "Phân công trong nhóm",
+            "Quảng cáo",
+            "Tiết kiệm tiền"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Chia vai trong một mục tiêu chung.",
+          "feedbackWrong": "Không phải cạnh tranh hay quảng cáo."
+        },
+        {
+          "id": "q4",
+          "prompt": "Bạn ôm hết việc nổi bật — nên?",
+          "choices": [
+            "Khen ngợi",
+            "Chia lại công bằng",
+            "Bỏ hội chợ",
+            "Phạt tiền"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Cân bằng để không ai kiệt sức.",
+          "feedbackWrong": "Ôm việc gây mệt và thiếu công bằng."
+        }
+      ]
+    },
+    {
+      "id": "tien-tieu-vat-thong-minh",
+      "title": "Tiền tiêu vặt thông minh",
+      "hook": "50 nghìn một tuần — không phải tiêu hết ngày đầu rồi đói kẹo cả tuần.",
+      "story": "Tuần mới, Phúc nhận 50 nghìn tiền tiêu vặt và hứa tự quản lý với mẹ. Ngày thứ Hai Phúc mua snack 25 nghìn và đồ chơi nhỏ 20 nghìn — còn 5 nghìn. Thứ Tư đói, bạn rủ mua trà sữa — Phúc không đủ tiền và ngượng vì đã tiêu dồn. Mẹ không cho thêm, mà ngồi cùng Phúc chia 50 nghìn thành 5 phần 10 nghìn mỗi ngày học. Phúc để 10 nghìn vào túi mỗi sáng, phần còn lại trong hộp 'không đụng' tới cuối tuần. Cuối tuần Phúc còn 15 nghìn mua sách giảm giá — vì không mua đồ bốc đồng giữa tuần. Cô dạy thêm: ghi chi tiêu 3 dòng (ngày, việc, số tiền) để biết tiền đi đâu. Phúc thấy quảng cáo đồ chơi đắt — nhắc mình so với sách đã lên kế hoạch. Tuần sau Phúc vẫn có kẹo nhưng không cạn ví giữa tuần. Phúc viết quy tắc: chia nhỏ, ghi chép, hỏi 'cần hay chỉ thích' trước khi mua.",
+      "explain": [
+        "Ngân sách tuần: chia tổng tiền thành phần nhỏ theo ngày hoặc mục.",
+        "Chi tiêu bốc đồng dồn vào đầu tuần dễ hết tiền khi cần sau.",
+        "Ghi chép giúp thấy thói quen — chỗ nào ăn vào tiền không đáng.",
+        "Hỏi cần vs thích trước khi trả tiền."
+      ],
+      "examples": [
+        "10 nghìn/ngày snack thay vì 35 nghìn một lần.",
+        "Ghi: Thứ Ba — photocopy — 3 nghìn.",
+        "Để quỹ 'khẩn cấp' 10 nghìn cuối tuần."
+      ],
+      "watchOut": [
+        "Đừng vay bạn rồi quên trả — mất uy tín hơn mất tiền.",
+        "Sale không phải lúc nào cũng rẻ nếu không nằm trong kế hoạch."
+      ],
+      "idea": "Tiền tiêu vặt có kế hoạch thì vừa vui vừa không khóc ví giữa tuần.",
+      "tryToday": "Chia tiền hoặc thời giải trí còn lại tuần này thành từng phần nhỏ.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Ngân sách",
+          "back": "Kế hoạch chi tiêu trong giới hạn.",
+          "hint": "50 nghìn/tuần"
+        },
+        {
+          "id": "c2",
+          "front": "Chia nhỏ",
+          "back": "Tách tổng thành phần theo ngày hoặc mục.",
+          "hint": "5×10 nghìn"
+        },
+        {
+          "id": "c3",
+          "front": "Ghi chép",
+          "back": "Viết lại mỗi lần tiêu.",
+          "hint": "Ngày, việc, tiền"
+        },
+        {
+          "id": "c4",
+          "front": "Bốc đồng",
+          "back": "Mua ngay không suy kế hoạch.",
+          "hint": "Hết tiền thứ Tư"
+        },
+        {
+          "id": "c5",
+          "front": "Cần",
+          "back": "Thứ thật sự dùng học/sống.",
+          "hint": "Photocopy bài"
+        },
+        {
+          "id": "c6",
+          "front": "Thích",
+          "back": "Muốn có nhưng có thể chờ.",
+          "hint": "Đồ chơi quảng cáo"
+        },
+        {
+          "id": "c7",
+          "front": "Quỹ dự phòng",
+          "back": "Phần giữ lại cho việc bất ngờ cuối tuần.",
+          "hint": "15 nghìn còn lại"
+        },
+        {
+          "id": "c8",
+          "front": "Tự quản",
+          "back": "Tự theo dõi, không trông chờ thêm liên tục.",
+          "hint": "Hứa với mẹ"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Phúc hết tiền giữa tuần vì?",
+          "choices": [
+            "Mẹ không cho",
+            "Tiêu dồn đầu tuần",
+            "Mất ví",
+            "Không đi học"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Chi không đều → thiếu sau.",
+          "feedbackWrong": "Nguyên nhân là cách chi, không phải mẹ."
+        },
+        {
+          "id": "q2",
+          "prompt": "Chia 50 nghìn thành 5 phần giúp?",
+          "choices": [
+            "Nhiều tiền hơn",
+            "Kiểm soát từng ngày",
+            "Không cần ghi",
+            "Mua đồ đắt hơn"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Giới hạn hàng ngày rõ ràng.",
+          "feedbackWrong": "Không làm tăng tổng tiền."
+        },
+        {
+          "id": "q3",
+          "prompt": "Trước khi mua, câu hỏi nên hỏi?",
+          "choices": [
+            "Bạn có mua không",
+            "Cần hay chỉ thích",
+            "Ai trả tiền hộ",
+            "Có hot không"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Giúp lọc chi không cần.",
+          "feedbackWrong": "Theo bạn hay trend dễ vượt ngân sách."
+        },
+        {
+          "id": "q4",
+          "prompt": "Ghi chép chi tiêu giúp?",
+          "choices": [
+            "In thêm tiền",
+            "Thấy tiền đi đâu",
+            "Giảm giá",
+            "Không cần chia"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Nhìn lại thói quen chi.",
+          "feedbackWrong": "Ghi không tự tăng tiền."
+        }
+      ]
+    },
+    {
+      "id": "quang-cao-vs-nhu-cau",
+      "title": "Quảng cáo vs nhu cầu",
+      "hook": "Băng rôn 'mua ngay kẻo hết' không có nghĩa em thật sự thiếu đồ đó.",
+      "story": "Trên đường đi học, Trang thấy poster đồ chơi robot: 'Chỉ hôm nay giảm 30%'. Trang muốn mua ngay vì sợ hết — dù robot nhà vẫn chạy tốt. Bạn rủ online shop flash sale áo — Trang bật app, thấy đồng hồ đếm ngược gây vội. Mẹ hỏi: em cần robot mới để làm gì cụ thể? Trang im — chỉ thấy poster đẹp. Cô dạy media: quảng cáo trả tiền để em chú ý sản phẩm, không phải vì em thiếu. Trang liệt kê nhu cầu thật: giày thể dục sắp chật — còn robot là thích thêm. Trang đặt tiền giày vào kế hoạch, bỏ qua flash sale robot. Một video influencer mời 'link dưới mô tả' — Trang nhớ đó là kiếm tiền quảng cáo. Cuối tuần Trang mua giày đúng size, không hối vì robot sale. Trang ghi: nhu cầu = giải quyết việc thật; quảng cáo = ai đó muốn em mua.",
+      "explain": [
+        "Quảng cáo kể chuyện hấp dẫn để bán, không liệt kê nhu cầu thật của em.",
+        "Giảm giá có hạn tạo cảm giác gấp — dễ mua không cần.",
+        "Phân biệt cần (giải quyết vấn đề) và muốn (thêm vui).",
+        "Hỏi 'Không mua thì tuần này em gặp khó gì?' trước khi quyết."
+      ],
+      "examples": [
+        "Poster kẹo ở cổng trường — không có nghĩa đói bụng.",
+        "App thông báo sale đêm — thiết kế giữ em online.",
+        "Giày chật là nhu cầu; robot thứ hai là muốn."
+      ],
+      "watchOut": [
+        "Đừng tin 'miễn phí' mà không đọc điều khoản hoặc phí ship.",
+        "Influencer thích sản phẩm không có nghĩa sản phẩm hợp em."
+      ],
+      "idea": "Quảng cáo nói với em mua; nhu cầu hỏi em có thật sự thiếu không.",
+      "tryToday": "Gặp một quảng cáo, viết nhu cầu thật em đang có — có khớp không?",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Quảng cáo",
+          "back": "Thông điệp để bán và thu hút chú ý.",
+          "hint": "Poster giảm 30%"
+        },
+        {
+          "id": "c2",
+          "front": "Nhu cầu",
+          "back": "Vấn đề thật cần giải quyết.",
+          "hint": "Giày chật"
+        },
+        {
+          "id": "c3",
+          "front": "Muốn thêm",
+          "back": "Thích có nhưng không bắt buộc.",
+          "hint": "Robot thứ hai"
+        },
+        {
+          "id": "c4",
+          "front": "Khẩn cấp giả",
+          "back": "Đồng hồ đếm tạo vội mua.",
+          "hint": "Flash sale"
+        },
+        {
+          "id": "c5",
+          "front": "Influencer",
+          "back": "Người nổi tiếng quảng bá có trả phí.",
+          "hint": "Link dưới mô tả"
+        },
+        {
+          "id": "c6",
+          "front": "So với kế hoạch",
+          "back": "Đặt món sale cạnh mục tiêu đã có.",
+          "hint": "Giày vs robot"
+        },
+        {
+          "id": "c7",
+          "front": "Chú ý",
+          "back": "Tài nguyên quảng cáo muốn chiếm.",
+          "hint": "Poster đường học"
+        },
+        {
+          "id": "c8",
+          "front": "Câu hỏi lọc",
+          "back": "Không mua thì khó gì?",
+          "hint": "Mẹ hỏi Trang"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Poster 'mua ngay' chủ yếu nhằm?",
+          "choices": [
+            "Báo hết hàng thật",
+            "Thu hút mua",
+            "Cho em tiền",
+            "Kiểm tra bài"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Mục tiêu là bán.",
+          "feedbackWrong": "Không phải báo cáo khách quan."
+        },
+        {
+          "id": "q2",
+          "prompt": "Trang ưu tiên giày vì?",
+          "choices": [
+            "Sale ít hơn",
+            "Giải quyết nhu cầu chật chân",
+            "Bạn không thích",
+            "Robot hỏng"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Nhu cầu thật trước.",
+          "feedbackWrong": "Robot vẫn chạy — không phải cần."
+        },
+        {
+          "id": "q3",
+          "prompt": "Flash sale gây?",
+          "choices": [
+            "Giảm nhu cầu",
+            "Cảm giác gấp mua",
+            "Tăng điểm",
+            "Miễn học phí"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Áp lực thời gian là chiến thuật.",
+          "feedbackWrong": "Không liên quan học hay điểm."
+        },
+        {
+          "id": "q4",
+          "prompt": "Câu lọc hay trước mua?",
+          "choices": [
+            "Ai mua nhiều nhất",
+            "Không mua thì khó gì",
+            "Màu đẹp không",
+            "Có ship không"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Kiểm tra nhu cầu thật.",
+          "feedbackWrong": "Màu hay ship là phụ sau khi cần rõ."
+        }
+      ]
+    },
+    {
+      "id": "chia-se-cong-bang",
+      "title": "Chia sẻ/công bằng",
+      "hook": "Chia đều không lúc nào cũng công bằng — đôi khi công bằng là chia theo nhu cầu.",
+      "story": "Buổi học nhóm, bốn bạn có một hộp bánh và hai ly sữa cho cả buổi. Bạn Hà đang ốm nhẹ cần sữa — nhóm ban đầu chia mỗi người nửa ly cho đều. Linh nhắc: chia đều nhưng Hà cần bù sữa hơn ai; bánh vẫn chia bốn. Cả nhóm bàn: công bằng là ai cần hơn được hỗ trợ, ai khỏe nhường một chút. Hà uống hết một ly, mọi người chia ly còn lại — Hà hứa mang quà nhỏ tuần sau. Ở sân trường, hai đội tranh một sân — giám thị xếp lịch xen kẽ thay vì chen lấn. Giáo viên nói: chia sẻ không chỉ là cắt đôi, mà nghe và thỏa thuận luật chung. Một bạn giận vì ít sữa — được giải thích và chọn thêm bánh để cân bằng cảm giác. Nhóm học xong không ai bùng nổ vì hiểu lý do chia. Linh viết: công bằng = quy tắc rõ + quan tâm nhu cầu, không chỉ chia máy móc.",
+      "explain": [
+        "Chia đều: mỗi người phần bằng nhau — đơn giản nhưng chưa chắc hợp lý.",
+        "Công bằng: xét nhu cầu, công sức, luật chung đã thỏa thuận.",
+        "Chia sẻ cần nói rõ trước để tránh hiểu nhầm.",
+        "Nhường có chừng mực — không ai bị bắt hy sinh mãi."
+      ],
+      "examples": [
+        "Chia sân theo lịch giờ, không tranh một lúc.",
+        "Anh chị nhường kem cho em ốm — em khỏe thì chia lại sau.",
+        "Lớp chia máy in theo thứ tự bài nộp."
+      ],
+      "watchOut": [
+        "Đừng nhầm công bằng với ai gầm to được hơn.",
+        "Đừng nhường hết rồi im lặng — nói khi cảm thấy bất công."
+      ],
+      "idea": "Chia sẻ khôn: rõ luật, lắng nghe nhu cầu, không chỉ cắt đôi blind.",
+      "tryToday": "Khi chia đồ hoặc thời gian chung, hỏi: chia đều hay chia theo nhu cầu?",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Chia đều",
+          "back": "Mỗi người phần bằng nhau.",
+          "hint": "Bánh 4 phần"
+        },
+        {
+          "id": "c2",
+          "front": "Công bằng",
+          "back": "Xét nhu cầu và luật đã thoả thuận.",
+          "hint": "Hà thêm sữa"
+        },
+        {
+          "id": "c3",
+          "front": "Nhu cầu khác nhau",
+          "back": "Không ai giống hoàn toàn trong một lúc.",
+          "hint": "Hà đang ốm"
+        },
+        {
+          "id": "c4",
+          "front": "Thỏa thuận",
+          "back": "Quy tắc nhóm đồng ý trước.",
+          "hint": "Lịch sân bóng"
+        },
+        {
+          "id": "c5",
+          "front": "Nhường",
+          "back": "Bớt phần mình cho người cần hơn.",
+          "hint": "Ly sữa cho Hà"
+        },
+        {
+          "id": "c6",
+          "front": "Phản hồi",
+          "back": "Nói khi thấy chia chưa hợp lý.",
+          "hint": "Bạn giận → giải thích"
+        },
+        {
+          "id": "c7",
+          "front": "Luật chung",
+          "back": "Áp dụng cho mọi người, không riêng ai.",
+          "hint": "Giám thị xếp lịch"
+        },
+        {
+          "id": "c8",
+          "front": "Đền bù",
+          "back": "Trả lại sau khi được giúp.",
+          "hint": "Hà hứa quà tuần sau"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Vì sao Hà được thêm sữa?",
+          "choices": [
+            "Thích uống",
+            "Nhu cầu sức khỏe cao hơn",
+            "Không thích bánh",
+            "Thắng tranh cãi"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Công bằng theo nhu cầu.",
+          "feedbackWrong": "Không phải sở thích hay thắng cãi."
+        },
+        {
+          "id": "q2",
+          "prompt": "Chia đều và công bằng khác nhau vì?",
+          "choices": [
+            "Giống hệt",
+            "Công bằng có thể xét hoàn cảnh",
+            "Chia đều luôn tốt hơn",
+            "Không liên quan"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Công bằng linh hoạt hơn chia máy.",
+          "feedbackWrong": "Hai khái niệm không trùng."
+        },
+        {
+          "id": "q3",
+          "prompt": "Xếp lịch sân thay vì chen lấn là?",
+          "choices": [
+            "Thiên vị",
+            "Luật chung công bằng",
+            "Bỏ thi đấu",
+            "Chỉ người lớn chơi"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Quy tắc rõ cho tất cả.",
+          "feedbackWrong": "Lịch không phải thiên vị."
+        },
+        {
+          "id": "q4",
+          "prompt": "Khi thấy chia bất công, nên?",
+          "choices": [
+            "Im lặng mãi",
+            "Nói và đề xuất cách khác",
+            "Lấy hết",
+            "Bỏ nhóm"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Phản hồi giúp chỉnh luật.",
+          "feedbackWrong": "Im hoặc lấy hết không xây dựng."
+        }
+      ]
+    }
+  ]
+}

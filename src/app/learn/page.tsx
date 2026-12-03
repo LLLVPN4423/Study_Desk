@@ -216,6 +216,15 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
       icon: "book",
       href: `/learn/review?track=${track}`,
     },
+    {
+      name: lang === "en" ? "Skills libraries" : "Thư viện kỹ năng",
+      desc:
+        lang === "en"
+          ? "Start with Time · then logic, money sense, planning…"
+          : "Bắt đầu từ Thời gian · rồi logic, tiền, kế hoạch…",
+      icon: "layers",
+      href: "/learn/library",
+    },
   ];
 
   const catalogActions: { name: string; desc: string; icon: IconName; href: string }[] = [

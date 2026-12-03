@@ -157,7 +157,17 @@ function ReviewContent() {
     current?.meanings?.join("; ") && current.meanings.join("; ").length > 80,
   );
   const sourceNav = useMemo(() => {
-    if (!current || (!current.sourceFileId && !current.sourceAnchor)) return null;
+    if (
+      !current ||
+      (!current.sourceFileId &&
+        !current.sourceAnchor &&
+        !current.cultureItemId &&
+        current.origin !== "culture" &&
+        !current.libraryId &&
+        current.origin !== "library")
+    ) {
+      return null;
+    }
     try {
       const deskFiles = loadDesk().files.map((f) => ({ id: f.id, name: f.name }));
       return resolveCardSourceLink(current, deskFiles);
@@ -455,7 +465,12 @@ function ReviewContent() {
           {sourceNav?.ok ? (
             <p style={{ marginTop: 12, fontSize: 13 }}>
               <Link href={sourceNav.href} className="text-button">
-                {sourceNav.kind === "culture" ? "Mở di sản" : "Mở nguồn"} · {sourceNav.fileName}
+                {sourceNav.kind === "culture"
+                  ? "Mở di sản"
+                  : sourceNav.kind === "library"
+                    ? "Mở thư viện"
+                    : "Mở nguồn"}{" "}
+                · {sourceNav.fileName}
                 {sourceNav.page ? ` · tr.${sourceNav.page}` : ""}
               </Link>
               {sourceNav.quote ? (

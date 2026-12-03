@@ -1,9 +1,11 @@
 /**
- * Slice 2B–2D + Phase 5 helpers: optional flashcard provenance (pure; Node-smoke friendly).
+ * Slice 2B–2D + Phase 5 + Skills library helpers: optional flashcard provenance
+ * (pure; Node-smoke friendly).
  *
  * Anchors are quote-based (and optional PDF page). Exact TipTap/PDF character
  * offsets are intentionally not required — editors reflow and PDF text layers vary.
  * Culture cards use origin + cultureItemId — never a fake Desk sourceFileId.
+ * Library cards use origin + libraryId + libraryItemId — never a fake Desk id.
  */
 
 export type SourceAnchorKind = "selection" | "notes" | "pdf-quote" | "pdf-page";
@@ -17,14 +19,20 @@ export type SourceAnchor = {
 };
 
 export type CardProvenance = {
-  origin?: "curriculum" | "manual" | "desk" | "culture";
+  origin?: "curriculum" | "manual" | "desk" | "culture" | "library";
   sourceFileId?: string;
   sourceAnchor?: SourceAnchor;
   /** Japan heritage seed id when origin is culture. */
   cultureItemId?: number;
+  /** Skills library pack id when origin is library. */
+  libraryId?: string;
+  /** Stable unit or card id within the library pack. */
+  libraryItemId?: string;
 };
 
 const QUOTE_MAX = 280;
+const LIBRARY_ID_MAX = 64;
+const LIBRARY_ITEM_ID_MAX = 96;
 
 export function normalizeQuote(raw: unknown): string | undefined {
   if (typeof raw !== "string") return undefined;
@@ -42,6 +50,22 @@ export function normalizeCultureItemId(raw: unknown): number | undefined {
     if (n >= 1) return n;
   }
   return undefined;
+}
+
+export function normalizeLibraryId(raw: unknown): string | undefined {
+  if (typeof raw !== "string") return undefined;
+  const t = raw.trim().toLowerCase();
+  if (!t || t.length > LIBRARY_ID_MAX) return undefined;
+  if (!/^[a-z][a-z0-9-]*$/.test(t)) return undefined;
+  return t;
+}
+
+export function normalizeLibraryItemId(raw: unknown): string | undefined {
+  if (typeof raw !== "string") return undefined;
+  const t = raw.trim();
+  if (!t || t.length > LIBRARY_ITEM_ID_MAX) return undefined;
+  if (!/^[a-zA-Z0-9][a-zA-Z0-9._:-]*$/.test(t)) return undefined;
+  return t;
 }
 
 export function normalizeSourceAnchor(raw: unknown): SourceAnchor | undefined {
@@ -73,7 +97,8 @@ export function pickProvenanceFields(
     card.origin === "curriculum" ||
     card.origin === "manual" ||
     card.origin === "desk" ||
-    card.origin === "culture"
+    card.origin === "culture" ||
+    card.origin === "library"
   ) {
     out.origin = card.origin;
   }
@@ -82,8 +107,18 @@ export function pickProvenanceFields(
     out.cultureItemId = cultureItemId;
     if (!out.origin) out.origin = "culture";
   }
-  // Culture cards must not invent a Desk file id.
-  if (out.origin !== "culture") {
+  const libraryId = normalizeLibraryId(card.libraryId);
+  const libraryItemId = normalizeLibraryItemId(card.libraryItemId);
+  if (libraryId !== undefined && libraryItemId !== undefined) {
+    out.libraryId = libraryId;
+    out.libraryItemId = libraryItemId;
+    if (!out.origin) out.origin = "library";
+  }
+
+  const sealed =
+    out.origin === "culture" || out.origin === "library";
+  // Culture / library cards must not invent a Desk file id.
+  if (!sealed) {
     if (typeof card.sourceFileId === "string" && card.sourceFileId.trim()) {
       out.sourceFileId = card.sourceFileId.trim();
     }
@@ -140,6 +175,35 @@ export function isDuplicateCultureCard(
   });
 }
 
+/** Duplicate library card: same word + same libraryId + libraryItemId. */
+export function isDuplicateLibraryCard(
+  existing: Array<{
+    sourceId?: string;
+    word?: string;
+    origin?: string;
+    libraryId?: string;
+    libraryItemId?: string;
+  }>,
+  word: string,
+  libraryId: string,
+  libraryItemId: string,
+): boolean {
+  const w = word.trim().toLowerCase();
+  if (!w) return false;
+  const lid = normalizeLibraryId(libraryId);
+  const item = normalizeLibraryItemId(libraryItemId);
+  if (lid === undefined || item === undefined) return false;
+  return existing.some((c) => {
+    if (!c.sourceId || !String(c.sourceId).startsWith("manual-")) return false;
+    if (c.origin !== "library") return false;
+    if ((c.word || "").trim().toLowerCase() !== w) return false;
+    return (
+      normalizeLibraryId(c.libraryId) === lid &&
+      normalizeLibraryItemId(c.libraryItemId) === item
+    );
+  });
+}
+
 export type DeskFileRef = { id: string; name?: string };
 
 export type ResolveSourceResult =
@@ -150,8 +214,10 @@ export type ResolveSourceResult =
       fileName: string;
       quote?: string;
       page?: number;
-      kind?: "desk" | "culture";
+      kind?: "desk" | "culture" | "library";
       cultureItemId?: number;
+      libraryId?: string;
+      libraryItemId?: string;
     }
   | {
       ok: false;
@@ -160,12 +226,42 @@ export type ResolveSourceResult =
       quote?: string;
     };
 
-/** Build /desk?open=…&highlight=… or /culture?item=… when provenance is resolvable. */
+/** Build /desk?open=…, /culture?item=…, or /learn/library/… when resolvable. */
 export function resolveCardSourceLink(
   card: CardProvenance & { word?: string },
   files: DeskFileRef[],
-  opts?: { cultureTitle?: string },
+  opts?: { cultureTitle?: string; libraryTitle?: string },
 ): ResolveSourceResult {
+  const libraryId = normalizeLibraryId(card.libraryId);
+  const libraryItemId = normalizeLibraryItemId(card.libraryItemId);
+  if (card.origin === "library" || (libraryId && libraryItemId)) {
+    if (libraryId === undefined || libraryItemId === undefined) {
+      return {
+        ok: false,
+        reason: "missing_provenance",
+        message: "Thẻ thư viện thiếu mã bài nguồn.",
+      };
+    }
+    const title =
+      opts?.libraryTitle?.trim() ||
+      card.sourceAnchor?.quote ||
+      card.word ||
+      libraryItemId;
+    const unitId = libraryItemId.includes(":")
+      ? libraryItemId.split(":")[0]
+      : libraryItemId;
+    return {
+      ok: true,
+      kind: "library",
+      href: `/learn/library/${libraryId}/${unitId}`,
+      fileId: `library:${libraryId}:${libraryItemId}`,
+      fileName: title,
+      libraryId,
+      libraryItemId,
+      quote: card.sourceAnchor?.quote,
+    };
+  }
+
   const cultureItemId = normalizeCultureItemId(card.cultureItemId);
   if (card.origin === "culture" || cultureItemId !== undefined) {
     if (cultureItemId === undefined) {

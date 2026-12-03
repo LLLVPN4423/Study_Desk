@@ -16,7 +16,8 @@ export default function LandingPage() {
   }, [router]);
 
   return (
-    <div className="landing">
+    <div className="landing landing-mist">
+      <div className="landing-stage" aria-hidden="true" />
       <header className="landing-nav">
         <div className="wordmark small">
           Study Desk<span>.</span>
@@ -39,7 +40,6 @@ export default function LandingPage() {
       </header>
       <section className="hero">
         <div className="hero-copy">
-          <p className="eyebrow">{t("landingEyebrow")}</p>
           <h1 className="wordmark">
             Study
             <br />
@@ -55,22 +55,6 @@ export default function LandingPage() {
               {t("signIn")}
             </Link>
           </div>
-        </div>
-        <div
-          className="hero-image"
-          role="img"
-          aria-label="A quiet study desk with a notebook and plant"
-        >
-          <div className="image-note">
-            <span>今日の焦点</span>
-            <strong>
-              Small steps,
-              <br />
-              kept daily.
-            </strong>
-            <div className="rule" />
-          </div>
-          <div className="photo-credit">Photo by Chris Vasquez · Unsplash</div>
         </div>
       </section>
       <footer>{t("unofficial")}</footer>

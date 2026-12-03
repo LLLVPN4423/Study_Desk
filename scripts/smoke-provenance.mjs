@@ -5,6 +5,8 @@
 import {
   isDuplicateCultureCard,
   isDuplicateDeskCard,
+  isDuplicateLibraryCard,
+  normalizeLibraryId,
   normalizeSourceAnchor,
   pickProvenanceFields,
   resolveCardSourceLink,
@@ -105,6 +107,44 @@ assert(Object.keys(pickProvenanceFields({})).length === 0, "legacy empty provena
       4,
     ),
     "different culture id not duplicate",
+  );
+}
+
+// Skills library provenance
+{
+  assert(normalizeLibraryId("Logic") === "logic", "normalize library id");
+  const lib = pickProvenanceFields({
+    origin: "library",
+    libraryId: "econ-basics",
+    libraryItemId: "u1:c2",
+    sourceFileId: "should-not-keep",
+    sourceAnchor: { kind: "notes", quote: "Giới hạn" },
+  });
+  assert(lib.origin === "library" && lib.libraryId === "econ-basics", "library provenance pick");
+  assert(lib.sourceFileId === undefined, "library must not keep sourceFileId");
+  const link = resolveCardSourceLink(lib, []);
+  assert(
+    link.ok &&
+      link.kind === "library" &&
+      String(link.href).includes("/learn/library/econ-basics/"),
+    "library source href",
+  );
+  assert(
+    isDuplicateLibraryCard(
+      [
+        {
+          sourceId: "manual-1",
+          word: "Ưu tiên",
+          origin: "library",
+          libraryId: "econ-basics",
+          libraryItemId: "u1:c2",
+        },
+      ],
+      "ưu tiên",
+      "econ-basics",
+      "u1:c2",
+    ),
+    "library duplicate",
   );
 }
 

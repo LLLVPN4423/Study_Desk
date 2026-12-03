@@ -1,0 +1,1025 @@
+{
+  "id": "logic",
+  "title": "Tư duy logic",
+  "blurb": "Biết khi nào đủ bằng chứng, suy theo bước và kiểm tra kết luận — qua bài tập, chơi và tranh luận nhẹ.",
+  "readingAge": "10+",
+  "attribution": "Vietnamese original · Study Desk · local-only",
+  "units": [
+    {
+      "id": "dung-sai-chua-du",
+      "title": "Đúng/sai/chưa đủ",
+      "hook": "Một lần đúng bài kiểm tra không chứng minh em giỏi môn đó cả năm.",
+      "story": "Tuấn đoán đúng đáp án câu đố tivi và khoe em giỏi toán trên cả nước. Chị Tuấn hỏi: đề vừa rồi mấy câu, em học phần nào — Tuấn chỉ nhớ may mắn chọn B. Ở lớp, cô nói một ví dụ đúng không thay thế lý do và chứng cứ đầy đủ. Tuấn làm bài tập: đúng kết quả nhưng sai cách — cô ghi 'chưa đủ, cần trình bày'. Bạn chơi cờ: thắng một ván không có nghĩa luôn mạnh hơn — có thể đối thủ nhường. Tuấn học ba mức: đúng tình cờ, đúng có lý do, đủ bằng chứng để tin. Một bài khảo sát lớp: 3 người thích màu xanh — chưa đủ nói cả trường thích xanh. Tuấn viết nhãn cho bài làm: kết quả đúng, lập luận đủ hay còn thiếu. Tối Tuấn kể với chị: đúng một lần là manh mối, chưa phải kết luận lớn. Tuấn dán sticker 'chưa đủ' lên giả thuyết chưa kiểm tra — nhắc tự hỏi thêm.",
+      "explain": [
+        "Đúng: phù hợp với câu hỏi hoặc quy tắc trong tình huống đó.",
+        "Sai: mâu thuẫn dữ kiện hoặc quy tắc.",
+        "Chưa đủ: có vẻ đúng nhưng thiếu bước, thiếu mẫu, thiếu kiểm tra.",
+        "Phân biệt ba mức giúp không khẳng định quá sớm."
+      ],
+      "examples": [
+        "Đoán đúng trắc nghiệm không chứng minh hiểu bài.",
+        "Ba bạn thích phim A — chưa đủ kết luận phim hay.",
+        "Một lần đến sớm không chứng minh luôn đúng giờ."
+      ],
+      "watchOut": [
+        "Đừng coi may mắn là kỹ năng.",
+        "Đừng mở rộng từ ít ví dụ ra cả thế giới."
+      ],
+      "idea": "Đúng một bước chưa chắc đủ để chốt cả câu chuyện.",
+      "tryToday": "Đánh dấu một ý em tin: đúng, sai, hay chưa đủ bằng chứng?",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Đúng",
+          "back": "Khớp quy tắc hoặc dữ kiện trong bối cảnh.",
+          "hint": "Đáp án B may mắn"
+        },
+        {
+          "id": "c2",
+          "front": "Sai",
+          "back": "Không khớp hoặc mâu thuẫn.",
+          "hint": "Cách làm lệch đề"
+        },
+        {
+          "id": "c3",
+          "front": "Chưa đủ",
+          "back": "Thiếu bước hoặc mẫu để tin chắc.",
+          "hint": "3 người khảo sát"
+        },
+        {
+          "id": "c4",
+          "front": "Bằng chứng",
+          "back": "Dữ kiện hỗ trợ hoặc bác ý.",
+          "hint": "Cách làm đầy đủ"
+        },
+        {
+          "id": "c5",
+          "front": "Giả thuyết",
+          "back": "Ý tạm cần kiểm tra thêm.",
+          "hint": "Giỏi toán cả nước"
+        },
+        {
+          "id": "c6",
+          "front": "Mẫu nhỏ",
+          "back": "Số ví dụ ít, chưa đại diện.",
+          "hint": "Một ván cờ"
+        },
+        {
+          "id": "c7",
+          "front": "Kết luận",
+          "back": "Ý chốt sau khi đã xét.",
+          "hint": "Chỉ sau đủ lý do"
+        },
+        {
+          "id": "c8",
+          "front": "Kiểm tra",
+          "back": "Thử thêm trước khi tin lớn.",
+          "hint": "Nhãn bài làm"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Đoán đúng trắc nghiệm một câu là?",
+          "choices": [
+            "Đủ chứng minh giỏi môn",
+            "Có thể đúng tình cờ",
+            "Luôn sai",
+            "Bằng điểm 10"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Cần thêm cách làm.",
+          "feedbackWrong": "Một câu không đại diện cả môn."
+        },
+        {
+          "id": "q2",
+          "prompt": "3 bạn thích xanh → cả trường thích xanh?",
+          "choices": [
+            "Chắc chắn",
+            "Chưa đủ mẫu",
+            "Sai hẳn",
+            "Do thầy bắt"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Mẫu quá nhỏ.",
+          "feedbackWrong": "Không thể khẳng định lớn từ ít người."
+        },
+        {
+          "id": "q3",
+          "prompt": "Bài đúng đáp án, sai cách — cô ghi?",
+          "choices": [
+            "Hoàn hảo",
+            "Chưa đủ trình bày",
+            "Trộm bài",
+            "Không chấm"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Kết quả đúng ≠ lập luận đủ.",
+          "feedbackWrong": "Cô vẫn cần lý do."
+        },
+        {
+          "id": "q4",
+          "prompt": "Thắng một ván cờ chứng minh?",
+          "choices": [
+            "Luôn giỏi hơn",
+            "Chưa đủ",
+            "Thua",
+            "Hủy game"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Một ván là mẫu nhỏ.",
+          "feedbackWrong": "Cần nhiều ván hoặc lý do khác."
+        }
+      ]
+    },
+    {
+      "id": "neu-thi",
+      "title": "Nếu…thì…",
+      "hook": "Nếu trời mưa thì mang áo — nhưng mang áo không có nghĩa chắc chắn đang mưa.",
+      "story": "Lan quy tắc: nếu mai kiểm tra thì tối nay ôn ít nhất một chương. Em nhầm: thấy bạn ôn nên đoán mai có kiểm tra — có thể bạn chỉ sợ quên. Cô vẽ mũi tên: điều kiện → kết quả, không đảo ngược bừa. Trò chơi lớp: nếu đèn xanh thì đi, đèn đỏ thì dừng — ai đi khi đỏ là sai điều kiện. Lan nhớ: 'nếu A thì B' không nói 'chỉ khi A mới có B'. Ví dụ: nếu ăn nhiều kẹo thì dễ đau răng — đau răng có thể do việc khác. Lan viết bài toán điều kiện: nếu nhiệt độ dưới 10°C thì mặc áo khoác. Bạn Lan hỏi ngược: mặc áo khoác có nghĩa dưới 10°C? Cả lớp cùng lắc đầu. Lan dùng 'nếu…thì' cho kế hoạch: nếu mưa thì mang ô, không mưa vẫn có thể mang ô. Tối Lan luyện ba câu điều kiện đúng cho thói quen học của mình.",
+      "explain": [
+        "Mệnh đề điều kiện: khi A xảy ra thì B theo (theo quy tắc ta chấp nhận).",
+        "Suy ngược cần thận: B đúng không chứng minh A đúng.",
+        "Phân biệt điều kiện đủ và điều kiện cần.",
+        "Viết rõ điều kiện giúp kế hoạch và lập luận sạch."
+      ],
+      "examples": [
+        "Nếu đèn đỏ thì dừng xe.",
+        "Nếu không ngủ đủ thì sáng mệt (có thể mệt vì lý do khác).",
+        "Nếu nộp bài muộn thì trừ điểm theo quy định."
+      ],
+      "watchOut": [
+        "Đừng đảo 'nếu A thì B' thành 'nếu B thì A' mà không kiểm tra.",
+        "Đừng nhầm tương quan (cùng lúc) với nhân quả."
+      ],
+      "idea": "Nếu…thì… là cầu nối có hướng — đi đúng chiều mới chắc.",
+      "tryToday": "Viết một quy tắc nhà trường dạng nếu…thì… và thử câu đảo xem còn đúng không.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Điều kiện",
+          "back": "Phần sau 'nếu'.",
+          "hint": "Mai kiểm tra"
+        },
+        {
+          "id": "c2",
+          "front": "Kết quả",
+          "back": "Phần sau 'thì'.",
+          "hint": "Tối ôn chương"
+        },
+        {
+          "id": "c3",
+          "front": "Suy ngược",
+          "back": "Từ kết quả đoán điều kiện — dễ sai.",
+          "hint": "Thấy ôn → đoán kiểm tra"
+        },
+        {
+          "id": "c4",
+          "front": "Điều kiện cần",
+          "back": "Thiếu A thì không có B.",
+          "hint": "Đèn đỏ → dừng"
+        },
+        {
+          "id": "c5",
+          "front": "Điều kiện đủ",
+          "back": "Có A chắc có B (trong quy tắc).",
+          "hint": "Theo luật lớp"
+        },
+        {
+          "id": "c6",
+          "front": "Nhân quả",
+          "back": "A gây ra B, không chỉ xuất hiện cùng lúc.",
+          "hint": "Kẹo và đau răng"
+        },
+        {
+          "id": "c7",
+          "front": "Quy tắc",
+          "back": "Điều kiện nhóm đồng ý.",
+          "hint": "Đèn giao thông"
+        },
+        {
+          "id": "c8",
+          "front": "Kiểm tra đảo",
+          "back": "Hỏi B có chứng minh A không.",
+          "hint": "Áo khoác vs 10°C"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Nếu mưa thì mang áo. Mang áo có nghĩa chắc mưa?",
+          "choices": [
+            "Chắc chắn",
+            "Không chắc",
+            "Không bao giờ",
+            "Chỉ mưa"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Có thể mang vì lạnh khác.",
+          "feedbackWrong": "Suy ngược không luôn đúng."
+        },
+        {
+          "id": "q2",
+          "prompt": "Bạn ôn bài → mai kiểm tra?",
+          "choices": [
+            "Chắc chắn",
+            "Chỉ là đoán",
+            "Không bao giờ",
+            "Do mưa"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "B không chứng minh A.",
+          "feedbackWrong": "Nhiều lý do để ôn."
+        },
+        {
+          "id": "q3",
+          "prompt": "Đèn đỏ thì dừng — đi khi đỏ?",
+          "choices": [
+            "Đúng quy tắc",
+            "Sai điều kiện",
+            "Tuỳ ý",
+            "Thắng game"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Vi phạm mệnh đề.",
+          "feedbackWrong": "Điều kiện không thỏa."
+        },
+        {
+          "id": "q4",
+          "prompt": "'Nếu A thì B' khác 'chỉ khi A mới B'?",
+          "choices": [
+            "Giống hệt",
+            "Có thể B vì lý do khác",
+            "Không liên quan",
+            "Luôn sai"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "B có thể đến từ C, D…",
+          "feedbackWrong": "Không phải điều kiện duy nhất."
+        }
+      ]
+    },
+    {
+      "id": "khong-suy-bua",
+      "title": "Không suy bừa",
+      "hook": "Thấy một con chó xù lông không đủ kết luận mọi con chó đều nguy hiểm.",
+      "story": "Quân bị chó sủa khi đi ngang — kể lớp mọi con chó đều đáng sợ. Cô hỏi: em gặp bao nhiêu con, có chủ dắt, có xích không — Quân chỉ nhớ một con. Cô dạy: một ví dụ không đại diện cả nhóm; đừng suy bừa từ ít case. Quân nhớ nhà hàng xóm có chó hiền — mâu thuẫn với kết luận 'tất cả'. Bài tập: từ 'bạn Nam hay trễ' không suy ra 'mọi bạn nam hay trễ'. Quân học hỏi thêm: hỏi chủ chó, đọc biển báo, không chạy bừa. Nhóm chơi truyện đổi vai: lần lượt kể trải nghiệm khác về chó. Quân sửa câu: 'một con chó sủa mạnh gần hàng rào' thay vì 'cả loài'. Cô khen vì dùng ngôn ngữ cụ thể, không gắn nhãn cả nhóm. Tối Quân luyện thay từ 'luôn luôn' bằng 'có lần' hoặc 'một số'.",
+      "explain": [
+        "Khái quát hóa vội: từ ít mẫu → kết luận cho cả tập lớn.",
+        "Ngôn ngữ cụ thể: mô tả sự kiện, không gắn nhãn tuyệt đối.",
+        "Tìm phản ví dụ làm yếu kết luận mạnh.",
+        "Hỏi thêm trước khi chốt niềm tin về nhóm người/vật."
+      ],
+      "examples": [
+        "Một bài điểm kém → 'em dốt môn'.",
+        "Một video hay → 'kênh này luôn đúng'.",
+        "Một lần bị từ chối → 'không ai thích mình'."
+      ],
+      "watchOut": [
+        "Từ 'luôn', 'không bao giờ' cần bằng chứng rất mạnh.",
+        "Đừng gắn nhãn xấu cả nhóm vì một người."
+      ],
+      "idea": "Một câu chuyện là mảnh ghép — ghép đủ rồi hãy khái quát.",
+      "tryToday": "Bắt một câu em hoặc bạn nói có 'luôn' — đổi thành cụ thể hơn.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Suy bừa",
+          "back": "Kết luận lớn từ ít ví dụ.",
+          "hint": "Một con chó"
+        },
+        {
+          "id": "c2",
+          "front": "Mẫu",
+          "back": "Số trường hợp quan sát.",
+          "hint": "Hỏi thêm trải nghiệm"
+        },
+        {
+          "id": "c3",
+          "front": "Phản ví dụ",
+          "back": "Trường hợp làm yếu kết luận chung.",
+          "hint": "Chó hàng xóm hiền"
+        },
+        {
+          "id": "c4",
+          "front": "Cụ thể",
+          "back": "Nói đúng sự kiện một lần.",
+          "hint": "Gần hàng rào"
+        },
+        {
+          "id": "c5",
+          "front": "Nhãn",
+          "back": "Từ gắn cả nhóm.",
+          "hint": "'Mọi con chó'"
+        },
+        {
+          "id": "c6",
+          "front": "Khái quát",
+          "back": "Rút quy luật từ nhiều mẫu.",
+          "hint": "Cần nhiều case"
+        },
+        {
+          "id": "c7",
+          "front": "Tuyệt đối",
+          "back": "Luôn/không bao giờ — rất khó chứng minh.",
+          "hint": "Tránh khi thiếu dữ liệu"
+        },
+        {
+          "id": "c8",
+          "front": "Hỏi thêm",
+          "back": "Thu thêm trước khi chốt.",
+          "hint": "Chủ chó, biển báo"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Một con chó sủa → mọi chó nguy hiểm?",
+          "choices": [
+            "Đúng",
+            "Suy bừa",
+            "Do mưa",
+            "Bằng chứng đủ"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Mẫu quá nhỏ.",
+          "feedbackWrong": "Cần nhiều hơn hoặc mô tả cụ thể."
+        },
+        {
+          "id": "q2",
+          "prompt": "Cách nói tốt hơn?",
+          "choices": [
+            "Mọi chó đều...",
+            "Một con sủa mạnh ở...",
+            "Chó là ác",
+            "Không nói gì"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Cụ thể sự kiện.",
+          "feedbackWrong": "Nhãn tuyệt đối không cần thiết."
+        },
+        {
+          "id": "q3",
+          "prompt": "Chó hiền hàng xóm là?",
+          "choices": [
+            "Không liên quan",
+            "Phản ví dụ",
+            "Quảng cáo",
+            "Điểm 10"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Làm yếu kết luận 'tất cả'.",
+          "feedbackWrong": "Liên quan trực tiếp logic."
+        },
+        {
+          "id": "q4",
+          "prompt": "'Nam hay trễ' → 'mọi bạn nam'?",
+          "choices": [
+            "Hợp lý",
+            "Khái quát quá sớm",
+            "Bằng chứng khoa học",
+            "Do cô dạy"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Từ một người ra cả nhóm.",
+          "feedbackWrong": "Cần thống kê hoặc nhiều case."
+        }
+      ]
+    },
+    {
+      "id": "thu-tu-buoc",
+      "title": "Thứ tự bước",
+      "hook": "Nấu mì: đổ nước sôi trước hay bỏ mì trước — thứ tự sai, bữa ăn hỏng.",
+      "story": "Vy tự nấu mì lần đầu: cho mì vào nồi lạnh rồi mới bật bếp — mì dính cục. Mẹ chỉ lại từng bước: đun nước, sôi, cho mì, hẹn giờ, vớt. Vy viết checklist dán tủ bếp — làm đúng thứ tự, mì vừa ăn. Ở lớp làm bài khó, Vy nhảy thẳng câu cuối — sai vì chưa làm bước giữa. Cô dạy: thuật toán là danh sách bước có thứ tự; bỏ bước hoặc đảo bước hay hỏng. Vy chơi xếp hình: lắp khung trước, chi tiết sau — đảo là không vào. Nhóm dự án: lên dàn ý trước, màu sau; bạn muốn màu trước bị nhắc quay lại bước 1. Vy luyện đọc đề: gạch bước phải làm trước khi viết lời giải. Một bài tập Vy đánh số bước 1-5 — cô chấm nhanh vì thấy lối suy. Vy kết luận: thứ tự bước tiết kiệm sửa lỗi và giảm căng.",
+      "explain": [
+        "Thuật toán: quy trình bước theo thứ tự cố định (có thể lặp).",
+        "Điều kiện tiên quyết: bước sau cần kết quả bước trước.",
+        "Checklist giúp không nhảy cóc khi căng thở.",
+        "Đánh số bước trong bài làm giúp người đọc theo dõi."
+      ],
+      "examples": [
+        "Rửa tay: nước → xà phòng → chà → xả.",
+        "Lắp LEGO: sách hướng dẫn từng bước.",
+        "Giải phương trình: gì, đặt gì, tính, kiểm tra."
+      ],
+      "watchOut": [
+        "Nhảy bước vì 'nhớ miệng' dễ sai khi mệt.",
+        "Đảo bước khi chưa chắc có thể hoán đổi — thường thì không."
+      ],
+      "idea": "Làm đúng thứ tự bước như leo thang — bỏ một bậc là ngã.",
+      "tryToday": "Chọn một việc thường làm và viết 4–6 bước đúng thứ tự.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Thuật toán",
+          "back": "Các bước có thứ tự để đạt mục tiêu.",
+          "hint": "Nấu mì"
+        },
+        {
+          "id": "c2",
+          "front": "Tiên quyết",
+          "back": "Phải xong trước bước sau.",
+          "hint": "Nước sôi"
+        },
+        {
+          "id": "c3",
+          "front": "Checklist",
+          "back": "Danh sách tick từng bước.",
+          "hint": "Dán tủ bếp"
+        },
+        {
+          "id": "c4",
+          "front": "Đảo bước",
+          "back": "Làm sau trước — thường sai.",
+          "hint": "Mì trong nước lạnh"
+        },
+        {
+          "id": "c5",
+          "front": "Dàn ý",
+          "back": "Khung trước chi tiết sau.",
+          "hint": "Dự án lớp"
+        },
+        {
+          "id": "c6",
+          "front": "Đánh số",
+          "back": "Ghi 1,2,3 trong lời giải.",
+          "hint": "Bài toán"
+        },
+        {
+          "id": "c7",
+          "front": "Kiểm tra cuối",
+          "back": "Bước xác minh kết quả.",
+          "hint": "Thử lại đáp án"
+        },
+        {
+          "id": "c8",
+          "front": "Nhảy cóc",
+          "back": "Bỏ bước vì vội.",
+          "hint": "Làm câu cuối trước"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Vy cho mì vào nước lạnh — lỗi?",
+          "choices": [
+            "Không có",
+            "Sai thứ tự bước",
+            "Do mưa",
+            "Mì hỏng hãng"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Thiếu đun sôi trước.",
+          "feedbackWrong": "Là lỗi quy trình."
+        },
+        {
+          "id": "q2",
+          "prompt": "Checklist giúp?",
+          "choices": [
+            "Làm bừa",
+            "Nhớ đủ bước",
+            "Không cần suy",
+            "Tăng điểm tự động"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Giữ thứ tự.",
+          "feedbackWrong": "Vẫn cần hiểu bước."
+        },
+        {
+          "id": "q3",
+          "prompt": "Làm câu cuối bài trước thường?",
+          "choices": [
+            "Luôn đúng",
+            "Dễ sai thiếu bước giữa",
+            "Nhanh hơn và đúng",
+            "Bị cấm"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Tiên quyết chưa có.",
+          "feedbackWrong": "Bỏ bước trung gian."
+        },
+        {
+          "id": "q4",
+          "prompt": "Dàn ý trước màu sau trong dự án?",
+          "choices": [
+            "Ngược",
+            "Đúng thứ tự",
+            "Không cần",
+            "Chỉ cho người lớn"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Khung trước chi tiết.",
+          "feedbackWrong": "Màu không thay khung."
+        }
+      ]
+    },
+    {
+      "id": "nhom-phan-loai",
+      "title": "Nhóm phân loại",
+      "hook": "Gom đồ chơi theo loại giúp tìm nhanh — logic cũng gom ý theo quy tắc.",
+      "story": "Phòng Minh lộn xộn — mẹ đề nghị gom: sách, LEGO, bóng, đồ sáng tạo. Minh phát hiện một số món thuộc hai nhóm — ví dụ sách truyện tranh vừa sách vừa trò chơi đọc. Minh chọn quy tắc: đặt theo chức năng chính — truyện tranh vào kệ sách. Ở lớp, cô cho bài: gom động vật bay, bơi, chạy — con vịt gây tranh luận. Nhóm quyết: vịt để nhóm bơi vì thời gian sống chính ở nước. Minh học Venn: giao nhau là thứ thuộc cả hai tính chất. Trò chơi thẻ: mỗi thẻ một thuộc tính — chỉ gom khi đủ điều kiện quy định. Minh sắp bài học: toán hôm nay, văn mai — phân loại theo ngày và môn. Tủ đồ ăn: đồ khô, tươi, đông — nhãn giúp không lẫn. Minh ghi: phân loại cần quy tắc rõ; nếu mơ hồ thì thỏa thuận trước.",
+      "explain": [
+        "Phân loại: đưa đối tượng vào nhóm theo tiêu chí.",
+        "Tiêu chí phải rõ, tránh chồng lấn hoặc thiếu.",
+        "Đối tượng biên: thuộc ranh giới — chọn quy tắc ưu tiên.",
+        "Sơ đồ Venn mô tả giao nhau giữa nhóm."
+      ],
+      "examples": [
+        "Từ loại trong tiếng Việt: danh, động, tính.",
+        "Hóa: kim loại vs phi kim.",
+        "Thẻ học: mới / đang ôn / thuộc."
+      ],
+      "watchOut": [
+        "Đổi tiêu chí giữa chừng làm lộn xộn.",
+        "Một vật có thể vào nhóm khác nếu đổi quy tắc — cần nhất quán."
+      ],
+      "idea": "Gom nhóm theo một quy tắc giúp não và phòng đỡ lẫn.",
+      "tryToday": "Phân 10 đồ trên bàn thành 2–3 nhóm và ghi tiêu chí.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Tiêu chí",
+          "back": "Quy tắc để xếp nhóm.",
+          "hint": "Chức năng chính"
+        },
+        {
+          "id": "c2",
+          "front": "Nhóm",
+          "back": "Tập đối tượng cùng tính chất.",
+          "hint": "Sách, LEGO"
+        },
+        {
+          "id": "c3",
+          "front": "Biên",
+          "back": "Đối tượng ranh giới hai nhóm.",
+          "hint": "Vịt, truyện tranh"
+        },
+        {
+          "id": "c4",
+          "front": "Venn",
+          "back": "Vòng tròn giao nhau biểu nhóm.",
+          "hint": "Thuộc cả hai"
+        },
+        {
+          "id": "c5",
+          "front": "Nhất quán",
+          "back": "Dùng cùng quy tắc suốt.",
+          "hint": "Không đổi giữa chừng"
+        },
+        {
+          "id": "c6",
+          "front": "Chồng lấn",
+          "back": "Không rõ thuộc nhóm nào.",
+          "hint": "Cần thỏa thuận"
+        },
+        {
+          "id": "c7",
+          "front": "Nhãn",
+          "back": "Tên nhóm dán ngoài.",
+          "hint": "Tủ đồ khô"
+        },
+        {
+          "id": "c8",
+          "front": "Ưu tiên",
+          "back": "Chọn nhóm chính khi biên.",
+          "hint": "Vịt → bơi"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Truyện tranh Minh xếp đâu nếu ưu tiên chức năng đọc?",
+          "choices": [
+            "LEGO",
+            "Kệ sách",
+            "Bóng",
+            "Thùng rác"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Chức năng chính là đọc.",
+          "feedbackWrong": "Không phải đồ chơi lắp."
+        },
+        {
+          "id": "q2",
+          "prompt": "Vịt nhóm bơi vì?",
+          "choices": [
+            "Bay nhiều",
+            "Ưu tiên sống ở nước",
+            "Ngẫu nhiên",
+            "Không phân loại"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Quy tắc nhóm chọn rõ.",
+          "feedbackWrong": "Vịt cả bay và bơi — cần ưu tiên."
+        },
+        {
+          "id": "q3",
+          "prompt": "Đổi tiêu chí giữa chừng?",
+          "choices": [
+            "Tốt",
+            "Làm lộn xộn phân loại",
+            "Bắt buộc",
+            "Tăng điểm"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Mất nhất quán.",
+          "feedbackWrong": "Nên giữ quy tắc."
+        },
+        {
+          "id": "q4",
+          "prompt": "Venn dùng để?",
+          "choices": [
+            "Tô màu",
+            "Thấy giao nhau nhóm",
+            "Trốn học",
+            "Tính tiền"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Biểu diễn cả hai tính.",
+          "feedbackWrong": "Công cụ logic, không trang trí."
+        }
+      ]
+    },
+    {
+      "id": "tim-mau-thuan",
+      "title": "Tìm mâu thuẫn",
+      "hook": "Nếu hai câu không thể cùng đúng — có ít nhất một câu sai hoặc hiểu nhầm.",
+      "story": "Hai bạn tranh: 'Hôm qua cả lớp đi picnic' vs 'Hôm qua tôi ốm ở nhà, lớp học bình thường'. Cô gợi ý tìm mâu thuẫn: không thể vừa picnic cả lớp vừa học bình thường cùng ngày đó. Nhóm hỏi lại: có thể một bạn nhầm ngày hoặc nhầm 'cả lớp'. Khi phát hiện mâu thuẫn, không chọn tin cả hai — điều tra thêm. Bài đọc: nhân vật nói ghét bóng nhưng sau đó khen đá bóng giỏi — cần hỏi thời điểm đổi ý. Lan luyện bảng: câu A, câu B, có mâu thuẫn không, cần hỏi gì. Trò chơi detective: thẻ manh mối — tìm hai thẻ không khớp nhau. Một tin mạng mâu thuẫn tiêu đề và ảnh — Lan học đọc cả hai chỗ. Cô kết: mâu thuẫn là tín hiệu dừng và kiểm tra, không phải chọn bừa. Lan viết nhắc: gặp mâu thuẫn → hỏi nguồn, thời gian, định nghĩa từ.",
+      "explain": [
+        "Mâu thuẫn logic: hai ý không thể đồng thời đúng trong cùng điều kiện.",
+        "Phát hiện mâu thuẫn buộc quay lại kiểm tra sự thật hoặc định nghĩa.",
+        "Có thể một câu sai, hoặc hai câu nói khác thời điểm/khía cạnh.",
+        "Tin tức: so tiêu đề, ảnh, nội dung tìm lệch."
+      ],
+      "examples": [
+        "'Không ai đến' vs 'Mười bạn đến'.",
+        "'Ăn chay' vs 'Hôm qua ăn phở bò'.",
+        "Lịch học: thứ Hai nghỉ vs 'Thứ Hai có kiểm tra'."
+      ],
+      "watchOut": [
+        "Hai ý khác thời điểm không phải lúc nào cũng mâu thuẫn.",
+        "Đừng giả vờ không thấy mâu thuẫn để tránh cãi."
+      ],
+      "idea": "Mâu thuẫn là đèn vàng: dừng tin và đào sâu.",
+      "tryToday": "Đọc một tin hoặc chuyện bạn kể — tìm hai câu có khó cùng đúng không.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Mâu thuẫn",
+          "back": "Hai ý không thể cùng đúng một lúc.",
+          "hint": "Picnic vs học"
+        },
+        {
+          "id": "c2",
+          "front": "Điều tra",
+          "back": "Hỏi thêm khi thấy lệch.",
+          "hint": "Nhầm ngày"
+        },
+        {
+          "id": "c3",
+          "front": "Định nghĩa",
+          "back": "Cùng từ nhưng hiểu khác.",
+          "hint": "'Cả lớp'"
+        },
+        {
+          "id": "c4",
+          "front": "Thời điểm",
+          "back": "Ý đúng ở mốc khác nhau.",
+          "hint": "Đổi ý sau"
+        },
+        {
+          "id": "c5",
+          "front": "Manh mối",
+          "back": "Dữ kiện cần khớp nhau.",
+          "hint": "Thẻ detective"
+        },
+        {
+          "id": "c6",
+          "front": "Tiêu đề",
+          "back": "Có thể lệch nội dung.",
+          "hint": "Tin mạng"
+        },
+        {
+          "id": "c7",
+          "front": "Tín hiệu",
+          "back": "Dấu hiệu cần kiểm lại.",
+          "hint": "Đèn vàng"
+        },
+        {
+          "id": "c8",
+          "front": "Nguồn",
+          "back": "Hỏi ai nói, khi nào.",
+          "hint": "Sau mâu thuẫn"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Picnic cả lớp và học bình thường cùng ngày?",
+          "choices": [
+            "Cùng đúng",
+            "Mâu thuẫn",
+            "Không liên quan",
+            "Do mưa"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Khó đồng thời.",
+          "feedbackWrong": "Cần hỏi lại sự kiện."
+        },
+        {
+          "id": "q2",
+          "prompt": "Gặp mâu thuẫn nên?",
+          "choices": [
+            "Tin cả hai",
+            "Điều tra thêm",
+            "Bỏ học",
+            "Chọn ngẫu nhiên"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Dừng và kiểm.",
+          "feedbackWrong": "Không chọn cả hai."
+        },
+        {
+          "id": "q3",
+          "prompt": "Ghét bóng nhưng khen đá giỏi?",
+          "choices": [
+            "Luôn sai",
+            "Có thể đổi ý hoặc khía cạnh khác",
+            "Không bao giờ",
+            "Do thi cử"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Hỏi thời điểm/ngữ cảnh.",
+          "feedbackWrong": "Chưa chắc mâu thuẫn tuyệt đối."
+        },
+        {
+          "id": "q4",
+          "prompt": "So tiêu đề và ảnh tin giúp?",
+          "choices": [
+            "Không",
+            "Tìm mâu thuẫn",
+            "Tăng like",
+            "Làm bài tập"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Phát hiện lệch.",
+          "feedbackWrong": "Là kỹ năng đọc critical."
+        }
+      ]
+    },
+    {
+      "id": "quy-tac-ngoai-le",
+      "title": "Quy tắc & ngoại lệ",
+      "hook": "Đèn đỏ phải dừng — xe cứu thương có ngoại lệ khi báo hiệu.",
+      "story": "Lớp học luật giao thông: đèn đỏ dừng — ai cũng thuộc. Một video xe cứu thương vượt đèn khi bật còi — cô giải thích ngoại lệ có lý do. Kiên hỏi: thế mình đạp xe theo sau được không — cô lắc đầu, không có ngoại lệ cho em. Bài tập ngữ pháp: danh từ số nhiều thêm 's' — ngoại lệ 'children'. Kiên lập bảng: quy tắc chung | ngoại lệ | vì sao có ngoại lệ. Trò chơi: đọc tình huống, giơ thẻ 'quy tắc' hay 'ngoại lệ'. Nhà Kiên: không ăn kẹo trước bữa — mẹ cho phép sinh nhật là ngoại lệ có báo trước. Kiên học: ngoại lệ không phá luật bừa — thường có điều kiện rõ. Một bạn muốn 'ngoại lệ' không làm bài vì buồn — cô nói cần lý do và quy trình, không tự ý. Kiên ghi: học quy tắc trước, học ngoại lệ kèm điều kiện, đừng tự biến mình thành ngoại lệ.",
+      "explain": [
+        "Quy tắc chung: áp dụng cho hầu hết trường hợp.",
+        "Ngoại lệ: trường hợp đặc biệt được phép lệch khi thỏa điều kiện.",
+        "Điều kiện ngoại lệ phải rõ, không phải thích là ngoại.",
+        "Biết ngoại lệ giúp không áp máy quy tắc sai chỗ."
+      ],
+      "examples": [
+        "Số nhiều tiếng Anh: +s, ngoại lệ irregular.",
+        "Nghỉ học: quy tắc đi học, ngoại lệ ốm có phép.",
+        "Thư viện im lặng — trình diễn có giờ riêng."
+      ],
+      "watchOut": [
+        "Đừng dùng 'ngoại lệ' cho mình mọi lúc.",
+        "Có ngoại lệ không có nghĩa quy tắc vô nghĩa."
+      ],
+      "idea": "Quy tắc là đường chính; ngoại lệ là ngõ có biển báo điều kiện.",
+      "tryToday": "Nêu một quy tắc lớp và một ngoại lệ hợp lệ kèm điều kiện.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Quy tắc chung",
+          "back": "Luật cho đa số tình huống.",
+          "hint": "Đèn đỏ dừng"
+        },
+        {
+          "id": "c2",
+          "front": "Ngoại lệ",
+          "back": "Được lệch khi đủ điều kiện.",
+          "hint": "Xe cứu thương"
+        },
+        {
+          "id": "c3",
+          "front": "Điều kiện",
+          "back": "Phải đạt mới áp ngoại lệ.",
+          "hint": "Bật còi, nhiệm vụ"
+        },
+        {
+          "id": "c4",
+          "front": "Tự ý",
+          "back": "Tự coi mình ngoại lệ — không hợp lệ.",
+          "hint": "Đạp theo xe cứu thương"
+        },
+        {
+          "id": "c5",
+          "front": "Irregular",
+          "back": "Không theo mẫu chung.",
+          "hint": "children"
+        },
+        {
+          "id": "c6",
+          "front": "Quy trình",
+          "back": "Cách xin ngoại lệ đúng.",
+          "hint": "Xin phép nghỉ"
+        },
+        {
+          "id": "c7",
+          "front": "Báo trước",
+          "back": "Thông báo trước khi lệch quy tắc.",
+          "hint": "Sinh nhật kẹo"
+        },
+        {
+          "id": "c8",
+          "front": "Áp máy",
+          "back": "Ép quy tắc không cho ngoại lệ hợp lệ.",
+          "hint": "Cần biết điều kiện"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Xe cứu thương vượt đèn khi?",
+          "choices": [
+            "Thích",
+            "Có nhiệm vụ và báo hiệu",
+            "Luôn được",
+            "Không bao giờ"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Ngoại lệ có điều kiện.",
+          "feedbackWrong": "Không phải ai cũng được."
+        },
+        {
+          "id": "q2",
+          "prompt": "Đạp xe theo xe cứu thương?",
+          "choices": [
+            "Ngoại lệ hợp lệ",
+            "Không phải ngoại lệ cho em",
+            "Bắt buộc",
+            "Điểm 10"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Quy tắc vẫn áp dụng.",
+          "feedbackWrong": "Chỉ phương tiện đặc thù."
+        },
+        {
+          "id": "q3",
+          "prompt": "children là?",
+          "choices": [
+            "Quy tắc +s",
+            "Ngoại lệ số nhiều",
+            "Danh từ không đếm",
+            "Lỗi chính tả"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Irregular plural.",
+          "feedbackWrong": "Vẫn là số nhiều."
+        },
+        {
+          "id": "q4",
+          "prompt": "Buồn nên không làm bài tự ý?",
+          "choices": [
+            "Ngoại lệ ok",
+            "Cần quy trình/phép",
+            "Luật pháp",
+            "Không học nữa"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Cảm xúc không tự thành ngoại lệ.",
+          "feedbackWrong": "Phải qua quy định."
+        }
+      ]
+    },
+    {
+      "id": "kiem-tra-ket-luan",
+      "title": "Kiểm tra kết luận",
+      "hook": "Trước khi khoe 'em đã hiểu', thử giải thích lại và làm một bài khác tương tự.",
+      "story": "Hậu xong bài toán khó, hô to 'em hiểu rồi' — tối làm bài tương tự lại kẹt. Chị gợi ý kiểm tra kết luận: giải bài mới, dạy lại em, hoặc liệt kê bước không nhìn vở. Hậu thử Feynman: nói to từng bước — phát hiện chỗ 'hóa ra em không hiểu đoạn này'. Cô cho bài đổi số: cùng dạng, khác con — ai hiểu thật làm được. Nhóm lập checklist cuối: đáp án hợp lý? đơn vị? thử thay số? Hậu học kiểm tra kết luận trong tin: nguồn có không? logic có khớp? Một lần Hậu kết luận sai vì quên đọc kỹ đề — thêm bước 'đọc lại đề' vào checklist. Bạn chơi game: đoán boss yếu điểm — thử lại chiến thuật khác để kiểm chứng. Hậu thấy kết luận đúng cần một vòng kiểm, không chỉ cảm giác. Hậu dán checklist 4 câu hỏi vào vở trước khi chốt bài.",
+      "explain": [
+        "Kiểm tra kết luận: thử lại bằng cách khác hoặc ví dụ mới.",
+        "Kỹ thuật giải thích (Feynman): dạy lại phát hiện lỗ hổng.",
+        "Checklist: đơn vị, biên độ, đọc lại đề, thử số khác.",
+        "Với tin tức: nguồn + mâu thuẫn + so sánh nguồn khác."
+      ],
+      "examples": [
+        "Làm bài tập cùng dạng số khác.",
+        "Đọc to lời giải cho người khác nghe.",
+        "Thay nghiệm đơn giản trong khoa học."
+      ],
+      "watchOut": [
+        "Cảm giác hiểu không thay thử nghiệm.",
+        "Đúng một bài may mắn — kiểm bằng bài thứ hai."
+      ],
+      "idea": "Kết luận chỉ chắc khi đã qua một vòng kiểm không nhìn đáp án.",
+      "tryToday": "Sau khi học xong một ý, tự giải thích không nhìn sách hoặc làm 1 câu tương tự.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Kiểm chứng",
+          "back": "Thử cách khác xem kết luận đứng không.",
+          "hint": "Bài đổi số"
+        },
+        {
+          "id": "c2",
+          "front": "Feynman",
+          "back": "Giải thích đơn giản để thấy lỗ hổng.",
+          "hint": "Nói to từng bước"
+        },
+        {
+          "id": "c3",
+          "front": "Checklist",
+          "back": "Danh câu hỏi trước khi chốt.",
+          "hint": "Đơn vị, đọc đề"
+        },
+        {
+          "id": "c4",
+          "front": "Đổi mẫu",
+          "back": "Cùng quy tắc, ví dụ khác.",
+          "hint": "Bài tương tự"
+        },
+        {
+          "id": "c5",
+          "front": "Lỗ hổng",
+          "back": "Chỗ chưa hiểu khi dạy lại.",
+          "hint": "Hậu phát hiện"
+        },
+        {
+          "id": "c6",
+          "front": "Cảm giác",
+          "back": "Hiểu ảo — tưởng biết.",
+          "hint": "Không đủ kiểm"
+        },
+        {
+          "id": "c7",
+          "front": "Nguồn tin",
+          "back": "Hỏi có chứng cứ không.",
+          "hint": "Đọc báo"
+        },
+        {
+          "id": "c8",
+          "front": "Chốt bài",
+          "back": "Quyết định nộp sau checklist.",
+          "hint": "4 câu hỏi vở"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Hậu làm bài tương tự lại kẹt — cho thấy?",
+          "choices": [
+            "Hiểu sâu",
+            "Kết luận 'hiểu' chưa kiểm",
+            "Trộm đề",
+            "Không cần học"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Cần kiểm chứng.",
+          "feedbackWrong": "Một bài không đủ."
+        },
+        {
+          "id": "q2",
+          "prompt": "Giải thích to cho em giúp?",
+          "choices": [
+            "Không",
+            "Phát hiện lỗ hổng",
+            "Tăng điểm",
+            "Trốn học"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Kỹ thuật Feynman.",
+          "feedbackWrong": "Là cách kiểm kết luận."
+        },
+        {
+          "id": "q3",
+          "prompt": "Checklist nên có?",
+          "choices": [
+            "Chỉ tên",
+            "Đơn vị, đọc lại đề…",
+            "Màu bút",
+            "Nhạc nền"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Câu hỏi kỹ thuật.",
+          "feedbackWrong": "Không liên quan logic bài."
+        },
+        {
+          "id": "q4",
+          "prompt": "Đúng một bài may mắn — nên?",
+          "choices": [
+            "Dừng học",
+            "Làm bài thứ hai kiểm",
+            "Khoe luôn",
+            "Xóa vở"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Kiểm bằng mẫu khác.",
+          "feedbackWrong": "Một lần chưa đủ."
+        }
+      ]
+    }
+  ]
+}

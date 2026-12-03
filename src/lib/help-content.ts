@@ -57,6 +57,20 @@ export function helpSections(lang: Lang): HelpSection[] {
         ],
       },
       {
+        id: "skills",
+        title: "Skills libraries (beginner-friendly)",
+        href: "/learn/library",
+        paragraphs: [
+          "Extra Vietnamese lessons for age 10+: time, planning, logic, money sense, critical thinking, and a gentle AI intro. Designed so newcomers can start without an exam path.",
+        ],
+        bullets: [
+          "Suggested start: Time management → then pick what you need",
+          "Each unit: story first → optional explain → cards → 4 quick checks",
+          "Cards go into your review deck (same FSRS as language study)",
+          "Everything stays on this device — no account cloud required",
+        ],
+      },
+      {
         id: "culture",
         title: "Culture",
         href: "/culture",
@@ -131,6 +145,20 @@ export function helpSections(lang: Lang): HelpSection[] {
         "Nâng band khi mastery ≥85%, stable ≥50%, mock ≥60%",
         "Free/Pro tạm tắt — hạn mức ngày đã mở (sẽ bật lại sau)",
         "Mock theo cấp (vocab + nghe) — không phải đề thi chính thức",
+      ],
+    },
+    {
+      id: "skills",
+      title: "Thư viện kỹ năng (dễ vào với người mới)",
+      href: "/learn/library",
+      paragraphs: [
+        "Bài tiếng Việt thêm cho khoảng 10 tuổi+: thời gian, kế hoạch, logic, tiền, phản biện, và làm quen AI nhẹ nhàng. Người mới có thể học mà chưa cần lộ trình thi.",
+      ],
+      bullets: [
+        "Gợi ý bắt đầu: Quản lý thời gian → rồi chọn chủ đề cần",
+        "Mỗi bài: đọc chuyện trước → mở giải thích nếu cần → thẻ → 4 câu kiểm tra",
+        "Thẻ vào bộ ôn FSRS (cùng hệ thống với tiếng Nhật/Anh)",
+        "Dữ liệu chỉ trên máy — không cần cloud",
       ],
     },
     {

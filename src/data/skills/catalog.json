@@ -1,0 +1,44 @@
+[
+  {
+    "id": "econ-basics",
+    "title": "Kinh tế quanh em",
+    "blurb": "Hiểu chọn lựa, tiền tiêu vặt, trao đổi và chia sẻ — qua chuyện ở nhà, trường và chợ.",
+    "readingAge": "10+",
+    "unitCount": 8
+  },
+  {
+    "id": "logic",
+    "title": "Tư duy logic",
+    "blurb": "Biết khi nào đủ bằng chứng, suy theo bước và kiểm tra kết luận — qua bài tập, chơi và tranh luận nhẹ.",
+    "readingAge": "10+",
+    "unitCount": 8
+  },
+  {
+    "id": "critical",
+    "title": "Đọc thế giới khôn ngoan",
+    "blurb": "Hỏi ai nói, cần bằng chứng gì, phân biệt cảm xúc và tin đồn — không hoảng, không tin mù.",
+    "readingAge": "10+",
+    "unitCount": 8
+  },
+  {
+    "id": "ai-intro",
+    "title": "Làm quen AI an toàn",
+    "blurb": "AI đoán mẫu, có thể sai mà vẫn trông chắc — học cách hỏi, giữ bí mật và để người quyết định cuối.",
+    "readingAge": "10+",
+    "unitCount": 8
+  },
+  {
+    "id": "time-basics",
+    "title": "Thời gian và việc",
+    "blurb": "Thời gian có hạn — chọn việc, ước lượng, chia nhỏ, lịch chiều và thói quen nhỏ từng ngày.",
+    "readingAge": "10+",
+    "unitCount": 8
+  },
+  {
+    "id": "plan-basics",
+    "title": "Lên kế hoạch",
+    "blurb": "Mục tiêu một câu, xếp việc, kế hoạch ngày/tuần siêu ngắn.",
+    "readingAge": "10+",
+    "unitCount": 8
+  }
+]

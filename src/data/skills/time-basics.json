@@ -1,0 +1,1025 @@
+{
+  "id": "time-basics",
+  "title": "Thời gian và việc",
+  "blurb": "Thời gian có hạn — chọn việc, ước lượng, chia nhỏ, lịch chiều và thói quen nhỏ từng ngày.",
+  "readingAge": "10+",
+  "attribution": "Vietnamese original · Study Desk · local-only",
+  "units": [
+    {
+      "id": "thoi-gian-co-han",
+      "title": "Thời gian có hạn",
+      "hook": "Một ngày có 24 giờ nhưng ngủ, học, ăn đã chiếm phần lớn — còn lại là ‘vàng’.",
+      "story": "Chủ nhật, Vy vẽ vòng tròn 24h: ngủ 9h, học/thực hành 8h, ăn đi lại 3h — còn khoảng 4h tự do. Vy muốn game, vẽ, gọi bạn, đọc truyện — 4 tiếng không đủ làm hết. Mẹ nói thời gian có hạn giống tiền tiêu vặt — phải chọn. Vy chọn hai việc chính buổi tối: đọc 1h, game 1h, còn lại linh hoạt. Buổi học về timeboxing — 25 phút tập trung một việc. Vy thấy 'dead time' chờ xe: nghe podcast ngắn thay vì scroll vô nghĩa. Một ngày Vy ôm quá nhiều — ngủ muộn, sáng mệt; hiểu quá tải là chi quá giờ vàng. Vy đặt báo thức chuẩn bị đi ngủ, bảo vệ giờ ngủ như bảo vệ giờ học. Bạn Vy khoe online cả đêm — Vy nhắc nhẹ về giới hạn ngày mai. Vy ghi: biết mình có bao nhiêu giờ vàng là bước đầu quản lý thời gian.",
+      "explain": [
+        "Mỗi ngày có tổng giờ cố định, trừ khi thức đêm (trả giá sáng).",
+        "Giờ vàng: thời gian còn cho việc tự chọn.",
+        "Không thể làm vô hạn việc trong giờ hữu hạn.",
+        "Bảo vệ ngủ là bảo vệ năng lượng cho ngày sau."
+      ],
+      "examples": [
+        "Chờ bus 15 phút: ôn thẻ.",
+        "Cuối tuần 4h tự do chia 2 việc.",
+        "Ngủ muộn → sáng học kém."
+      ],
+      "watchOut": [
+        "Scroll 'chỉ 5 phút' dễ thành 1 giờ.",
+        "Không tính thời gian ăn/đi lại rồi thất vọng."
+      ],
+      "idea": "Đếm giờ vàng trước khi hứa làm mọi thứ.",
+      "tryToday": "Ước giờ vàng còn lại hôm nay — chọn 2 việc ưu tiên.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Giờ vàng",
+          "back": "Thời gian tự chọn còn lại.",
+          "hint": "~4h"
+        },
+        {
+          "id": "c2",
+          "front": "Bắt buộc",
+          "back": "Ngủ, học, ăn chiếm phần lớn.",
+          "hint": "Vòng tròn 24h"
+        },
+        {
+          "id": "c3",
+          "front": "Timebox",
+          "back": "Khối thời gian cố định một việc.",
+          "hint": "25 phút"
+        },
+        {
+          "id": "c4",
+          "front": "Quá tải",
+          "back": "Hứa nhiều hơn giờ có.",
+          "hint": "Ngủ muộn"
+        },
+        {
+          "id": "c5",
+          "front": "Dead time",
+          "back": "Lúc chờ — dùng nhẹ.",
+          "hint": "Podcast bus"
+        },
+        {
+          "id": "c6",
+          "front": "Bảo vệ ngủ",
+          "back": "Đặt giờ tắt màn.",
+          "hint": "Báo chuẩn bị ngủ"
+        },
+        {
+          "id": "c7",
+          "front": "Scroll",
+          "back": "Lướt không mục tiêu.",
+          "hint": "Ăn giờ vàng"
+        },
+        {
+          "id": "c8",
+          "front": "Chọn 2",
+          "back": "Ưu tiên hai việc tối.",
+          "hint": "Đọc + game"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "4h tự do không đủ mọi hobby — vì?",
+          "choices": [
+            "Lười",
+            "Thời gian có hạn",
+            "Mưa",
+            "Thầy phạt"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Cần chọn.",
+          "feedbackWrong": "Không phải thái độ."
+        },
+        {
+          "id": "q2",
+          "prompt": "Timebox 25 phút giúp?",
+          "choices": [
+            "Làm nhiều việc lộn",
+            "Tập trung một việc",
+            "Ngủ",
+            "Hết wifi"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Giảm nhảy việc.",
+          "feedbackWrong": "Một việc một khối."
+        },
+        {
+          "id": "q3",
+          "prompt": "Ngủ muộn hậu quả hay gặp?",
+          "choices": [
+            "Điểm 10",
+            "Sáng mệt học kém",
+            "Thêm giờ vàng",
+            "Free game"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Trả giá năng lượng.",
+          "feedbackWrong": "Không tạo thời gian thật."
+        },
+        {
+          "id": "q4",
+          "prompt": "Chờ bus 15 phút dùng tốt?",
+          "choices": [
+            "Scroll vô tận",
+            "Ôn thẻ nhẹ",
+            "Ngủ giữa đường",
+            "Bỏ học"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Dead time có ích.",
+          "feedbackWrong": "Scroll ăn giờ."
+        }
+      ]
+    },
+    {
+      "id": "phai-lam-vs-muon-lam",
+      "title": "Phải làm vs muốn làm",
+      "hook": "Bài tập toán ‘phải’ trước khi Minecraft ‘muốn’ — không phải khổ, là thứ tự thông minh.",
+      "story": "Chiều về, Đức mở máy chơi luôn — đến 9h mới nhớ bài chưa làm. Làm vội 30 phút, sai nhiều, đi ngủ căng. Hôm sau mẹ gợi ý: việc phải (deadline, sức khỏe) trước, việc muốn sau như phần thưởng. Đức thử: học 45 phút, nghỉ 15 game — thấy chơi vui hơn vì không lo. Bảng hai cột Must / Want — mỗi chiều tick phải xong 2 must trước want lớn. Must: bài tập, tắm, nộp form; Want: game, video, chat. Một ngày mệt — must rút gọn (bài tối thiểu) thay vì bỏ hết. Đức không chọn want lúc phải trực nhật — hiểu cam kết lớp là must. Cuối tuần want nhiều hơn nhưng must tuần đã xong. Đức viết: phần thưởng ngon hơn khi must đã tick.",
+      "explain": [
+        "Phải làm: hậu quả rõ nếu không (điểm, mất uy tín, sức khỏe).",
+        "Muốn làm: vui, có thể hoãn nếu must chưa xong.",
+        "Must trước want giảm stress.",
+        "Mệt thì rút gọn must, không chuyển hết sang want."
+      ],
+      "examples": [
+        "Nộp bài 22h — must trước 20h.",
+        "Đánh răng must — xem TikTok want.",
+        "Trực nhật must — xem phim want tối."
+      ],
+      "watchOut": [
+        "Must quá nhiều không thực tế → bỏ cả.",
+        "Dùng want như trốn must mãi."
+      ],
+      "idea": "Làm phải trước là tự thưởng cho phần muốn sau.",
+      "tryToday": "Liệt kê 2 must và 1 want chiều nay — tick must trước.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Must",
+          "back": "Việc phải làm.",
+          "hint": "Bài tập"
+        },
+        {
+          "id": "c2",
+          "front": "Want",
+          "back": "Việc muốn làm.",
+          "hint": "Game"
+        },
+        {
+          "id": "c3",
+          "front": "Deadline",
+          "back": "Hạn chốt.",
+          "hint": "22h nộp"
+        },
+        {
+          "id": "c4",
+          "front": "Phần thưởng",
+          "back": "Want sau must.",
+          "hint": "Chơi không lo"
+        },
+        {
+          "id": "c5",
+          "front": "Rút gọn",
+          "back": "Must tối thiểu khi mệt.",
+          "hint": "Không bỏ hết"
+        },
+        {
+          "id": "c6",
+          "front": "Cam kết",
+          "back": "Việc nhóm/trường.",
+          "hint": "Trực nhật"
+        },
+        {
+          "id": "c7",
+          "front": "Cột Must/Want",
+          "back": "Bảng phân loại.",
+          "hint": "Tick must"
+        },
+        {
+          "id": "c8",
+          "front": "Stress",
+          "back": "Want trước must tạo lo.",
+          "hint": "9h mới học"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Đức game trước bài — hậu quả?",
+          "choices": [
+            "Điểm 10",
+            "Làm vội căng",
+            "Thêm giờ",
+            "Thầy thưởng"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Must trễ.",
+          "feedbackWrong": "Muốn trước gây áp lực."
+        },
+        {
+          "id": "q2",
+          "prompt": "Must trước want giúp?",
+          "choices": [
+            "Buồn hơn",
+            "Chơi vui vì không lo",
+            "Không học",
+            "Phạt"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Giảm guilty.",
+          "feedbackWrong": "Thứ tự thông minh."
+        },
+        {
+          "id": "q3",
+          "prompt": "Mệt — cách must?",
+          "choices": [
+            "Bỏ hết",
+            "Rút gọn tối thiểu",
+            "Chỉ want",
+            "Ngủ học"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Duy trì nhịp.",
+          "feedbackWrong": "Bỏ hết must hại lâu dài."
+        },
+        {
+          "id": "q4",
+          "prompt": "Trực nhật là?",
+          "choices": [
+            "Want",
+            "Must/cam kết",
+            "Tuỳ thích",
+            "Game"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Trách nhiệm lớp.",
+          "feedbackWrong": "Không trước want."
+        }
+      ]
+    },
+    {
+      "id": "uoc-luong-thoi-gian",
+      "title": "Ước lượng thời gian",
+      "hook": "'Chỉ 10 phút' mà hay thành 40 — ước lượng sai làm hẹn lịch.",
+      "story": "Lan ước làm bài 20 phút, xem phim còn lại — 20 phút thành 55 vì bài khó. Bỏ lỡ phần đầu phim gia đình. Bố gợi ý: lần đầu nhân 1.5 hoặc 2 cho việc mới. Lan ghi log: dự kiến vs thực tế một tuần — thấy môn toán hay dài hơn dự. Timer Pomodoro: biết mình tập trung được bao lâu trước khi rời bàn. Lan chia bài lớn: ước mỗi phần 15 phút thay vì 'làm một lúc'. Khi hẹn bạn, Lan thêm 10 phút đệm đi đường. Một lần đến muộn vì không tính tắc đường — học thêm buffer. Lan dặn: ước lượng là kỹ năng — sai thì sửa số cho lần sau. Cuốn sổ nhỏ: môn X thường +10 phút so forecast.",
+      "explain": [
+        "Ước lượng sai phổ biến với việc mới hoặc hay trì hoãn.",
+        "Buffer: thời gian đệm giữa việc.",
+        "Log dự vs thực cải thiện dự báo.",
+        "Timer giúp biết khả năng tập trung."
+      ],
+      "examples": [
+        "Đi học thêm: thêm 15 phút buffer.",
+        "Viết văn: ước 30', thực 50' — ghi nhận.",
+        "Dọn phòng: chia 3×10'."
+      ],
+      "watchOut": [
+        "Lạc quan 'nhanh lắm' khi chưa làm.",
+        "Không buffer → trễ hẹn liên tục."
+      ],
+      "idea": "ước lượng + buffer = ít trễ và ít căng.",
+      "tryToday": "Ghi dự vs thực cho một việc — chênh bao nhiêu phút?",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Ước lượng",
+          "back": "Đoán thời gian cần.",
+          "hint": "20' → 55'"
+        },
+        {
+          "id": "c2",
+          "front": "Buffer",
+          "back": "Phút đệm.",
+          "hint": "+10' đường"
+        },
+        {
+          "id": "c3",
+          "front": "Log",
+          "back": "Ghi dự vs thực.",
+          "hint": "Sổ một tuần"
+        },
+        {
+          "id": "c4",
+          "front": "Hệ số",
+          "back": "Nhân 1.5 việc mới.",
+          "hint": "Bố gợi ý"
+        },
+        {
+          "id": "c5",
+          "front": "Pomodoro",
+          "back": "Khối tập trung đo được.",
+          "hint": "Timer"
+        },
+        {
+          "id": "c6",
+          "front": "Chia phần",
+          "back": "Ước từng mảng nhỏ.",
+          "hint": "15'/phần"
+        },
+        {
+          "id": "c7",
+          "front": "Trễ",
+          "back": "Thường do ước thấp.",
+          "hint": "Tắc đường"
+        },
+        {
+          "id": "c8",
+          "front": "Calibrate",
+          "back": "Sửa ước sau log.",
+          "hint": "Toán +10'"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "20' thành 55' — bài học?",
+          "choices": [
+            "Bỏ ước",
+            "Ước thấp, cần log",
+            "Mưa",
+            "Không làm"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Hiệu chỉnh.",
+          "feedbackWrong": "Ghi nhận pattern."
+        },
+        {
+          "id": "q2",
+          "prompt": "Việc mới lần đầu nên?",
+          "choices": [
+            "Chia 2",
+            "Nhân 1.5–2 thời gian",
+            "0 phút",
+            "Chỉ đêm"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Dự phòng.",
+          "feedbackWrong": "Lạc quan nguy hiểm."
+        },
+        {
+          "id": "q3",
+          "prompt": "Buffer khi hẹn bạn?",
+          "choices": [
+            "Không cần",
+            "Thêm phút đường",
+            "Bỏ hẹn",
+            "Muộn cố ý"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Giảm trễ.",
+          "feedbackWrong": "Đường xá biến đổi."
+        },
+        {
+          "id": "q4",
+          "prompt": "Log dự vs thực giúp?",
+          "choices": [
+            "Tốn giờ vô ích",
+            "Ước tốt hơn lần sau",
+            "Tăng điểm",
+            "Hack"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Học từ sai số.",
+          "feedbackWrong": "Dữ liệu cá nhân."
+        }
+      ]
+    },
+    {
+      "id": "cat-viec-lon",
+      "title": "Cắt việc lớn",
+      "hook": "Dự án khoa học không nuốt một ngày — cắt thành mảng 'hôm nay chỉ phần này'.",
+      "story": "Đề tài 3 tuần: em sợ vì nghe 'dự án lớn'. Thầy bảo cắt: tuần1 tìm hiểu, tuần2 thí nghiệm, tuần3 poster. Mỗi ngày chỉ mục tiêu nhỏ: đọc 2 trang, ghi 3 ý. Nhóm dùng Kanban TODO / DOING / DONE — thấy tiến độ. Một bạn ôm hết — kẹt; chia lại 4 phần ai một. 'Chỉ 15 phút bắt đầu' giúp em không trì hoãn mở vở. Cuối tuần 2 thí nghiệm xong nhờ mỗi ngày một bước. Poster chia: khung → chữ → ảnh → dán. Trình bày mượt vì không làm đêm đầu tuần 3. Em sticker: Elephant = ăn từng miếng.",
+      "explain": [
+        "Chunking: chia dự án thành bước nhỏ.",
+        "Milestone: mốc tuần/ngày.",
+        "Bắt đầu nhỏ giảm trì hoãn.",
+        "Kanban trực quan tiến độ."
+      ],
+      "examples": [
+        "Ôn thi: mỗi ngày một chương.",
+        "Dọn tủ: một ngăn mỗi tối.",
+        "Học thuộc: 5 từ mỗi sáng."
+      ],
+      "watchOut": [
+        "Cắt mà không làm — vẫn trễ.",
+        "Mảng quá to trong một ngày."
+      ],
+      "idea": "Việc lớn = chuỗi việc nhỏ có ngày cụ thể.",
+      "tryToday": "Cắt một việc đang trì hoãn thành 3 bước — làm bước 1.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Chunk",
+          "back": "Mảnh việc nhỏ.",
+          "hint": "2 trang/ngày"
+        },
+        {
+          "id": "c2",
+          "front": "Milestone",
+          "back": "Mốc tuần.",
+          "hint": "Tuần 2 thí nghiệm"
+        },
+        {
+          "id": "c3",
+          "front": "Kanban",
+          "back": "TODO/DOING/DONE.",
+          "hint": "Nhóm"
+        },
+        {
+          "id": "c4",
+          "front": "15' bắt đầu",
+          "back": "Vào việc nhẹ.",
+          "hint": "Hết trì hoãn"
+        },
+        {
+          "id": "c5",
+          "front": "Voi",
+          "back": "Ăn từng miếng — ẩn dụ.",
+          "hint": "Dự án lớn"
+        },
+        {
+          "id": "c6",
+          "front": "Poster chia bước",
+          "back": "Khung→chữ→ảnh.",
+          "hint": "Tuần 3"
+        },
+        {
+          "id": "c7",
+          "front": "Ôm hết",
+          "back": "Một người làm all — kẹt.",
+          "hint": "Chia lại"
+        },
+        {
+          "id": "c8",
+          "front": "Tiến độ",
+          "back": "Thấy DONE tăng.",
+          "hint": "Motivation"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Dự án 3 tuần sợ vì?",
+          "choices": [
+            "Không có đề",
+            "Nhìn cả khối một lúc",
+            "Mưa",
+            "Thầy ghét"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Cần chia.",
+          "feedbackWrong": "Chunk giảm sợ."
+        },
+        {
+          "id": "q2",
+          "prompt": "Mỗi ngày 2 trang thuộc?",
+          "choices": [
+            "Tuần 1 tìm hiểu",
+            "Làm poster",
+            "Thi",
+            "Nghỉ"
+          ],
+          "answer": 0,
+          "feedbackCorrect": "Bước nhỏ tuần 1.",
+          "feedbackWrong": "Đọc chậm mà chắc."
+        },
+        {
+          "id": "q3",
+          "prompt": "Kanban giúp?",
+          "choices": [
+            "Ẩn việc",
+            "Thấy tiến độ",
+            "Xóa bài",
+            "Game"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Trực quan.",
+          "feedbackWrong": "DONE kích thích."
+        },
+        {
+          "id": "q4",
+          "prompt": "'15 phút bắt đầu' chống?",
+          "choices": [
+            "Ngủ",
+            "Trì hoãn mở vở",
+            "Mưa",
+            "Đói"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Hạ ngưỡng.",
+          "feedbackWrong": "Khởi động nhẹ."
+        }
+      ]
+    },
+    {
+      "id": "lich-buoi-chieu",
+      "title": "Lịch buổi chiều",
+      "hook": "Chiều về không có lịch — dễ trôi đến tối; khung giờ giúp vừa học vừa chơi.",
+      "story": "Tuần đầu Tú về nhà lộn xộn: snack, game, quên bài đến khuya. Mẹ cùng Tú lập khung: 14:30–15:30 nghỉ nhẹ, 15:30–17 học, 17–18 tự do, 18:30 ăn. Tú dán lịch bảng — biết giờ game không chen học. Thứ tư có đá bóng — học rút lại buổi sáng sớm, chiều chỉ ôn nhẹ. Hẹn bạn online 17h — khớp slot tự do. Một ngày mệt — đổi học sáng mai, không phá khung toàn tuần. Tú tắt notify game trong giờ học. Cuối tuần review lịch: chỗ nào trượt, sửa cho tuần sau. Bạn học theo — ít 'quên bài' hơn. Tú: lịch là khung mềm, không nhà tù.",
+      "explain": [
+        "Time block: gán việc vào khoảng giờ.",
+        "Tự do có slot riêng — không tranh học.",
+        "Lịch linh hoạt khi có CLB bất ngờ.",
+        "Review tuần điều chỉnh."
+      ],
+      "examples": [
+        "17–18h chơi cố định.",
+        "Học trước ăn tối.",
+        "Sáng bù khi chiều bận."
+      ],
+      "watchOut": [
+        "Lịch quá chặt không nghỉ → bỏ hẳn.",
+        "Không sửa lịch khi lặp trượt."
+      ],
+      "idea": "Chiều có khung — đỡ trôi và đỡ cãi với chính mình.",
+      "tryToday": "Phác khung 3 khối chiều nay (nghỉ/học/tự do).",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Time block",
+          "back": "Khối giờ một việc.",
+          "hint": "15:30–17 học"
+        },
+        {
+          "id": "c2",
+          "front": "Slot tự do",
+          "back": "Giờ chơi cố định.",
+          "hint": "17–18"
+        },
+        {
+          "id": "c3",
+          "front": "Linh hoạt",
+          "back": "Đổi khi bóng/sự kiện.",
+          "hint": "Sáng bù"
+        },
+        {
+          "id": "c4",
+          "front": "Notify",
+          "back": "Tắt game khi học.",
+          "hint": "Tập trung"
+        },
+        {
+          "id": "c5",
+          "front": "Review tuần",
+          "back": "Sửa lịch.",
+          "hint": "Chỗ trượt"
+        },
+        {
+          "id": "c6",
+          "front": "Khung mềm",
+          "back": "Hướng dẫn, không trừng.",
+          "hint": "Không nhà tù"
+        },
+        {
+          "id": "c7",
+          "front": "Ăn tối",
+          "back": "Mốc neo ngày.",
+          "hint": "18:30"
+        },
+        {
+          "id": "c8",
+          "front": "Trôi",
+          "back": "Không lịch — tối mới nhớ bài.",
+          "hint": "Tuần đầu Tú"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Tú game trước bài tuần đầu vì?",
+          "choices": [
+            "Không có khung",
+            "Thầy cho",
+            "Hết điện",
+            "Sách hay"
+          ],
+          "answer": 0,
+          "feedbackCorrect": "Thiếu lịch.",
+          "feedbackWrong": "Time block giúp."
+        },
+        {
+          "id": "q2",
+          "prompt": "Slot 17–18 là?",
+          "choices": [
+            "Học thêm",
+            "Tự do có kế hoạch",
+            "Ngủ",
+            "Trực nhật"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Want trong khung.",
+          "feedbackWrong": "Không chen học."
+        },
+        {
+          "id": "q3",
+          "prompt": "Chiều bóng — học?",
+          "choices": [
+            "Bỏ",
+            "Bù sáng hoặc ôn nhẹ",
+            "Chơi cả đêm",
+            "Phạt"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Linh hoạt.",
+          "feedbackWrong": "Must vẫn cần chỗ."
+        },
+        {
+          "id": "q4",
+          "prompt": "Review tuần để?",
+          "choices": [
+            "Phạt",
+            "Sửa lịch",
+            "Xóa game",
+            "Thi"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Cải thiện khung.",
+          "feedbackWrong": "Học từ trượt."
+        }
+      ]
+    },
+    {
+      "id": "chu-nghi",
+      "title": "Chừa nghỉ",
+      "hook": "Học 4 tiếng liền không nghỉ — não mệt, giờ sau hiệu quả tệ; nghỉ ngắn là làm nhanh hơn.",
+      "story": "Kỳ thi gần, Hà học liền 3h — đầu đặn, không nhớ. Chị bảo Pomodoro 25-5 hoặc 45-10. Hà thử: sau break uống nước, nhảy nhẹ — vào block sau tỉnh. Nghỉ không phải phone game căng — đổi không gian, hít thở. Giờ ra chơi trường: đúng nghỉ, không học ẩn. Một ngày Hà bỏ nghỉ — chiều đau đầu, block tối hủy. Lịch: microbreak mỗi 30' kéo vai, nhìn xa màn. Cuối tuần nghỉ dài hơn — đi bộ, không ôm sách cả ngày. Bố nhắc ngủ đủ là nghỉ lớn nhất. Hà ghi: nghỉ là phần kế hoạch, không phải lười.",
+      "explain": [
+        "Nghỉ ngắn phục hồi tập trung.",
+        "Break chất lượng: tránh scroll căng.",
+        "Ngủ là nghỉ bắt buộc.",
+        "Lồng nghỉ vào lịch trước khi kiệt."
+      ],
+      "examples": [
+        "5' sau 25' học.",
+        "Ra chơi vận động.",
+        "Chủ nhật nửa ngày off sách."
+      ],
+      "watchOut": [
+        "Nghỉ thành game 2h.",
+        "Tự hào 'không nghỉ' đến kiệt."
+      ],
+      "idea": "Nghỉ đúng lúc giúp học đúng lúc.",
+      "tryToday": "Học một block — nghỉ 5' không màn hình.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Microbreak",
+          "back": "Nghỉ vài phút.",
+          "hint": "5' Pomodoro"
+        },
+        {
+          "id": "c2",
+          "front": "Break chất lượng",
+          "back": "Nước, vận động nhẹ.",
+          "hint": "Không scroll"
+        },
+        {
+          "id": "c3",
+          "front": "Kiệt",
+          "back": "Học quá không nghỉ.",
+          "hint": "Đau đầu"
+        },
+        {
+          "id": "c4",
+          "front": "Ngủ",
+          "back": "Nghỉ lớn nhất.",
+          "hint": "9h"
+        },
+        {
+          "id": "c5",
+          "front": "Off cuối tuần",
+          "back": "Nghỉ dài định kỳ.",
+          "hint": "Đi bộ"
+        },
+        {
+          "id": "c6",
+          "front": "Giờ ra chơi",
+          "back": "Nghỉ học đường.",
+          "hint": "Không học ẩn"
+        },
+        {
+          "id": "c7",
+          "front": "Nhìn xa",
+          "back": "Mắt nghỉ màn.",
+          "hint": "30'"
+        },
+        {
+          "id": "c8",
+          "front": "Kế hoạch nghỉ",
+          "back": "Đặt trước trong lịch.",
+          "hint": "Không lười"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "3h không nghỉ — thường?",
+          "choices": [
+            "Nhớ nhiều",
+            "Mệt, hiệu quả tệ",
+            "Điểm 10",
+            "Thầy khen"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Não cần break.",
+          "feedbackWrong": "Marathon xấu."
+        },
+        {
+          "id": "q2",
+          "prompt": "Pomodoro 25-5?",
+          "choices": [
+            "25' nghỉ 5' học",
+            "25' học 5' nghỉ",
+            "Chỉ game",
+            "Ngủ 25'"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Chu kỳ chuẩn.",
+          "feedbackWrong": "Đảo là sai."
+        },
+        {
+          "id": "q3",
+          "prompt": "Break tốt?",
+          "choices": [
+            "TikTok 1h",
+            "Uống nước, đứng dậy",
+            "Làm thêm đề",
+            "La bạn"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Phục hồi.",
+          "feedbackWrong": "Scroll không nghỉ."
+        },
+        {
+          "id": "q4",
+          "prompt": "Nghỉ trong kế hoạch?",
+          "choices": [
+            "Lười",
+            "Phần hiệu quả",
+            "Cấm",
+            "Chỉ hè"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Chủ động recovery.",
+          "feedbackWrong": "Không trừng trách."
+        }
+      ]
+    },
+    {
+      "id": "khi-tre",
+      "title": "Khi trễ",
+      "hook": "Trễ giờ học nhóm — panic không cứu; báo, đền bù, sửa ước lượng lần sau.",
+      "story": "Nam trễ 20' họp nhóm thuyết trình — vào giữa chừng, ngượng. Nhóm bình tĩnh: Nam tóm lại phần đã bàn, ghi việc Nam làm đêm. Nam gửi tin trước khi đến: 'Em trễ ~20', xin lỗi, ETA rõ. Mẹ gợi ý: buffer đường và chuẩn bị đồ từ tối. Nam không đổ lỗi tắc đường suông — nhận quên set báo. Tuần sau Nam đến sớm 10', giúp setup. Một lần trễ vì game — nhóm đặt quy tắc phạt nhẹ (ghi bảng), không drama. Nam học ETA = now + đường + buffer. Cô dạy: accountability — trễ thì sửa hành vi, không chỉ xin lỗi lặp. Nam note: báo sớm + đền việc + sửa buffer.",
+      "explain": [
+        "Báo trễ sớm giảm stress nhóm.",
+        "Đền bù: làm phần việc bù.",
+        "Phân tích nguyên nhân (game vs đường).",
+        "Buffer và chuẩn bị trước."
+      ],
+      "examples": [
+        "Tin 'em trễ 15', xin lỗi.",
+        "Đến sớm lần sau setup.",
+        "Set báo trước giờ ra."
+      ],
+      "watchOut": [
+        "Xin lỗi hoài không đổi.",
+        "Im lặng khi trễ — nhóm lo."
+      ],
+      "idea": "Trễ đôi khi xảy ra — cách xử lý quan trọng hơn.",
+      "tryToday": "Đặt một hẹn hôm nay với buffer đường.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "ETA",
+          "back": "Giờ dự kiến đến.",
+          "hint": "Báo rõ"
+        },
+        {
+          "id": "c2",
+          "front": "Báo sớm",
+          "back": "Nhắn trước khi trễ.",
+          "hint": "20' trước"
+        },
+        {
+          "id": "c3",
+          "front": "Đền bù",
+          "back": "Làm việc bù nhóm.",
+          "hint": "Phần đêm"
+        },
+        {
+          "id": "c4",
+          "front": "Accountability",
+          "back": "Chịu trách nhiệm sửa.",
+          "hint": "Không lặp"
+        },
+        {
+          "id": "c5",
+          "front": "Buffer",
+          "back": "Thêm phút đường.",
+          "hint": "Tuần sau"
+        },
+        {
+          "id": "c6",
+          "front": "Chuẩn bị trước",
+          "back": "Đồ từ tối.",
+          "hint": "Mẹ gợi ý"
+        },
+        {
+          "id": "c7",
+          "front": "Đến sớm",
+          "back": "Đền uy tín.",
+          "hint": "10'"
+        },
+        {
+          "id": "c8",
+          "front": "Nguyên nhân",
+          "back": "Game vs đường — khác nhau.",
+          "hint": "Nhận lỗi"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Trễ mà im — nhóm?",
+          "choices": [
+            "Vui",
+            "Lo không biết",
+            "Thưởng",
+            "Thi"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Cần báo.",
+          "feedbackWrong": "ETA giảm stress."
+        },
+        {
+          "id": "q2",
+          "prompt": "Trễ vì game lần 2 — nên?",
+          "choices": [
+            "Tiếp tục game",
+            "Sửa thói quen",
+            "Đổ tắc đường",
+            "Bỏ nhóm"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Accountability.",
+          "feedbackWrong": "Phân tích thật."
+        },
+        {
+          "id": "q3",
+          "prompt": "Đến sớm setup sau trễ?",
+          "choices": [
+            "Phạt",
+            "Đền uy tín",
+            "Không cần",
+            "Cấm"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Hành động sửa.",
+          "feedbackWrong": "Xin lỗi + việc."
+        },
+        {
+          "id": "q4",
+          "prompt": "ETA gồm?",
+          "choices": [
+            "Chỉ giờ hẹn",
+            "Giờ + đường + buffer",
+            "Random",
+            "Game"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Ước thực tế.",
+          "feedbackWrong": "Thiếu buffer trễ lại."
+        }
+      ]
+    },
+    {
+      "id": "thoi-quen-nho",
+      "title": "Thói quen nhỏ",
+      "hook": "Đặt sách lên gối tối — sáng đọc 5 phút dễ hơn lời hứa 'đọc cả giờ'.",
+      "story": "Mục tiêu đọc mỗi ngày — một tháng không mở sách. Chị bảo micro-habit: 5 phút sau đánh răng, sách để sẵn bàn. Chain: đánh răng → đọc 5' → reward sticker. Ba tuần stack với chuẩn bị cặp tối. Bỏ lỡ một ngày — quay lại ngay, không 'từ tháng sau'. Thói quen xấu: phone đầu giường — đổi sang báo thức đồng hồ. Nhóm streak đọc 5' trên bảng lớp — vui, không ganh. Một tháng sau đọc xong quyển mỏng. Hiểu habit nhỏ > lời hứa to đêm giao thừa. Em viết habit stack cho tuần mới.",
+      "explain": [
+        "Micro-habit: quá nhỏ để không thể từ chối.",
+        "Habit stacking: gắn sau thói quen có sẵn.",
+        "Cue: đặt đồ nhắc (sách lên bàn).",
+        "Miss 1 ngày: không miss 2 ngày liên."
+      ],
+      "examples": [
+        "5' đọc sau đánh răng.",
+        "Chuẩn bị cặp sau ăn tối.",
+        "1 câu nhật ký trước ngủ."
+      ],
+      "watchOut": [
+        "Hứa 1h/ngày rồi bỏ.",
+        "Streak ganh đến stress."
+      ],
+      "idea": "Thói quen nhỏ lặp đủ lâu thành đường ray ngày.",
+      "tryToday": "Chọn habit 5 phút + gắn sau việc sẵn có.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Micro-habit",
+          "back": "Thói quen cực nhỏ.",
+          "hint": "5' đọc"
+        },
+        {
+          "id": "c2",
+          "front": "Stacking",
+          "back": "Gắn sau habit có sẵn.",
+          "hint": "Sau đánh răng"
+        },
+        {
+          "id": "c3",
+          "front": "Cue",
+          "back": "Tín hiệu nhắc.",
+          "hint": "Sách trên bàn"
+        },
+        {
+          "id": "c4",
+          "front": "Streak",
+          "back": "Chuỗi ngày liên tiếp.",
+          "hint": "Bảng lớp"
+        },
+        {
+          "id": "c5",
+          "front": "Miss 1",
+          "back": "Quay lại ngay.",
+          "hint": "Không chờ tháng mới"
+        },
+        {
+          "id": "c6",
+          "front": "Reward",
+          "back": "Sticker nhỏ.",
+          "hint": "Dopamine nhẹ"
+        },
+        {
+          "id": "c7",
+          "front": "Thay cue xấu",
+          "back": "Phone xa giường.",
+          "hint": "Đồng hồ báo"
+        },
+        {
+          "id": "c8",
+          "front": "Đường ray",
+          "back": "Hành vi tự chạy.",
+          "hint": "Một tháng"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "5' sau đánh răng là?",
+          "choices": [
+            "Quá to",
+            "Micro-habit",
+            "Không học",
+            "Phạt"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Dễ duy trì.",
+          "feedbackWrong": "Nhỏ để không bỏ."
+        },
+        {
+          "id": "q2",
+          "prompt": "Bỏ một ngày nên?",
+          "choices": [
+            "Bỏ luôn",
+            "Quay lại ngày sau",
+            "Chờ năm mới",
+            "Mua sách mới"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Không miss 2.",
+          "feedbackWrong": "All-or-nothing xấu."
+        },
+        {
+          "id": "q3",
+          "prompt": "Sách để sẵn bàn là?",
+          "choices": [
+            "Cue",
+            "Phạt",
+            "Game",
+            "Wifi"
+          ],
+          "answer": 0,
+          "feedbackCorrect": "Nhắc hành động.",
+          "feedbackWrong": "Môi trường hỗ trợ."
+        },
+        {
+          "id": "q4",
+          "prompt": "Hứa đọc 1h/ngày chưa đọc — vì?",
+          "choices": [
+            "Sách xấu",
+            "Quá to, không habit",
+            "Trường nghỉ",
+            "Thầy cấm"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Cần micro.",
+          "feedbackWrong": "Giảm scope."
+        }
+      ]
+    }
+  ]
+}

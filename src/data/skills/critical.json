@@ -1,0 +1,1025 @@
+{
+  "id": "critical",
+  "title": "Đọc thế giới khôn ngoan",
+  "blurb": "Hỏi ai nói, cần bằng chứng gì, phân biệt cảm xúc và tin đồn — không hoảng, không tin mù.",
+  "readingAge": "10+",
+  "attribution": "Vietnamese original · Study Desk · local-only",
+  "units": [
+    {
+      "id": "ai-noi",
+      "title": "Ai nói",
+      "hook": "Cùng một chuyện, người bán và người mua kể khác nhau — hỏi ai đang nói.",
+      "story": "Trên mạng có clip: 'Ăn kẹo này thông minh hơn'. Mai đọc mô tả: do shop kẹo đăng, có link mua. Mẹ hỏi: người nói có lợi gì nếu em tin — Mai nghĩ về quảng cáo. Bài báo trường: phụ huynh kể, thầy cô bổ sung số liệu — Mai so hai giọng. Cô dạy: nguồn là ai, họ là chuyên gia, người liên quan, hay troll? Mai lập thẻ: Tên | Vai trò | Có thể thiên vị không. Bạn chuyện phiếm: 'Nghe nói thầy sẽ đổi giờ học' — Mai hỏi bạn nghe từ ai. Turn out thầy chưa hề nói — bạn nhầm group chat cũ. Mai học: xác nhận nguồn gốc trước khi lan truyền. Tối Mai viết: ai nói và vì sao họ nói là hai câu hỏi đầu tiên.",
+      "explain": [
+        "Nguồn: ai tạo ra thông tin.",
+        "Lợi ích: người nói có được gì khi em tin/hành động?",
+        "Vai trò: chuyên gia, người trong cuộc, khán giả, người bán.",
+        "Lời đồn thường thiếu tên người chịu trách nhiệm."
+      ],
+      "examples": [
+        "Shop đánh giá 5 sao sản phẩm của chính mình.",
+        "Bạn kể chuyện trường không nhớ ai là nguồn.",
+        "Bác sĩ nói về vắc-xin vs blogger không chuyên."
+      ],
+      "watchOut": [
+        "Ẩn danh mạng không có nghĩa đáng tin hơn.",
+        "Nhiều người chia sẻ không chứng minh đúng."
+      ],
+      "idea": "Biết ai nói giúp em đặt mức tin phù hợp.",
+      "tryToday": "Một clip hoặc tin em thấy: ghi ai đăng và họ có thể thiên vị không.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Nguồn",
+          "back": "Ai tạo hoặc đăng thông tin.",
+          "hint": "Shop kẹo"
+        },
+        {
+          "id": "c2",
+          "front": "Thiên vị",
+          "back": "Lợi ích làm lệch cách kể.",
+          "hint": "Muốn em mua"
+        },
+        {
+          "id": "c3",
+          "front": "Vai trò",
+          "back": "Quan hệ với chủ đề.",
+          "hint": "Thầy, shop, bạn"
+        },
+        {
+          "id": "c4",
+          "front": "Ẩn danh",
+          "back": "Không rõ ai chịu trách nhiệm.",
+          "hint": "Group chat"
+        },
+        {
+          "id": "c5",
+          "front": "Chuyên gia",
+          "back": "Có đào tạo hoặc kinh nghiệm liên quan.",
+          "hint": "Bác sĩ"
+        },
+        {
+          "id": "c6",
+          "front": "Lan truyền",
+          "back": "Chia sẻ thêm khi chưa kiểm.",
+          "hint": "Nghe nói"
+        },
+        {
+          "id": "c7",
+          "front": "Xác nhận",
+          "back": "Hỏi lại nguồn gốc.",
+          "hint": "Hỏi bạn nghe từ ai"
+        },
+        {
+          "id": "c8",
+          "front": "Mục đích",
+          "back": "Vì sao họ nói ra.",
+          "hint": "Bán hàng, cảnh báo"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Clip kẹo thông minh do shop đăng — thiên vị?",
+          "choices": [
+            "Không",
+            "Có — muốn bán",
+            "Do mưa",
+            "Bằng chứng khoa học"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Lợi ích thương mại.",
+          "feedbackWrong": "Nguồn bán hàng thường thiên vị."
+        },
+        {
+          "id": "q2",
+          "prompt": "'Nghe nói' thiếu gì?",
+          "choices": [
+            "Màu sắc",
+            "Tên nguồn rõ",
+            "Âm thanh",
+            "Hình ảnh"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Không biết ai nói.",
+          "feedbackWrong": "Cần người chịu trách nhiệm."
+        },
+        {
+          "id": "q3",
+          "prompt": "Hai câu hỏi đầu khi đọc tin?",
+          "choices": [
+            "Giá bao nhiêu",
+            "Ai nói và vì sao",
+            "Có like không",
+            "Màu logo"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Nguồn và động cơ.",
+          "feedbackWrong": "Giá/like không xác minh nội dung."
+        },
+        {
+          "id": "q4",
+          "prompt": "Nhiều người share chứng minh?",
+          "choices": [
+            "Luôn đúng",
+            "Chưa — cần kiểm nguồn",
+            "Luôn sai",
+            "Chỉ ban đêm"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Số lượt không thay bằng chứng.",
+          "feedbackWrong": "Lan truyền ≠ xác thực."
+        }
+      ]
+    },
+    {
+      "id": "bang-chung",
+      "title": "Bằng chứng",
+      "hook": "Kết luận cần chứng cứ — không chỉ vì 'chị nói thế' hoặc 'em cảm thấy vậy'.",
+      "story": "Nhóm tranh: trường mình to nhất quận — không ai mang số đo. Cô đưa bảng diện tích từ sở — có nguồn, ngày cập nhật. Minh học loại chứng cứ: số liệu, ảnh có ngữ cảnh, trích dẫn rõ trang. Một post: ảnh sư tử ở phố — comment bảo Photoshop; cần tìm nguồn ảnh. Minh luyện câu: 'Em tin vì…' phải có ít nhất một chứng cứ kiểm được. Bài khoa học: giả thuyết + thí nghiệm lặp — không phải một lần may mắn. Ở nhà tranh TV ai được cầm: bố đề nghị mỗi người đưa một lý do có ví dụ. Minh đưa: tuần trước em quên tắt nên mất episode — có sự kiện cụ thể. Cô kết: chứng cứ yếu thì nói 'chưa chắc', không khẳng định to. Minh sticker vào vở: Chứng cứ? Nguồn? Ngày?",
+      "explain": [
+        "Bằng chứng: thông tin hỗ trợ hoặc bác bỏ một ý.",
+        "Chứng cứ mạnh có nguồn, có thể kiểm lại.",
+        "Ảnh/clip cần ngữ cảnh — dễ cắt ghép.",
+        "Cảm giác không phải bằng chứng."
+      ],
+      "examples": [
+        "Số học sinh từ website trường.",
+        "Ảnh hóa đơn khi tranh ai trả tiền.",
+        "Trích dẫn sách kèm trang."
+      ],
+      "watchOut": [
+        "Ảnh đẹp không chứng minh chuyện đúng.",
+        "Số '99%' không rõ khảo sát ai — yếu."
+      ],
+      "idea": "Hỏi 'bằng chứng là gì' trước khi tin mạnh.",
+      "tryToday": "Một ý em tin hôm nay — viết một chứng cứ có thể kiểm.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Bằng chứng",
+          "back": "Dữ kiện hỗ trợ ý.",
+          "hint": "Bảng diện tích"
+        },
+        {
+          "id": "c2",
+          "front": "Nguồn",
+          "back": "Nơi lấy chứng cứ.",
+          "hint": "Website sở"
+        },
+        {
+          "id": "c3",
+          "front": "Ngữ cảnh",
+          "back": "Hoàn cảnh quanh ảnh/số liệu.",
+          "hint": "Ảnh ghép"
+        },
+        {
+          "id": "c4",
+          "front": "Kiểm được",
+          "back": "Người khác có thể xác minh.",
+          "hint": "Hóa đơn, trang sách"
+        },
+        {
+          "id": "c5",
+          "front": "Chứng cứ yếu",
+          "back": "Nghe nói, cảm giác.",
+          "hint": "'Chị nói'"
+        },
+        {
+          "id": "c6",
+          "front": "Số liệu",
+          "back": "Con số kèm cách đo.",
+          "hint": "Diện tích"
+        },
+        {
+          "id": "c7",
+          "front": "Lặp thí nghiệm",
+          "back": "Làm lại vẫn ra tương tự.",
+          "hint": "Khoa học"
+        },
+        {
+          "id": "c8",
+          "front": "Chưa chắc",
+          "back": "Nhận khi thiếu chứng cứ.",
+          "hint": "Không khẳng định to"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Tranh trường to nhất mà không có số?",
+          "choices": [
+            "Đủ",
+            "Thiếu bằng chứng",
+            "Điểm 10",
+            "Do thầy thích"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Cần số liệu nguồn.",
+          "feedbackWrong": "Ý kiến không thay đo đạc."
+        },
+        {
+          "id": "q2",
+          "prompt": "Ảnh sư tử phố cần?",
+          "choices": [
+            "Like",
+            "Tìm nguồn và ngữ cảnh",
+            "Chia sẻ ngay",
+            "In ra"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Dễ dựng ảo.",
+          "feedbackWrong": "Ảnh không tự chứng minh."
+        },
+        {
+          "id": "q3",
+          "prompt": "Câu 'Em tin vì…' tốt có?",
+          "choices": [
+            "Chỉ cảm giác",
+            "Chứng cứ kiểm được",
+            "Chữ to",
+            "Nhạc hay"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Có thể kiểm.",
+          "feedbackWrong": "Cảm giác không đủ."
+        },
+        {
+          "id": "q4",
+          "prompt": "'99%' không rõ khảo sát?",
+          "choices": [
+            "Mạnh",
+            "Yếu",
+            "Không liên quan",
+            "Bằng pháp luật"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Thiếu nguồn mẫu.",
+          "feedbackWrong": "Số không rõ nguồn đáng ngờ."
+        }
+      ]
+    },
+    {
+      "id": "tin-don",
+      "title": "Tin đồn",
+      "hook": "Tin 'nghe nói' chạy nhanh hơn đi bộ — thường vì thiếu kiểm, không vì hay hơn sự thật.",
+      "story": "Group lớp: 'Nghe nói mai nghỉ vì bão' — chưa có thông báo chính thức. Ly hỏi thầy chủ nhiệm — thầy nói chưa có quyết định, đừng loan tin. Một bạn đăng story — Ly nhắn nhờ ghi 'chưa xác nhận'. Cô kể: tin đồn là thông tin lan truyền khi chưa chắc đúng. Ly nhận ra tin đồn hay gây hoảng: nghỉ học, đổi giá, 'ai đó bị phạt'. Kỹ năng: dừng một nhịp, tìm thông báo trường/phụ huynh/thời tiết chính thống. Ly sửa quy tắc nhóm: không forward tin thiếu nguồn. Một đồn sai về bạn bị cô phạt — bạn buồn vì tin lan nhanh. Ly xin lỗi vì đã react panic trước khi kiểm. Ly viết: tin đồn = nhanh + mù nguồn; cách chữa = hỏi và chờ xác nhận.",
+      "explain": [
+        "Tin đồn: lan rộng khi chưa xác minh.",
+        "Cảm giác gấp ('share kẻo muộn') nuôi đồn.",
+        "Kênh chính thống: website trường, thầy, báo địa phương uy tín.",
+        "Làm người phá đồn: hỏi nguồn, sửa thông tin sai."
+      ],
+      "examples": [
+        "Đồn hết slot game miễn phí.",
+        "Đồn thầy đổi giờ không có email.",
+        "Tin nhắn chain 'forward 10 người'."
+      ],
+      "watchOut": [
+        "Panic share làm người khác lo không cần thiết.",
+        "Emoji hoảng không thay bằng chứng."
+      ],
+      "idea": "Chậm một nhịp trước khi share — đó là vaccine tin đồn.",
+      "tryToday": "Một tin group hôm nay: đã có nguồn chính thức chưa?",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Tin đồn",
+          "back": "Thông tin lan khi chưa chắc.",
+          "hint": "Nghe nói nghỉ bão"
+        },
+        {
+          "id": "c2",
+          "front": "Chính thống",
+          "back": "Từ trường/cơ quan có trách nhiệm.",
+          "hint": "Thầy chủ nhiệm"
+        },
+        {
+          "id": "c3",
+          "front": "Forward",
+          "back": "Chuyển tiếp không kiểm.",
+          "hint": "Group chat"
+        },
+        {
+          "id": "c4",
+          "front": "Panic",
+          "back": "Hoảng làm share nhanh.",
+          "hint": "React story"
+        },
+        {
+          "id": "c5",
+          "front": "Xác nhận",
+          "back": "Có bước kiểm trước khi tin.",
+          "hint": "Hỏi thầy"
+        },
+        {
+          "id": "c6",
+          "front": "Ghi chú",
+          "back": "'Chưa xác nhận' khi chia sẻ.",
+          "hint": "Nhắn bạn"
+        },
+        {
+          "id": "c7",
+          "front": "Phá đồn",
+          "back": "Đính chính thông tin đúng.",
+          "hint": "Sửa story"
+        },
+        {
+          "id": "c8",
+          "front": "Chain",
+          "back": "Tin yêu cầu gửi tiếp.",
+          "hint": "Forward 10 người"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Group nghỉ bão chưa có thông báo —?",
+          "choices": [
+            "Chắc đúng",
+            "Tin đồn cần kiểm",
+            "Điểm 10",
+            "Do thi cử"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Chưa xác minh.",
+          "feedbackWrong": "Cần nguồn trường."
+        },
+        {
+          "id": "q2",
+          "prompt": "Cách giảm tin đồn?",
+          "choices": [
+            "Share nhanh",
+            "Hỏi nguồn, chờ xác nhận",
+            "Ẩn danh",
+            "Chỉ đêm"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Chậm và kiểm.",
+          "feedbackWrong": "Share nhanh nuôi đồn."
+        },
+        {
+          "id": "q3",
+          "prompt": "Tin chain 'gửi 10 người'?",
+          "choices": [
+            "Tin ngay",
+            "Đáng ngờ — thường spam",
+            "Bằng chứng",
+            "Từ bác sĩ"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Dấu hiệu đồn.",
+          "feedbackWrong": "Không phải nguồn tin cậy."
+        },
+        {
+          "id": "q4",
+          "prompt": "React panic trước khi kiểm?",
+          "choices": [
+            "Tốt",
+            "Có thể làm hại người khác",
+            "Bắt buộc",
+            "Giúp điểm"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Lan cảm xúc hoảng.",
+          "feedbackWrong": "Nên dừng và hỏi."
+        }
+      ]
+    },
+    {
+      "id": "quang-cao-hua-qua",
+      "title": "Quảng cáo hứa quá",
+      "hook": "'Học là giỏi ngay' — nếu nghe quá đẹp, hỏi thử bằng chứng và điều kiện.",
+      "story": "App quảng cáo: 'Mười phút mỗi ngày thành thạo tiếng Anh'. Phúc hỏi: mười phút với ai, đo 'thành thạo' thế nào — không thấy trả lời. Cô đưa checklist quảng cáo: hứa gì, bằng chứng, ai kiểm, giá ẩn. Poster khóa học 'đảm bảo vào trường tốt' — không ghi tỷ lệ, không ghi điều kiện học viên. Phúc tìm review độc lập (phụ huynh khóa) thay vì chỉ testimonial trên web. Mẹ dạy: so sánh ít nhất hai nguồn trước khi đăng ký thử. Phúc thử bản free — thấy quảng cáo trong app nhiều hơn học. Quyết đợi, dùng sách và lớp trường trước — không vội trả phí năm. Cô khen vì Phúc phân biệt marketing và cam kết có đo lường. Phúc lưu câu: hứa lớn cần bằng chứng lớn.",
+      "explain": [
+        "Hứa quá: kết quả phi thực hoặc không đo được.",
+        "Marketing dùng ảnh, slogan — không phải hợp đồng cam kết.",
+        "Tìm review độc lập và điều khoản hoàn tiền.",
+        "Thử miễn phí xem có ép mua không."
+      ],
+      "examples": [
+        "'Giảm 10 kg tuần đầu' không nói chế độ.",
+        "Game 'free' nhưng cần nạp để qua màn.",
+        "'Công nghệ AI' không giải thích làm gì."
+      ],
+      "watchOut": [
+        "Testimonial một chiều trên web nhà bán.",
+        "Chữ nhỏ phí đăng ký lặp."
+      ],
+      "idea": "Lời hứa to mà chứng cứ nhỏ — coi là đèn đỏ, không đèn xanh.",
+      "tryToday": "Đọc một quảng cáo app/game — ghi hứa gì và có bằng chứng không.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Hứa quá",
+          "back": "Kết quả phi thực hoặc mơ hồ.",
+          "hint": "Giỏi ngay 10 phút"
+        },
+        {
+          "id": "c2",
+          "front": "Đo lường",
+          "back": "Cách biết đạt hay chưa.",
+          "hint": "Thành thạo nghĩa là gì"
+        },
+        {
+          "id": "c3",
+          "front": "Testimonial",
+          "back": "Lời khen trên web bán.",
+          "hint": "Một chiều"
+        },
+        {
+          "id": "c4",
+          "front": "Review độc lập",
+          "back": "Từ người không bán.",
+          "hint": "Phụ huynh khóa"
+        },
+        {
+          "id": "c5",
+          "front": "Chữ nhỏ",
+          "back": "Điều khoản phí ẩn.",
+          "hint": "Đăng ký lặp"
+        },
+        {
+          "id": "c6",
+          "front": "Thử miễn phí",
+          "back": "Dùng trước khi trả.",
+          "hint": "Xem có ép nạp"
+        },
+        {
+          "id": "c7",
+          "front": "So sánh",
+          "back": "Ít nhất hai nguồn.",
+          "hint": "App vs sách"
+        },
+        {
+          "id": "c8",
+          "front": "Cam kết",
+          "back": "Có thể kiện/đo — khác slogan.",
+          "hint": "Cần số liệu"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "'10 phút thành thạo' thiếu?",
+          "choices": [
+            "Màu logo",
+            "Cách đo thành thạo",
+            "Tên app",
+            "Icon"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Không định nghĩa.",
+          "feedbackWrong": "Hứa mà không đo."
+        },
+        {
+          "id": "q2",
+          "prompt": "Testimonial trên web shop?",
+          "choices": [
+            "Luôn khách quan",
+            "Có thể thiên vị",
+            "Bằng pháp luật",
+            "Từ trường"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Người bán chọn lọc.",
+          "feedbackWrong": "Cần nguồn khác."
+        },
+        {
+          "id": "q3",
+          "prompt": "Trước khi trả phí năm nên?",
+          "choices": [
+            "Trả ngay",
+            "Thử free, đọc điều khoản",
+            "Chỉ xem ảnh",
+            "Bỏ học"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Kiểm trước cam kết.",
+          "feedbackWrong": "Vội trả dễ hối."
+        },
+        {
+          "id": "q4",
+          "prompt": "Hứa lớn cần?",
+          "choices": [
+            "Ảnh đẹp",
+            "Bằng chứng lớn",
+            "Nhạc to",
+            "Share nhanh"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Chứng cứ tương xứng.",
+          "feedbackWrong": "Slogan không đủ."
+        }
+      ]
+    },
+    {
+      "id": "cam-xuc-vs-su-that",
+      "title": "Cảm xúc vs sự thật",
+      "hook": "Giận vì tưởng bạn phớt lờ — có thể bạn đeo tai nghe, chưa phải sự thật.",
+      "story": "Hà giận vì nghĩ Lan cố tình không chào sáng. Lan thực ra đeo tai nghe nghe podcast, không thấy Hà. Cô tách: cảm xúc (giận) vs sự kiện (có chào hay không). Hà học hỏi nhẹ: 'Hôm nay em không nghe em chào, có chuyện gì không?' Lan xin lỗi vì tai nghe — hai bạn hiểu nhầm tan. Video drama cố tình kích động — Hà đếm nhịp tim tăng nhưng đó là dàn dựng. Bài đọc: nhân vật sợ ma — cảm xúc mạnh không chứng minh ma có. Hà luyện viết: Sự kiện | Cảm xúc | Cần thêm chứng cứ? Khi tức trên mạng, Hà đợi 10 phút trước khi reply. Hà dán: cảm xúc là tín hiệu, không phải bằng chứng cuối.",
+      "explain": [
+        "Cảm xúc: cách mình phản ứng với tình huống.",
+        "Sự thật: điều xảy ra có thể kiểm bằng quan sát/nghe nguồn.",
+        "Mạnh mẽ cảm thấy không chứng minh đúng.",
+        "Pause trước khi phản ứng giúp tách hai lớp."
+      ],
+      "examples": [
+        "Sợ thi không có nghĩa trượt chắc.",
+        "Thích sản phẩm không có nghĩa chất lượng nhất.",
+        "Buồn vì meme đụng — kiểm nguồn có đùa quá không."
+      ],
+      "watchOut": [
+        "Nội dung cố rage-bait để em comment.",
+        "Giả định ý đồ xấu khi chưa hỏi."
+      ],
+      "idea": "Cảm xúc báo hiệu — sự thật cần kiểm thêm.",
+      "tryToday": "Một việc làm em buồn/giận: ghi sự kiện khách quan một dòng.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Cảm xúc",
+          "back": "Phản ứng cảm nhận.",
+          "hint": "Giận, sợ"
+        },
+        {
+          "id": "c2",
+          "front": "Sự thật",
+          "back": "Điều có thể xác minh.",
+          "hint": "Có chào không"
+        },
+        {
+          "id": "c3",
+          "front": "Hiểu nhầm",
+          "back": "Cảm xúc từ giả định sai.",
+          "hint": "Tai nghe"
+        },
+        {
+          "id": "c4",
+          "front": "Hỏi nhẹ",
+          "back": "Xác nhận trước khi kết luận.",
+          "hint": "Hỏi Lan"
+        },
+        {
+          "id": "c5",
+          "front": "Pause",
+          "back": "Dừng vài phút trước reply.",
+          "hint": "10 phút"
+        },
+        {
+          "id": "c6",
+          "front": "Rage-bait",
+          "back": "Nội dung kích cãi.",
+          "hint": "Drama video"
+        },
+        {
+          "id": "c7",
+          "front": "Tín hiệu",
+          "back": "Cảm xúc gợi ý cần xem lại.",
+          "hint": "Không = chứng cứ"
+        },
+        {
+          "id": "c8",
+          "front": "Sự kiện",
+          "back": "Việc xảy ra trung tính.",
+          "hint": "Gặp nhau sáng"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Hà giận vì Lan không chào — sự thật?",
+          "choices": [
+            "Lan cố tình",
+            "Lan không nghe",
+            "Lan ghét Hà",
+            "Trường nghỉ"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Tai nghe — sự kiện khác.",
+          "feedbackWrong": "Ý định là giả định."
+        },
+        {
+          "id": "q2",
+          "prompt": "Sợ ma trong phim chứng minh ma có?",
+          "choices": [
+            "Có",
+            "Không — cảm xúc/ kịch bản",
+            "Luôn",
+            "Do điểm"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Cảm xúc ≠ hiện thực.",
+          "feedbackWrong": "Phim là dàn dựng."
+        },
+        {
+          "id": "q3",
+          "prompt": "Trước khi comment giận nên?",
+          "choices": [
+            "Gõ ngay",
+            "Pause, kiểm sự kiện",
+            "Caps lock",
+            "Share story"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Giảm phản ứng sai.",
+          "feedbackWrong": "Pause là kỹ năng critical."
+        },
+        {
+          "id": "q4",
+          "prompt": "Cảm xúc mạnh trong tin?",
+          "choices": [
+            "Thay bằng chứng",
+            "Là tín hiệu cần kiểm",
+            "Chắc đúng",
+            "Không liên quan"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Hỏi thêm chứng cứ.",
+          "feedbackWrong": "Mạnh cảm không = đúng."
+        }
+      ]
+    },
+    {
+      "id": "mot-phia",
+      "title": "Một phía",
+      "hook": "Chỉ nghe một người kể — giống xem một nửa trận bóng rồi đoán thắng thua.",
+      "story": "Hai bạn cãi: Nam bảo Tuấn cướp bút; Tuấn bảo Nam đánh trước. Cô không phạt ngay — mời thêm hai bạn ngồi cạnh kể việc họ thấy. Lời kể khác nhau: có va chạm nhẹ, không ai 'cướp' có chủ đích. Lớp học thuật ngữ: một phía = chỉ một góc nhìn. Bài đọc tranh chấp sân chơi: nghe cả tổ trực nhật và nhóm chơi. Tin mạng chỉ phỏng vấn một bên — Mai tìm bài báo có hai ý kiến. Mai lập thói quen: đọc đến cuối xem có ý kiến phản biện không. Gia đình tranh giờ chơi game — Mai nghe cả anh và mẹ trước khi chọn. Mai hiểu không phải lúc nào cũng công bằng tuyệt đối, nhưng ít nhất nghe đủ phía. Sticker vở: Đã nghe phía kia chưa?",
+      "explain": [
+        "Một phía: thiếu góc nhìn của các bên liên quan.",
+        "Người trong cuộc có thể thiên vị không cố ý.",
+        "Người thứ ba trung lập có thể bổ sung.",
+        "Báo tốt thường trình bày nhiều ý kiến."
+      ],
+      "examples": [
+        "Review chỉ khen không chê.",
+        "Clip cắt đúng lúc một người la.",
+        "Chuyện trường chỉ nghe một tổ."
+      ],
+      "watchOut": [
+        "Chọn tin khớp sẵn ý mình.",
+        "Bạn thân kể = vẫn cần kiểm thêm."
+      ],
+      "idea": "Thêm một nguồn hoặc một phía trước khi chốt.",
+      "tryToday": "Một tranh cãi em thấy — có nghe phía kia chưa?",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Một phía",
+          "back": "Chỉ một góc kể.",
+          "hint": "Nam vs Tuấn"
+        },
+        {
+          "id": "c2",
+          "front": "Trung lập",
+          "back": "Người không trực tiếp lợi ích.",
+          "hint": "Bạn ngồi cạnh"
+        },
+        {
+          "id": "c3",
+          "front": "Thiên vị",
+          "back": "Lệch vì quan hệ/cảm xúc.",
+          "hint": "Bạn thân kể"
+        },
+        {
+          "id": "c4",
+          "front": "Phản biện",
+          "back": "Ý kiến trái chiều.",
+          "hint": "Cuối bài báo"
+        },
+        {
+          "id": "c5",
+          "front": "Cắt clip",
+          "back": "Chỉ đoạn gây tranh.",
+          "hint": "Thiếu ngữ cảnh"
+        },
+        {
+          "id": "c6",
+          "front": "Đủ phía",
+          "back": "Nghe nhiều người liên quan.",
+          "hint": "Tổ trực + nhóm chơi"
+        },
+        {
+          "id": "c7",
+          "front": "Xác minh",
+          "back": "Đối chiếu lời kể.",
+          "hint": "Va chạm nhẹ"
+        },
+        {
+          "id": "c8",
+          "front": "Echo",
+          "back": "Chỉ đọc tin giống ý mình.",
+          "hint": "Tránh"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Chỉ nghe Nam kể — thiếu?",
+          "choices": [
+            "Màu áo",
+            "Phía Tuấn và nhân chứng",
+            "Điểm",
+            "Mưa"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Một phía.",
+          "feedbackWrong": "Cần thêm góc nhìn."
+        },
+        {
+          "id": "q2",
+          "prompt": "Clip cắt một lúc la?",
+          "choices": [
+            "Đủ ngữ cảnh",
+            "Có thể một phía",
+            "Luôn đúng",
+            "Từ trường"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Thiếu trước/sau.",
+          "feedbackWrong": "Cắt gây lệch."
+        },
+        {
+          "id": "q3",
+          "prompt": "Bài báo tốt thường?",
+          "choices": [
+            "Một ý",
+            "Nhiều ý kiến",
+            "Không nguồn",
+            "Chỉ ảnh"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Cân bằng hơn.",
+          "feedbackWrong": "Một phía kém tin cậy."
+        },
+        {
+          "id": "q4",
+          "prompt": "Sticker 'Đã nghe phía kia?' nhắc?",
+          "choices": [
+            "Mua snack",
+            "Tránh kết luận sớm",
+            "Bỏ học",
+            "Tăng like"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Đủ phía trước chốt.",
+          "feedbackWrong": "Kỹ năng critical."
+        }
+      ]
+    },
+    {
+      "id": "hoi-tot",
+      "title": "Hỏi tốt",
+      "hook": "Câu hỏi rõ giúp đỡ hiểu nhầm — 'Bạn có ghét mình không' khác 'Hôm qua bạn bận không reply?'.",
+      "story": "Tuấn hỏi thẳng nhóm: 'Sao các bạn ghét tôi?' — cả nhóm sững vì quá rộng. Cô dạy hỏi cụ thể: sự kiện nào, khi nào, em cảm thấy thế nào. Tuấn sửa: 'Hôm qua tin nhắn nhóm không ai react, em lo bị bỏ rơi — có chuyện gì không?' Bạn giải thích đang ôn thi, lỡ không rep — hiểu nhầm tan. Khi đọc tin, Tuấn hỏi: ai, khi nào, bằng chứng, còn cách giải thích khác? Phỏng vấn mini: Tuấn hỏi thầy về quy tắc mặc đồng phục — có ví dụ cụ thể. Cô khen câu hỏi mở ('em có thể làm gì để cải thiện?') hơn câu có/không đúng/sai lúc chưa đủ tin. Tuấn tránh câu hỏi bẫy ('sao em luôn…') khi tranh với em. Hỏi tốt giúp học, không phải tấn công. Tuấn note 4W: Ai, Khi nào, Việc gì, Nguồn?",
+      "explain": [
+        "Câu hỏi cụ thể: gắn sự kiện, thời gian.",
+        "Câu hỏi mở: mời giải thích, không gán tội.",
+        "Tránh hỏi bẫy đã khẳng định ý xấu.",
+        "4W: Who, When, What, Source (ai, khi, việc, nguồn)."
+      ],
+      "examples": [
+        "'Em giúp em hiểu bước 3 được không?' vs 'Sao em dốt?'",
+        "'Tin này từ đâu?' khi group forward.",
+        "'Ngoại lệ áp khi nào?' khi học quy định."
+      ],
+      "watchOut": [
+        "Hỏi khi đang giận dễ thành công kích.",
+        "Câu yes/no khi chưa đủ dữ kiện."
+      ],
+      "idea": "Hỏi tốt là mở cửa sự thật, không khóa bằng giả định.",
+      "tryToday": "Viết lại một câu hỏi em định hỏi cho cụ thể và lịch sự hơn.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Cụ thể",
+          "back": "Gắn sự kiện, thời gian.",
+          "hint": "Hôm qua tin nhắn"
+        },
+        {
+          "id": "c2",
+          "front": "Câu mở",
+          "back": "Mời giải thích.",
+          "hint": "Có chuyện gì không?"
+        },
+        {
+          "id": "c3",
+          "front": "Câu bẫy",
+          "back": "Đã gán ý xấu.",
+          "hint": "'Sao ghét tôi'"
+        },
+        {
+          "id": "c4",
+          "front": "4W",
+          "back": "Ai, khi, việc, nguồn.",
+          "hint": "Đọc tin"
+        },
+        {
+          "id": "c5",
+          "front": "Lịch sự",
+          "back": "Không công kích nhân thân.",
+          "hint": "Hỏi thầy"
+        },
+        {
+          "id": "c6",
+          "front": "Yes/No sớm",
+          "back": "Hỏi đúng/sai khi chưa đủ tin.",
+          "hint": "Tránh"
+        },
+        {
+          "id": "c7",
+          "front": "Làm rõ",
+          "back": "Giảm hiểu nhầm.",
+          "hint": "Nhóm chat"
+        },
+        {
+          "id": "c8",
+          "front": "Học hỏi",
+          "back": "Mục đích hiểu, không thắng cãi.",
+          "hint": "Bước 3 bài"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "'Sao các bạn ghét tôi' là?",
+          "choices": [
+            "Hỏi tốt",
+            "Câu bẫy/rộng",
+            "Bằng chứng",
+            "Từ sở"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Gán ý chưa kiểm.",
+          "feedbackWrong": "Cần cụ thể sự kiện."
+        },
+        {
+          "id": "q2",
+          "prompt": "Câu hỏi tốt hơn?",
+          "choices": [
+            "Ghét tôi không",
+            "Hôm qua không ai rep, có chuyện gì?",
+            "Đồ idiot",
+            "Im đi"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Cụ thể + mở.",
+          "feedbackWrong": "Bẫy hoặc xúc phạm."
+        },
+        {
+          "id": "q3",
+          "prompt": "4W dùng khi?",
+          "choices": [
+            "Chỉ văn",
+            "Đọc tin/tranh luận",
+            "Chỉ toán",
+            "Không bao giờ"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Kiểm thông tin.",
+          "feedbackWrong": "Áp dụng rộng critical reading."
+        },
+        {
+          "id": "q4",
+          "prompt": "Hỏi khi đang giận?",
+          "choices": [
+            "Luôn tốt",
+            "Dễ thành công kích",
+            "Bắt buộc",
+            "Thay bằng chứng"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Nên pause trước.",
+          "feedbackWrong": "Pause rồi hỏi cụ thể."
+        }
+      ]
+    },
+    {
+      "id": "doi-y-khi-co-chung-moi",
+      "title": "Đổi ý khi có chứng mới",
+      "hook": "Đổi ý không phải yếu — đổi vì thấy bằng chứng mới là khoa học và mạnh.",
+      "story": "Tâm khẳng định cây trong sân không cần tưới vì mưa vừa — lá vẫn úa. Ông nội chỉ đất khô một mét sâu — Tâm đo, đúng là thiếu nước gốc. Tâm đổi ý tưới sâu — nói với bạn: trước em sai vì chỉ nhìn mặt đất. Lớp tranh: Trái Đất phẳng meme — cô đưa ảnh vệ tinh, vài bạn đổi hiểu biết đùa. Tâm học cụm 'strong opinion, loosely held': giữ ý nhưng sẵn sàng sửa khi có chứng cứ. Một lần Tâm ghét món ăn canteen — thử lại món mới đầu bếp, đổi ý vì khẩu vị khác. Bạn cãi điểm bài — Tâm đối chiếu đáp án, nhận mình nhầm bước 2. Cô khen công khai khi học sinh nói 'em đã đổi ý vì…'. Tâm không sợ đổi ý trước lớp — sợ bám ý sai vì ngại. Nhật ký: Đổi ý + lý do chứng cứ mới.",
+      "explain": [
+        "Đổi ý có căn: chứng cứ mới hoặc hiểu sai trước đó.",
+        "Bám ý sai vì kiêu hơn là đổi đúng.",
+        "Nói rõ lý do đổi giúp người khác tin em học được.",
+        "Khác với đổi ý liên tục không lý do (lung tung)."
+      ],
+      "examples": [
+        "Nhận sai điểm, đối chiếu, sửa.",
+        "Tin đồn sai, thầy xác nhận, rút tin.",
+        "Thử lại game/app, review mới."
+      ],
+      "watchOut": [
+        "Đổi ý theo bạn đông không phải theo chứng cứ.",
+        "Không chịu đổi vì sợ mất mặt."
+      ],
+      "idea": "Chứng cứ mới là lý do đổi ý đáng tự hào.",
+      "tryToday": "Ghi một ý em đã sửa gần đây và vì sao (chứng cứ gì).",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Đổi ý",
+          "back": "Sửa niềm tin khi có lý do.",
+          "hint": "Tưới sâu"
+        },
+        {
+          "id": "c2",
+          "front": "Chứng cứ mới",
+          "back": "Dữ kiện chưa có trước đó.",
+          "hint": "Đất khô sâu"
+        },
+        {
+          "id": "c3",
+          "front": "Bám ý",
+          "back": "Giữ quan điểm dù đã sai.",
+          "hint": "Ngại mất mặt"
+        },
+        {
+          "id": "c4",
+          "front": "Sửa sai",
+          "back": "Thừa nhận nhầm trước đó.",
+          "hint": "Bước 2 toán"
+        },
+        {
+          "id": "c5",
+          "front": "Loosely held",
+          "back": "Giữ ý nhưng sẵn sàng sửa.",
+          "hint": "Cụm tiếng Anh hay dùng"
+        },
+        {
+          "id": "c6",
+          "front": "Lung tung",
+          "back": "Đổi không lý do.",
+          "hint": "Khác đổi có căn"
+        },
+        {
+          "id": "c7",
+          "front": "Học được",
+          "back": "Thông điệp khi đổi ý đúng.",
+          "hint": "Cô khen"
+        },
+        {
+          "id": "c8",
+          "front": "Đối chiếu",
+          "back": "So với đáp án/nguồn.",
+          "hint": "Điểm bài"
+        }
+      ],
+      "checks": [
+        {
+          "id": "q1",
+          "prompt": "Tâm tưới vì đất sâu khô — đổi ý vì?",
+          "choices": [
+            "Bạn bảo",
+            "Chứng cứ đo mới",
+            "Mưa",
+            "Ghét cây"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Bằng chứng mới.",
+          "feedbackWrong": "Không phải áp lực bạn."
+        },
+        {
+          "id": "q2",
+          "prompt": "Đổi ý có căn vs lung tung?",
+          "choices": [
+            "Giống nhau",
+            "Có lý do vs không",
+            "Đều xấu",
+            "Chỉ người lớn"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Căn cứ chứng cứ.",
+          "feedbackWrong": "Đổi có lý do là tốt."
+        },
+        {
+          "id": "q3",
+          "prompt": "Không đổi vì ngại mặt?",
+          "choices": [
+            "Mạnh",
+            "Yếu — bám ý sai",
+            "Bắt buộc",
+            "Điểm cao"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Ưu tiên đúng hơn mặt.",
+          "feedbackWrong": "Học cần sửa sai."
+        },
+        {
+          "id": "q4",
+          "prompt": "'Strong opinion loosely held'?",
+          "choices": [
+            "Không bao giờ đổi",
+            "Có ý nhưng sẵn sàng sửa",
+            "Không có ý",
+            "Chỉ mạng"
+          ],
+          "answer": 1,
+          "feedbackCorrect": "Cân bằng kiên định và linh.",
+          "feedbackWrong": "Không phải cứng nhắc."
+        }
+      ]
+    }
+  ]
+}

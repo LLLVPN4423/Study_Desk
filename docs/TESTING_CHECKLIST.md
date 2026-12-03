@@ -1,6 +1,6 @@
 # Study Desk — Testing Checklist
 
-**Updated:** 2026-10-30 (Phase 6 Playwright + axe)  
+**Updated:** 2026-12-04 (Kids Skills Libraries)  
 **Rule:** Only mark pass if the command/journey was actually run.
 
 ---
@@ -11,7 +11,8 @@
 |---------|---------|--------|------|--------|
 | `npm run smoke:study-queue` | Queue / DESK_NEW_SOFT_CAP | **PASS** | 2026-10-29 | agent |
 | `npm run smoke:backup` | Backup format v1/v2 + S4 export gate | **PASS** | 2026-10-29 | agent |
-| `npm run smoke:provenance` | Provenance helpers | **PASS** | 2026-10-29 | agent |
+| `npm run smoke:provenance` | Provenance helpers (+ library origin) | **PASS** | 2026-12-04 | agent |
+| `npm run smoke:skills-library` | 6 packs × 8 units rich schema + library provenance | **PASS** | 2026-12-04 | agent |
 | `npm run smoke:phase3` | Epoch preserve / week pass / Map polyfill | **PASS** (after Phase 3 impl) | 2026-10-29 | agent |
 | `npm run smoke:precommit` | Pre-commit gates F5/F1–F4/F6/polyfill | **PASS** | 2026-10-29 | agent |
 | `npm run smoke:integrity` | Orphan GC plan / restore rollback classify | **PASS** | 2026-10-29 | agent |

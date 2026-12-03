@@ -24,6 +24,7 @@ import type { RoadmapPlan } from "./roadmap";
 import {
   isDuplicateCultureCard,
   isDuplicateDeskCard,
+  isDuplicateLibraryCard,
   pickProvenanceFields,
   type SourceAnchor,
 } from "./card-provenance";
@@ -42,11 +43,13 @@ export type SerializedCard = {
   exampleEn?: string;
   card: CardSnapshot;
   lastGrade?: number;
-  /** Slice 2B / Phase 5 — optional provenance (additive; legacy cards omit). */
-  origin?: "curriculum" | "manual" | "desk" | "culture";
+  /** Slice 2B / Phase 5 / skills — optional provenance (additive; legacy cards omit). */
+  origin?: "curriculum" | "manual" | "desk" | "culture" | "library";
   sourceFileId?: string;
   sourceAnchor?: SourceAnchor;
   cultureItemId?: number;
+  libraryId?: string;
+  libraryItemId?: string;
 };
 
 export type ActionProgressEntry = {
@@ -252,9 +255,12 @@ export function addManualCard(input: {
   /** Slice 2B — optional Desk file id + quote/page anchor. */
   sourceFileId?: string;
   sourceAnchor?: SourceAnchor;
-  origin?: "manual" | "desk" | "culture";
+  origin?: "manual" | "desk" | "culture" | "library";
   /** Phase 5 — Japan heritage seed id (culture cards only). */
   cultureItemId?: number;
+  /** Skills library pack + item ids. */
+  libraryId?: string;
+  libraryItemId?: string;
   /** When true, reject same word+source already on this track. */
   rejectDuplicate?: boolean;
 }) {
@@ -273,19 +279,36 @@ export function addManualCard(input: {
   const provenance = pickProvenanceFields({
     origin:
       input.origin ||
-      (input.cultureItemId != null
-        ? "culture"
-        : input.sourceFileId
-          ? "desk"
-          : "manual"),
-    sourceFileId: input.origin === "culture" ? undefined : input.sourceFileId,
+      (input.libraryId && input.libraryItemId
+        ? "library"
+        : input.cultureItemId != null
+          ? "culture"
+          : input.sourceFileId
+            ? "desk"
+            : "manual"),
+    sourceFileId:
+      input.origin === "culture" || input.origin === "library"
+        ? undefined
+        : input.sourceFileId,
     sourceAnchor: input.sourceAnchor,
     cultureItemId: input.cultureItemId,
+    libraryId: input.libraryId,
+    libraryItemId: input.libraryItemId,
   });
   if (provenance.origin === "culture" && provenance.cultureItemId == null) {
     return {
       ok: false as const,
       reason: "Thẻ văn hóa cần mã di sản (cultureItemId).",
+      state,
+    };
+  }
+  if (
+    provenance.origin === "library" &&
+    (!provenance.libraryId || !provenance.libraryItemId)
+  ) {
+    return {
+      ok: false as const,
+      reason: "Thẻ thư viện cần libraryId và libraryItemId.",
       state,
     };
   }
@@ -302,7 +325,25 @@ export function addManualCard(input: {
       };
     }
     if (
+      provenance.origin === "library" &&
+      provenance.libraryId &&
+      provenance.libraryItemId &&
+      isDuplicateLibraryCard(
+        t.cards,
+        word,
+        provenance.libraryId,
+        provenance.libraryItemId,
+      )
+    ) {
+      return {
+        ok: false as const,
+        reason: "Thẻ trùng (cùng từ + cùng bài thư viện) đã có trên track này.",
+        state,
+      };
+    }
+    if (
       provenance.origin !== "culture" &&
+      provenance.origin !== "library" &&
       isDuplicateDeskCard(t.cards, word, provenance.sourceFileId)
     ) {
       return {
@@ -312,7 +353,7 @@ export function addManualCard(input: {
       };
     }
   }
-  // Desk/manual/culture cards do not require an active curriculum path (Slice 2A).
+  // Desk/manual/culture/library cards do not require an active curriculum path.
   // Do not create or activate a path as a side effect.
   const card: SerializedCard = {
     sourceId: `manual-${crypto.randomUUID()}`,

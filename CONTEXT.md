@@ -2,7 +2,7 @@
 
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
-**Last updated:** 2026-11-30  
+**Last updated:** 2026-12-04  
 **HEAD at last note:** `1b1aa08`
 
 ---
@@ -61,7 +61,7 @@ Personal study **web app**: Desk (files/PDF/notes/audio) + Learn (JP OpenJLPT / 
 
 **Deferred / backlog:** EN gloss/license matrix, Rooms LiveKit realtime, Neon/Better Auth, AI tutor bridge, full ESLint cleanup (~42 errors / many warnings baseline).
 
-**Shipped local UX (no backend):** Desk search (name/notes/content), Learn “Today” panel, Error notebook (`/learn/errors`).
+**Shipped local UX (no backend):** Desk search (name/notes/content), Learn “Today” panel, Error notebook (`/learn/errors`), Skills libraries (`/learn/library`, 6 packs).
 
 ---
 
@@ -92,6 +92,32 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 ---
 
 ## Changelog
+
+
+
+
+
+### 2026-12-04 — Pedagogy pass on Skills libraries
+- **Why:** Make beginner/kid entry clearer (scaffolding + progressive disclosure) before ship.
+- **UX:** Library index how-to + “start with Time”; unit reader story→idea→try first, explain/examples optional; next-unit CTA; Help section for skills; Learn tile copy.
+- **Gates:** `smoke:skills-library` + `tsc` PASS.
+
+### 2026-12-04 — Kids Skills Libraries (local-only)
+- **Why:** Finish planned 6 kid-friendly Vietnamese skill packs with rich units, FSRS provenance, Learn UI — no backend.
+- **Content:** 6 packs × 8 units = 48 units · 384 cards · 192 MCQ (`src/data/skills/*`, generators under `scripts/pack-*.mjs`).
+- **Code:** `origin:"library"` provenance; `skills-progress` LS; `/learn/library` index/pack/unit reader; Review “Mở thư viện”; `npm run smoke:skills-library` + `build:skills-packs`.
+- **Gates:** `smoke:skills-library` PASS · `smoke:provenance` PASS · `tsc --noEmit` PASS.
+
+### 2026-12-04 — Skills pack: plan-basics (Lên kế hoạch)
+- **Why:** Seed kids skills library pack with 8 detailed Vietnamese units (goals, ordering, day/week plan).
+- **Files:** `scripts/pack-plan-basics.mjs`, `CONTEXT.md`
+- **Gates:** `node --input-type=module -e "import p from './scripts/pack-plan-basics.mjs'; …"` → `plan-basics 8 true`
+
+### 2026-12-04 — UI polish: mist full-bleed landing + shell/auth
+- **Why:** Elevate Study Desk visual identity (calm mist/teal desk) without changing product logic.
+- **Changes:** Landing becomes full-bleed photo stage (no floating hero card); brand + headline + CTA in first viewport; gated entrance motion; sidebar active rail + hover; auth atmosphere + panel; action-card utility; skills-library import-safe empty catalog until seed packs land.
+- **Files:** `src/app/page.tsx`, `src/app/globals.css`, `src/app/learn/library/page.tsx`, `src/lib/skills-library.ts` (+ prior provenance/progress helpers if present).
+- **Gates:** Local `next dev` landing/auth render checked in browser.
 
 ### 2026-11-30 — Local UX: Desk search + Today + Error notebook
 - **Why:** Improve convenience without backend/AI — find files faster, clearer daily review, revisit Again/Hard cards.

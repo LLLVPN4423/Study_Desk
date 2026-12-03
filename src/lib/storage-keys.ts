@@ -5,6 +5,8 @@ export const STORAGE_KEYS = {
   theme: "studydesk.theme",
   wallpaper: "studydesk.wallpaper",
   tourDone: "studydesk.tourDone",
+  /** Skills library unit/check progress (local-only). */
+  skillsProgress: "studydesk.skillsProgress",
 } as const;
 
 /** Legacy theme ids — still accepted on load and mapped to bgSolid. */
