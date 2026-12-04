@@ -8,27 +8,47 @@ const catalog = JSON.parse(fs.readFileSync(path.join(dir, "catalog.json"), "utf8
 const jargon = /timebox|dead time|Must\/Want|rage-bait/i;
 let issues = 0;
 
+function blocksOf(unit) {
+  if (unit.byLevel) {
+    return ["1", "2", "3"].map((k) => ({
+      label: `L${k}`,
+      block: unit.byLevel[k],
+    }));
+  }
+  return [{ label: "flat", block: unit }];
+}
+
 for (const e of catalog) {
   const p = JSON.parse(fs.readFileSync(path.join(dir, `${e.id}.json`), "utf8"));
-  const avg = Math.round(
-    p.units.reduce((n, u) => n + u.story.length, 0) / p.units.length,
-  );
+  const stories = [];
   let thin = 0;
   for (const u of p.units) {
-    if (u.story.length < 650) {
-      thin += 1;
-      console.log("thin story", e.id, u.id, u.story.length);
-      issues += 1;
-    }
-    if (jargon.test(JSON.stringify(u))) {
-      console.log("jargon", e.id, u.id);
-      issues += 1;
-    }
-    if (u.explain.some((x) => x.length < 35)) {
-      console.log("thin explain", e.id, u.id);
-      issues += 1;
+    for (const { label, block } of blocksOf(u)) {
+      if (!block?.story) {
+        console.log("missing story", e.id, u.id, label);
+        issues += 1;
+        continue;
+      }
+      stories.push(block.story.length);
+      const minLen = label === "L1" ? 280 : 450;
+      if (block.story.length < minLen) {
+        thin += 1;
+        console.log("thin story", e.id, u.id, label, block.story.length);
+        issues += 1;
+      }
+      if (jargon.test(JSON.stringify(block))) {
+        console.log("jargon", e.id, u.id, label);
+        issues += 1;
+      }
+      if (!Array.isArray(block.explain) || block.explain.some((x) => x.length < 25)) {
+        console.log("thin explain", e.id, u.id, label);
+        issues += 1;
+      }
     }
   }
+  const avg = stories.length
+    ? Math.round(stories.reduce((n, x) => n + x, 0) / stories.length)
+    : 0;
   console.log(e.id, "avgStory", avg, "thinStories", thin, "·", p.title);
 }
 

@@ -2,8 +2,8 @@
 
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
-**Last updated:** 2026-12-04
-**HEAD at last note:** `b250c08`
+**Last updated:** 2026-12-04 (time/plan byLevel builders)
+**HEAD at last note:** `(pending commit)`
 
 ---
 
@@ -92,6 +92,37 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 ---
 
 ## Changelog
+
+
+
+### 2026-12-04 — time-basics & plan-basics discovery builders (byLevel)
+- **Why:** Dedicated kid-Vietnamese time/plan pedagogy (not Logic-migration clones); unit ids u1–u8 unchanged; ages 7–16 stepped lessons.
+- **Builders:** `pack-time-basics-build.mjs` → `pack-time-basics.mjs`; `pack-plan-basics-build.mjs` → `pack-plan-basics.mjs`; `skills-byLevel-build-lib.mjs` (legacy extract, L1–L3, TF/ordering/scenario, validate).
+- **Meta:** `readingAge` 7–16, three `goals`, attribution `Nội dung gốc Study Desk · local-only`; per-unit `goal` / `difficulty` / `durationMin`.
+- **Gates:** `time-basics 8 true` · `plan-basics 8 true` · `generate-skills-packs` PASS · time/plan `audit:skills` clean (econ thin-explain debt unchanged).
+- **Files:** `scripts/pack-time-basics-build.mjs`, `pack-plan-basics-build.mjs`, `skills-byLevel-build-lib.mjs`, `pack-time-basics.mjs`, `pack-plan-basics.mjs`, `src/data/skills/time-basics.json`, `plan-basics.json`, `catalog.json`, `CONTEXT.md`
+- **Scope:** Did not edit econ/critical/ai/logic packs; no commit.
+
+### 2026-12-04 — All 6 skills packs byLevel + matching/pattern UI
+- **Why:** Finish discovery upgrade across libraries; add reusable matching & pattern practice.
+- **Content:** Migrated econ/critical/ai/time/plan to byLevel (keep unit ids); Logic keeps handcrafted pilot + sample pattern/matching items.
+- **UI:** `SkillsPractice` types `matching` + `pattern` with soft CSS.
+- **Files:** `scripts/migrate-flat-to-bylevel.mjs`, `pack-*-basics.mjs` / `pack-critical.mjs` / `pack-ai-intro.mjs`, `patch-logic-practice.mjs`, `src/data/skills/*`, `skills-types.ts`, `SkillsPractice.tsx`, `globals.css`, smoke/audit/generate, `CONTEXT.md`
+- **Gates:** `migrate-flat-to-bylevel` · `generate-skills-packs` → byLevelUnits 48 · `smoke:skills-library` · `audit:skills` · `tsc` PASS
+
+### 2026-12-04 — Learning Library discovery upgrade (Logic pilot)
+- **Why:** Ages 7–16 discovery learning: age bands, 6-part stepped lessons, practice interactions; Logic as full pilot; other packs keep legacy flat content via resolver.
+- **Architecture:** `SkillsUnit.byLevel` + `resolveSkillsLesson`; progress `preferredAgeLevel` / `stepReached`; practice TF/ordering/scenario.
+- **Pilot content:** Logic 8 linked units × levels 1–3 (hook→story→explain→practice→cards→check).
+- **UI:** Library hub age picker + goals/continue; stepped unit reader; `SkillsPractice` component; soft step CSS.
+- **Files:** `src/lib/skills-types.ts`, `skills-resolve.ts`, `skills-progress.ts`, `src/components/SkillsPractice.tsx`, `src/app/learn/library/**`, `src/app/globals.css`, `scripts/pack-logic-build.mjs`, `pack-logic.mjs`, `generate-skills-packs.mjs`, `smoke-skills-library.mjs`, `audit-skills-quality.mjs`, `src/data/skills/logic.json`, `catalog.json`, `CONTEXT.md`
+- **Gates:** `node scripts/pack-logic-build.mjs` → `logic 8 true` · `generate-skills-packs` · `smoke:skills-library` · `audit:skills` · `tsc --noEmit` PASS
+
+### 2026-12-04 — Soft friendly UI refinement
+- **Why:** Make Study Desk feel modern, soft, and everyday-comfortable without rebuilding features.
+- **Changes:** Warm paper tokens (#F7F7F5), soft blue/green surfaces, lighter borders, friendlier shell/panels/flashcards/action grid micro-interactions; themes remapped.
+- **Files:** `src/app/globals.css`, `src/lib/storage-keys.ts`, `CONTEXT.md`
+- **Gates:** browser visual check (local).
 
 ### 2026-12-04 — plan-basics explain lines + blurb
 - **Why:** Units u2–u8 had thin `explain` bullets; meta blurb was shorter than sibling packs.

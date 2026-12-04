@@ -2,43 +2,73 @@
   {
     "id": "econ-basics",
     "title": "Kinh tế quanh em",
-    "blurb": "Hiểu chọn lựa, tiền tiêu vặt, trao đổi và chia sẻ — qua chuyện ở nhà, trường và chợ.",
-    "readingAge": "10+",
-    "unitCount": 8
+    "blurb": "Khám phá chọn lựa, tiền tiêu vặt, trao đổi và chia sẻ — qua chuyện chợ, nhà và lớp học, từng bước một.",
+    "readingAge": "7–16",
+    "unitCount": 8,
+    "goals": [
+      "Thấy nguồn lực có hạn và luyện chọn có chủ đích.",
+      "Hiểu giá–trao đổi–tiết kiệm bằng ví dụ đời thường.",
+      "Chia sẻ và chi tiêu khôn hơn một chút mỗi tuần."
+    ]
   },
   {
     "id": "logic",
     "title": "Tư duy logic",
-    "blurb": "Biết khi nào đủ bằng chứng, suy theo bước và kiểm tra kết luận — qua bài tập, chơi và tranh luận nhẹ.",
-    "readingAge": "10+",
-    "unitCount": 8
+    "blurb": "Học quan sát, tìm quy luật, nhân–quả, trình tự, tách sự thật–suy đoán, kết luận từ bằng chứng, nhiều cách giải, và nhận lỗi lập luận — qua chuyện và thực hành.",
+    "readingAge": "7–16",
+    "unitCount": 8,
+    "goals": [
+      "Quan sát và suy theo bước thay vì đoán bừa.",
+      "Tách sự thật, suy đoán và mức chắc của kết luận.",
+      "Nhận vài lỗi lập luận phổ biến và hỏi lại lịch sự."
+    ]
   },
   {
     "id": "critical",
     "title": "Đọc thế giới khôn ngoan",
-    "blurb": "Hỏi ai nói, cần bằng chứng gì, phân biệt cảm xúc và tin đồn — không hoảng, không tin mù.",
-    "readingAge": "10+",
-    "unitCount": 8
+    "blurb": "Hỏi ai nói, cần bằng chứng gì, phân biệt cảm xúc–tin đồn — bình tĩnh, không tin mù.",
+    "readingAge": "7–16",
+    "unitCount": 8,
+    "goals": [
+      "Tìm nguồn và hỏi bằng chứng trước khi tin.",
+      "Tách cảm xúc, quảng cáo và sự thật kiểm được.",
+      "Đổi ý khi có chứng mới — không xấu hổ."
+    ]
   },
   {
     "id": "ai-intro",
     "title": "Làm quen AI an toàn",
-    "blurb": "AI đoán mẫu, có thể sai mà vẫn trông chắc — học cách hỏi, giữ bí mật và để người quyết định cuối.",
-    "readingAge": "10+",
-    "unitCount": 8
+    "blurb": "AI đoán theo mẫu, có thể sai mà vẫn trông chắc — học hỏi an toàn, giữ bí mật, để người quyết định cuối.",
+    "readingAge": "7–16",
+    "unitCount": 8,
+    "goals": [
+      "Hiểu AI dự đoán mẫu, không “biết hết”.",
+      "Không đưa thông tin riêng tư vào câu hỏi.",
+      "Kiểm lại và tự quyết định thay vì tin mù."
+    ]
   },
   {
     "id": "time-basics",
     "title": "Biết bơi trong biển thời gian",
-    "blurb": "Một ngày không thêm giờ — học chọn việc, ước lượng, chia nhỏ, lên lịch chiều, nghỉ đúng lúc và giữ thói quen nhỏ mỗi ngày.",
-    "readingAge": "10+",
-    "unitCount": 8
+    "blurb": "Một ngày không thêm giờ — học chọn việc, ước lượng, chia nhỏ, lên lịch chiều, nghỉ đúng lúc và giữ thói quen nhỏ mỗi ngày. Phù hợp từ khoảng 7 đến 16 tuổi, từng bước nhẹ.",
+    "readingAge": "7–16",
+    "unitCount": 8,
+    "goals": [
+      "Biết mình còn bao nhiêu giờ tự chọn và dùng vàng cho việc quan trọng.",
+      "Ước lượng, chia nhỏ việc và khung chiều — không ôm quá sức.",
+      "Nghỉ có chủ đích, sửa khi trễ và giữ thói quen nhỏ bền vững."
+    ]
   },
   {
     "id": "plan-basics",
     "title": "Lên kế hoạch",
-    "blurb": "Học mục tiêu một câu, ghi việc ra ngoài, xếp thứ tự, phân biệt gấp và quan trọng, lên khung ngày-tuần ngắn, chuẩn bị đồ tối và nhìn lại cuối ngày — không cần bảng phức tạp.",
-    "readingAge": "10+",
-    "unitCount": 8
+    "blurb": "Học mục tiêu một câu, ghi việc ra ngoài, xếp thứ tự, phân biệt gấp và quan trọng, khung ngày-tuần ngắn, chuẩn bị đồ tối và nhìn lại cuối ngày — không cần bảng phức tạp, từng bước cho khoảng 7–16 tuổi.",
+    "readingAge": "7–16",
+    "unitCount": 8,
+    "goals": [
+      "Có neo rõ mỗi ngày — mục tiêu một câu và list gọn.",
+      "Xếp thứ tự và phân biệt quan trọng với gấp trước tiếng chuông.",
+      "Khung ngày-tuần, chuẩn bị tối và xem lại cuối ngày để sửa dần."
+    ]
   }
 ]

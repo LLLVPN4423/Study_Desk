@@ -26,8 +26,9 @@ export function RequireAuth({
   if (!ready || !user) {
     return (
       <div className="page">
-        <p className="eyebrow">Loading</p>
-        <h1>Opening your desk…</h1>
+        <p className="eyebrow">Study Desk</p>
+        <h1>Đang mở bàn học…</h1>
+        <p style={{ color: "var(--muted)", marginTop: 8 }}>Chỉ một lúc thôi.</p>
       </div>
     );
   }

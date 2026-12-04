@@ -6,17 +6,32 @@ import { Suspense, useEffect, useMemo, useState } from "react";
 import { AppShell } from "@/components/AppShell";
 import { Button } from "@/components/Button";
 import { RequireAuth } from "@/components/RequireAuth";
+import { SkillsPracticeBlock } from "@/components/SkillsPractice";
 import { getSkillsUnit, libraryCardItemId } from "@/lib/skills-library";
 import {
   getUnitProgress,
   loadSkillsProgress,
   markCardsAdded,
+  markPracticeDone,
   markUnitCheck,
   markUnitRead,
+  markUnitStep,
+  setPreferredAgeLevel,
   type SkillsProgressState,
 } from "@/lib/skills-progress";
+import { AGE_LEVEL_META, resolveSkillsLesson } from "@/lib/skills-resolve";
+import type { AgeLevel } from "@/lib/skills-types";
 import { addManualCard, loadLearn, type TrackId } from "@/lib/learn-store";
 import { useI18n } from "@/lib/i18n";
+
+const STEPS = [
+  { id: 1, vi: "Khởi động", en: "Hook" },
+  { id: 2, vi: "Câu chuyện", en: "Story" },
+  { id: 3, vi: "Giải thích", en: "Explain" },
+  { id: 4, vi: "Thực hành", en: "Practice" },
+  { id: 5, vi: "Thẻ ghi nhớ", en: "Cards" },
+  { id: 6, vi: "Kiểm tra", en: "Check" },
+] as const;
 
 export default function SkillsUnitPage() {
   return (
@@ -45,17 +60,35 @@ function UnitReader() {
   const unitId = String(params.unitId || "");
   const found = getSkillsUnit(libraryId, unitId);
   const [progress, setProgress] = useState<SkillsProgressState | null>(null);
+  const [ageLevel, setAgeLevel] = useState<AgeLevel>(2);
+  const [step, setStep] = useState(1);
   const [answers, setAnswers] = useState<Record<string, number | null>>({});
   const [submitted, setSubmitted] = useState(false);
   const [msg, setMsg] = useState<string | null>(null);
   const [track, setTrack] = useState<TrackId>("jp");
-  const [openMore, setOpenMore] = useState(false);
 
   useEffect(() => {
-    setProgress(loadSkillsProgress());
+    const p = loadSkillsProgress();
+    setProgress(p);
+    setAgeLevel(p.preferredAgeLevel);
     setTrack(loadLearn().preferredTrack || "jp");
-    if (found) markUnitRead(libraryId, unitId);
-  }, [libraryId, unitId, found]);
+    setAnswers({});
+    setSubmitted(false);
+    setMsg(null);
+    if (!getSkillsUnit(libraryId, unitId)) return;
+    markUnitRead(libraryId, unitId);
+    const up = getUnitProgress(p, libraryId, unitId);
+    if (up?.stepReached && up.stepReached >= 1 && up.stepReached < 6) {
+      setStep(Math.min(6, up.stepReached + 1));
+    } else {
+      setStep(1);
+    }
+  }, [libraryId, unitId]);
+
+  const lesson = useMemo(
+    () => (found ? resolveSkillsLesson(found.unit, ageLevel) : null),
+    [found, ageLevel],
+  );
 
   const unitProg = useMemo(
     () =>
@@ -67,7 +100,24 @@ function UnitReader() {
   const idx = siblings.findIndex((u) => u.id === unitId);
   const nextUnit = idx >= 0 ? siblings[idx + 1] : undefined;
 
-  if (!found) {
+  function goStep(next: number) {
+    const clamped = Math.max(1, Math.min(6, next));
+    setStep(clamped);
+    setMsg(null);
+    const p = markUnitStep(libraryId, unitId, clamped);
+    setProgress(p);
+  }
+
+  function onAgeChange(level: AgeLevel) {
+    setAgeLevel(level);
+    setPreferredAgeLevel(level);
+    setAnswers({});
+    setSubmitted(false);
+    setStep(1);
+    setProgress(loadSkillsProgress());
+  }
+
+  if (!found || !lesson) {
     return (
       <div className="page narrow">
         <p className="eyebrow">
@@ -80,13 +130,15 @@ function UnitReader() {
     );
   }
 
-  const { library, unit } = found;
-  const score = unit.checks.reduce((n, c) => {
+  const { library } = found;
+  const score = lesson.checks.reduce((n, c) => {
     return n + (answers[c.id] === c.answer ? 1 : 0);
   }, 0);
+  const meta = AGE_LEVEL_META[ageLevel];
+  const hasPractice = lesson.practice.length > 0;
 
   function addCard(cardId: string, front: string, back: string) {
-    const itemId = libraryCardItemId(unit.id, cardId);
+    const itemId = libraryCardItemId(lesson!.id, cardId);
     const res = addManualCard({
       track,
       word: front,
@@ -94,7 +146,7 @@ function UnitReader() {
       origin: "library",
       libraryId: library.id,
       libraryItemId: itemId,
-      sourceAnchor: { kind: "notes", quote: unit.title },
+      sourceAnchor: { kind: "notes", quote: lesson!.title },
       rejectDuplicate: true,
     });
     if (!res.ok) {
@@ -103,7 +155,7 @@ function UnitReader() {
     }
     const next = markCardsAdded(
       library.id,
-      unit.id,
+      lesson!.id,
       (unitProg?.cardsAdded || 0) + 1,
     );
     setProgress(next);
@@ -112,8 +164,8 @@ function UnitReader() {
 
   function addAllCards() {
     let added = 0;
-    for (const card of unit.cards) {
-      const itemId = libraryCardItemId(unit.id, card.id);
+    for (const card of lesson!.cards) {
+      const itemId = libraryCardItemId(lesson!.id, card.id);
       const res = addManualCard({
         track,
         word: card.front,
@@ -121,14 +173,14 @@ function UnitReader() {
         origin: "library",
         libraryId: library.id,
         libraryItemId: itemId,
-        sourceAnchor: { kind: "notes", quote: unit.title },
+        sourceAnchor: { kind: "notes", quote: lesson!.title },
         rejectDuplicate: true,
       });
       if (res.ok) added += 1;
     }
     const next = markCardsAdded(
       library.id,
-      unit.id,
+      lesson!.id,
       Math.max(unitProg?.cardsAdded || 0, added),
     );
     setProgress(next);
@@ -138,25 +190,32 @@ function UnitReader() {
   }
 
   function submitChecks() {
-    const allAnswered = unit.checks.every((c) => answers[c.id] != null);
+    const allAnswered = lesson!.checks.every((c) => answers[c.id] != null);
     if (!allAnswered) {
       setMsg(
         lang === "en" ? "Answer every question." : "Hãy trả lời đủ các câu.",
       );
       return;
     }
-    const computed = unit.checks.reduce(
+    const computed = lesson!.checks.reduce(
       (n, c) => n + (answers[c.id] === c.answer ? 1 : 0),
       0,
     );
     setSubmitted(true);
     const next = markUnitCheck(
       library.id,
-      unit.id,
+      lesson!.id,
       computed,
-      unit.checks.length,
+      lesson!.checks.length,
+      ageLevel,
     );
     setProgress(next);
+  }
+
+  function retryChecks() {
+    setAnswers({});
+    setSubmitted(false);
+    setMsg(null);
   }
 
   return (
@@ -166,220 +225,313 @@ function UnitReader() {
           ← {library.title}
         </Link>
       </p>
-      <h1>{unit.title}</h1>
-      <p className="skills-hook" style={{ fontSize: 17, margin: "10px 0 14px" }}>
-        {unit.hook}
+      <h1>{lesson.title}</h1>
+      <p className="skills-goal">
+        {lang === "en" ? "Goal: " : "Mục tiêu: "}
+        {lesson.goal}
       </p>
-
-      <p className="skills-path panel" style={{ marginBottom: 20, fontSize: 14 }}>
-        {lang === "en"
-          ? "Path: 1) Story → 2) Optional explain → 3) Cards → 4) Check"
-          : "Lộ trình: 1) Chuyện → 2) Giải thích (nếu cần) → 3) Thẻ → 4) Kiểm tra"}
+      <p className="skills-meta-row">
+        <span>
+          ~{lesson.durationMin} {lang === "en" ? "min" : "phút"}
+        </span>
+        <span>·</span>
+        <span>
+          {lang === "en" ? "Difficulty" : "Độ khó"} {lesson.difficulty}/3
+        </span>
         {idx >= 0 ? (
-          <span style={{ color: "var(--muted)" }}>
-            {" "}
-            · {lang === "en" ? "Unit" : "Bài"} {idx + 1}/{siblings.length}
-          </span>
+          <>
+            <span>·</span>
+            <span>
+              {lang === "en" ? "Unit" : "Bài"} {idx + 1}/{siblings.length}
+            </span>
+          </>
         ) : null}
       </p>
 
-      <section className="skills-section">
-        <h2>{lang === "en" ? "Story" : "Câu chuyện"}</h2>
-        <p style={{ lineHeight: 1.7, whiteSpace: "pre-wrap" }}>{unit.story}</p>
-      </section>
-
-      <section className="skills-section">
-        <h2>{lang === "en" ? "Takeaway" : "Ý mang đi"}</h2>
-        <p style={{ lineHeight: 1.7 }}>{unit.idea}</p>
-      </section>
-
-      <section className="skills-section">
-        <h2>{lang === "en" ? "Try today" : "Thử hôm nay"}</h2>
-        <p style={{ lineHeight: 1.7 }}>{unit.tryToday}</p>
-      </section>
-
-      <div style={{ margin: "18px 0" }}>
-        <Button type="button" variant="secondary" onClick={() => setOpenMore((v) => !v)}>
-          {openMore
-            ? lang === "en"
-              ? "Hide explain & examples"
-              : "Ẩn giải thích & ví dụ"
-            : lang === "en"
-              ? "Need help? Open explain & examples"
-              : "Cần giúp? Mở giải thích & ví dụ"}
-        </Button>
+      <div className="skills-age-picker" role="group" aria-label="Age level">
+        {([1, 2, 3] as AgeLevel[]).map((lvl) => {
+          const m = AGE_LEVEL_META[lvl];
+          return (
+            <button
+              key={lvl}
+              type="button"
+              className={
+                "skills-age-chip" + (ageLevel === lvl ? " active" : "")
+              }
+              onClick={() => onAgeChange(lvl)}
+            >
+              {lang === "en" ? m.labelEn : m.labelVi}
+              <span>{m.ages}</span>
+            </button>
+          );
+        })}
       </div>
+      <p className="skills-age-hint">
+        {lang === "en"
+          ? `Reading as ${meta.labelEn} (${meta.ages}). You can change anytime.`
+          : `Đang đọc mức ${meta.labelVi} (${meta.ages}). Đổi được bất cứ lúc nào.`}
+      </p>
 
-      {openMore ? (
-        <>
-          <section className="skills-section">
-            <h2>{lang === "en" ? "Explain" : "Giải thích"}</h2>
-            <ol style={{ lineHeight: 1.65, paddingLeft: 20 }}>
-              {unit.explain.map((line, i) => (
-                <li key={i} style={{ marginBottom: 8 }}>
-                  {line}
-                </li>
-              ))}
-            </ol>
-          </section>
+      <nav className="skills-step-nav" aria-label="Lesson steps">
+        {STEPS.map((s) => (
+          <button
+            key={s.id}
+            type="button"
+            className={
+              "skills-step-dot" +
+              (step === s.id ? " active" : "") +
+              ((unitProg?.stepReached || 0) >= s.id ? " done" : "")
+            }
+            onClick={() => goStep(s.id)}
+            title={lang === "en" ? s.en : s.vi}
+          >
+            <span className="num">{s.id}</span>
+            <span className="label">{lang === "en" ? s.en : s.vi}</span>
+          </button>
+        ))}
+      </nav>
 
-          <section className="skills-section">
-            <h2>{lang === "en" ? "Examples" : "Ví dụ"}</h2>
-            <ul style={{ lineHeight: 1.65, paddingLeft: 20 }}>
-              {unit.examples.map((line, i) => (
-                <li key={i} style={{ marginBottom: 8 }}>
-                  {line}
-                </li>
-              ))}
-            </ul>
-          </section>
-
-          <section className="skills-section">
-            <h2>{lang === "en" ? "Watch out" : "Hay hiểu lầm"}</h2>
-            <ul style={{ lineHeight: 1.65, paddingLeft: 20 }}>
-              {unit.watchOut.map((line, i) => (
-                <li key={i} style={{ marginBottom: 8 }}>
-                  {line}
-                </li>
-              ))}
-            </ul>
-          </section>
-        </>
+      {step === 1 ? (
+        <section className="skills-section skills-step-panel">
+          <h2>{lang === "en" ? "1. Hook" : "1. Khởi động"}</h2>
+          <p className="skills-hook">{lesson.hook}</p>
+          <div className="skills-step-actions">
+            <Button type="button" onClick={() => goStep(2)}>
+              {lang === "en" ? "Continue →" : "Tiếp tục →"}
+            </Button>
+          </div>
+        </section>
       ) : null}
 
-      <section className="skills-section">
-        <div
-          style={{
-            display: "flex",
-            justifyContent: "space-between",
-            alignItems: "center",
-            gap: 12,
-            flexWrap: "wrap",
-          }}
-        >
-          <h2 style={{ margin: 0 }}>
-            {lang === "en" ? "Flashcards" : "Thẻ ghi nhớ"}
-          </h2>
-          <Button type="button" onClick={addAllCards}>
-            {lang === "en" ? "Add all to review" : "Thêm cả unit vào ôn"}
-          </Button>
-        </div>
-        <p style={{ color: "var(--muted)", fontSize: 13, margin: "8px 0 12px" }}>
-          {lang === "en"
-            ? `Saved on track ${track.toUpperCase()} · review later in Learn`
-            : `Lưu vào track ${track.toUpperCase()} · ôn lại ở mục Học`}
-        </p>
-        <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
-          {unit.cards.map((card) => (
-            <li
-              key={card.id}
-              className="action-card"
-              style={{ marginBottom: 10, display: "block" }}
+      {step === 2 ? (
+        <section className="skills-section skills-step-panel">
+          <h2>{lang === "en" ? "2. Story" : "2. Câu chuyện"}</h2>
+          <p className="skills-prose">{lesson.story}</p>
+          <div className="skills-step-actions">
+            <Button type="button" variant="secondary" onClick={() => goStep(1)}>
+              {lang === "en" ? "← Back" : "← Quay lại"}
+            </Button>
+            <Button type="button" onClick={() => goStep(3)}>
+              {lang === "en" ? "Continue →" : "Tiếp tục →"}
+            </Button>
+          </div>
+        </section>
+      ) : null}
+
+      {step === 3 ? (
+        <section className="skills-section skills-step-panel">
+          <h2>{lang === "en" ? "3. Explain" : "3. Giải thích"}</h2>
+          <ol className="skills-explain-list">
+            {lesson.explain.map((line, i) => (
+              <li key={i}>{line}</li>
+            ))}
+          </ol>
+          {lesson.examples.length ? (
+            <>
+              <h3>{lang === "en" ? "Examples" : "Ví dụ"}</h3>
+              <ul className="skills-bullet-list">
+                {lesson.examples.map((line, i) => (
+                  <li key={i}>{line}</li>
+                ))}
+              </ul>
+            </>
+          ) : null}
+          {lesson.watchOut.length ? (
+            <>
+              <h3>{lang === "en" ? "Watch out" : "Hay hiểu lầm"}</h3>
+              <ul className="skills-bullet-list">
+                {lesson.watchOut.map((line, i) => (
+                  <li key={i}>{line}</li>
+                ))}
+              </ul>
+            </>
+          ) : null}
+          {lesson.idea ? (
+            <p className="skills-takeaway">
+              <strong>{lang === "en" ? "Takeaway: " : "Ý mang đi: "}</strong>
+              {lesson.idea}
+            </p>
+          ) : null}
+          <div className="skills-step-actions">
+            <Button type="button" variant="secondary" onClick={() => goStep(2)}>
+              {lang === "en" ? "← Back" : "← Quay lại"}
+            </Button>
+            <Button
+              type="button"
+              onClick={() => goStep(hasPractice ? 4 : 5)}
             >
-              <strong>{card.front}</strong>
-              <span style={{ display: "block", marginTop: 6 }}>{card.back}</span>
-              {card.hint ? (
-                <span
-                  style={{
-                    display: "block",
-                    marginTop: 4,
-                    color: "var(--muted)",
-                    fontSize: 13,
-                  }}
-                >
-                  {lang === "en" ? "Hint" : "Gợi ý"}: {card.hint}
-                </span>
-              ) : null}
-              <div style={{ marginTop: 10 }}>
+              {lang === "en" ? "Continue →" : "Tiếp tục →"}
+            </Button>
+          </div>
+        </section>
+      ) : null}
+
+      {step === 4 ? (
+        <section className="skills-section skills-step-panel">
+          <h2>{lang === "en" ? "4. Practice" : "4. Thực hành"}</h2>
+          {hasPractice ? (
+            <SkillsPracticeBlock
+              practice={lesson.practice}
+              lang={lang === "en" ? "en" : "vi"}
+              onDone={() => {
+                const next = markPracticeDone(library.id, lesson.id);
+                setProgress(next);
+              }}
+            />
+          ) : (
+            <p className="skills-prose">
+              {lang === "en"
+                ? "No practice block for this level — continue to cards."
+                : "Bài này không có khối thực hành riêng — sang phần thẻ nhé."}
+            </p>
+          )}
+          {lesson.tryToday ? (
+            <p className="skills-try-today">
+              <strong>{lang === "en" ? "Try today: " : "Thử hôm nay: "}</strong>
+              {lesson.tryToday}
+            </p>
+          ) : null}
+          <div className="skills-step-actions">
+            <Button type="button" variant="secondary" onClick={() => goStep(3)}>
+              {lang === "en" ? "← Back" : "← Quay lại"}
+            </Button>
+            <Button type="button" onClick={() => goStep(5)}>
+              {lang === "en" ? "Continue →" : "Tiếp tục →"}
+            </Button>
+          </div>
+        </section>
+      ) : null}
+
+      {step === 5 ? (
+        <section className="skills-section skills-step-panel">
+          <div className="skills-section-head">
+            <h2 style={{ margin: 0 }}>
+              {lang === "en" ? "5. Flashcards" : "5. Thẻ ghi nhớ"}
+            </h2>
+            <Button type="button" onClick={addAllCards}>
+              {lang === "en" ? "Add all" : "Thêm cả bộ"}
+            </Button>
+          </div>
+          <p className="skills-age-hint">
+            {lang === "en"
+              ? `Saved on track ${track.toUpperCase()} · review later in Learn`
+              : `Lưu vào track ${track.toUpperCase()} · ôn lại ở mục Học`}
+          </p>
+          <ul className="skills-card-list">
+            {lesson.cards.map((card) => (
+              <li key={card.id} className="skills-flash-card">
+                <strong>{card.front}</strong>
+                <span>{card.back}</span>
+                {card.hint ? (
+                  <em>
+                    {lang === "en" ? "Hint" : "Gợi ý"}: {card.hint}
+                  </em>
+                ) : null}
                 <Button
                   type="button"
+                  variant="secondary"
                   onClick={() => addCard(card.id, card.front, card.back)}
                 >
                   {lang === "en" ? "Add card" : "Thêm thẻ"}
                 </Button>
-              </div>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section className="skills-section">
-        <h2>{lang === "en" ? "Check" : "Kiểm tra nhanh"}</h2>
-        <p style={{ color: "var(--muted)", fontSize: 14, marginBottom: 12 }}>
-          {lang === "en"
-            ? "4 questions. Wrong answers still teach — read the short feedback."
-            : "4 câu. Sai cũng học được — đọc phản hồi ngắn."}
-        </p>
-        {unit.checks.map((check) => (
-          <div key={check.id} style={{ marginBottom: 18 }}>
-            <p style={{ fontWeight: 600, marginBottom: 8 }}>{check.prompt}</p>
-            <div style={{ display: "grid", gap: 8 }}>
-              {check.choices.map((choice, choiceIdx) => {
-                const selected = answers[check.id] === choiceIdx;
-                const reveal = submitted;
-                const correct = choiceIdx === check.answer;
-                let border = "1px solid var(--border, #ccc)";
-                if (reveal && correct) border = "2px solid #2f7d4a";
-                else if (reveal && selected && !correct)
-                  border = "2px solid #a33";
-                else if (selected) border = "2px solid var(--fg)";
-                return (
-                  <button
-                    key={choiceIdx}
-                    type="button"
-                    disabled={submitted}
-                    onClick={() =>
-                      setAnswers((prev) => ({ ...prev, [check.id]: choiceIdx }))
-                    }
-                    style={{
-                      textAlign: "left",
-                      padding: "10px 12px",
-                      borderRadius: 8,
-                      border,
-                      background: "transparent",
-                      cursor: submitted ? "default" : "pointer",
-                    }}
-                  >
-                    {choice}
-                  </button>
-                );
-              })}
-            </div>
-            {submitted ? (
-              <p style={{ marginTop: 8, fontSize: 14, color: "var(--muted)" }}>
-                {answers[check.id] === check.answer
-                  ? check.feedbackCorrect
-                  : check.feedbackWrong}
-              </p>
-            ) : null}
+              </li>
+            ))}
+          </ul>
+          <div className="skills-step-actions">
+            <Button
+              type="button"
+              variant="secondary"
+              onClick={() => goStep(hasPractice ? 4 : 3)}
+            >
+              {lang === "en" ? "← Back" : "← Quay lại"}
+            </Button>
+            <Button type="button" onClick={() => goStep(6)}>
+              {lang === "en" ? "Continue →" : "Tiếp tục →"}
+            </Button>
           </div>
-        ))}
-        {!submitted ? (
-          <Button type="button" onClick={submitChecks}>
-            {lang === "en" ? "Submit answers" : "Nộp bài"}
-          </Button>
-        ) : (
-          <p style={{ marginTop: 8 }}>
-            {lang === "en"
-              ? `Score: ${score}/${unit.checks.length}`
-              : `Điểm: ${score}/${unit.checks.length}`}
-          </p>
-        )}
-      </section>
-
-      {msg ? (
-        <p style={{ marginTop: 16, color: "var(--muted)" }}>{msg}</p>
+        </section>
       ) : null}
 
-      <div
-        style={{
-          marginTop: 28,
-          display: "flex",
-          flexWrap: "wrap",
-          gap: 16,
-          alignItems: "center",
-        }}
-      >
+      {step === 6 ? (
+        <section className="skills-section skills-step-panel">
+          <h2>{lang === "en" ? "6. Check" : "6. Kiểm tra"}</h2>
+          <p className="skills-age-hint">
+            {lang === "en"
+              ? "Friendly check — wrong answers still teach. You can retry."
+              : "Kiểm tra thân thiện — sai cũng học được. Có thể thử lại."}
+          </p>
+          {lesson.checks.map((check) => (
+            <div key={check.id} className="skills-check-block">
+              <p className="skills-check-prompt">
+                {check.prompt}
+                {check.kind ? (
+                  <span className="skills-check-kind">{check.kind}</span>
+                ) : null}
+              </p>
+              <div className="skills-practice-choices">
+                {check.choices.map((choice, choiceIdx) => {
+                  const selected = answers[check.id] === choiceIdx;
+                  const reveal = submitted;
+                  const correct = choiceIdx === check.answer;
+                  return (
+                    <button
+                      key={choiceIdx}
+                      type="button"
+                      className={
+                        "skills-choice" +
+                        (selected ? " selected" : "") +
+                        (reveal && correct ? " correct" : "") +
+                        (reveal && selected && !correct ? " wrong" : "")
+                      }
+                      disabled={submitted}
+                      onClick={() =>
+                        setAnswers((prev) => ({
+                          ...prev,
+                          [check.id]: choiceIdx,
+                        }))
+                      }
+                    >
+                      {choice}
+                    </button>
+                  );
+                })}
+              </div>
+              {submitted ? (
+                <p className="skills-practice-feedback">
+                  {answers[check.id] === check.answer
+                    ? check.feedbackCorrect
+                    : check.feedbackWrong}
+                </p>
+              ) : null}
+            </div>
+          ))}
+          {!submitted ? (
+            <Button type="button" onClick={submitChecks}>
+              {lang === "en" ? "Submit answers" : "Nộp bài"}
+            </Button>
+          ) : (
+            <div className="skills-step-actions">
+              <p>
+                {lang === "en"
+                  ? `Score: ${score}/${lesson.checks.length}`
+                  : `Điểm: ${score}/${lesson.checks.length}`}
+              </p>
+              <Button type="button" variant="secondary" onClick={retryChecks}>
+                {lang === "en" ? "Try again" : "Thử lại"}
+              </Button>
+            </div>
+          )}
+          <div className="skills-step-actions" style={{ marginTop: 16 }}>
+            <Button type="button" variant="secondary" onClick={() => goStep(5)}>
+              {lang === "en" ? "← Back" : "← Quay lại"}
+            </Button>
+          </div>
+        </section>
+      ) : null}
+
+      {msg ? <p className="skills-toast">{msg}</p> : null}
+
+      <div className="skills-footer-nav">
         <Link href={`/learn/review?track=${track}`} className="text-button">
           {lang === "en" ? "Open review →" : "Mở ôn tập →"}
         </Link>
@@ -389,7 +541,7 @@ function UnitReader() {
             className="text-button"
           >
             {lang === "en"
-              ? `Next unit: ${nextUnit.title} →`
+              ? `Next: ${nextUnit.title} →`
               : `Bài tiếp: ${nextUnit.title} →`}
           </Link>
         ) : (

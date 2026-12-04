@@ -24,9 +24,9 @@ export type BgGradient = {
 };
 
 export const THEME_SOLID: Record<ThemeId, string> = {
-  paper: "#e9eef1",
-  moss: "#e8efe9",
-  night: "#e4eaee",
+  paper: "#f7f7f5",
+  moss: "#eef5f0",
+  night: "#eef1f6",
 };
 
 export const WALLPAP_CUSTOM_KEY = "wallpaper:custom";
