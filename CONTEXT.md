@@ -93,9 +93,20 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 
 ## Changelog
 
+### 2026-12-04 — plan-basics explain lines + blurb
+- **Why:** Units u2–u8 had thin `explain` bullets; meta blurb was shorter than sibling packs.
+- **Files:** `scripts/pack-plan-basics.mjs`, `src/data/skills/plan-basics.json`, `src/data/skills/catalog.json`, `CONTEXT.md`
+- **Gates:** `node scripts/generate-skills-packs.mjs` · `node scripts/audit-skills-quality.mjs` → ok, 0 issues
 
+### 2026-12-04 — Skills packs: critical + ai-intro kid Vietnamese
+- **Why:** Expand thin explain/story lines, gloss Prompt/AI terms, replace casual English jargon, richer quiz feedback; still 8 units × 8 cards × 4 checks.
+- **Files:** `scripts/pack-critical.mjs`, `scripts/pack-ai-intro.mjs`, `CONTEXT.md`
+- **Gates:** `node --input-type=module -e "import c from './scripts/pack-critical.mjs'; import a from './scripts/pack-ai-intro.mjs'; …"` → `critical true`, `ai-intro true` (avg story ~721 / ~753 chars)
 
-
+### 2026-12-04 — Skills pack: time-basics rewrite (kid Vietnamese)
+- **Why:** Richer ~10+ pedagogy: 8 units, warmer stories, no English jargon in learner-facing text.
+- **Files:** `scripts/pack-time-basics.mjs`, `CONTEXT.md`
+- **Gates:** `node --input-type=module -e "import p from './scripts/pack-time-basics.mjs'; …"` → `time-basics 8 true` · avg story ~1051 chars
 
 ### 2026-12-04 — Pedagogy pass on Skills libraries
 - **Why:** Make beginner/kid entry clearer (scaffolding + progressive disclosure) before ship.

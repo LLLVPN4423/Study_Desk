@@ -1,7 +1,7 @@
 {
   "id": "plan-basics",
   "title": "Lên kế hoạch",
-  "blurb": "Mục tiêu một câu, xếp việc, kế hoạch ngày/tuần siêu ngắn.",
+  "blurb": "Học mục tiêu một câu, ghi việc ra ngoài, xếp thứ tự, phân biệt gấp và quan trọng, lên khung ngày-tuần ngắn, chuẩn bị đồ tối và nhìn lại cuối ngày — không cần bảng phức tạp.",
   "readingAge": "10+",
   "attribution": "Nội dung gốc Study Desk (tiếng Việt), cảm hứng ý tưởng lập kế hoạch đơn giản; viết lại hoàn toàn, local-only.",
   "units": [
@@ -138,10 +138,10 @@
       "hook": "Việc nằm trong đầu dễ quên — ghi ra giấy hoặc app là bước đầu để không bỏ sót.",
       "story": "Hùng nhớ 'mai có việc' nhưng đến lớp mới nhớ quên mang giấy khai báo y tế. Cô chủ nhiệm nhắc lớp: não không phải kho — việc nên xuống giấy. Hùng mở điện thoại, ghi nhanh: nộp bài, mang giấy, trả sách thư viện, gọi mẹ mua mực. Mỗi dòng một việc — không gộp 'học và dọn' thành một mớ. Hùng đặt ★ cho việc có hạn trong ngày. Bạn học nhóm thêm việc chung vào list — mọi người thấy ai làm gì. Tối Hùng tick việc xong, gạch xám việc hoãn sang mai có lý do. Một việc lặp 'ôn từ' gom thành một dòng mỗi ngày thay vì nhớ miệng. Hùng không ghi quá chi tiết 'mở trang 5' — chỉ mức làm được. Cuối tuần list ngắn hơn vì không nhồi việc ảo 'để nhớ sau'. Mẹ khen Hùng ít quên đồ vì có dòng 'chuẩn bị cặp' tối hôm trước. Hùng hiểu liệt kê là xả não — sau đó mới xếp thứ tự ở bước khác.",
       "explain": [
-        "Brain dump: đổ hết việc ra ngoài.",
-        "Một dòng một việc — dễ tick.",
-        "Đánh dấu hạn trong ngày.",
-        "List để nhớ; sắp xếp là bước sau."
+        "Brain dump: đổ hết việc trong đầu ra giấy hoặc app — não nhẹ hơn, ít quên hơn.",
+        "Một dòng một việc, không gộp chung — tick từng việc dễ thấy mình đã làm gì.",
+        "Đánh dấu sao hoặc ghi giờ cho việc hạn trong ngày để không bỏ sót nộp bài.",
+        "Danh sách giúp bạn nhớ; xếp thứ tự và chọn mục tiêu chính là bước tiếp theo."
       ],
       "examples": [
         "Ghi ba việc sáng trên giấy nhỏ.",
@@ -265,10 +265,10 @@
       "hook": "Mười việc trên giấy vẫn hoảng — chọn việc làm trước, sau, hoặc bỏ tạm.",
       "story": "Ngọc có list đẹp nhưng đứng trước bàn không biết bắt đầu. Bố Ngọc vẽ số 1–2–3: chỉ ba việc chiều nay theo thứ tự. Quy tắc: việc có hạn và việc nhỏ mở đường (thu sách, sạc máy) lên đầu. Ngọc đặt 'làm bài Văn' trước 'sắp xếp ảnh album' vì mai kiểm tra. Việc 'gọi bạn bàn đi chơi' xếp sau khi bài xong — tránh trôi cả tối. Một việc 'mua keo' gom vào lần đi siêu thị cuối tuần — không xen giữa học. Ngọc thử 20 phút chỉ làm việc số 1 — không mở việc số 2. Xong số 1, cảm giác nhẹ — số 2 dễ hơn. Khi mệt, Ngọc đổi số 2 và 3 nhưng không đụng hạn số 1. Cuối ngày còn việc số 4 chưa làm — chuyển sang list mai, không tự trừng. Thứ tự không phải phạt — là đường đi ngắn nhất trong giờ có. Ngọc dán sticky số 1 trên màn hình lúc học.",
       "explain": [
-        "Thứ tự: ai trước, ai sau trong ngày.",
-        "Hạn và việc mở đường ưu tiên đầu.",
-        "Làm một việc đến tick rồi mới nhảy.",
-        "Việc chưa đến lượt có thể sang ngày khác."
+        "Thứ tự nghĩa là chọn việc làm trước, việc nào làm sau trong ngày hôm nay.",
+        "Việc có hạn và việc mở đường nhỏ (sạc máy, thu sách) nên xếp lên đầu danh sách.",
+        "Làm một việc đến khi tick xong, rồi mới chuyển sang việc tiếp theo trong list.",
+        "Việc chưa đến lượt có thể chuyển sang ngày mai — không cần ép mình thức đêm."
       ],
       "examples": [
         "1: Bài Toán, 2: Rửa bát, 3: Chat bạn.",
@@ -392,10 +392,10 @@
       "hook": "Tin nhắn 'trả lời ngay' không phải lúc nào quan trọng bằng bài mai kiểm tra.",
       "story": "Nam đang làm đề thì bạn gọi video — Nam bắt máy một giờ, đề dở. Sáng hôm sau kiểm tra, Nam hối vì đề chưa xong. Cô Hương vẽ ô vuông: gấp là hối thúc sắp đến hạn; quan trọng là ảnh hưởng lâu (điểm, sức khỏe, lời hứa). Tin nhắn thường gấp nhưng không luôn quan trọng. Bài kiểm tra tuần sau quan trọng hơn clip trending hôm nay. Việc 'mẹ nhờ lấy thuốc' vừa gấp vừa quan trọng — làm ngay. Dọn kho đồ chơi quan trọng ít gấp — xếp cuối tuần. Nam lập quy tắc: khối học tắt thông báo, chỉ mẹ/ba gọi được qua. Một bài tập nhóm mai hạn — quan trọng; chat meme trưa — gấp giả. Nam viết nhãn Q (quan trọng) và G (gấp) cạnh việc trên list. Chiều Nam làm Q trước, trả lời G nhanh trong 5 phút nghỉ. Nam không còn cảm giác bị dắt mũi bởi mọi tiếng ping.",
       "explain": [
-        "Gấp: áp lực thời gian hoặc người khác hối.",
-        "Quan trọng: hậu quả lớn nếu bỏ.",
-        "Bốn kiểu: Q+G, chỉ Q, chỉ G, không cả hai.",
-        "Học thường thuộc Q hơn G giả (clip, chat)."
+        "Gấp là cảm giác bị hối hoặc deadline sắp đến — tin 'trả lời ngay' thường thuộc loại này.",
+        "Quan trọng nghĩa là bỏ việc đó thì hậu quả lớn: điểm số, lời hứa, sức khỏe người thân.",
+        "Mỗi việc có thể chỉ Q, chỉ G, vừa Q vừa G, hoặc không cả hai — gắn nhãn cạnh dòng.",
+        "Bài kiểm tra và ôn lâu thường quan trọng hơn clip vui hay chat meme lúc trưa."
       ],
       "examples": [
         "Kiểm tra tuần sau — Q; meme trưa — G nhẹ.",
@@ -519,10 +519,10 @@
       "hook": "Sáng biết ba khối chính — chiều không trôi kiểu 'tới tối mới nhớ bài'.",
       "story": "Thứ Tư trước đây An về nhà không kế hoạch — game đến 21 giờ mới sợ bài. An thử kế hoạch ngày 5 phút sáng: học chính, nghỉ, tự do. An ghi khối 15h30–17h: Toán + Văn (mục tiêu một câu đã có). 17h–17h30: nghỉ snack, đi bộ quanh nhà. 17h30–19h: tự do có giới hạn (game một vòng, không cả tối). An để đồng hồ báo chuyển khối — não biết hết giờ tự do. Buổi sáng tranh thủ 20 phút việc nhẹ vì chiều đã cam kết bài. Một ngày có học thêm — An rút khối tự do, không bỏ hẳn kế hoạch. Tối An tick ba khối: làm được gì, trượt chỗ nào. Bà ngoại gọi giữa khối học — An hẹn gọi lại lúc nghỉ. An dán kế hoạch ngày lên tủ — cả nhà biết giờ im tiếng. Sau một tuần An ngủ đúng giờ hơn vì game nằm trong khối, không tràn.",
       "explain": [
-        "Kế hoạch ngày: khung giờ + việc chính.",
+        "Kế hoạch ngày là khung giờ gắn với việc chính — không cần lên lịch kín từng phút.",
         "Có slot nghỉ và tự do — tránh học hoặc chơi không lõi.",
-        "Báo chuyển khối giúp giữ cam kết.",
-        "Linh hoạt một khối khi lịch trường đổi."
+        "Đặt báo hoặc nhắc khi hết khối giúp bạn giữ đúng lời hứa với chính mình.",
+        "Khi lịch trường đổi, bạn có thể đổi một khối mà vẫn giữ khối học chính."
       ],
       "examples": [
         "Sáng 5': ba khối chiều trên giấy.",
@@ -647,9 +647,9 @@
       "story": "Chủ nhật tối, Vy nhìn lịch trống — sợ quên bài Tập đọc thứ Hai. Vy mở trang tuần, chỉ điền siêu ngắn: kiểm tra Toán thứ Năm, nộp nhóm thứ Tư, đi thư viện thứ Bảy. Thêm một cột 'chuẩn bị tối Chủ nhật': photo dự án, sạc pin loa. Vy không lên kế hoạch từng phút — chỉ neo và hạn. Thứ Hai Vy mở trang — đọc neo tuần rồi viết kế hoạch ngày. Giữa tuần có thi đột xuất — Vy thêm một dòng, bớt một việc vui cuối tuần. Vy chia nhỏ dự án: thứ Ba phần 1, thứ Năm phần 2, không ôm Chủ nhật. Bạn nhóm cùng xem một dòng 'nộp T4' — nhắc nhau sớm. Cuối tuần Vy gạch dòng xong, ghi một dòng học được cho tuần sau. Kế hoạch tuần ngắn nằm cạnh lịch gia đình — tránh hẹn trùng. Vy không viết tuần khi đang căng — thở 5 phút rồi mới ghi. Sau một tháng Vy ít 'ôi không nhớ có kiểm tra' hơn hẳn.",
       "explain": [
         "Kế hoạch tuần ngắn: neo + hạn, không chi tiết phút.",
-        "Chuẩn bị Chủ nhật cho neo đầu tuần.",
-        "Ngày lấy từ tuần — không lập lại hết.",
-        "Cập nhật giữa tuần khi lịch đổi."
+        "Tối Chủ nhật chuẩn bị đồ và ảnh dự án giúp thứ Hai không vội vàng lục đồ.",
+        "Sáng đọc neo tuần rồi viết kế hoạch ngày — không phải lập lại cả tuần mỗi sáng.",
+        "Thi đột xuất hay hẹn mới: thêm hoặc sửa một dòng giữa tuần là bình thường."
       ],
       "examples": [
         "5 dòng: thi, nộp, CLB, thư viện, nghỉ.",
@@ -678,7 +678,7 @@
         {
           "id": "c3",
           "front": "Không từng phút",
-          "back": "Tuần = hạn, không timebox full.",
+          "back": "Tuần chỉ cần hạn lớn, không chia từng phút.",
           "hint": "Siêu ngắn"
         },
         {
@@ -773,10 +773,10 @@
       "hook": "Sáng tìm sách trong ba mống — tối trước xếp sẵn tiết kiệm cả giọng và giờ.",
       "story": "Một buổi Quân muộn 15 phút vì lục cặp không thấy hộp màu thí nghiệm. Cô kể chuyện 'tối trước là giờ vàng chuẩn bị' — Quân thử. 21 giờ Quân mở thời khóa biểu ngày mai: sách, vở, đồ dự án vào một góc bàn. Áo PE và giày để cạnh cửa — không soạn lúc ăn sáng vội. Quân sạc máy tính và đặt cặp quanh cửa để không quên. Túi đựng thẻ ôn để trong ngăn cặp — chiều chỉ cầm túi. Nhà có quy tắc: ai dùng đồ dự án phải trả lại góc 'mai đi học'. Em gái Quân lấy nhầm keo — Quân dán tên lên hộp, giảm cãi. Một đêm Quân mệt — chuẩn bị tối thiểu: sách + đồ dự án, bỏ quần áo mai soạn sáng. Sáng Quân đến sớm 10 phút, thở nhẹ trước tiết. Bạn nhóm gửi checklist chung tối trước họp — ai thiếu ai biết. Quân ghi: chuẩn bị không phải siêng thêm — làm khi não còn tỉnh tối.",
       "explain": [
-        "Chuẩn bị tối: đồ và sách cho sáng sau.",
-        "Góc cố định 'mai đi học' — cả nhà biết.",
+        "Chuẩn bị tối là xếp sách, đồ dự án và đồ cần mang cho sáng hôm sau.",
+        "Góc cố định 'mai đi học' trên bàn — cả nhà biết không lấy nhầm đồ học.",
         "Tối thiểu khi mệt: sách + đồ không thay thế được.",
-        "Checklist nhóm giảm thiếu đồ."
+        "Checklist nhóm tối trước họp giúp mọi người thấy ai còn thiếu gì mang theo."
       ],
       "examples": [
         "Góc bàn: sách TKB mai + hộp màu.",
@@ -900,10 +900,10 @@
       "hook": "Ba phút tối nhìn lại: việc nào xong, trượt vì gì — ngày sau khôn hơn, không tự trách dai.",
       "story": "Hằng hay ngủ với cảm giác 'hôm nay lại không xong' mà không biết vì sao. Chị dạy xem lại cuối ngày: tick xanh, ghi một dòng trượt, một điều mai thử khác. Hằng ngồi 3 phút trước đánh răng: mục tiêu chính đã tick — vui. Việc số 2 trượt vì game kéo dài — Hằng ghi 'đặt báo hết khối tự do'. Không viết cả trang tự trách — chỉ một nhận xét có hành động. Hằng khen mình một việc nhỏ làm tốt (trả lời bà lúc nghỉ). Mai Hằng đọc dòng 'thử khác' trước khi mở máy. Cuối tuần Hằng nối ba dòng trượt — thấy pattern 'thông báo game'. Pattern đó dẫn tới quy tắc tắt notify khối học — không phải ý chí suốt. Hằng chia sẻ với mẹ một điều học được — không chỉ than. Một ngày xấu vẫn kết thúc bằng 'mai thử một bước' thay vì bỏ kế hoạch. Sau tháng Hằng ít đi ngủ căng hơn vì não có điểm dừng rõ.",
       "explain": [
-        "Xem lại: tick, trượt, bài học một dòng.",
-        "Ngắn — 3–5 phút, không phán xét dài.",
-        "Ghi hành động mai cụ thể.",
-        "Pattern nhiều ngày → sửa môi trường."
+        "Xem lại cuối ngày: tick việc xong, ghi một dòng trượt và bài học ngắn cho mai.",
+        "Chỉ mất khoảng 3–5 phút — không viết trang dài tự trách trước khi đi ngủ.",
+        "Ghi một hành động cụ thể cho ngày mai, ví dụ đặt báo khi hết giờ chơi game.",
+        "Nối vài dòng trượt cuối tuần — thấy lặp lại thì sửa môi trường (tắt thông báo)."
       ],
       "examples": [
         "Tick mục tiêu; trượt số 2 — ghi 'báo hết game'.",

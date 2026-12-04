@@ -24,7 +24,7 @@ export default pack(meta, [
       "Lan dùng AI gợi ý tiêu đề poster kìa học — kiểm chính tả và sự thật từng dòng.",
       "Bạn Lan nghĩ AI 'biết hết' — Lan giải thích đó là đoán xác suất.",
       "Tối Lan viết note: AI = máy đoán mẫu, không phải thần đồng.",
-      "Lan thử đổi prompt nhẹ, thấy câu trả lời đổi — chứng tỏ không có một sự thật cố định trong đầu máy.",
+      "Lan thử đổi prompt (câu hỏi gửi máy) nhẹ, thấy câu trả lời đổi — chứng tỏ máy không giữ một sự thật cố định như sách.",
     ],
     explain: [
       "Mô hình ngôn ngữ: dự đoán từ/chữ tiếp theo từ dữ liệu đã học.",
@@ -78,9 +78,9 @@ export default pack(meta, [
     ],
     explain: [
       "Training: mô hình học từ tập văn bản/ảnh/âm thanh lớn.",
-      "Thiếu loại dữ liệu → AI yếu chủ đề đó.",
+      "Khi thiếu loại dữ liệu (tiếng địa phương, số mới), AI thường yếu hoặc đoán bừa ở chủ đề đó.",
       "Định kiến trong dữ liệu có thể lặp trong câu trả lời.",
-      "Không đưa thông tin riêng tư vào tool không rõ cách dùng dữ liệu.",
+      "Không dán mật khẩu, đề có tên em hay ảnh riêng vào app AI khi chưa đọc cách họ lưu dữ liệu.",
     ],
     examples: [
       "Ảnh train chỉ ban ngày → tối nhận diện kém.",
@@ -104,8 +104,8 @@ export default pack(meta, [
       { f: "Phản chiếu", b: "AI lặp kiến thức đã học.", h: "Không thần thánh" },
     ],
     quizzes: [
-      { p: "AI kém tiếng lóng địa phương vì?", c: ["Ghét", "Ít trong dữ liệu học", "Hết pin", "Do em nhỏ"], a: 1, ok: "Thiếu mẫu.", bad: "Không phải cảm xúc máy." },
-      { p: "Train ảnh chỉ chó ngủ — chạy nhầm vì?", c: ["Chó xấu", "Dữ liệu không đủ kiểu", "Mưa", "Thầy phạt"], a: 1, ok: "Mẫu hẹp.", bad: "Cần đa dạng ảnh." },
+      { p: "AI kém tiếng lóng địa phương vì?", c: ["Ghét", "Ít trong dữ liệu học", "Hết pin", "Do em nhỏ"], a: 1, ok: "Máy ít gặp tiếng lóng đó trong dữ liệu học — không phải vì ghét em.", bad: "AI không có cảm xúc ghét; chủ yếu vì thiếu mẫu văn bản quê em trong dữ liệu." },
+      { p: "Train ảnh chỉ chó ngủ — chạy nhầm vì?", c: ["Chó xấu", "Dữ liệu không đủ kiểu", "Mưa", "Thầy phạt"], a: 1, ok: "Chỉ học ảnh chó nằm — gặp chó chạy ngoài sân máy dễ nhầm.", bad: "Máy học từ mẫu hẹp; cần ảnh chó đủ tư thế và ánh sáng mới đáng tin." },
       { p: "Không paste bài kiểm tra vào app?", c: ["Không cần", "Tránh lộ và lưu dữ liệu", "App cấm vui", "Làm chậm"], a: 1, ok: "Privacy và học đạo.", bad: "Bài kiểm tra là riêng tư." },
       { p: "Định kiến trong data có thể?", c: ["Không bao giờ", "Lặp trong câu trả lời", "Làm app nhanh", "Tăng điểm"], a: 1, ok: "Cần critical reading.", bad: "AI không tự loại sạch." },
     ],
@@ -129,7 +129,7 @@ export default pack(meta, [
     explain: [
       "Hallucination: AI thêm chi tiết sai nhưng mượt.",
       "Trích dẫn giả — tên sách, link không có.",
-      "Kiểm bằng tính tay, thầy, sách.",
+      "Luôn tự tính lại, hỏi thầy hoặc mở sách — đừng tin vì câu chữ AI nghe hay.",
       "Copy bài mà không hiểu = rủi ro điểm và học.",
     ],
     examples: [
@@ -166,7 +166,7 @@ export default pack(meta, [
     hook: "Hỏi mơ hồ được đáp mơ hồ — hỏi rõ lứa tuổi, mục tiêu, giới hạn thì học tốt hơn.",
     beats: [
       "Vy gõ 'giải hộ bài' — AI đưa đáp án dài không giải thích.",
-      "Cô gợi ý prompt: 'Em 11 tuổi, giải thích từng bước bài…, không đưa đáp số trước.'",
+      "Cô gợi ý prompt (câu chỉ dẫn gửi máy): 'Em mười một tuổi, giải thích từng bước bài…, không đưa đáp số trước.'",
       "Vy thử — AI hỏi lại số liệu đề, giải thích dễ hiểu hơn.",
       "Vy học thêm: 'cho ví dụ đời sống', 'tóm 5 dòng', 'kiểm lại đơn vị'.",
       "Một prompt xấu: 'viết luôn' — nhận văn dài lạc đề.",
@@ -175,12 +175,14 @@ export default pack(meta, [
       "Vy hỏi AI so sánh hai cách giải — học cách suy, không chỉ một đáp.",
       "Khi không hiểu câu trả lời, Vy prompt: 'giải thích như kể cho bạn cùng lớp'.",
       "Vy kết: cách hỏi là kỹ năng — luyện như đặt câu hỏi cho thầy.",
+      "Tối Vy thử prompt tương tự hỏi mẹ cách gấp áo mưa — câu rõ tuổi và mục tiêu giúp mẹ hướng dẫn từng bước, không chỉ làm hộ.",
+      "Sáng hôm sau Vy dạy bạn trong lớp: hỏi AI như hỏi thầy — nói em cần gì, không cần gì.",
     ],
     explain: [
-      "Prompt: chỉ dẫn đầy đủ cho AI.",
-      "Nêu tuổi/trình độ giúp giọng phù hợp.",
-      "Yêu cầu bước, ví dụ, giới hạn độ dài.",
-      "Prompt tốt ≠ lạm dụng làm hộ bài không hiểu.",
+      "Prompt là toàn bộ câu chỉ dẫn em gửi vào AI — tuổi, môn, cách trả lời mong muốn.",
+      "Nêu tuổi và trình độ giúp AI chọn giọng và độ khó phù hợp với em, giống thầy biết lớp mấy.",
+      "Yêu cầu rõ từng bước, ví dụ đời sống, hoặc giới hạn độ dài để câu trả lời sát việc học.",
+      "Prompt tốt giúp em hiểu bài; prompt chỉ xin đáp làm hộ sẽ làm em học kém về lâu dài.",
     ],
     examples: [
       "'3 ý chính bài đọc, không spoiler kết'.",
@@ -204,10 +206,10 @@ export default pack(meta, [
       { f: "Kỹ năng", b: "Luyện như hỏi người.", h: "Hỏi thầy" },
     ],
     quizzes: [
-      { p: "'Giải hộ bài' thiếu?", c: ["Wifi", "Bối cảnh và cách giải thích", "Màu nền", "Avatar"], a: 1, ok: "Cần hướng dẫn cụ thể.", bad: "Prompt mơ hồ." },
-      { p: "Nêu tuổi trong prompt giúp?", c: ["Không", "Giọng phù hợp", "Tăng điểm", "Hack"], a: 1, ok: "Độ khó vừa.", bad: "Lý do chính là phù hợp trình độ." },
+      { p: "'Giải hộ bài' thiếu?", c: ["Wifi", "Bối cảnh và cách giải thích", "Màu nền", "Avatar"], a: 1, ok: "Cần nói tuổi, môn và muốn giải thích từng bước — không chỉ xin đáp.", bad: "Câu quá chung khiến AI đoán bừa; em cần bối cảnh như khi hỏi thầy." },
+      { p: "Nêu tuổi trong prompt giúp?", c: ["Không", "Giọng phù hợp", "Tăng điểm", "Hack"], a: 1, ok: "AI chọn cách giải thích vừa sức em — độ khó không quá cao hay quá thấp.", bad: "Ghi tuổi không phải để 'hack' điểm mà để câu trả lời dễ hiểu với trình độ em." },
       { p: "'Không đưa đáp trước' nhằm?", c: ["Làm chậm", "Buộc hiểu từng bước", "Phạt", "Vui"], a: 1, ok: "Học quá trình.", bad: "Tránh copy đáp." },
-      { p: "Prompt tốt vẫn cần?", c: ["Không kiểm", "Em kiểm đầu ra", "Phụ huynh làm hộ", "Nộp luôn"], a: 1, ok: "Người quyết cuối là em.", bad: "AI có thể sai." },
+      { p: "Prompt tốt vẫn cần?", c: ["Không kiểm", "Em kiểm đầu ra", "Phụ huynh làm hộ", "Nộp luôn"], a: 1, ok: "Dù hỏi hay, em vẫn đọc lại và kiểm — AI có thể sai số hoặc lạc đề.", bad: "Prompt rõ không thay việc kiểm; em mới là người quyết nộp bài hay không." },
     ],
   }),
   buildUnit({
@@ -254,7 +256,7 @@ export default pack(meta, [
       { f: "Danh sách xanh/đỏ", b: "Quy tắc cá nhân.", h: "Dán máy" },
     ],
     quizzes: [
-      { p: "Gợi ý menu sinh nhật?", c: ["Nguy hiểm", "Hay nếu kiểm dị ứng", "Luôn cấm", "Hack"], a: 1, ok: "Hỗ trợ thường lành.", bad: "Vẫn cần common sense." },
+      { p: "Gợi ý menu sinh nhật?", c: ["Nguy hiểm", "Hay nếu kiểm dị ứng", "Luôn cấm", "Hack"], a: 1, ok: "Gợi ý ý tưởng thường lành — vẫn hỏi mẹ về dị ứng và ngân sách.", bad: "Gợi ý menu không tự động an toàn; em và người lớn vẫn quyết món thật." },
       { p: "Prompt lấy mật khẩu?", c: ["Thử", "Đóng, báo người lớn", "Share", "Điểm 10"], a: 1, ok: "Vi phạm đạo đức/pháp.", bad: "Không thử nghiệm." },
       { p: "AI làm bài thi thay?", c: ["OK", "Gian lận — đỏ", "Bắt buộc", "Vui"], a: 1, ok: "Học và điểm đều hại.", bad: "Quy đỏ nhóm Kim." },
       { p: "Thí nghiệm pin cần?", c: ["Một mình", "Giám sát người lớn", "Online", "Ban đêm"], a: 1, ok: "An toàn vật lý.", bad: "Không tự làm nguy hiểm." },
@@ -277,10 +279,10 @@ export default pack(meta, [
       "Cuối buổi, mỗi người một cam kết bí mật ký tay.",
     ],
     explain: [
-      "PII: thông tin nhận diện cá nhân — không đưa app không rõ.",
+      "Thông tin nhận diện cá nhân (họ tên, địa chỉ, ảnh giấy tờ) — không dán app không rõ cách lưu.",
       "Log server có thể lưu chat — đọc privacy policy.",
       "Đồng ý: phụ huynh biết, đúng tuổi điều khoản.",
-      "Ảnh người khác cần phép.",
+      "Ảnh bạn bè hoặc người thân trong slide AI cần xin phép trước khi đưa lên mạng.",
     ],
     examples: [
       "Không gửi ảnh giấy khai sinh.",
@@ -305,7 +307,7 @@ export default pack(meta, [
     ],
     quizzes: [
       { p: "Dán mật khẩu vào chat?", c: ["OK", "Không — thẻ đỏ", "Chỉ bạn thân", "Điểm cao"], a: 1, ok: "Lộ và lưu log.", bad: "Mật khẩu chỉ em/gia đình." },
-      { p: "AI giữ bí mật tuyệt đối?", c: ["Chắc chắn", "Không — có thể lưu server", "Do thời tiết", "Luôn xóa"], a: 1, ok: "Đọc policy.", bad: "Không coi chat riêng tư 100%." },
+      { p: "AI giữ bí mật tuyệt đối?", c: ["Chắc chắn", "Không — có thể lưu server", "Do thời tiết", "Luôn xóa"], a: 1, ok: "Máy chủ có thể lưu nhật ký chat — đọc điều khoản riêng tư với phụ huynh.", bad: "Chat AI không giống nhắn riêng với bạn thân; coi như nơi công cộng." },
       { p: "Ảnh bạn trong slide AI?", c: ["Thích là up", "Xin phép bạn", "Ẩn danh là được", "Cô cho phép thay"], a: 1, ok: "Tôn trọng riêng tư.", bad: "Cần đồng ý người trong ảnh." },
       { p: "Đề kiểm có tên em paste app?", c: ["Nên", "Tránh — lộ PII", "Bắt buộc", "Vui"], a: 1, ok: "Câu hỏi chung đủ.", bad: "Đề cá nhân không paste." },
     ],
@@ -328,7 +330,7 @@ export default pack(meta, [
     ],
     explain: [
       "Quyết định cuối thuộc em (và phụ huynh khi cần).",
-      "AI không cảm nhận cơ thể/emotion thật.",
+      "AI không cảm nhận cơ thể, sợ nước hay buồn thật như em — chỉ gợi ý chữ trên màn hình.",
       "Dùng AI brainstorm, không outsource trách nhiệm.",
       "Thảo luận gia đình cho quyết định lớn, tiền, an toàn.",
     ],
@@ -378,8 +380,8 @@ export default pack(meta, [
     ],
     explain: [
       "Học đúng: hiểu, tự làm được bài tương tự.",
-      "AI tạo câu hỏi, phản hồi chỗ sai — tốt.",
-      "Nộp nguyên văn AI — gian lận và không học.",
+      "Nhờ AI tạo câu hỏi ôn hoặc chỉ báo chỗ sai — tốt nếu em vẫn tự sửa và trả lời.",
+      "Nộp nguyên văn AI khi lớp cấm — vừa gian lận vừa không tự làm được bài sau.",
       "Ghi cách em dùng AI minh bạch khi lớp yêu cầu.",
     ],
     examples: [
@@ -405,7 +407,7 @@ export default pack(meta, [
     ],
     quizzes: [
       { p: "Nộp văn AI 100% trong lớp cấm?", c: ["OK", "Gian lận, không học", "Điểm 10", "Thầy thích"], a: 1, ok: "Vi phạm quy tắc.", bad: "Học đúng cần hiểu." },
-      { p: "AI 5 câu hỏi — cách dùng tốt?", c: ["Copy đáp", "Tự trả lời miệng", "Không làm", "Gửi bạn"], a: 1, ok: "Luyện não.", bad: "Mục đích là tự kiểm." },
+      { p: "AI 5 câu hỏi — cách dùng tốt?", c: ["Copy đáp", "Tự trả lời miệng", "Không làm", "Gửi bạn"], a: 1, ok: "Dùng câu hỏi để luyện — tự trả lời rồi mới mở gợi ý kiểm.", bad: "Copy đáp từ AI bỏ qua bước não em cần ôn trước kiểm tra." },
       { p: "'Chỉ báo chỗ sai' giúp?", c: ["Lười", "Buộc em tự sửa và nhớ", "Hack điểm", "Xóa bài"], a: 1, ok: "Giữ effort học.", bad: "Sửa hết hộ thì không học." },
       { p: "Giờ kiểm tra có quy cấm AI?", c: ["Mở chat", "Tắt AI, dùng kiến thức", "Hỏi bạn", "Google đáp"], a: 1, ok: "Theo quy định lớp.", bad: "Kiểm tra đo em." },
     ],

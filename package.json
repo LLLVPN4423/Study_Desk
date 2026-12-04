@@ -25,6 +25,7 @@
     "smoke:local-ux": "node --experimental-strip-types scripts/smoke-local-ux.mjs",
     "smoke:skills-library": "node --experimental-strip-types scripts/smoke-skills-library.mjs",
     "build:skills-packs": "node scripts/generate-skills-packs.mjs",
+    "audit:skills": "node scripts/audit-skills-quality.mjs",
     "test:e2e": "npm run build && playwright test",
     "test:e2e:ui": "playwright test --ui"
   },

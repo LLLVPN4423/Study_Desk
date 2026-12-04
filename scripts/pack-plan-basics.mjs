@@ -4,7 +4,7 @@ const meta = {
   id: "plan-basics",
   title: "Lên kế hoạch",
   blurb:
-    "Mục tiêu một câu, xếp việc, kế hoạch ngày/tuần siêu ngắn.",
+    "Học mục tiêu một câu, ghi việc ra ngoài, xếp thứ tự, phân biệt gấp và quan trọng, lên khung ngày-tuần ngắn, chuẩn bị đồ tối và nhìn lại cuối ngày — không cần bảng phức tạp.",
   readingAge: "10+",
   attribution:
     "Nội dung gốc Study Desk (tiếng Việt), cảm hứng ý tưởng lập kế hoạch đơn giản; viết lại hoàn toàn, local-only.",
@@ -114,10 +114,10 @@ const units = [
       "Hùng hiểu liệt kê là xả não — sau đó mới xếp thứ tự ở bước khác.",
     ],
     explain: [
-      "Brain dump: đổ hết việc ra ngoài.",
-      "Một dòng một việc — dễ tick.",
-      "Đánh dấu hạn trong ngày.",
-      "List để nhớ; sắp xếp là bước sau.",
+      "Brain dump: đổ hết việc trong đầu ra giấy hoặc app — não nhẹ hơn, ít quên hơn.",
+      "Một dòng một việc, không gộp chung — tick từng việc dễ thấy mình đã làm gì.",
+      "Đánh dấu sao hoặc ghi giờ cho việc hạn trong ngày để không bỏ sót nộp bài.",
+      "Danh sách giúp bạn nhớ; xếp thứ tự và chọn mục tiêu chính là bước tiếp theo.",
     ],
     examples: [
       "Ghi ba việc sáng trên giấy nhỏ.",
@@ -192,10 +192,10 @@ const units = [
       "Ngọc dán sticky số 1 trên màn hình lúc học.",
     ],
     explain: [
-      "Thứ tự: ai trước, ai sau trong ngày.",
-      "Hạn và việc mở đường ưu tiên đầu.",
-      "Làm một việc đến tick rồi mới nhảy.",
-      "Việc chưa đến lượt có thể sang ngày khác.",
+      "Thứ tự nghĩa là chọn việc làm trước, việc nào làm sau trong ngày hôm nay.",
+      "Việc có hạn và việc mở đường nhỏ (sạc máy, thu sách) nên xếp lên đầu danh sách.",
+      "Làm một việc đến khi tick xong, rồi mới chuyển sang việc tiếp theo trong list.",
+      "Việc chưa đến lượt có thể chuyển sang ngày mai — không cần ép mình thức đêm.",
     ],
     examples: [
       "1: Bài Toán, 2: Rửa bát, 3: Chat bạn.",
@@ -269,10 +269,10 @@ const units = [
       "Nam không còn cảm giác bị dắt mũi bởi mọi tiếng ping.",
     ],
     explain: [
-      "Gấp: áp lực thời gian hoặc người khác hối.",
-      "Quan trọng: hậu quả lớn nếu bỏ.",
-      "Bốn kiểu: Q+G, chỉ Q, chỉ G, không cả hai.",
-      "Học thường thuộc Q hơn G giả (clip, chat).",
+      "Gấp là cảm giác bị hối hoặc deadline sắp đến — tin 'trả lời ngay' thường thuộc loại này.",
+      "Quan trọng nghĩa là bỏ việc đó thì hậu quả lớn: điểm số, lời hứa, sức khỏe người thân.",
+      "Mỗi việc có thể chỉ Q, chỉ G, vừa Q vừa G, hoặc không cả hai — gắn nhãn cạnh dòng.",
+      "Bài kiểm tra và ôn lâu thường quan trọng hơn clip vui hay chat meme lúc trưa.",
     ],
     examples: [
       "Kiểm tra tuần sau — Q; meme trưa — G nhẹ.",
@@ -347,10 +347,10 @@ const units = [
       "Sau một tuần An ngủ đúng giờ hơn vì game nằm trong khối, không tràn.",
     ],
     explain: [
-      "Kế hoạch ngày: khung giờ + việc chính.",
+      "Kế hoạch ngày là khung giờ gắn với việc chính — không cần lên lịch kín từng phút.",
       "Có slot nghỉ và tự do — tránh học hoặc chơi không lõi.",
-      "Báo chuyển khối giúp giữ cam kết.",
-      "Linh hoạt một khối khi lịch trường đổi.",
+      "Đặt báo hoặc nhắc khi hết khối giúp bạn giữ đúng lời hứa với chính mình.",
+      "Khi lịch trường đổi, bạn có thể đổi một khối mà vẫn giữ khối học chính.",
     ],
     examples: [
       "Sáng 5': ba khối chiều trên giấy.",
@@ -426,9 +426,9 @@ const units = [
     ],
     explain: [
       "Kế hoạch tuần ngắn: neo + hạn, không chi tiết phút.",
-      "Chuẩn bị Chủ nhật cho neo đầu tuần.",
-      "Ngày lấy từ tuần — không lập lại hết.",
-      "Cập nhật giữa tuần khi lịch đổi.",
+      "Tối Chủ nhật chuẩn bị đồ và ảnh dự án giúp thứ Hai không vội vàng lục đồ.",
+      "Sáng đọc neo tuần rồi viết kế hoạch ngày — không phải lập lại cả tuần mỗi sáng.",
+      "Thi đột xuất hay hẹn mới: thêm hoặc sửa một dòng giữa tuần là bình thường.",
     ],
     examples: [
       "5 dòng: thi, nộp, CLB, thư viện, nghỉ.",
@@ -445,7 +445,7 @@ const units = [
     cards: [
       { f: "Neo tuần", b: "Việc/hạn lớn trong 7 ngày.", h: "5 dòng" },
       { f: "Chuẩn bị CN", b: "Đồ cho thứ Hai.", h: "Photo dự án" },
-      { f: "Không từng phút", b: "Tuần = hạn, không timebox full.", h: "Siêu ngắn" },
+      { f: "Không từng phút", b: "Tuần chỉ cần hạn lớn, không chia từng phút.", h: "Siêu ngắn" },
       { f: "Ngày từ tuần", b: "Sáng đọc neo rồi kế hoạch ngày.", h: "Thứ Hai" },
       { f: "Cập nhật giữa tuần", b: "Thi đột xuất → thêm dòng.", h: "Linh hoạt" },
       { f: "Chia dự án", b: "T3 phần 1, T5 phần 2.", h: "Không ôm CN" },
@@ -503,10 +503,10 @@ const units = [
       "Quân ghi: chuẩn bị không phải siêng thêm — làm khi não còn tỉnh tối.",
     ],
     explain: [
-      "Chuẩn bị tối: đồ và sách cho sáng sau.",
-      "Góc cố định 'mai đi học' — cả nhà biết.",
+      "Chuẩn bị tối là xếp sách, đồ dự án và đồ cần mang cho sáng hôm sau.",
+      "Góc cố định 'mai đi học' trên bàn — cả nhà biết không lấy nhầm đồ học.",
       "Tối thiểu khi mệt: sách + đồ không thay thế được.",
-      "Checklist nhóm giảm thiếu đồ.",
+      "Checklist nhóm tối trước họp giúp mọi người thấy ai còn thiếu gì mang theo.",
     ],
     examples: [
       "Góc bàn: sách TKB mai + hộp màu.",
@@ -581,10 +581,10 @@ const units = [
       "Sau tháng Hằng ít đi ngủ căng hơn vì não có điểm dừng rõ.",
     ],
     explain: [
-      "Xem lại: tick, trượt, bài học một dòng.",
-      "Ngắn — 3–5 phút, không phán xét dài.",
-      "Ghi hành động mai cụ thể.",
-      "Pattern nhiều ngày → sửa môi trường.",
+      "Xem lại cuối ngày: tick việc xong, ghi một dòng trượt và bài học ngắn cho mai.",
+      "Chỉ mất khoảng 3–5 phút — không viết trang dài tự trách trước khi đi ngủ.",
+      "Ghi một hành động cụ thể cho ngày mai, ví dụ đặt báo khi hết giờ chơi game.",
+      "Nối vài dòng trượt cuối tuần — thấy lặp lại thì sửa môi trường (tắt thông báo).",
     ],
     examples: [
       "Tick mục tiêu; trượt số 2 — ghi 'báo hết game'.",
