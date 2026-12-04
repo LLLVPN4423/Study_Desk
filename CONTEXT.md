@@ -3,7 +3,7 @@
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
 **Last updated:** 2026-12-04 (time/plan byLevel builders)
-**HEAD at last note:** `(pending commit)`
+**HEAD at last note:** `f3ea633`
 
 ---
 
@@ -109,6 +109,7 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 - **UI:** `SkillsPractice` types `matching` + `pattern` with soft CSS.
 - **Files:** `scripts/migrate-flat-to-bylevel.mjs`, `pack-*-basics.mjs` / `pack-critical.mjs` / `pack-ai-intro.mjs`, `patch-logic-practice.mjs`, `src/data/skills/*`, `skills-types.ts`, `SkillsPractice.tsx`, `globals.css`, smoke/audit/generate, `CONTEXT.md`
 - **Gates:** `migrate-flat-to-bylevel` · `generate-skills-packs` → byLevelUnits 48 · `smoke:skills-library` · `audit:skills` · `tsc` PASS
+- **Commit:** `f3ea633` — `feat: discovery learning library with age levels and practice UI`
 
 ### 2026-12-04 — Learning Library discovery upgrade (Logic pilot)
 - **Why:** Ages 7–16 discovery learning: age bands, 6-part stepped lessons, practice interactions; Logic as full pilot; other packs keep legacy flat content via resolver.
