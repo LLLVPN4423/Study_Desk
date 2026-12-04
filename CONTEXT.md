@@ -3,7 +3,7 @@
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
 **Last updated:** 2026-12-04 (time/plan byLevel builders)
-**HEAD at last note:** `f3ea633`
+**HEAD at last note:** `a38c7be`
 
 ---
 
@@ -93,7 +93,13 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 
 ## Changelog
 
-
+### 2026-12-04 — econ-basics, critical, ai-intro byLevel builders
+- **Why:** Discovery packs with age-band pedagogy (L1–L3), practice + checks; preserve original unit ids from flat JSON.
+- **Builders:** `pack-econ-basics-build.mjs`, `pack-critical-build.mjs`, `pack-ai-intro-build.mjs` → overwrite `pack-*.mjs`; shared `skills-by-level-helpers.mjs` + unit fragment modules.
+- **Meta:** `readingAge` 7–16, three `goals`, attribution `Nội dung gốc Study Desk · local-only`; per-unit `goal` / `difficulty` / `durationMin`.
+- **Gates:** `econ-basics 8 true` · `critical 8 true` · `ai-intro 8 true` (build scripts validate byLevel).
+- **Files:** `scripts/pack-econ-*`, `pack-critical-*`, `pack-ai-*`, `skills-by-level-helpers.mjs`, `CONTEXT.md`
+- **Scope:** Logic / time-basics / plan-basics untouched; no commit.
 
 ### 2026-12-04 — time-basics & plan-basics discovery builders (byLevel)
 - **Why:** Dedicated kid-Vietnamese time/plan pedagogy (not Logic-migration clones); unit ids u1–u8 unchanged; ages 7–16 stepped lessons.
