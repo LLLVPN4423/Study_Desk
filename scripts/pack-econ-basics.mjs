@@ -1,4 +1,4 @@
-/** Auto-built — edit via pack-econ-basics-build.mjs */
+/** Econ byLevel */
 export default {
   "id": "econ-basics",
   "title": "Kinh tế quanh em",
@@ -1708,7 +1708,7 @@ export default {
           "explain": [
             "Phân công: mỗi người phần hợp kỹ năng.",
             "Chuyên môn hóa: làm nhanh, ít lỗi hơn solo.",
-            "Trao đổi sau phân công.",
+            "Sau khi phân công, trao đổi lại nếu ai đó thấy việc quá nặng.",
             "Chia trách nhiệm tránh trùng/bỏ sót."
           ],
           "examples": [
@@ -2129,7 +2129,7 @@ export default {
           "explain": [
             "Ngân sách: chia tổng theo ngày/mục.",
             "Chi dồn đầu tuần → thiếu sau.",
-            "Ghi chép thấy thói quen.",
+            "Ghi chép chi tiêu giúp nhìn ra thói quen đang tốn tiền.",
             "Cần vs thích trước khi trả."
           ],
           "examples": [
@@ -2257,8 +2257,8 @@ export default {
           "story": "Giờ Đạo đức kinh tế: mỗi em vẽ bảng thu–chi tuần. Thu: tiêu vặt + quà lẻ; chi: ăn, học, tiết kiệm, vui. Phúc đặt trần 30% cho vui, không dưới 20% tiết kiệm. Mô phỏng 'mưa' — chi phí photocopy bất ngờ 5k từ quỹ khẩn. Cô so sánh hai bạn: ghi chép vs không ghi — ai bớt hối. Phúc thử envelope method: mỗi phong nhãn một mục. Thảo luận: uy tín với bạn khi vay — phải trả đúng hẹn. Ứng dụng: không mua vì FOMO nhóm chat. Phúc review cuối tuần trên bảng. Mẹ khen vì Phúc tự đề xuất giảm snack nếu muốn sách.",
           "explain": [
             "Bảng thu–chi nhìn toàn cảnh.",
-            "Quỹ khẩn tránh vay gấp.",
-            "Trần % cho từng mục.",
+            "Để một quỹ khẩn cấp nhỏ giúp tránh phải vay khi gấp.",
+            "Đặt trần phần trăm cho từng mục để khỏi vượt ngân sách.",
             "Uy tín vay bạn quan trọng."
           ],
           "examples": [
@@ -2406,7 +2406,7 @@ export default {
           "explain": [
             "Chi phí dài hạn vs ngắn hạn.",
             "Hoàn vốn: sau X tuần tiết kiệm dần.",
-            "Xanh giả — đọc nhãn.",
+            "Nhãn xanh giả có thể đánh lừa — hãy đọc kỹ thông tin sản phẩm.",
             "Ngân sách phản ánh giá trị cá nhân."
           ],
           "examples": [
@@ -2549,8 +2549,8 @@ export default {
           "story": "Trang thấy poster đồ chơi 'chỉ hôm nay'. Muốn mua vì sợ hết dù robot cũ vẫn ổn. Mẹ hỏi: cần robot mới để làm gì cụ thể? Trang im — chỉ thấy poster đẹp. Cô dạy quảng cáo trả tiền để em chú ý, không vì em thiếu. Nhu cầu thật: giày thể dục chật. Trang lên kế hoạch giày, bỏ flash robot. Video influencer 'link mô tả' — nhớ là quảng cáo. Cuối tuần mua giày đúng size, không hối robot.",
           "explain": [
             "Quảng cáo bán, không liệt kê nhu cầu em.",
-            "Giảm giá hạn tạo vội.",
-            "Cần vs muốn thêm.",
+            "Giảm giá có hạn thường tạo cảm giác phải mua vội.",
+            "Phân biệt thứ thật sự cần với thứ chỉ muốn thêm.",
             "Hỏi 'không mua thì tuần này khó gì?'"
           ],
           "examples": [
@@ -2971,7 +2971,7 @@ export default {
           "explain": [
             "Chia đều: phần bằng nhau.",
             "Công bằng: nhu cầu + luật chung.",
-            "Nói rõ trước.",
+            "Nói rõ cách chia trước khi bắt đầu dùng chung.",
             "Nhường có chừng, không ai hy sinh mãi."
           ],
           "examples": [
@@ -3099,7 +3099,7 @@ export default {
           "story": "Lớp góp quỹ mua dụng cụ — tranh ai được mượn trước. Linh đề xuất hợp đồng: mượn–trả, phạt nhẹ trễ, ưu tiên dự án chung. So sánh chia đều tiền góp vs góp theo khả năng (tự nguyện). Cô giới thiệu progressive: người có thể góp nhiều hơn không bắt buộc. Thử nghiệm một tuần — ít tranh hơn. Liên hệ thuế đơn giản: ai dùng dịch vụ chung đóng góp. Linh ghi nguyên tắc: minh bạch sổ quỹ. Một bạn trễ trả máy — áp dụng phạt đã thoả thuận, không cãi. Quỹ mua thêm pin dự phòng cho cả lớp. Buổi học: chia công bằng cần luật + tin tưởng.",
           "explain": [
             "Hợp đồng nhóm giảm hiểu nhầm.",
-            "Minh bạch sổ quỹ.",
+            "Sổ quỹ minh bạch giúp cả nhóm tin cách chia tiền.",
             "Góp theo khả năng (tự nguyện).",
             "Phạt nhẹ đã thoả thuận ≠ trừng phạt oan."
           ],
@@ -3248,7 +3248,7 @@ export default {
           "explain": [
             "Khởi điểm khác — chia đều có thể thiếu công bằng.",
             "Cứu trợ: nguyên tắc tối thiểu.",
-            "Game mô phỏng đàm phán.",
+            "Trò chơi mô phỏng giúp luyện kỹ năng đàm phán công bằng.",
             "Gia đình: sức tuổi khác việc khác."
           ],
           "examples": [
