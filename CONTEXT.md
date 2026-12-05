@@ -3,7 +3,7 @@
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
 **Last updated:** 2026-12-05 (Cozy UI + Next 16.5 security)
-**HEAD at last note:** *(pending commit)*
+**HEAD at last note:** `00cba96`
 
 ---
 
@@ -99,7 +99,7 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 - **Polish:** Desk Focus/Tasks chip rows; Learn display titles / today panel; design-system Cursor rule.
 - **Files:** `globals.css`, `storage-keys.ts`, `desk-store.ts`, `AppShell.tsx`, `layout.tsx`, `BgColorPicker.tsx`, `desk/page.tsx`, `learn/page.tsx`, `learn/library/page.tsx`, `.cursor/rules/design-system.mdc`, `CONTEXT.md`
 - **Gates:** `tsc`; browser 390/768/1280 night mode OK.
-- **Related:** Next **16.5.0** via PR #1 (`ea2f7cf`) merged separately.
+- **Related:** Next **16.5.0** via PR #1 (`ea2f7cf`) merged to `master` (`00cba96`).
 
 ### 2026-12-04 — econ-basics, critical, ai-intro byLevel builders
 - **Why:** Discovery packs with age-band pedagogy (L1–L3), practice + checks; preserve original unit ids from flat JSON.
