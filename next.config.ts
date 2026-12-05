@@ -4,6 +4,7 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   experimental: {
+    agentUpgrade: "security",
     optimizePackageImports: [
       "@tiptap/react",
       "@tiptap/starter-kit",
