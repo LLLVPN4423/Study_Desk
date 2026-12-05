@@ -3,7 +3,7 @@
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
 **Last updated:** 2026-12-05 (Cozy UI + Next 16.5 security)
-**HEAD at last note:** `00cba96`
+**HEAD at last note:** `fc433a9`
 
 ---
 
