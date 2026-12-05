@@ -291,11 +291,11 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
 
   return (
     <div className="page learn-page">
-      <div className="page-head">
+      <div className="page-head learn-welcome">
         <div>
           <p className="eyebrow">{t("learnEyebrow")}</p>
-          <h1>{t("learnTitle")}</h1>
-          <p>{t("learnSub")}</p>
+          <h1 className="display-title">{t("learnTitle")}</h1>
+          <p className="lede">{t("learnSub")}</p>
         </div>
         <div className="quota">
           {freemiumUnlocked() ? "Dev" : plan === "pro" ? "Pro" : "Free"}

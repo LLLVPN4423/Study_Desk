@@ -2,8 +2,8 @@
 
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
-**Last updated:** 2026-12-04 (time/plan byLevel builders)
-**HEAD at last note:** `a38c7be`
+**Last updated:** 2026-12-05 (Cozy UI + Next 16.5 security)
+**HEAD at last note:** *(pending commit)*
 
 ---
 
@@ -92,6 +92,14 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 ---
 
 ## Changelog
+
+### 2026-12-05 — Cozy Modern UI + Desk/Learn polish (ship)
+- **Why:** Calm personal learning space: true light/dark, responsive shell, Focus/Tasks polish; deploy with security upgrade.
+- **Theme:** Light `#F8F7F3` / sage; `night` `#202923`; FOUC boot + system preference; AppShell Dark/Light; tablet/mobile bottom nav ≤900px primary-4.
+- **Polish:** Desk Focus/Tasks chip rows; Learn display titles / today panel; design-system Cursor rule.
+- **Files:** `globals.css`, `storage-keys.ts`, `desk-store.ts`, `AppShell.tsx`, `layout.tsx`, `BgColorPicker.tsx`, `desk/page.tsx`, `learn/page.tsx`, `learn/library/page.tsx`, `.cursor/rules/design-system.mdc`, `CONTEXT.md`
+- **Gates:** `tsc`; browser 390/768/1280 night mode OK.
+- **Related:** Next **16.5.0** via PR #1 (`ea2f7cf`) merged separately.
 
 ### 2026-12-04 — econ-basics, critical, ai-intro byLevel builders
 - **Why:** Discovery packs with age-band pedagogy (L1–L3), practice + checks; preserve original unit ids from flat JSON.

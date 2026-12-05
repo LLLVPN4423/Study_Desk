@@ -603,13 +603,13 @@ function DeskContent({ userName }: { userName: string }) {
 
   return (
     <div className="page">
-      <div className="page-head">
+      <div className="page-head desk-welcome">
         <div>
           <p className="eyebrow">{dateLabel(lang)}</p>
-          <h1>
+          <h1 className="display-title">
             {greeting(lang)}, {userName.split(" ")[0]}.
           </h1>
-          <p>{t("deskIntro")}</p>
+          <p className="lede">{t("deskIntro")}</p>
         </div>
         <div className="quota">
           {t("freePlan")}
@@ -793,7 +793,7 @@ function DeskContent({ userName }: { userName: string }) {
               update({ ...desk, scheduleTitle, schedule })
             }
           />
-          <section>
+          <section className="desk-tasks">
             <div className="section-head">
               <h2>{t("tasks")}</h2>
               <button className="text-button" type="button" onClick={addTask}>
@@ -805,11 +805,14 @@ function DeskContent({ userName }: { userName: string }) {
                 <p className="empty-hint">{t("noTasks")}</p>
               ) : (
                 desk.tasks.map((t) => (
-                  <div className="task-row-wrap" key={t.id}>
+                  <div
+                    className={"task-row-wrap" + (t.done ? " is-done" : "")}
+                    key={t.id}
+                  >
                     <label className="task-row">
                       <input type="checkbox" checked={t.done} onChange={() => toggleTask(t.id)} />
                       <span>
-                        <strong style={{ textDecoration: t.done ? "line-through" : "none" }}>
+                        <strong className={t.done ? "task-title done" : "task-title"}>
                           {t.title}
                         </strong>
                         <small>{t.due}</small>
@@ -828,10 +831,10 @@ function DeskContent({ userName }: { userName: string }) {
               )}
             </div>
           </section>
-          <section className="focus">
+          <section className="focus desk-focus">
             <div className="section-head">
               <h2>{t("focus")}</h2>
-              <span>{timerLabel}</span>
+              <span className="focus-status">{timerLabel}</span>
             </div>
             <div className="focus-presets">
               {FOCUS_PRESETS_MIN.map((m) => (

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Figtree, Fraunces, JetBrains_Mono, Noto_Sans_JP } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import { Providers } from "@/components/Providers";
 
@@ -37,13 +38,21 @@ export const metadata: Metadata = {
     "Bàn học song ngữ JP/EN — desk, SRS, culture. Unofficial practice. Chạy local miễn phí.",
 };
 
+const themeBoot = `(function(){try{var k="studydesk.theme";var t=localStorage.getItem(k);if(!t){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"night":"paper";}if(t!=="paper"&&t!=="moss"&&t!=="night")t="paper";var d=document.documentElement;d.dataset.theme=t;if(t==="night"){d.dataset.bgTone="dark";d.dataset.colorMode="dark";}else{d.dataset.colorMode="light";}}catch(e){}})();`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
       lang="vi"
       className={`${figtree.variable} ${fraunces.variable} ${jetbrains.variable} ${notoJp.variable}`}
+      suppressHydrationWarning
     >
       <body className="app-root">
+        <Script
+          id="theme-boot"
+          strategy="beforeInteractive"
+          dangerouslySetInnerHTML={{ __html: themeBoot }}
+        />
         <Providers>{children}</Providers>
       </body>
     </html>

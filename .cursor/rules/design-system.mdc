@@ -1,0 +1,31 @@
+---
+description: Cozy Modern Workspace design system for Study Desk UI
+alwaysApply: true
+---
+
+# Study Desk — Cozy Modern Workspace
+
+Identity: calm personal learning space — warm, clear, modern, focused. Not SaaS-purple, not childish game UI, not cold enterprise.
+
+## Tokens (use CSS variables, do not hardcode)
+
+Light (`paper` / default): `--bg #F8F7F3`, `--paper #FFF`, `--surface #F1F0EA`, `--accent #788B70`, `--warm #8A7563`, `--ink #292D2A`, `--muted #747A72`.
+
+Dark (`night`): `--bg #202923`, `--paper #29332C`, `--surface #344038`, `--accent #A6B99D`, `--warm #D5C6AE`, `--ink #E9EAE3`.
+
+Theme via `html[data-theme=paper|moss|night]` and `data-bg-tone`. Toggle persists in desk state + `studydesk.theme`. Respect `prefers-color-scheme` when unset (boot script).
+
+## UI rules
+
+- Moderate radius (`--radius` ~14px), soft shadows, restrained borders.
+- Prefer semantic tokens (`var(--paper)`, `var(--ink)`, …).
+- No glassmorphism everywhere, no heavy gradients, no card-in-card clutter.
+- Typography: Figtree UI + Fraunces for selected learning titles only.
+- Mobile: bottom primary nav (Desk/Learn/Culture/Settings); secondary links via Settings/Help; theme toggle stays reachable.
+- Learning library: stepped lessons, age levels, discovery structure — preserve byLevel content and progress ids.
+
+## Do not
+
+- Invert light CSS for dark mode.
+- Rebuild the app or break auth/local-first storage.
+- Commit/push/deploy unless the user asks.

@@ -67,11 +67,13 @@ function LibraryIndex() {
           {lang === "en" ? "← Learn" : "← Học"}
         </Link>
       </p>
-      <h1>{lang === "en" ? "Skills libraries" : "Thư viện kỹ năng"}</h1>
-      <p style={{ color: "var(--muted)", margin: "8px 0 12px" }}>
+      <h1 className="display-title">
+        {lang === "en" ? "Skills libraries" : "Thư viện kỹ năng"}
+      </h1>
+      <p className="lede" style={{ color: "var(--muted)", margin: "8px 0 12px" }}>
         {lang === "en"
-          ? "Learn through discovery — short stories, practice, cards, and gentle checks. Ages 7–16. Local only."
-          : "Học qua khám phá — chuyện ngắn, thực hành, thẻ ghi nhớ và kiểm tra nhẹ. 7–16 tuổi. Chỉ trên máy."}
+          ? "A calm shelf for discovery learning — stories, practice, cards, gentle checks. Ages 7–16. Local only."
+          : "Kệ học êm dịu: khám phá qua chuyện, thực hành, thẻ và kiểm tra nhẹ. 7–16 tuổi. Chỉ trên máy."}
       </p>
 
       <div className="skills-age-picker" role="group" aria-label="Age level">

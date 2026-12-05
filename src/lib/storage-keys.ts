@@ -23,10 +23,11 @@ export type BgGradient = {
   angle: number;
 };
 
+/** Solid desk backgrounds — night is a true dark cozy workspace. */
 export const THEME_SOLID: Record<ThemeId, string> = {
-  paper: "#f7f7f5",
-  moss: "#eef5f0",
-  night: "#eef1f6",
+  paper: "#F8F7F3",
+  moss: "#DDE8DC",
+  night: "#202923",
 };
 
 export const WALLPAP_CUSTOM_KEY = "wallpaper:custom";

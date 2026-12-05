@@ -173,7 +173,16 @@ function scrubDesignSeeds(state: DeskState): DeskState {
       ? state.theme
       : "paper";
   const bgMode: BgMode = state.bgMode === "gradient" ? "gradient" : "solid";
-  const bgSolid = normalizeHex(state.bgSolid, THEME_SOLID[theme]);
+  // Migrate legacy "night" that was still a light blue desk tint → true dark
+  let bgSolid = normalizeHex(state.bgSolid, THEME_SOLID[theme]);
+  if (theme === "night") {
+    const h = bgSolid.slice(1);
+    const r = parseInt(h.slice(0, 2), 16) / 255;
+    const g = parseInt(h.slice(2, 4), 16) / 255;
+    const b = parseInt(h.slice(4, 6), 16) / 255;
+    const lum = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+    if (lum >= 0.45) bgSolid = THEME_SOLID.night;
+  }
   const g = state.bgGradient;
   const bgGradient: BgGradient = {
     a: normalizeHex(g?.a, DEFAULT_BG_GRADIENT.a),
@@ -532,7 +541,9 @@ export function applyBgAppearance(
   root.dataset.bgTone = baseLum < 0.45 ? "dark" : "light";
 
   const theme = themeFromSolid(solid);
-  root.dataset.theme = theme === "paper" ? "" : theme;
+  // Keep data-theme set for all ids so CSS dark tokens apply for night
+  root.dataset.theme = theme;
+  root.dataset.colorMode = theme === "night" || baseLum < 0.45 ? "dark" : "light";
   try {
     localStorage.setItem(STORAGE_KEYS.theme, theme);
     localStorage.setItem(STORAGE_KEYS.wallpaper, wall);

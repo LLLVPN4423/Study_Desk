@@ -2,10 +2,16 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { Icon } from "./Icon";
 import { ProductTour } from "./ProductTour";
-import { hydrateBgAppearance, loadDesk } from "@/lib/desk-store";
+import {
+  applyBgAppearance,
+  hydrateBgAppearance,
+  loadDesk,
+  saveDeskMetadata,
+} from "@/lib/desk-store";
+import { THEME_SOLID, type ThemeId } from "@/lib/storage-keys";
 import { useI18n } from "@/lib/i18n";
 
 export function AppShell({
@@ -18,10 +24,28 @@ export function AppShell({
   const pathname = usePathname();
   const { t, lang, setLang } = useI18n();
   const initial = userName.trim().charAt(0).toUpperCase() || "Y";
+  const [theme, setTheme] = useState<ThemeId>("paper");
 
   useEffect(() => {
-    void hydrateBgAppearance(loadDesk());
+    const desk = loadDesk();
+    setTheme(desk.theme);
+    void hydrateBgAppearance(desk);
   }, []);
+
+  function toggleTheme() {
+    const desk = loadDesk();
+    const next: ThemeId = desk.theme === "night" ? "paper" : "night";
+    const updated = {
+      ...desk,
+      theme: next,
+      bgMode: "solid" as const,
+      bgSolid: THEME_SOLID[next],
+      wallpaper: "none" as const,
+    };
+    saveDeskMetadata(updated);
+    applyBgAppearance(updated);
+    setTheme(next);
+  }
 
   const items = [
     {
@@ -30,6 +54,7 @@ export function AppShell({
       icon: "desk" as const,
       tour: "desk",
       active: pathname.startsWith("/desk"),
+      primary: true,
     },
     {
       href: "/learn",
@@ -37,6 +62,7 @@ export function AppShell({
       icon: "learn" as const,
       tour: "learn",
       active: pathname.startsWith("/learn"),
+      primary: true,
     },
     {
       href: "/culture",
@@ -44,6 +70,7 @@ export function AppShell({
       icon: "layers" as const,
       tour: "culture",
       active: pathname.startsWith("/culture"),
+      primary: true,
     },
     {
       href: "/rooms",
@@ -51,6 +78,7 @@ export function AppShell({
       icon: "audio" as const,
       tour: "rooms",
       active: pathname.startsWith("/rooms"),
+      primary: false,
     },
     {
       href: "/help",
@@ -58,6 +86,7 @@ export function AppShell({
       icon: "book" as const,
       tour: "help",
       active: pathname.startsWith("/help"),
+      primary: false,
     },
     {
       href: "/settings",
@@ -65,6 +94,7 @@ export function AppShell({
       icon: "settings" as const,
       tour: "settings",
       active: pathname.startsWith("/settings"),
+      primary: true,
     },
   ];
 
@@ -79,7 +109,10 @@ export function AppShell({
             <Link
               key={item.href}
               href={item.href}
-              className={item.active ? "active" : ""}
+              className={
+                (item.active ? "active" : "") +
+                (item.primary ? " nav-primary" : " nav-secondary")
+              }
               data-tour={item.tour}
             >
               <Icon name={item.icon} />
@@ -88,6 +121,17 @@ export function AppShell({
           ))}
         </nav>
         <div className="sidebar-bottom">
+          <button
+            type="button"
+            className="theme-toggle"
+            onClick={toggleTheme}
+            title={theme === "night" ? "Light mode" : "Dark mode"}
+            aria-label={
+              theme === "night" ? "Switch to light mode" : "Switch to dark mode"
+            }
+          >
+            {theme === "night" ? "Light" : "Dark"}
+          </button>
           <button
             type="button"
             className="lang-toggle"
