@@ -2,8 +2,8 @@
 
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
-**Last updated:** 2026-12-08 (Culture focused region list layout)
-**HEAD at last note:** `f766ec9`
+**Last updated:** 2026-12-08 (Culture split pane + filter menu)
+**HEAD at last note:** `d7ff4cd`
 
 ---
 
@@ -93,11 +93,15 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 
 ## Changelog
 
-### 2026-12-08 — Culture focused region list (map select)
-- **Why:** Chọn vùng trên map: JP nhốt thẻ trong cột hẹp; CN tags chủ đề phình to che hết danh sách.
-- **Change:** Focused = map + hero slim phía trên, **danh sách thẻ full-width** bên dưới; chủ đề dùng `<select>` khi focused / >8 theme; theme pool theo vùng; bỏ side-pane scroll tù.
+### 2026-12-08 — Culture split pane + compact filter
+- **Why:** Muốn giữ map trái / thẻ phải khi chọn vùng; tags không được phình che list — gom vào nút Lọc + search gọn ngang.
+- **Change:** Focused grid trái–phải lại; hero slim; toolbar `search + filter icon` (panel chủ đề); theme theo vùng; responsive stack ≤900px; ẩn intro khi focused.
 - **Files:** `culture/page.tsx`, `globals.css`, `CONTEXT.md`
 - **Gates:** `tsc`
+
+### 2026-12-08 — Culture focused region list (map select)
+- **Why:** Chọn vùng trên map: JP nhốt thẻ trong cột hẹp; CN tags chủ đề phình to che hết danh sách.
+- **Change:** (superseded) full-width list + select — thay bằng split pane + filter menu.
 - **Commit:** `f766ec9`
 
 ### 2026-12-08 — Culture cards responsive redesign

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { Suspense, useEffect, useMemo, useState } from "react";
+import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { AppShell } from "@/components/AppShell";
 import { ChinaRegionMap } from "@/components/ChinaRegionMap";
 import { JapanRegionMap } from "@/components/JapanRegionMap";
@@ -23,7 +23,6 @@ import {
 } from "@/data/japan-regions";
 import {
   listCultureStories,
-  regionDeskHook,
   type CultureStory,
 } from "@/lib/culture-desk";
 import { listCultureCnStories, type CultureCnStory } from "@/lib/culture-cn-desk";
@@ -213,6 +212,8 @@ function CultureContent() {
   const [theme, setTheme] = useState<string>("all");
   const [region, setRegion] = useState<AnyRegionId | "all">("all");
   const [banner, setBanner] = useState<string | null>(null);
+  const [filterOpen, setFilterOpen] = useState(false);
+  const filterRef = useRef<HTMLDivElement | null>(null);
   const focused = region !== "all";
   const focusItemId = Number(searchParams.get("item") || "");
 
@@ -252,6 +253,26 @@ function CultureContent() {
   useEffect(() => {
     if (theme !== "all" && !allThemes.includes(theme)) setTheme("all");
   }, [allThemes, theme]);
+
+  useEffect(() => {
+    setFilterOpen(false);
+  }, [region, locale]);
+
+  useEffect(() => {
+    if (!filterOpen) return;
+    function onDoc(e: MouseEvent) {
+      if (!filterRef.current?.contains(e.target as Node)) setFilterOpen(false);
+    }
+    function onKey(e: KeyboardEvent) {
+      if (e.key === "Escape") setFilterOpen(false);
+    }
+    document.addEventListener("mousedown", onDoc);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onDoc);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [filterOpen]);
 
   const jpCounts = useMemo(() => {
     const c: Partial<Record<RegionId, number>> = {};
@@ -311,91 +332,100 @@ function CultureContent() {
       : null;
   const regionLabel = activeJp?.nameVi || activeCn?.nameVi || "Toàn quốc";
 
-  const search = (
-    <label className="culture-search">
-      {locale === "cn"
-        ? "Tìm theo tên VI / ZH, chủ đề hoặc vùng"
-        : "Tìm theo tên VI / JP, chủ đề hoặc tỉnh"}
-      <input
-        value={q}
-        onChange={(e) => setQ(e.target.value)}
-        placeholder={
-          locale === "cn"
-            ? "vd. Trường Thành, Tây Hồ, Tô Châu…"
-            : "vd. trà, Kamakura, Kyoto, tơ lụa…"
-        }
-      />
-    </label>
-  );
-
-  const useThemeSelect = focused || allThemes.length > 8;
-  const themeFilter = useThemeSelect ? (
-    <label className="culture-theme-select">
-      Chủ đề
-      <select
-        value={theme}
-        onChange={(e) => setTheme(e.target.value)}
-        aria-label="Lọc chủ đề"
-      >
-        <option value="all">Mọi chủ đề ({allThemes.length})</option>
-        {allThemes.map((th) => (
-          <option key={th} value={th}>
-            {th}
-          </option>
-        ))}
-      </select>
-    </label>
-  ) : (
-    <div className="culture-theme-filter" role="toolbar" aria-label="Lọc chủ đề">
-      <button
-        type="button"
-        className={theme === "all" ? "chip map-chip active" : "chip map-chip"}
-        onClick={() => setTheme("all")}
-      >
-        Mọi chủ đề
-      </button>
-      {allThemes.map((th) => (
-        <button
-          key={th}
-          type="button"
-          className={theme === th ? "chip map-chip active" : "chip map-chip"}
-          onClick={() => setTheme(th)}
-        >
-          {th}
-        </button>
-      ))}
+  const listToolbar = (
+    <div className="culture-list-toolbar">
+      <div className="culture-toolbar-row">
+        <label className="culture-search culture-search-compact">
+          <span className="sr-only">
+            {locale === "cn" ? "Tìm câu chuyện Trung" : "Tìm câu chuyện Nhật"}
+          </span>
+          <input
+            value={q}
+            onChange={(e) => setQ(e.target.value)}
+            placeholder={locale === "cn" ? "Tìm VI / ZH…" : "Tìm VI / JP…"}
+          />
+        </label>
+        <div className="culture-filter-menu" ref={filterRef}>
+          <button
+            type="button"
+            className={
+              "culture-filter-btn" +
+              (theme !== "all" || filterOpen ? " is-active" : "")
+            }
+            aria-expanded={filterOpen}
+            aria-haspopup="listbox"
+            aria-label="Lọc chủ đề"
+            onClick={() => setFilterOpen((v) => !v)}
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              aria-hidden
+            >
+              <path d="M4 5h16M7 12h10M10 19h4" />
+            </svg>
+            <span className="culture-filter-btn-label">Lọc</span>
+            {theme !== "all" ? (
+              <span className="culture-filter-dot" aria-hidden />
+            ) : null}
+          </button>
+          {filterOpen ? (
+            <div className="culture-filter-panel" role="listbox" aria-label="Chủ đề">
+              <button
+                type="button"
+                role="option"
+                aria-selected={theme === "all"}
+                className={theme === "all" ? "is-active" : ""}
+                onClick={() => {
+                  setTheme("all");
+                  setFilterOpen(false);
+                }}
+              >
+                Mọi chủ đề
+              </button>
+              {allThemes.map((th) => (
+                <button
+                  key={th}
+                  type="button"
+                  role="option"
+                  aria-selected={theme === th}
+                  className={theme === th ? "is-active" : ""}
+                  onClick={() => {
+                    setTheme(th);
+                    setFilterOpen(false);
+                  }}
+                >
+                  {th}
+                </button>
+              ))}
+            </div>
+          ) : null}
+        </div>
+      </div>
+      <p className="culture-filter-status culture-filter-status-compact">
+        <strong>{regionLabel}</strong>
+        {theme !== "all" ? <> · {theme}</> : null}
+        {q.trim() ? <> · “{q.trim()}”</> : null}
+        {" · "}
+        {filtered.length} câu chuyện
+      </p>
     </div>
-  );
-
-  const filterStatus = (
-    <p className="culture-filter-status">
-      Đang xem: <strong>{regionLabel}</strong>
-      {theme !== "all" ? (
-        <>
-          {" "}
-          · chủ đề <strong>{theme}</strong>
-        </>
-      ) : null}
-      {q.trim() ? (
-        <>
-          {" "}
-          · lọc “{q.trim()}”
-        </>
-      ) : null}
-      {" · "}
-      {filtered.length} câu chuyện
-    </p>
   );
 
   const cards = (
     <>
-      <div className="culture-grid">
+      <div className={"culture-grid" + (focused ? " is-side" : "")}>
         {filtered.map((i) => (
           <CultureCard
             key={`${locale}-${i.id}`}
             i={i}
             locale={locale}
-            compact={false}
+            compact={focused}
             highlight={i.id === focusItemId}
             onAdded={(msg) => setBanner(msg)}
           />
@@ -408,6 +438,44 @@ function CultureContent() {
       ) : null}
     </>
   );
+
+  const regionHero = activeJp ? (
+    <div className="culture-region-hero culture-region-hero-slim">
+      <div className="culture-region-hero-top">
+        <div>
+          <p className="eyebrow" lang="ja">
+            {activeJp.nameJa}
+          </p>
+          <h2>{activeJp.nameVi}</h2>
+        </div>
+        <button type="button" className="text-button" onClick={() => setRegion("all")}>
+          ← Toàn quốc
+        </button>
+      </div>
+      <p>{activeJp.blurbVi}</p>
+      <span className="culture-region-meta">
+        {jpCounts[activeJp.id] ?? 0} câu chuyện
+      </span>
+    </div>
+  ) : activeCn ? (
+    <div className="culture-region-hero culture-region-hero-slim">
+      <div className="culture-region-hero-top">
+        <div>
+          <p className="eyebrow" lang="zh-Hans">
+            {activeCn.nameZh}
+          </p>
+          <h2>{activeCn.nameVi}</h2>
+        </div>
+        <button type="button" className="text-button" onClick={() => setRegion("all")}>
+          ← Toàn quốc
+        </button>
+      </div>
+      <p>{activeCn.blurbVi}</p>
+      <span className="culture-region-meta">
+        {cnCounts[activeCn.id] ?? 0} câu chuyện
+      </span>
+    </div>
+  ) : null;
 
   return (
     <div className={`page culture-page ${focused ? "is-focused" : ""}`}>
@@ -513,71 +581,39 @@ function CultureContent() {
           locale === "cn" ? " culture-stage-cn" : ""
         }`}
       >
-        <div className={focused ? "culture-focused-top" : undefined}>
-          <div className="culture-map-pane">
-            {locale === "jp" ? (
-              <JapanRegionMap
-                selected={region === "all" ? "all" : (region as RegionId)}
-                onSelect={setRegion}
-                counts={jpCounts}
-                compact={focused}
-              />
-            ) : (
-              <ChinaRegionMap
-                selected={region === "all" ? "all" : (region as ChinaRegionId)}
-                onSelect={setRegion}
-                counts={cnCounts}
-                compact={focused}
-              />
-            )}
-          </div>
-
-          {focused && activeJp ? (
-            <aside className="culture-region-hero culture-region-hero-slim">
-              <p className="eyebrow" lang="ja">
-                {activeJp.nameJa}
-              </p>
-              <h2>{activeJp.nameVi}</h2>
-              <p>{activeJp.blurbVi}</p>
-              <p className="culture-region-desk">{regionDeskHook(activeJp.id)}</p>
-              <span className="culture-region-meta">
-                {jpCounts[activeJp.id] ?? 0} câu chuyện · {activeJp.prefectures.length} tỉnh
-              </span>
-              <button type="button" className="text-button" onClick={() => setRegion("all")}>
-                ← Về toàn quốc
-              </button>
-            </aside>
-          ) : null}
-
-          {focused && activeCn ? (
-            <aside className="culture-region-hero culture-region-hero-slim">
-              <p className="eyebrow" lang="zh-Hans">
-                {activeCn.nameZh}
-              </p>
-              <h2>{activeCn.nameVi}</h2>
-              <p>{activeCn.blurbVi}</p>
-              <p className="culture-region-desk">
-                Góc Study Desk: đọc tên di sản Hán → pinyin → thêm thẻ track ZH.
-              </p>
-              <span className="culture-region-meta">
-                {cnCounts[activeCn.id] ?? 0} câu chuyện · {activeCn.areasEn.length} tỉnh/vùng
-              </span>
-              <button type="button" className="text-button" onClick={() => setRegion("all")}>
-                ← Về toàn quốc
-              </button>
-            </aside>
-          ) : null}
+        <div className="culture-map-pane">
+          {locale === "jp" ? (
+            <JapanRegionMap
+              selected={region === "all" ? "all" : (region as RegionId)}
+              onSelect={setRegion}
+              counts={jpCounts}
+              compact={focused}
+            />
+          ) : (
+            <ChinaRegionMap
+              selected={region === "all" ? "all" : (region as ChinaRegionId)}
+              onSelect={setRegion}
+              counts={cnCounts}
+              compact={focused}
+            />
+          )}
         </div>
+
+        {focused ? (
+          <aside className="culture-side-pane">
+            {regionHero}
+            {listToolbar}
+            <div className="culture-side-scroll">{cards}</div>
+          </aside>
+        ) : null}
       </div>
 
-      <div className={`culture-below${focused ? " is-region-list" : ""}`}>
-        <div className="culture-list-tools">
-          {search}
-          {themeFilter}
-          {filterStatus}
+      {!focused ? (
+        <div className="culture-below">
+          {listToolbar}
+          {cards}
         </div>
-        {cards}
-      </div>
+      ) : null}
 
       <p className="culture-attrib">
         {locale === "cn"
