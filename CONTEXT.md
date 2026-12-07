@@ -2,8 +2,8 @@
 
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
-**Last updated:** 2026-12-05 (Cozy UI + Next 16.5 security)
-**HEAD at last note:** `fc433a9`
+**Last updated:** 2026-12-07 (Culture desk layer + geo map)
+**HEAD at last note:** *(pending push)*
 
 ---
 
@@ -92,6 +92,34 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 ---
 
 ## Changelog
+
+### 2026-12-07 — Culture Study Desk editorial layer + UI
+- **Why:** Don’t only mirror foreign heritage links — reframe into Study Desk learning assets.
+- **Layer:** `culture-desk-layer.json` (themes, tipVi, angleVi) + `culture-desk.ts`; featured story; theme filter; richer cards; region desk hooks.
+- **Also:** Geographic map paths + library card grid fix (prior).
+- **Files:** `culture/page.tsx`, `culture-desk.ts`, `culture-desk-layer.json`, `build-culture-desk-layer.mjs`, `JapanRegionMap.tsx`, `japan-region-paths.json`, `rebuild-japan-region-paths.mjs`, `globals.css`, `i18n.tsx`, `learn/library/page.tsx`, `CONTEXT.md`
+- **Gates:** `tsc`
+
+### 2026-12-07 — Geographic Japan map paths (not blocky)
+- **Why:** User wants real map silhouette, not hard rectangle regions.
+- **Changes:** Rebuild paths from `dataofjapan/land` prefecture GeoJSON → 8 regions; coastline detail; atlas sea styling.
+- **Files:** `scripts/rebuild-japan-region-paths.mjs`, `japan-region-paths.json`, `JapanRegionMap.tsx`, `globals.css`, `CONTEXT.md`
+- **Source:** keep `tmp/map-src/japan.geojson` local (not committed); regenerate with rebuild script.
+
+### 2026-12-07 — Culture interactive region map
+- **Why:** Want choropleth “thao tác vùng” — clear tap targets, hover, count badges — not satellite pins.
+- **Changes:** Hover/selected region fills; circle count badges; keyboard focus; live focus banner; chip↔map hover sync.
+- **Files:** `JapanRegionMap.tsx`, `globals.css`, `CONTEXT.md`
+
+### 2026-12-07 — Culture Japan map visual polish
+- **Why:** Map looked harsh (neon select, muddy stroked labels, cold satellite chrome).
+- **Changes:** Cozy sea/sage select glow; label plates; warm pins; chip counts; focus banner; softer dim; terrain tints.
+- **Files:** `JapanRegionMap.tsx`, `globals.css`, `japan-regions.ts`, `CONTEXT.md`
+
+### 2026-12-07 — Fix skills library card layout
+- **Why:** Hub cards used Learn `.action-grid` flex-row, so title/blurb/meta became tiny columns.
+- **Fix:** `skills-library-grid` + stacked `.skills-library-card`; defensive column flex for `.action-card` inside action-grid.
+- **Files:** `learn/library/page.tsx`, `globals.css`, `CONTEXT.md`
 
 ### 2026-12-05 — Cozy Modern UI + Desk/Learn polish (ship)
 - **Why:** Calm personal learning space: true light/dark, responsive shell, Focus/Tasks polish; deploy with security upgrade.

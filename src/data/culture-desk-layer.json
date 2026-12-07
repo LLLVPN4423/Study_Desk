@@ -1,0 +1,491 @@
+{
+  "version": 1,
+  "attribution": "Study Desk editorial layer (themes, learner tips). Story titles/descriptions adapted in Vietnamese from Japan Heritage seed (MIT / code4fukui).",
+  "byId": {
+    "1": {
+      "themes": [
+        "Tâm linh",
+        "Thành phố",
+        "Đường xưa"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Di sản giáo dục thời cận đại” — gắn tâm linh với địa danh quanh 茨城, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "2": {
+      "themes": [
+        "Thủ công",
+        "Phụ nữ"
+      ],
+      "tipVi": "Học JP: ghi tên nghề + một vật liệu → ôn như từ vựng đời sống.",
+      "angleVi": "Góc Study Desk: đọc chậm “Kakaa tenka — chuyện tơ lụa Gunma” — gắn thủ công với địa danh quanh 群馬, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "3": {
+      "themes": [
+        "Thủ công",
+        "Tâm linh",
+        "Thành phố"
+      ],
+      "tipVi": "Học JP: ghi tên nghề + một vật liệu → ôn như từ vựng đời sống.",
+      "angleVi": "Góc Study Desk: đọc chậm “Văn hóa thị dân Takaoka (Toyama)” — gắn thủ công với địa danh quanh 富山, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "4": {
+      "themes": [
+        "Biển",
+        "Thủ công",
+        "Tâm linh"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Bán đảo Noto — lễ hội Kiriko” — gắn biển với địa danh quanh 石川, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "5": {
+      "themes": [
+        "Biển",
+        "Thành phố",
+        "Đường xưa"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Wakasa và đường cá thu” — gắn biển với địa danh quanh 福井, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "6": {
+      "themes": [
+        "Thành phố"
+      ],
+      "tipVi": "Học JP: nối tên thành/phố với kanji đã học → thêm thẻ gốc culture.",
+      "angleVi": "Góc Study Desk: đọc chậm “Thành thị Gifu thời Nobunaga” — gắn thành phố với địa danh quanh 岐阜, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "7": {
+      "themes": [
+        "Tâm linh",
+        "Thành phố",
+        "Đường xưa"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Saiku — kinh đô nữ tư tế” — gắn tâm linh với địa danh quanh 三重, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "8": {
+      "themes": [
+        "Tâm linh"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Hồ Biwa và cảnh quan nước” — gắn tâm linh với địa danh quanh 滋賀, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9": {
+      "themes": [
+        "Trà",
+        "Tâm linh",
+        "Đường xưa"
+      ],
+      "tipVi": "Học JP: đọc tên lò/trà to → thêm thẻ Desk (địa danh + 1 động từ lịch sự).",
+      "angleVi": "Góc Study Desk: đọc chậm “800 năm lịch sử trà Nhật” — gắn trà với địa danh quanh 京, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "10": {
+      "themes": [
+        "Di sản"
+      ],
+      "tipVi": "Học JP: nối tên thành/phố với kanji đã học → thêm thẻ gốc culture.",
+      "angleVi": "Góc Study Desk: đọc chậm “Điệu dân ca Dekansho (Hyogo)” — gắn di sản với địa danh quanh 兵庫, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "11": {
+      "themes": [
+        "Phụ nữ"
+      ],
+      "tipVi": "Học JP: chú ý cách xưng hô/vai trò trong câu chuyện → 1 thẻ ngữ cảnh.",
+      "angleVi": "Góc Study Desk: đọc chậm “Thời khai quốc — phụ nữ Asuka” — gắn phụ nữ với địa danh quanh 奈良, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "12": {
+      "themes": [
+        "Thủ công",
+        "Tâm linh"
+      ],
+      "tipVi": "Học JP: ghi tên nghề + một vật liệu → ôn như từ vựng đời sống.",
+      "angleVi": "Góc Study Desk: đọc chậm “Daisen — thanh tịnh lục căn” — gắn thủ công với địa danh quanh 鳥取, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "13": {
+      "themes": [
+        "Biển",
+        "Thành phố",
+        "Đường xưa"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Tsuwano xưa và nay” — gắn biển với địa danh quanh 島根, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "14": {
+      "themes": [
+        "Biển",
+        "Tâm linh",
+        "Đường xưa"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Onomichi — đô thị hộp cát ven kênh” — gắn biển với địa danh quanh 広島, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "15": {
+      "themes": [
+        "Biển",
+        "Tâm linh",
+        "Đường xưa"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Hành hương Shikoku (Henro)” — gắn biển với địa danh quanh 徳島, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "16": {
+      "themes": [
+        "Thành phố"
+      ],
+      "tipVi": "Học JP: nối tên thành/phố với kanji đã học → thêm thẻ gốc culture.",
+      "angleVi": "Góc Study Desk: đọc chậm “Kinh đô phía Tây thời cổ” — gắn thành phố với địa danh quanh 福岡, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "17": {
+      "themes": [
+        "Biển",
+        "Đất & lúa",
+        "Đảo"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Đảo biên giới Iki · Tsushima · Goto” — gắn biển với địa danh quanh 長崎, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "18": {
+      "themes": [
+        "Di sản"
+      ],
+      "tipVi": "Học JP: nối tên thành/phố với kanji đã học → thêm thẻ gốc culture.",
+      "angleVi": "Góc Study Desk: đọc chậm “700 năm dòng họ Sagara” — gắn di sản với địa danh quanh 熊本, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "19": {
+      "themes": [
+        "Thành phố"
+      ],
+      "tipVi": "Học JP: nối tên thành/phố với kanji đã học → thêm thẻ gốc culture.",
+      "angleVi": "Góc Study Desk: đọc chậm “Văn hóa Date của Masamune” — gắn thành phố với địa danh quanh 宮城, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "20": {
+      "themes": [
+        "Tâm linh",
+        "Đường xưa"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Hành trình tái sinh Dewa Sanzan” — gắn tâm linh với địa danh quanh 山形, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "21": {
+      "themes": [
+        "Biển",
+        "Tâm linh",
+        "Đường xưa"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Ba mươi ba Quan Âm Aizu” — gắn biển với địa danh quanh 福島, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "22": {
+      "themes": [
+        "Biển",
+        "Thành phố",
+        "Đường xưa"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Một con kênh mở tương lai” — gắn biển với địa danh quanh 福島, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "23": {
+      "themes": [
+        "Thành phố",
+        "Đường xưa"
+      ],
+      "tipVi": "Học JP: nối tên thành/phố với kanji đã học → thêm thẻ gốc culture.",
+      "angleVi": "Góc Study Desk: đọc chậm “Bốn phố Hokusō mang hồn Edo” — gắn thành phố với địa danh quanh 千葉, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "24": {
+      "themes": [
+        "Tâm linh",
+        "Thành phố"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Tín ngưỡng & dạo chơi dân Edo” — gắn tâm linh với địa danh quanh 神奈川, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "25": {
+      "themes": [
+        "Tâm linh",
+        "Thành phố",
+        "Đường xưa"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Iza, Kamakura!” — gắn tâm linh với địa danh quanh 神奈川, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "26": {
+      "themes": [
+        "Thủ công"
+      ],
+      "tipVi": "Học JP: ghi tên nghề + một vật liệu → ôn như từ vựng đời sống.",
+      "angleVi": "Góc Study Desk: đọc chậm “Đồ gốm ngọn lửa sông Shinano” — gắn thủ công với địa danh quanh 新潟, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "27": {
+      "themes": [
+        "Thủ công"
+      ],
+      "tipVi": "Học JP: ghi tên nghề + một vật liệu → ôn như từ vựng đời sống.",
+      "angleVi": "Góc Study Desk: đọc chậm “Komatsu — câu chuyện ngọc” — gắn thủ công với địa danh quanh 石川, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "28": {
+      "themes": [
+        "Thành phố",
+        "Đường xưa",
+        "Đất & lúa"
+      ],
+      "tipVi": "Học JP: nối tên thành/phố với kanji đã học → thêm thẻ gốc culture.",
+      "angleVi": "Góc Study Desk: đọc chậm “Đường Kiso giữa núi” — gắn thành phố với địa danh quanh 長野, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "29": {
+      "themes": [
+        "Thủ công",
+        "Tâm linh"
+      ],
+      "tipVi": "Học JP: ghi tên nghề + một vật liệu → ôn như từ vựng đời sống.",
+      "angleVi": "Góc Study Desk: đọc chậm “Tay nghề & tâm Hida” — gắn thủ công với địa danh quanh 岐阜, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "30": {
+      "themes": [
+        "Biển",
+        "Tâm linh",
+        "Đất & lúa"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Awaji — đảo khai sinh quốc gia” — gắn biển với địa danh quanh 兵庫, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "31": {
+      "themes": [
+        "Đất & lúa"
+      ],
+      "tipVi": "Học JP: từ nông nghiệp/đất thường gặp N5–N4 — thêm 2 thẻ từ câu chuyện.",
+      "angleVi": "Góc Study Desk: đọc chậm “Sống cùng rừng (Nara)” — gắn đất & lúa với địa danh quanh 奈良, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "32": {
+      "themes": [
+        "Biển",
+        "Tâm linh"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Sống cùng cá voi” — gắn biển với địa danh quanh 和歌山, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "33": {
+      "themes": [
+        "Di sản"
+      ],
+      "tipVi": "Học JP: nối tên thành/phố với kanji đã học → thêm thẻ gốc culture.",
+      "angleVi": "Góc Study Desk: đọc chậm “Chợ bò ngựa Daisen” — gắn di sản với địa danh quanh 鳥取, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "34": {
+      "themes": [
+        "Biển",
+        "Thủ công",
+        "Tâm linh"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Fudoki lò thép Tatara Izumo” — gắn biển với địa danh quanh 島根, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "35": {
+      "themes": [
+        "Biển",
+        "Thành phố",
+        "Đảo"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Bốn căn cứ hải quân Meiji” — gắn biển với địa danh quanh 神奈川, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "36": {
+      "themes": [
+        "Biển",
+        "Đảo"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Quần đảo Geiyo — căn cứ “hải tặc”” — gắn biển với địa danh quanh 広島, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "37": {
+      "themes": [
+        "Thủ công",
+        "Đất & lúa"
+      ],
+      "tipVi": "Học JP: ghi tên nghề + một vật liệu → ôn như từ vựng đời sống.",
+      "angleVi": "Góc Study Desk: đọc chậm “Hizen — quê hương sứ Nhật” — gắn thủ công với địa danh quanh 佐賀, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "38": {
+      "themes": [
+        "Biển",
+        "Thủ công",
+        "Tâm linh"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Esashi tháng Năm — không kém Edo” — gắn biển với địa danh quanh 北海, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "39": {
+      "themes": [
+        "Biển",
+        "Thành phố",
+        "Đất & lúa"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Giấc mơ vượt sóng Kitamaebune” — gắn biển với địa danh quanh 北海, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "40": {
+      "themes": [
+        "Thủ công",
+        "Thành phố"
+      ],
+      "tipVi": "Học JP: ghi tên nghề + một vật liệu → ôn như từ vựng đời sống.",
+      "angleVi": "Góc Study Desk: đọc chậm “Tơ lụa gắn samurai” — gắn thủ công với địa danh quanh 山形, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "41": {
+      "themes": [
+        "Thành phố"
+      ],
+      "tipVi": "Học JP: nối tên thành/phố với kanji đã học → thêm thẻ gốc culture.",
+      "angleVi": "Góc Study Desk: đọc chậm “Gyoda — phố kho tất tabi” — gắn thành phố với địa danh quanh 埼玉, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "42": {
+      "themes": [
+        "Di sản"
+      ],
+      "tipVi": "Học JP: nối tên thành/phố với kanji đã học → thêm thẻ gốc culture.",
+      "angleVi": "Góc Study Desk: đọc chậm “Làng ninja Iga · Koka” — gắn di sản với địa danh quanh 三重, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "43": {
+      "themes": [
+        "Biển",
+        "Thủ công"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Hành lang chirimen Tango” — gắn biển với địa danh quanh 京, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "44": {
+      "themes": [
+        "Thành phố",
+        "Đường xưa"
+      ],
+      "tipVi": "Học JP: nối tên thành/phố với kanji đã học → thêm thẻ gốc culture.",
+      "angleVi": "Góc Study Desk: đọc chậm “Quốc lộ cổ nhất Nhật” — gắn thành phố với địa danh quanh 大阪, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "45": {
+      "themes": [
+        "Đường xưa"
+      ],
+      "tipVi": "Học JP: nhớ 1 địa danh trên đường xưa → dùng làm flashcard lộ trình.",
+      "angleVi": "Góc Study Desk: đọc chậm “Đường xe ngựa bạc Bantan” — gắn đường xưa với địa danh quanh 兵庫, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "46": {
+      "themes": [
+        "Biển",
+        "Tâm linh",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Wakanoura — kho tuyệt cảnh” — gắn biển với địa danh quanh 和歌山, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "47": {
+      "themes": [
+        "Thủ công"
+      ],
+      "tipVi": "Học JP: ghi tên nghề + một vật liệu → ôn như từ vựng đời sống.",
+      "angleVi": "Góc Study Desk: đọc chậm “Yuasa — cái nôi nước tương” — gắn thủ công với địa danh quanh 和歌山, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "48": {
+      "themes": [
+        "Biển",
+        "Tâm linh",
+        "Đảo"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Izumo — thánh địa nơi mặt trời lặn” — gắn biển với địa danh quanh 島根, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "49": {
+      "themes": [
+        "Thủ công",
+        "Thành phố",
+        "Đảo"
+      ],
+      "tipVi": "Học JP: ghi tên nghề + một vật liệu → ôn như từ vựng đời sống.",
+      "angleVi": "Góc Study Desk: đọc chậm “Kurashiki — chuyện từ một bông bông” — gắn thủ công với địa danh quanh 岡山, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "50": {
+      "themes": [
+        "Biển",
+        "Thủ công"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Sáu lò cổ — dễ “phải lòng”” — gắn biển với địa danh quanh 福井, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "51": {
+      "themes": [
+        "Đường xưa",
+        "Đất & lúa"
+      ],
+      "tipVi": "Học JP: nhớ 1 địa danh trên đường xưa → dùng làm flashcard lộ trình.",
+      "angleVi": "Góc Study Desk: đọc chậm “Từ đường rừng đến lộ yuzu” — gắn đường xưa với địa danh quanh 高知, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "52": {
+      "themes": [
+        "Biển"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Eo biển Kanmon hoài cổ” — gắn biển với địa danh quanh 山口, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "53": {
+      "themes": [
+        "Tâm linh",
+        "Đất & lúa"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Hai nghìn năm trồng lúa” — gắn tâm linh với địa danh quanh 熊本, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "54": {
+      "themes": [
+        "Thành phố"
+      ],
+      "tipVi": "Học JP: nối tên thành/phố với kanji đã học → thêm thẻ gốc culture.",
+      "angleVi": "Góc Study Desk: đọc chậm “Du lãm Yabakei” — gắn thành phố với địa danh quanh 大分, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "55": {
+      "themes": [
+        "Biển",
+        "Tâm linh"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Ainu Kamikawa sống cùng Kamuy” — gắn biển với địa danh quanh 北海, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "56": {
+      "themes": [
+        "Tâm linh"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Chùa núi và văn hóa hoa safflower” — gắn tâm linh với địa danh quanh 山形, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "57": {
+      "themes": [
+        "Thủ công",
+        "Đường xưa",
+        "Đất & lúa"
+      ],
+      "tipVi": "Học JP: ghi tên nghề + một vật liệu → ôn như từ vựng đời sống.",
+      "angleVi": "Góc Study Desk: đọc chậm “Mê cung dưới lòng đất” — gắn thủ công với địa danh quanh 栃木, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "58": {
+      "themes": [
+        "Thành phố"
+      ],
+      "tipVi": "Học JP: nối tên thành/phố với kanji đã học → thêm thẻ gốc culture.",
+      "angleVi": "Góc Study Desk: đọc chậm “Tương lai do quý tộc Meiji vẽ” — gắn thành phố với địa danh quanh 栃木, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "59": {
+      "themes": [
+        "Thủ công",
+        "Tâm linh",
+        "Thành phố"
+      ],
+      "tipVi": "Học JP: ghi tên nghề + một vật liệu → ôn như từ vựng đời sống.",
+      "angleVi": "Góc Study Desk: đọc chậm “Inami — bảo tàng điêu khắc gỗ” — gắn thủ công với địa danh quanh 富山, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "60": {
+      "themes": [
+        "Thủ công",
+        "Đất & lúa"
+      ],
+      "tipVi": "Học JP: ghi tên nghề + một vật liệu → ôn như từ vựng đời sống.",
+      "angleVi": "Góc Study Desk: đọc chậm “Cảnh quan đồi nho” — gắn thủ công với địa danh quanh 山梨, rồi lưu thẻ để ôn cùng lộ trình JP."
+    }
+  }
+}

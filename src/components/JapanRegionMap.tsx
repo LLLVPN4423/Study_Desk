@@ -79,42 +79,46 @@ function regionFromTarget(target: EventTarget | null): RegionId | null {
   return null;
 }
 
-function MapPin({
+/** Count badge sitting on the region — clearer than a location pin. */
+function RegionBadge({
   x,
   y,
-  active,
   count,
+  active,
+  hovered,
   scale,
 }: {
   x: number;
   y: number;
-  active: boolean;
   count?: number;
+  active: boolean;
+  hovered: boolean;
   scale: number;
 }) {
-  const s = Math.max(0.55, Math.min(1.15, 0.9 / Math.sqrt(scale)));
+  const s = Math.max(0.7, Math.min(1.25, 1 / Math.sqrt(scale)));
+  const n = typeof count === "number" ? String(count) : "·";
   return (
     <g
-      className={`map-pin ${active ? "active" : ""}`}
+      className={
+        "map-region-badge" +
+        (active ? " active" : "") +
+        (hovered ? " hovered" : "")
+      }
       transform={`translate(${x} ${y}) scale(${s})`}
+      pointerEvents="none"
     >
-      <ellipse cx="0" cy="2" rx="7" ry="2.4" className="map-pin-shadow" />
-      <path
-        d="M0 -22 C-9 -22 -14 -15 -14 -8 C-14 2 0 14 0 14 S14 2 14 -8 C14 -15 9 -22 0 -22 Z"
-        className="map-pin-body"
-      />
-      <circle cx="0" cy="-10" r="5.2" className="map-pin-hole" />
-      {typeof count === "number" ? (
-        <text x="0" y="-8.5" className="map-pin-count">
-          {count}
-        </text>
-      ) : null}
+      <circle className="map-region-badge-ring" r="11.5" />
+      <circle className="map-region-badge-fill" r="9.5" />
+      <text className="map-region-badge-text" y="3.5">
+        {n}
+      </text>
     </g>
   );
 }
 
 export function JapanRegionMap({ selected, onSelect, counts, compact }: Props) {
   const [view, setView] = useState<View>(BASE);
+  const [hovered, setHovered] = useState<RegionId | null>(null);
   const viewRef = useRef(view);
   viewRef.current = view;
   const selectedRef = useRef(selected);
@@ -193,6 +197,8 @@ export function JapanRegionMap({ selected, onSelect, counts, compact }: Props) {
   }
 
   function onPointerMove(e: ReactPointerEvent<SVGSVGElement>) {
+    const id = regionFromTarget(e.target);
+    setHovered(id);
     const d = drag.current;
     if (!d || d.pointerId !== e.pointerId) return;
     const el = svgRef.current;
@@ -219,9 +225,13 @@ export function JapanRegionMap({ selected, onSelect, counts, compact }: Props) {
     if (id) toggleRegion(id);
   }
 
+  const selectedMeta =
+    selected === "all" ? null : REGIONS.find((r) => r.id === selected) || null;
+  const hoverMeta = hovered ? REGIONS.find((r) => r.id === hovered) : null;
+
   return (
-    <div className={`japan-map-wrap ${compact ? "is-compact" : ""}`}>
-      <div className="japan-map-toolbar">
+    <div className={`japan-map-wrap region-mode ${compact ? "is-compact" : ""}`}>
+      <div className="japan-map-toolbar" role="toolbar" aria-label="Chọn vùng">
         <button
           type="button"
           className={selected === "all" ? "chip map-chip active" : "chip map-chip"}
@@ -235,14 +245,44 @@ export function JapanRegionMap({ selected, onSelect, counts, compact }: Props) {
             type="button"
             className={selected === r.id ? "chip map-chip active" : "chip map-chip"}
             onClick={() => toggleRegion(r.id)}
+            onMouseEnter={() => setHovered(r.id)}
+            onMouseLeave={() => setHovered(null)}
+            onFocus={() => setHovered(r.id)}
+            onBlur={() => setHovered(null)}
           >
-            {r.nameShort}
-            {typeof counts[r.id] === "number" ? ` · ${counts[r.id]}` : ""}
+            <span className="map-chip-name">{r.nameShort}</span>
+            {typeof counts[r.id] === "number" ? (
+              <span className="map-chip-count">{counts[r.id]}</span>
+            ) : null}
           </button>
         ))}
       </div>
 
-      <div className="japan-map-stage satellite">
+      <p className="japan-map-focus-label" aria-live="polite">
+        {selectedMeta ? (
+          <>
+            <strong>{selectedMeta.nameShort}</strong>
+            <span lang="ja">{selectedMeta.nameJa}</span>
+            {typeof counts[selectedMeta.id] === "number" ? (
+              <span className="map-focus-count">
+                {counts[selectedMeta.id]} di sản
+              </span>
+            ) : null}
+          </>
+        ) : hoverMeta ? (
+          <>
+            <strong>{hoverMeta.nameShort}</strong>
+            <span lang="ja">{hoverMeta.nameJa}</span>
+            <span className="map-focus-hint">Nhấn để chọn vùng</span>
+          </>
+        ) : (
+          <span className="is-all-text">
+            Chạm một vùng trên bản đồ để lọc di sản
+          </span>
+        )}
+      </p>
+
+      <div className="japan-map-stage region">
         <div className="japan-map-controls" role="group" aria-label="Thu phóng bản đồ">
           <button
             type="button"
@@ -270,56 +310,50 @@ export function JapanRegionMap({ selected, onSelect, counts, compact }: Props) {
 
         <svg
           ref={svgRef}
-          className="japan-map satellite"
+          className="japan-map region"
           viewBox={`${view.x} ${view.y} ${view.w} ${view.h}`}
           role="application"
-          aria-label="Bản đồ vệ tinh các vùng Nhật Bản — chạm vùng hoặc ghim để chọn, kéo để pan"
+          aria-label="Bản đồ thao tác vùng Nhật Bản — chạm vùng để chọn, kéo để pan"
           onPointerDown={onPointerDown}
           onPointerMove={onPointerMove}
           onPointerUp={onPointerUp}
           onPointerCancel={onPointerUp}
+          onPointerLeave={() => {
+            if (!drag.current) setHovered(null);
+          }}
         >
           <defs>
-            <radialGradient id="sat-sea" cx="48%" cy="42%" r="68%">
-              <stop offset="0%" stopColor="#3a7ea8" />
-              <stop offset="45%" stopColor="#1f5a7a" />
-              <stop offset="100%" stopColor="#0e3048" />
+            <radialGradient id="region-sea" cx="38%" cy="34%" r="78%">
+              <stop offset="0%" stopColor="#5a8f9a" />
+              <stop offset="40%" stopColor="#3a6d78" />
+              <stop offset="100%" stopColor="#1e4550" />
             </radialGradient>
-            <linearGradient id="sat-haze" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stopColor="rgba(180,220,230,0.18)" />
-              <stop offset="55%" stopColor="rgba(20,50,70,0)" />
-              <stop offset="100%" stopColor="rgba(255,210,160,0.12)" />
+            <linearGradient id="region-selected" x1="0" y1="0" x2="0.2" y2="1">
+              <stop offset="0%" stopColor="#e4efd4" />
+              <stop offset="100%" stopColor="#b7c9a4" />
             </linearGradient>
-            <filter id="sat-noise" x="0%" y="0%" width="100%" height="100%">
-              <feTurbulence
-                type="fractalNoise"
-                baseFrequency="0.9"
-                numOctaves="3"
-                stitchTiles="stitch"
-                result="noise"
-              />
-              <feColorMatrix
-                type="matrix"
-                values="0 0 0 0 0.15
-                        0 0 0 0 0.22
-                        0 0 0 0 0.18
-                        0 0 0 0.22 0"
-                in="noise"
-                result="mono"
+            <linearGradient id="region-hover" x1="0" y1="0" x2="0.2" y2="1">
+              <stop offset="0%" stopColor="#d3e0c4" />
+              <stop offset="100%" stopColor="#9bb08a" />
+            </linearGradient>
+            <filter id="region-land" x="-8%" y="-8%" width="116%" height="116%">
+              <feDropShadow
+                dx="0.4"
+                dy="1"
+                stdDeviation="0.9"
+                floodColor="#0a2228"
+                floodOpacity="0.35"
               />
             </filter>
-            <filter id="sat-land" x="-8%" y="-8%" width="116%" height="116%">
+            <filter id="region-pop" x="-14%" y="-14%" width="128%" height="128%">
               <feDropShadow
                 dx="0"
-                dy="1.2"
-                stdDeviation="1.4"
-                floodColor="#061820"
+                dy="0"
+                stdDeviation="1.8"
+                floodColor="#f0e6d2"
                 floodOpacity="0.45"
               />
             </filter>
-            <pattern id="sat-grain" width="80" height="80" patternUnits="userSpaceOnUse">
-              <rect width="80" height="80" filter="url(#sat-noise)" />
-            </pattern>
           </defs>
 
           <rect
@@ -327,24 +361,16 @@ export function JapanRegionMap({ selected, onSelect, counts, compact }: Props) {
             y={BASE.y}
             width={BASE.w}
             height={BASE.h}
-            fill="url(#sat-sea)"
+            fill="url(#region-sea)"
             pointerEvents="none"
           />
+          {/* Soft atlas haze */}
           <rect
             x={BASE.x}
             y={BASE.y}
             width={BASE.w}
             height={BASE.h}
-            fill="url(#sat-grain)"
-            opacity="0.55"
-            pointerEvents="none"
-          />
-          <rect
-            x={BASE.x}
-            y={BASE.y}
-            width={BASE.w}
-            height={BASE.h}
-            fill="url(#sat-haze)"
+            fill="rgba(240,230,210,0.06)"
             pointerEvents="none"
           />
 
@@ -354,44 +380,75 @@ export function JapanRegionMap({ selected, onSelect, counts, compact }: Props) {
               y={inset.y}
               width={inset.w}
               height={inset.h}
-              className="map-inset-frame sat"
-              rx={6}
+              className="map-inset-frame region"
+              rx={8}
               pointerEvents="none"
             />
           ) : null}
 
-          {/* Visual layer (filter can break hit-testing — keep non-interactive) */}
+          {/* Draw dim regions first, then hovered/selected on top for clear stacking */}
           {mapData.regions.map((r) => {
             const id = r.id as RegionId;
             const isSel = selected === id;
+            const isHover = hovered === id;
             const dim = selected !== "all" && !isSel;
             const meta = REGIONS.find((x) => x.id === id)!;
+            let fill: string = meta.terrain;
+            if (isSel) fill = "url(#region-selected)";
+            else if (isHover) fill = "url(#region-hover)";
             return (
               <path
                 key={`viz-${r.id}`}
                 d={r.d}
-                className={`map-region sat ${isSel ? "selected" : "lit"} ${dim ? "dim" : ""}`}
-                style={{ fill: isSel ? "#c9e86a" : meta.terrain }}
-                filter="url(#sat-land)"
+                className={
+                  "map-region region" +
+                  (isSel ? " selected" : "") +
+                  (isHover ? " hovered" : "") +
+                  (dim ? " dim" : "")
+                }
+                style={{ fill }}
+                filter={isSel || isHover ? "url(#region-pop)" : "url(#region-land)"}
                 pointerEvents="none"
               />
             );
           })}
 
-          {/* Hit targets — no filter, full pointer events */}
           {mapData.regions.map((r) => {
             const id = r.id as RegionId;
+            const isSel = selected === id;
+            const isHover = hovered === id;
             return (
               <path
                 key={`hit-${r.id}`}
                 d={r.d}
                 data-region={id}
-                className="map-hit"
+                className={
+                  "map-hit region" +
+                  (isSel ? " selected" : "") +
+                  (isHover ? " hovered" : "")
+                }
                 fill="transparent"
                 stroke="transparent"
-                strokeWidth={2}
+                strokeWidth={3}
+                tabIndex={0}
+                role="button"
+                aria-pressed={isSel}
+                aria-label={`${REGIONS.find((x) => x.id === id)?.nameVi || id}${
+                  typeof counts[id] === "number" ? `, ${counts[id]} di sản` : ""
+                }`}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    toggleRegion(id);
+                  }
+                }}
+                onFocus={() => setHovered(id)}
+                onBlur={() => setHovered((h) => (h === id ? null : h))}
               >
-                <title>{REGIONS.find((x) => x.id === id)?.nameVi}</title>
+                <title>
+                  {REGIONS.find((x) => x.id === id)?.nameVi}
+                  {typeof counts[id] === "number" ? ` · ${counts[id]} di sản` : ""}
+                </title>
               </path>
             );
           })}
@@ -399,41 +456,48 @@ export function JapanRegionMap({ selected, onSelect, counts, compact }: Props) {
           {mapData.regions.map((r) => {
             const id = r.id as RegionId;
             const isSel = selected === id;
+            const isHover = hovered === id;
             const dim = selected !== "all" && !isSel;
             const meta = REGIONS.find((x) => x.id === id)!;
-            const pinY = r.labelY + 10;
+            const plateW = Math.max(48, meta.nameShort.length * 7.4) * labelScale;
+            const plateH = 18 * labelScale;
             return (
               <g
                 key={`label-${r.id}`}
                 data-region={id}
-                className={`map-label-group ${dim ? "dim" : ""}`}
+                className={
+                  "map-label-group region" +
+                  (isSel ? " hot" : "") +
+                  (isHover ? " hovered" : "") +
+                  (dim ? " dim" : "")
+                }
               >
-                <MapPin
-                  x={r.labelX}
-                  y={pinY}
-                  active={isSel || selected === "all"}
-                  count={counts[id]}
-                  scale={zoomFactor}
+                <rect
+                  className="map-label-plate"
+                  x={r.labelX - plateW / 2}
+                  y={r.labelY - 22 * labelScale}
+                  width={plateW}
+                  height={plateH}
+                  rx={6 * labelScale}
+                  pointerEvents="none"
                 />
                 <text
                   x={r.labelX}
-                  y={r.labelY - 28}
-                  className={`map-label-vi ${isSel ? "hot" : ""}`}
+                  y={r.labelY - 10 * labelScale}
+                  className={"map-label-vi" + (isSel || isHover ? " hot" : "")}
                   style={{ fontSize: 11 * labelScale }}
                   pointerEvents="none"
                 >
                   {meta.nameShort}
                 </text>
-                <text
+                <RegionBadge
                   x={r.labelX}
-                  y={r.labelY - 16}
-                  className="map-label-ja"
-                  lang="ja"
-                  style={{ fontSize: 8.5 * labelScale }}
-                  pointerEvents="none"
-                >
-                  {meta.nameJa}
-                </text>
+                  y={r.labelY + 10}
+                  count={counts[id]}
+                  active={isSel}
+                  hovered={isHover}
+                  scale={zoomFactor}
+                />
               </g>
             );
           })}
@@ -442,7 +506,7 @@ export function JapanRegionMap({ selected, onSelect, counts, compact }: Props) {
             <text
               x={inset.x + 8}
               y={inset.y + 14}
-              className="map-inset-label sat"
+              className="map-inset-label region"
               pointerEvents="none"
             >
               沖縄 · Okinawa
@@ -452,7 +516,7 @@ export function JapanRegionMap({ selected, onSelect, counts, compact }: Props) {
       </div>
 
       <p className="map-hint">
-        Chạm vùng hoặc ghim để chọn · kéo để pan · lăn chuột / +− để zoom.
+        Chạm vùng để chọn / bỏ chọn · kéo để xem · + − hoặc lăn chuột để zoom
       </p>
     </div>
   );

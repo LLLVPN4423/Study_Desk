@@ -59,7 +59,7 @@ const dict = {
     hearWord: "Nghe từ (TTS miễn phí)",
     cultureTitle: "Di sản theo vùng",
     cultureSub:
-      "Bản đồ vệ tinh 8 miền + ghim định vị. Chọn vùng để focus bản đồ và xem di sản bên phải.",
+      "Bản đồ 8 miền + câu chuyện Japan Heritage được Study Desk biên tập thành góc học JP offline.",
     cultureEyebrow: "Văn hóa Nhật",
     cultureFree: "Miễn phí · seed offline",
     cultureStories: "câu chuyện",
@@ -215,7 +215,7 @@ const dict = {
     hearWord: "Hear word (free TTS)",
     cultureTitle: "Heritage by region",
     cultureSub:
-      "Satellite map of 8 regions with pins. Pick a region to focus the map and browse heritage on the side.",
+      "8-region map plus Japan Heritage stories reframed by Study Desk into offline JP study angles.",
     cultureEyebrow: "Japanese culture",
     cultureFree: "Free · offline seed",
     cultureStories: "stories",

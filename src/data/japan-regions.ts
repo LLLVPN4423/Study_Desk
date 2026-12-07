@@ -30,7 +30,7 @@ export const REGIONS: Region[] = [
     nameShort: "Hokkaido",
     blurbVi:
       "Đảo lớn phía bắc: văn hóa Ainu, biển cá, tuyết và hành trình Kitamaebune nối Honshu.",
-    terrain: "#4a7a5c",
+    terrain: "#5a8a6a",
     prefectures: ["北海道"],
   },
   {
@@ -40,7 +40,7 @@ export const REGIONS: Region[] = [
     nameShort: "Tohoku",
     blurbVi:
       "Đông Bắc Honshu: núi Dewa, văn hóa Date, hành hương Aizu và cánh đồng lúa Asaka.",
-    terrain: "#5d7a52",
+    terrain: "#678a5c",
     prefectures: ["青森県", "岩手県", "宮城県", "秋田県", "山形県", "福島県"],
   },
   {
@@ -50,7 +50,7 @@ export const REGIONS: Region[] = [
     nameShort: "Kanto",
     blurbVi:
       "Đồng bằng quanh Tokyo: Kamakura samurai, tơ lụa Gunma, phố Edo và hành hương Kanagawa.",
-    terrain: "#6b8f5a",
+    terrain: "#73965f",
     prefectures: ["茨城県", "栃木県", "群馬県", "埼玉県", "千葉県", "東京都", "神奈川県"],
   },
   {
@@ -60,7 +60,7 @@ export const REGIONS: Region[] = [
     nameShort: "Chubu",
     blurbVi:
       "Trung Honshu: đường núi Nakasendo, thợ mộc Hida, Noto Kiriko và nghề thủ công Kaga.",
-    terrain: "#7a8a4e",
+    terrain: "#7f9456",
     prefectures: [
       "新潟県",
       "富山県",
@@ -80,7 +80,7 @@ export const REGIONS: Region[] = [
     nameShort: "Kansai",
     blurbVi:
       "Kansai cổ kính: trà Kyoto, Asuka–Nara, hồ Biwa, Osaka và thần thoại đảo Awaji.",
-    terrain: "#5a8a62",
+    terrain: "#62986c",
     prefectures: ["三重県", "滋賀県", "京都府", "大阪府", "兵庫県", "奈良県", "和歌山県"],
   },
   {
@@ -90,7 +90,7 @@ export const REGIONS: Region[] = [
     nameShort: "Chugoku",
     blurbVi:
       "Tây Honshu: núi Daisen, Izumo, phố Onomichi, thép tatara và căn cứ hải quân Meiji.",
-    terrain: "#4e7d6a",
+    terrain: "#588a74",
     prefectures: ["鳥取県", "島根県", "岡山県", "広島県", "山口県"],
   },
   {
@@ -100,7 +100,7 @@ export const REGIONS: Region[] = [
     nameShort: "Shikoku",
     blurbVi:
       "Bốn tỉnh đảo: hành hương 88 chùa Kobo Daishi, yuzu Kochi và cảnh quan ven Seto.",
-    terrain: "#4f8a72",
+    terrain: "#57987c",
     prefectures: ["徳島県", "香川県", "愛媛県", "高知県"],
   },
   {
@@ -110,7 +110,7 @@ export const REGIONS: Region[] = [
     nameShort: "Kyushu",
     blurbVi:
       "Kyushu–Okinawa: cửa ngõ Dazaifu, sứ Hizen, đảo Nagasaki và cảnh đá / núi lửa.",
-    terrain: "#5c7a48",
+    terrain: "#6a8652",
     prefectures: [
       "福岡県",
       "佐賀県",

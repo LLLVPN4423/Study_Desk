@@ -710,6 +710,46 @@
   color: color-mix(in srgb, var(--ink) 70%, var(--muted));
   line-height: 1.45;
 }
+/* Library hub cards — stack text (do not reuse .action-grid flex row). */
+.skills-library-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 8px;
+}
+.skills-library-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  min-height: 0;
+  min-width: 0;
+  color: inherit;
+}
+.skills-library-card strong {
+  font-size: 15px;
+  line-height: 1.35;
+  font-family: var(--font-ui-stack);
+}
+.skills-library-card-blurb {
+  display: block;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+.skills-library-card-meta {
+  display: block;
+  margin-top: 10px;
+  font-size: 13px;
+  color: color-mix(in srgb, var(--ink) 78%, var(--muted));
+  line-height: 1.45;
+}
+@media (max-width: 700px) {
+  .skills-library-grid {
+    grid-template-columns: 1fr;
+  }
+}
 @media (max-width: 640px) {
   .skills-step-nav {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1883,6 +1923,13 @@ input[type="checkbox"]:checked::after {
   font-family: var(--font-ui-stack);
   font-weight: 700;
 }
+/* Stacked cards must not inherit Learn tool row flex. */
+.action-grid a.action-card,
+.action-grid a.skills-library-card {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+}
 .action-grid small {
   color: var(--muted);
   font-size: 12px;
@@ -2869,8 +2916,7 @@ input[type="checkbox"]:checked::after {
   gap: 4px;
   border-radius: 10px;
 }
-.culture-side-scroll .culture-card .eyebrow { font-size: 9px; letter-spacing: 0.08em; }
-.culture-side-scroll .culture-card h3 { font-size: 13px; line-height: 1.3; }
+.culture-side-scroll .culture-card h3 { font-size: 14px; line-height: 1.3; }
 .culture-side-scroll .culture-ja { font-size: 11px; }
 .culture-side-scroll .culture-desc {
   font-size: 11px;
@@ -2880,9 +2926,16 @@ input[type="checkbox"]:checked::after {
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+.culture-side-scroll .culture-angle,
+.culture-side-scroll .culture-tip,
 .culture-side-scroll .culture-sub { display: none; }
-.culture-side-scroll .culture-card small { font-size: 10px; }
+.culture-side-scroll .culture-places { font-size: 10px; }
 .culture-side-scroll .culture-areas-ja { display: none; }
+.culture-side-scroll .culture-add-btn {
+  min-height: 32px;
+  font-size: 12px;
+}
+.culture-side-scroll .culture-desk-badge { font-size: 9px; padding: 3px 7px; }
 .culture-side-scroll .culture-card .text-button {
   font-size: 12px;
   padding: 2px 0;
@@ -2914,30 +2967,138 @@ input[type="checkbox"]:checked::after {
   gap: 12px;
   margin-top: 14px;
 }
+.culture-desk-intro {
+  margin: 10px 0 0;
+  max-width: 54ch;
+  font-size: 14px;
+  line-height: 1.5;
+  color: color-mix(in srgb, var(--ink) 78%, var(--muted));
+}
+.culture-featured {
+  margin: 0 0 20px;
+  padding: 18px 20px;
+  border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+  border-radius: var(--radius);
+  background:
+    linear-gradient(
+      135deg,
+      color-mix(in srgb, var(--surface-green, var(--surface)) 55%, var(--paper)),
+      color-mix(in srgb, var(--surface) 65%, var(--paper))
+    );
+  box-shadow: var(--shadow-soft);
+}
+.culture-featured h2 {
+  margin: 4px 0 6px;
+  font-size: clamp(20px, 2.4vw, 26px);
+  font-family: var(--font-display-stack);
+}
+.culture-featured-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  align-items: center;
+  margin-top: 12px;
+}
+.culture-featured-meta {
+  font-size: 12px;
+  color: var(--muted);
+}
+.culture-theme-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 4px;
+}
 .culture-card {
   padding: 18px;
-  border: 1px solid var(--line);
-  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--line) 85%, transparent);
+  border-radius: var(--radius);
   background: var(--paper);
   display: grid;
   gap: 8px;
   min-width: 0;
+  box-shadow: var(--shadow-soft);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.culture-card:hover {
+  border-color: color-mix(in srgb, var(--accent) 28%, var(--line));
   box-shadow: var(--shadow);
 }
-.culture-card h3 { font-size: 17px; line-height: 1.35; overflow-wrap: anywhere; }
-.culture-ja { font-size: 13px; color: var(--muted); line-height: 1.4; overflow-wrap: anywhere; }
-.culture-desc { font-size: 13px; line-height: 1.5; }
-.culture-sub { color: var(--muted); font-size: 12px; }
-.culture-card small { color: var(--muted); font-size: 11px; }
+.culture-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.culture-desk-badge {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: 999px;
+  padding: 4px 8px;
+}
+.culture-card-id {
+  font-size: 11px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.culture-card h3 { font-size: 17px; line-height: 1.35; overflow-wrap: anywhere; margin: 0; }
+.culture-ja { font-size: 13px; color: var(--muted); line-height: 1.4; overflow-wrap: anywhere; margin: 0; }
+.culture-desc { font-size: 13px; line-height: 1.55; margin: 0; }
+.culture-angle {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: color-mix(in srgb, var(--ink) 82%, var(--muted));
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: color-mix(in srgb, var(--surface) 55%, transparent);
+  border-left: 3px solid color-mix(in srgb, var(--accent) 55%, transparent);
+}
+.culture-tip {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.culture-tip strong {
+  color: var(--accent);
+  font-weight: 700;
+  margin-right: 4px;
+}
+.culture-theme-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.culture-theme-chip {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface) 80%, var(--paper));
+  color: color-mix(in srgb, var(--ink) 75%, var(--muted));
+  border: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+}
+.culture-sub { color: var(--muted); font-size: 12px; margin: 0; }
+.culture-places { color: var(--muted); font-size: 11px; }
 .culture-card-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 14px;
+  gap: 8px 12px;
   margin-top: 4px;
   align-items: center;
 }
+.culture-add-btn {
+  min-height: 36px;
+  padding: 0 14px;
+  font-size: 13px;
+}
 .culture-card.is-focus-item {
-  outline: 2px solid var(--accent, #2a6);
+  outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 .culture-banner {
@@ -2945,60 +3106,152 @@ input[type="checkbox"]:checked::after {
   padding: 10px 14px;
   border: 1px solid var(--line);
   border-radius: 10px;
-  background: color-mix(in srgb, var(--paper) 88%, var(--accent, #2a6) 12%);
+  background: color-mix(in srgb, var(--paper) 88%, var(--accent) 12%);
   font-size: 14px;
 }
 .culture-areas-ja { opacity: 0.75; }
 .culture-empty { margin-top: 18px; color: var(--muted); font-size: 14px; }
-.culture-attrib { margin-top: 24px; font-size: 11px; color: var(--muted); max-width: 560px; }
+.culture-attrib { margin-top: 24px; font-size: 11px; color: var(--muted); max-width: 62ch; line-height: 1.5; }
+.culture-region-desk {
+  margin: 8px 0 0 !important;
+  font-size: 13px !important;
+  line-height: 1.45 !important;
+  color: rgba(238, 246, 244, 0.92) !important;
+  -webkit-line-clamp: 3 !important;
+}
 
 @keyframes culture-slide-in {
   from { opacity: 0; transform: translateX(18px); }
   to { opacity: 1; transform: translateX(0); }
 }
 
-/* Map — satellite */
+/* Map — cozy atlas */
 .japan-map-wrap { margin: 0 0 12px; }
 .japan-map-wrap.is-compact .japan-map-stage { max-width: none; }
-.japan-map-toolbar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.japan-map-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+  align-items: center;
+}
+.japan-map-toolbar .map-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--paper) 88%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+}
+.japan-map-toolbar .map-chip.active {
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--line));
+  color: var(--accent);
+}
+.map-chip-count {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.35rem;
+  height: 1.35rem;
+  padding: 0 5px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  background: color-mix(in srgb, var(--accent) 18%, var(--paper));
+  color: var(--accent);
+  line-height: 1;
+}
+.japan-map-toolbar .map-chip.active .map-chip-count {
+  background: color-mix(in srgb, var(--accent) 28%, transparent);
+  color: var(--ink);
+}
+.japan-map-focus-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 12px;
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  background: color-mix(in srgb, var(--surface-green, var(--surface)) 55%, var(--paper));
+  border: 1px solid color-mix(in srgb, var(--line) 75%, transparent);
+  font-size: 13px;
+  color: var(--muted);
+}
+.japan-map-focus-label strong {
+  color: var(--ink);
+  font-size: 15px;
+}
+.japan-map-focus-label [lang="ja"] {
+  font-family: var(--font-jp-stack);
+  color: color-mix(in srgb, var(--ink) 72%, var(--muted));
+}
+.japan-map-focus-label.is-all {
+  background: transparent;
+  border-style: dashed;
+}
+.map-focus-count {
+  margin-left: auto;
+  font-weight: 600;
+  color: var(--accent);
+}
 .japan-map-stage {
   position: relative;
   max-width: 520px;
   margin: 0 auto;
 }
-.japan-map-stage.satellite { max-width: min(560px, 100%); }
+.japan-map-stage.satellite,
+.japan-map-stage.region { max-width: min(580px, 100%); }
 .culture-stage.focused .japan-map-stage { max-width: none; margin: 0; }
+.japan-map-focus-label .map-focus-hint,
+.japan-map-focus-label .is-all-text {
+  color: var(--muted);
+}
+.japan-map-focus-label .map-focus-hint {
+  margin-left: auto;
+  font-weight: 600;
+  color: var(--accent);
+}
 .japan-map-controls {
   position: absolute;
-  top: 10px;
-  right: 10px;
+  top: 12px;
+  right: 12px;
   z-index: 2;
   display: flex;
   align-items: center;
   gap: 4px;
-  padding: 4px;
-  background: color-mix(in srgb, var(--paper) 92%, transparent);
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  backdrop-filter: blur(8px);
+  padding: 5px;
+  background: color-mix(in srgb, var(--paper) 90%, transparent);
+  border: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+  border-radius: 12px;
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(10px);
 }
 .japan-map-controls button {
-  width: 30px;
-  height: 30px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: #fff;
+  width: 32px;
+  height: 32px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--surface) 70%, var(--paper));
+  color: var(--ink);
   cursor: pointer;
   font-size: 16px;
   line-height: 1;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.japan-map-controls button:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
 }
 .map-zoom-label {
   font-size: 11px;
   color: var(--muted);
-  padding: 0 6px;
-  min-width: 42px;
+  padding: 0 7px;
+  min-width: 44px;
   text-align: center;
-  font-family: var(--font-mono-stack);
+  font-variant-numeric: tabular-nums;
+  font-family: var(--font-ui-stack);
 }
 .japan-map {
   width: 100%;
@@ -3007,92 +3260,140 @@ input[type="checkbox"]:checked::after {
   display: block;
   touch-action: none;
   cursor: grab;
-  border: 1px solid #1a3a48;
-  border-radius: 16px;
-  background: #0e3048;
-  box-shadow: 0 12px 40px rgba(14, 48, 72, 0.28);
+  border: 1px solid color-mix(in srgb, #1a3632 70%, var(--line));
+  border-radius: 18px;
+  background: #1a3632;
+  box-shadow:
+    0 14px 36px rgba(20, 40, 36, 0.28),
+    inset 0 1px 0 rgba(213, 198, 174, 0.08);
 }
 .japan-map:active { cursor: grabbing; }
 .map-inset-frame.sat {
-  fill: rgba(14, 48, 72, 0.55);
-  stroke: rgba(180, 220, 230, 0.35);
-  stroke-width: 1;
+  fill: rgba(26, 54, 50, 0.55);
+  stroke: rgba(213, 198, 174, 0.28);
+  stroke-width: 1.1;
   pointer-events: none;
 }
 .map-inset-label.sat {
   font-size: 8px;
-  fill: #c8e0e8;
+  fill: #e4ddd0;
   font-weight: 600;
   pointer-events: none;
   font-family: var(--font-ui-stack);
 }
-.map-region.sat {
-  stroke: rgba(10, 28, 34, 0.65);
-  stroke-width: 0.85;
+.map-region.sat,
+.map-region.region {
+  stroke: rgba(18, 40, 44, 0.55);
+  stroke-width: 0.65;
   stroke-linejoin: round;
-  transition: fill 0.2s, opacity 0.2s, stroke-width 0.15s;
+  stroke-linecap: round;
+  transition: fill 0.18s ease, opacity 0.18s ease, stroke 0.15s ease;
 }
-.map-region.sat.dim { opacity: 0.22; }
-.map-region.sat.selected {
-  stroke: #f4ffc8;
-  stroke-width: 1.6;
+.map-region.region.dim { opacity: 0.42; }
+.map-region.region.hovered:not(.selected) {
+  stroke: rgba(244, 243, 236, 0.7);
+  stroke-width: 1.05;
+}
+.map-region.region.selected {
+  stroke: #fff8ea;
+  stroke-width: 1.35;
 }
 .map-hit {
   cursor: pointer;
   pointer-events: all;
   fill: transparent;
-  transition: fill 0.12s;
+  outline: none;
+  transition: fill 0.12s ease;
 }
-.map-hit:hover { fill: rgba(245, 255, 180, 0.18); }
+.map-hit.region:hover,
+.map-hit.region.hovered {
+  fill: rgba(213, 198, 174, 0.1);
+}
+.map-hit.region:focus-visible {
+  fill: rgba(166, 185, 157, 0.18);
+  stroke: rgba(213, 198, 174, 0.7);
+  stroke-width: 2;
+}
 .map-label-group {
   cursor: pointer;
-  pointer-events: all;
+  pointer-events: none;
 }
-.map-label-group.dim { opacity: 0.35; }
+.map-label-group.dim { opacity: 0.45; }
+.map-label-plate {
+  fill: rgba(28, 36, 31, 0.78);
+  stroke: rgba(233, 234, 227, 0.14);
+  stroke-width: 0.8;
+}
+.map-label-group.hot .map-label-plate,
+.map-label-group.hovered .map-label-plate {
+  fill: rgba(41, 51, 44, 0.92);
+  stroke: rgba(166, 185, 157, 0.5);
+}
 .map-label-vi {
-  fill: #fffef6;
+  fill: #f4f3ec;
   text-anchor: middle;
   font-weight: 700;
   font-family: var(--font-ui-stack);
-  paint-order: stroke;
-  stroke: rgba(8, 24, 32, 0.75);
-  stroke-width: 3.2px;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
 }
-.map-label-vi.hot { fill: #f3ff9a; }
+.map-label-vi.hot { fill: #f2f7ea; }
 .map-label-ja {
-  fill: #d7ebe8;
+  fill: #c9cfc4;
   text-anchor: middle;
   font-weight: 600;
   font-family: var(--font-jp-stack);
-  paint-order: stroke;
-  stroke: rgba(8, 24, 32, 0.7);
-  stroke-width: 2.6px;
 }
-.map-pin { pointer-events: all; }
-.map-pin-body {
-  fill: #e24b3c;
-  stroke: #fff8f0;
-  stroke-width: 1.1;
-  cursor: pointer;
+.map-region-badge-ring {
+  fill: none;
+  stroke: rgba(244, 243, 236, 0.35);
+  stroke-width: 1.2;
 }
-.map-pin.active .map-pin-body { fill: #ff5a45; }
-.map-pin-hole { fill: #fff8f0; pointer-events: none; }
-.map-pin-shadow { fill: rgba(0, 0, 0, 0.28); pointer-events: none; }
-.map-pin-count {
-  fill: #1a3038;
-  font-size: 7px;
-  font-weight: 700;
+.map-region-badge-fill {
+  fill: color-mix(in srgb, #f4f3ec 92%, #788b70);
+  stroke: rgba(41, 51, 44, 0.2);
+  stroke-width: 0.8;
+}
+.map-region-badge.active .map-region-badge-fill {
+  fill: #788b70;
+}
+.map-region-badge.hovered:not(.active) .map-region-badge-fill {
+  fill: #a6b99d;
+}
+.map-region-badge-text {
+  fill: #292d2a;
+  font-size: 9px;
+  font-weight: 800;
   text-anchor: middle;
   font-family: var(--font-ui-stack);
-  pointer-events: none;
 }
-.japan-map { cursor: grab; }
-.japan-map:active { cursor: grabbing; }
-.japan-map .map-hit,
-.japan-map .map-label-group,
-.japan-map .map-pin { cursor: pointer; }
-.map-hint { text-align: center; color: var(--muted); font-size: 12px; margin-top: 10px; }
+.map-region-badge.active .map-region-badge-text {
+  fill: #f4f3ec;
+}
+.japan-map .map-hit { cursor: pointer; }
+.map-inset-frame.region {
+  fill: rgba(26, 54, 50, 0.5);
+  stroke: rgba(213, 198, 174, 0.3);
+  stroke-width: 1.1;
+}
+.map-inset-label.region {
+  font-size: 8px;
+  fill: #e4ddd0;
+  font-weight: 600;
+  font-family: var(--font-ui-stack);
+}
+.map-hint {
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 12px;
+  line-height: 1.45;
+}
+:root[data-theme="night"] .japan-map-controls {
+  background: color-mix(in srgb, var(--paper) 86%, transparent);
+}
+:root[data-theme="night"] .japan-map-toolbar .map-chip {
+  background: color-mix(in srgb, var(--paper) 82%, var(--surface));
+}
 
 /* Misc pages */
 .viewer {

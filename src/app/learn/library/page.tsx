@@ -134,7 +134,7 @@ function LibraryIndex() {
             : "Thư viện kỹ năng đang được chuẩn bị."}
         </p>
       ) : (
-        <div className="action-grid">
+        <div className="skills-library-grid">
           {entries.map((entry) => {
             const pack = getSkillsLibrary(entry.id);
             const unitIds = pack?.units.map((u) => u.id) || [];
@@ -152,7 +152,7 @@ function LibraryIndex() {
               <Link
                 key={entry.id}
                 href={`/learn/library/${entry.id}`}
-                className="action-card"
+                className="action-card skills-library-card"
               >
                 <strong>
                   {entry.title}
@@ -162,21 +162,13 @@ function LibraryIndex() {
                       : " · bắt đầu đây"
                     : ""}
                 </strong>
-                <span
-                  style={{
-                    color: "var(--muted)",
-                    display: "block",
-                    marginTop: 6,
-                  }}
-                >
-                  {entry.blurb}
-                </span>
+                <span className="skills-library-card-blurb">{entry.blurb}</span>
                 {goals.length ? (
                   <span className="skills-card-goals">
                     {goals.slice(0, 2).join(" · ")}
                   </span>
                 ) : null}
-                <span style={{ display: "block", marginTop: 10, fontSize: 13 }}>
+                <span className="skills-library-card-meta">
                   {entry.unitCount} {lang === "en" ? "units" : "bài"}
                   {progress
                     ? ` · ${done}/${entry.unitCount} ${lang === "en" ? "done" : "xong"}`
