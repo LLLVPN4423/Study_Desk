@@ -385,8 +385,8 @@ function CultureContent() {
           </div>
           <p className="culture-desk-intro">
             {locale === "cn"
-              ? "Di sản UNESCO Trung Quốc (Atlas open data) + biên tập Study Desk: chủ đề, góc học ZH và gợi ý thẻ — không chỉ đường link."
-              : "Nguồn ngoài được Study Desk biên tập lại: chủ đề, góc học JP và gợi ý thẻ — để di sản thành tài liệu học của bạn, không chỉ đường link."}
+              ? "UNESCO Trung Quốc (đủ Atlas) + câu chuyện văn hóa Study Desk (lễ hội, trà, ẩm thực, nghệ thuật, dân tộc) — mỗi mục có tip học ZH."
+              : "Japan Heritage + câu chuyện văn hóa Study Desk (Tết, trà đạo, ẩm thực, lễ hội, đảo…) — mỗi mục có chủ đề và gợi ý thẻ JP."}
           </p>
         </div>
         <div className="quota">
@@ -558,8 +558,8 @@ function CultureContent() {
 
       <p className="culture-attrib">
         {locale === "cn"
-          ? "Di sản Trung dựa Atlas of China UNESCO open data (CC BY 4.0) / UNESCO WH. Bản đồ 7 vùng macro từ outline tỉnh (Aliyun Datav areas_v3). Study Desk thêm lớp biên tập (chủ đề, góc học ZH, gợi ý thẻ) — không phải đề HSK chính thức."
-          : "Câu chuyện gốc từ Japan Heritage (seed MIT / code4fukui). Study Desk thêm lớp biên tập riêng (chủ đề, góc học, gợi ý thẻ) và bản đồ địa lý offline — không thay thế trang chính thức, không liên kết Cục Văn hóa Nhật."}
+          ? "Culture CN (~116 mục): đủ danh sách UNESCO Atlas (~61, CC BY 4.0) + ~55 câu chuyện văn hóa Study Desk. Bản đồ 7 vùng (Aliyun Datav). Mỗi mục có chủ đề, tip học ZH và góc Desk — không phải đề HSK."
+          : "Culture JP (~115 mục): Japan Heritage (seed MIT / code4fukui, ~60) + ~55 câu chuyện văn hóa Study Desk (Tết, trà, ẩm thực, lễ hội, vùng miền). Lớp biên tập + bản đồ offline — không thay thế trang Japan Heritage chính thức."}
       </p>
       <p style={{ marginTop: 8 }}>
         <Link href="/learn" className="text-button">

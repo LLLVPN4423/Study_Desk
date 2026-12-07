@@ -36,15 +36,15 @@ Rebuild hanzi: `node scripts/build-hsk-hanzi.mjs` · grammar: `node scripts/buil
 
 | Asset | Source | License notes |
 |-------|--------|----------------|
-| `japan-heritage-seed.json` | Heritage seed | External list + Study Desk editorial |
-| `culture-desk-layer.json` | Study Desk | Local editorial (tipVi / angleVi) |
+| `japan-heritage-seed.json` | Japan Heritage stories (~60) + Study Desk culture stories (~55; festivals/food/arts) | Japan Heritage seed attribution (MIT / code4fukui); extras are Study Desk original |
+| `culture-desk-layer.json` | Study Desk | Local editorial (themes / tipVi / angleVi) |
 
 ## Culture — China
 
 | Asset | Source | License |
 |-------|--------|---------|
-| `china-heritage-seed.json` | UNESCO WH / Atlas of China open dumps (curated subset) | UNESCO **CC BY-SA 4.0** / Atlas **CC BY 4.0** — see file header / CONTEXT |
-| `culture-cn-desk-layer.json` | Study Desk | Local editorial |
+| `china-heritage-seed.json` | Full Atlas UNESCO WH (~61) + Study Desk culture stories (~55; festivals/food/arts/ethnic) | Atlas **CC BY 4.0** / UNESCO WH attribution; extras are Study Desk original |
+| `culture-cn-desk-layer.json` | Study Desk | Local editorial (themes / tipVi / angleVi per id) |
 | `china-region-paths.json` | Province outlines via [Aliyun Datav areas_v3](https://geo.datav.aliyun.com/areas_v3/bound/100000_full.json), dissolved to 7 macro-regions | Rebuild: `node scripts/rebuild-china-region-paths.mjs` (source in `tmp/map-src/`) |
 
 ## Agent tooling (build-time only, free)

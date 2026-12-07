@@ -6,7 +6,7 @@
     "areas": "Beijing",
     "url": "https://en.wikipedia.org/wiki/Imperial%20Palaces%20of%20the%20Ming%20and%20Qing%20Dynasties%20in%20Beijing%20and%20Shenyang",
     "titleVi": "Cố Cung Bắc Kinh & Thẩm Dương",
-    "descVi": "Di sản UNESCO tại Beijing (năm 1987). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Tử Cấm Thành Bắc Kinh và cung Thẩm Dương — biểu tượng quyền lực Minh–Thanh. Học ZH: 故宫 gùgōng, 宫殿 gōngdiàn; gắn với từ cung đình / lịch sử."
   },
   {
     "id": 441,
@@ -15,7 +15,7 @@
     "areas": "Shaanxi",
     "url": "https://en.wikipedia.org/wiki/Mausoleum%20of%20Qin%20Shi%20Huang",
     "titleVi": "Lăng Tần Thủy Hoàng",
-    "descVi": "Di sản UNESCO tại Shaanxi (năm 1987). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Lăng Tần Thủy Hoàng và đội quân đất nung — bước ngoặt thống nhất Trung Hoa. Học: 兵马俑 bīngmǎyǒng, 皇帝 huángdì."
   },
   {
     "id": 440,
@@ -24,7 +24,7 @@
     "areas": "Gansu",
     "url": "https://en.wikipedia.org/wiki/Mogao%20Caves",
     "titleVi": "Hang Mạc Cao",
-    "descVi": "Di sản UNESCO tại Gansu (năm 1987). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Hang Mạc Cao (Đôn Hoàng) — nghệ thuật Phật giáo trên Con đường Tơ lụa. Học: 敦煌 Dūnhuáng, 石窟 shíkū."
   },
   {
     "id": 437,
@@ -33,7 +33,7 @@
     "areas": "Shandong",
     "url": "https://en.wikipedia.org/wiki/Mount%20Tai",
     "titleVi": "Thái Sơn",
-    "descVi": "Di sản UNESCO tại Shandong (năm 1987). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Thái Sơn — núi thiêng ngũ nhạc, nơi đế vương tế trời. Học: 泰山 Tàishān, 朝圣 cháoshèng."
   },
   {
     "id": 449,
@@ -41,8 +41,8 @@
     "subname": "Peking Man Site at Zhoukoudian",
     "areas": "Beijing",
     "url": "https://en.wikipedia.org/wiki/Zhoukoudian%20Peking%20Man%20Site",
-    "titleVi": "Di chỉ người Bắc Kinh Chu Khẩu Điếm",
-    "descVi": "Di sản UNESCO tại Beijing (năm 1987). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Di chỉ người Bắc Kinh · Chu Khẩu Điếm",
+    "descVi": "Chu Khẩu Điếm — di chỉ khảo cổ người Bắc Kinh. Học: 遗址 yízhǐ, 化石 huàshí."
   },
   {
     "id": 438,
@@ -51,7 +51,7 @@
     "areas": "Beijing",
     "url": "https://en.wikipedia.org/wiki/Great%20Wall%20of%20China",
     "titleVi": "Vạn Lý Trường Thành",
-    "descVi": "Di sản UNESCO tại Beijing (năm 1987). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Vạn Lý Trường Thành — phòng thủ biên ải và biểu tượng văn hóa. Học: 长城 Chángchéng, 关口 guānkǒu."
   },
   {
     "id": 547,
@@ -60,7 +60,7 @@
     "areas": "Anhui",
     "url": "https://en.wikipedia.org/wiki/Huangshan",
     "titleVi": "Hoàng Sơn",
-    "descVi": "Di sản UNESCO tại Anhui (năm 1990). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Hoàng Sơn — biển mây, tùng kỳ, đá lạ của An Huy. Học: 黄山 Huángshān, 云海 yúnhǎi."
   },
   {
     "id": 638,
@@ -69,7 +69,7 @@
     "areas": "Sichuan",
     "url": "https://en.wikipedia.org/wiki/Huanglong%20Scenic%20and%20Historic%20Interest%20Area",
     "titleVi": "Hoàng Long",
-    "descVi": "Di sản UNESCO tại Sichuan (năm 1992). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Hoàng Long — bậc thang travertine màu ngọc giữa Tứ Xuyên. Học: 彩池 cǎichí, 钙华 gàihuá."
   },
   {
     "id": 637,
@@ -78,7 +78,7 @@
     "areas": "Sichuan",
     "url": "https://en.wikipedia.org/wiki/Jiuzhaigou",
     "titleVi": "Cửu Trại Câu",
-    "descVi": "Di sản UNESCO tại Sichuan (năm 1992). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Cửu Trại Câu — hồ xanh, thác và văn hóa Tạng–Khương. Học: 九寨沟 Jiǔzhàigōu, 瀑布 pùbù."
   },
   {
     "id": 640,
@@ -87,7 +87,7 @@
     "areas": "Hunan",
     "url": "https://en.wikipedia.org/wiki/Wulingyuan",
     "titleVi": "Vũ Lăng Nguyên",
-    "descVi": "Di sản UNESCO tại Hunan (năm 1992). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Vũ Lăng Nguyên (Trương Gia Giới) — cột đá sa thạch nổi tiếng. Học: 张家界 Zhāngjiājiè, 砂岩 shāyán."
   },
   {
     "id": 705,
@@ -95,8 +95,8 @@
     "subname": "Ancient Building Complex in the Wudang Mountains",
     "areas": "Hubei",
     "url": "https://whc.unesco.org/en/list/705",
-    "titleVi": "Ancient Building Complex in the Wudang Mountains",
-    "descVi": "Di sản UNESCO tại Hubei (năm 1994). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Vũ Đang Sơn · kiến trúc cổ",
+    "descVi": "Vũ Đang — núi đạo giáo và võ thuật. Học: 武当 Wǔdāng, 道教 Dàojiào, 太极 tàijí."
   },
   {
     "id": 703,
@@ -104,8 +104,8 @@
     "subname": "Chengde Mountain Resort and its outlying temples",
     "areas": "Hebei",
     "url": "https://en.wikipedia.org/wiki/Chengde%20Mountain%20Resort",
-    "titleVi": "Chengde Mountain Resort and its outlying temples",
-    "descVi": "Di sản UNESCO tại Hebei (năm 1994). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Tị Thử Sơn Trang Thừa Đức",
+    "descVi": "Tị Thử Sơn Trang — nơi nghỉ hè Thanh triều, giao thoa dân tộc. Học: 避暑山庄 bìshǔ shānzhuāng."
   },
   {
     "id": 707,
@@ -113,8 +113,8 @@
     "subname": "Historic Ensemble of the Potala Palace, Lhasa",
     "areas": "Tibet",
     "url": "https://en.wikipedia.org/wiki/Potala%20Palace",
-    "titleVi": "Cung Potala (Lhasa)",
-    "descVi": "Di sản UNESCO tại Tibet (năm 1994). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Cung Potala · Lhasa",
+    "descVi": "Potala và quần thể Lhasa — trung tâm Phật giáo Tạng. Học: 布达拉宫 Bùdálāgōng, 西藏 Xīzàng."
   },
   {
     "id": 704,
@@ -122,8 +122,8 @@
     "subname": "Temple and Cemetery of Confucius and the Kong Family Mansion in Qufu",
     "areas": "Shandong",
     "url": "https://en.wikipedia.org/wiki/Temple%20and%20Cemetery%20of%20Confucius%20and%20the%20Kong%20Family%20Mansion%20in%20Qufu",
-    "titleVi": "Khổng Miếu · Khổng Lâm · Khổng Phủ",
-    "descVi": "Di sản UNESCO tại Shandong (năm 1994). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Khổng Miếu · Khổng Lâm · Khổng Phủ (Khúc Phụ)",
+    "descVi": "Khúc Phụ — gốc Nho giáo: miếu, rừng và phủ họ Khổng. Học: 孔子 Kǒngzǐ, 儒家 Rújiā."
   },
   {
     "id": 778,
@@ -131,8 +131,8 @@
     "subname": "Lushan National Park",
     "areas": "Jiangxi",
     "url": "https://en.wikipedia.org/wiki/Mount%20Lu",
-    "titleVi": "Lushan National Park",
-    "descVi": "Di sản UNESCO tại Jiangxi (năm 1996). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Lư Sơn",
+    "descVi": "Lư Sơn — núi văn nhân, thơ và sương. Học: 庐山 Lúshān, 诗词 shīcí."
   },
   {
     "id": 779,
@@ -140,8 +140,8 @@
     "subname": "Mount Emei Scenic Area, including Leshan Giant Buddha Scenic Area",
     "areas": "Sichuan",
     "url": "https://en.wikipedia.org/wiki/Mount%20Emei",
-    "titleVi": "Nga My Sơn · Phật Lạc Sơn",
-    "descVi": "Di sản UNESCO tại Sichuan (năm 1996). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Nga My Sơn · Phật lớn Lạc Sơn",
+    "descVi": "Nga My và Phật Lạc Sơn — núi Phật giáo lớn. Học: 峨眉山 Éméishān, 大佛 dàfó."
   },
   {
     "id": 812,
@@ -150,7 +150,7 @@
     "areas": "Shanxi",
     "url": "https://whc.unesco.org/en/list/812",
     "titleVi": "Cổ thành Bình Dao",
-    "descVi": "Di sản UNESCO tại Shanxi (năm 1997). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Bình Dao — cổ thành ngân hàng & tường đất Sơn Tây. Học: 古城 gǔchéng, 票号 piàohào."
   },
   {
     "id": 813,
@@ -159,7 +159,7 @@
     "areas": "Jiangsu",
     "url": "https://en.wikipedia.org/wiki/Classical%20Gardens%20of%20Suzhou",
     "titleVi": "Vườn cổ Tô Châu",
-    "descVi": "Di sản UNESCO tại Jiangsu (năm 1997). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Vườn Tô Châu — thẩm mỹ 文人 và cảnh “núi–nước trong nhà”. Học: 园林 yuánlín, 苏州 Sūzhōu."
   },
   {
     "id": 811,
@@ -168,7 +168,7 @@
     "areas": "Yunnan",
     "url": "https://en.wikipedia.org/wiki/Old%20Town%20of%20Lijiang",
     "titleVi": "Cổ trấn Lệ Giang",
-    "descVi": "Di sản UNESCO tại Yunnan (năm 1997). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Lệ Giang — phố cổ Nạp Tây, kênh và nhạc Dongba. Học: 丽江 Lìjiāng, 纳西 Nàxī."
   },
   {
     "id": 880,
@@ -177,7 +177,7 @@
     "areas": "Beijing",
     "url": "https://en.wikipedia.org/wiki/Summer%20Palace",
     "titleVi": "Di Hòa Viên",
-    "descVi": "Di sản UNESCO tại Beijing (năm 1998). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Di Hòa Viên — cung nghỉ hè với hồ Côn Minh. Học: 颐和园 Yíhéyuán, 长廊 chángláng."
   },
   {
     "id": 881,
@@ -186,7 +186,7 @@
     "areas": "Beijing",
     "url": "https://en.wikipedia.org/wiki/Temple%20of%20Heaven",
     "titleVi": "Thiên Đàn",
-    "descVi": "Di sản UNESCO tại Beijing (năm 1998). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Thiên Đàn — nơi đế vương tế trời theo lịch nông nghiệp. Học: 天坛 Tiāntán, 祭天 jìtiān."
   },
   {
     "id": 912,
@@ -195,7 +195,7 @@
     "areas": "Chongqing",
     "url": "https://en.wikipedia.org/wiki/Dazu%20Rock%20Carvings",
     "titleVi": "Đại Túc thạch khắc",
-    "descVi": "Di sản UNESCO tại Chongqing (năm 1999). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Đại Túc — điêu khắc đá Phật–Đạo–Nho. Học: 石刻 shíkè, 大足 Dàzú."
   },
   {
     "id": 911,
@@ -203,8 +203,8 @@
     "subname": "Wuyi Mountains",
     "areas": "Fujian",
     "url": "https://en.wikipedia.org/wiki/Wuyi%20Mountains",
-    "titleVi": "Wuyi Mountains",
-    "descVi": "Di sản UNESCO tại Fujian (năm 1999). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Vũ Di Sơn",
+    "descVi": "Vũ Di — trà đá và cảnh sông chín khúc. Học: 武夷山 Wǔyíshān, 岩茶 yánchá."
   },
   {
     "id": 1002,
@@ -212,8 +212,8 @@
     "subname": "Ancient Villages in Southern Anhui - Xidi and Hongcun",
     "areas": "Anhui",
     "url": "https://whc.unesco.org/en/list/1002",
-    "titleVi": "Ancient Villages in Southern Anhui - Xidi and Hongcun",
-    "descVi": "Di sản UNESCO tại Anhui (năm 2000). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Làng cổ An Huy · Tây Đệ & Hồng Thôn",
+    "descVi": "Tây Đệ & Hồng Thôn — làng Huy Châu với tường trắng mái đen. Học: 徽派 Huīpài, 村落 cūnlùo."
   },
   {
     "id": 1004,
@@ -221,8 +221,8 @@
     "subname": "Imperial Tombs of the Ming and Qing Dynasties",
     "areas": "Hubei",
     "url": "https://en.wikipedia.org/wiki/Imperial%20Tombs%20of%20the%20Ming%20and%20Qing%20Dynasties",
-    "titleVi": "Imperial Tombs of the Ming and Qing Dynasties",
-    "descVi": "Di sản UNESCO tại Hubei (năm 2000). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Lăng mộ hoàng gia Minh–Thanh",
+    "descVi": "Lăng Minh–Thanh — nghi thức tang lễ đế vương. Học: 陵寝 língqǐn, 风水 fēngshuǐ."
   },
   {
     "id": 1003,
@@ -231,7 +231,7 @@
     "areas": "Henan",
     "url": "https://en.wikipedia.org/wiki/Longmen%20Grottoes",
     "titleVi": "Long Môn thạch窟",
-    "descVi": "Di sản UNESCO tại Henan (năm 2000). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Long Môn — hang đá Lạc Dương thời Ngụy–Đường. Học: 龙门 Lóngmén, 造像 zàoxiàng."
   },
   {
     "id": 1001,
@@ -239,8 +239,8 @@
     "subname": "Mount Qingcheng and the Dujiangyan Irrigation System",
     "areas": "Sichuan",
     "url": "https://whc.unesco.org/en/list/1001",
-    "titleVi": "Mount Qingcheng and the Dujiangyan Irrigation System",
-    "descVi": "Di sản UNESCO tại Sichuan (năm 2000). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Thanh Thành Sơn · Đô Giang Yển",
+    "descVi": "Thanh Thành & Đô Giang Yển — đạo giáo và công trình thủy lợi cổ. Học: 都江堰 Dūjiāngyàn, 水利 shuǐlì."
   },
   {
     "id": 1039,
@@ -249,7 +249,7 @@
     "areas": "Shanxi",
     "url": "https://en.wikipedia.org/wiki/Yungang%20Grottoes",
     "titleVi": "Vân Cương thạch窟",
-    "descVi": "Di sản UNESCO tại Shanxi (năm 2001). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Vân Cương (Đại Đồng) — nghệ thuật Phật giáo Bắc Ngụy. Học: 云冈 Yúngāng, 北魏 Běi Wèi."
   },
   {
     "id": 1083,
@@ -257,8 +257,8 @@
     "subname": "Three Parallel Rivers of Yunnan Protected Areas",
     "areas": "Yunnan",
     "url": "https://en.wikipedia.org/wiki/Three%20Parallel%20Rivers",
-    "titleVi": "Three Parallel Rivers of Yunnan Protected Areas",
-    "descVi": "Di sản UNESCO tại Yunnan (năm 2003). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Tam Giang Tịnh Lưu (Vân Nam)",
+    "descVi": "Tam Giang Tịnh Lưu — đa dạng sinh học cao nguyên Vân Nam. Học: 三江并流 Sānjiāng bìngliú."
   },
   {
     "id": 1135,
@@ -266,8 +266,8 @@
     "subname": "Capital Cities and Tombs of the Ancient Koguryo Kingdom",
     "areas": "Jilin",
     "url": "https://en.wikipedia.org/wiki/Capital%20Cities%20and%20Tombs%20of%20the%20Ancient%20Koguryo%20Kingdom",
-    "titleVi": "Capital Cities and Tombs of the Ancient Koguryo Kingdom",
-    "descVi": "Di sản UNESCO tại Jilin (năm 2004). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Cố đô & lăng Koguryo",
+    "descVi": "Di chỉ Koguryo Đông Bắc — thành và lăng cổ. Học: 高句丽 Gāogōulì, 王城 wángchéng."
   },
   {
     "id": 1110,
@@ -275,8 +275,8 @@
     "subname": "Historic Centre of Macao",
     "areas": "Guangdong",
     "url": "https://en.wikipedia.org/wiki/Historic%20Centre%20of%20Macau",
-    "titleVi": "Historic Centre of Macao",
-    "descVi": "Di sản UNESCO tại Guangdong (năm 2005). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Trung tâm lịch sử Ma Cao",
+    "descVi": "Phố cổ Ma Cao — giao thoa Bồ–Hoa, nhà thờ và đền. Học: 澳门 Àomén, 历史城区 lìshǐ chéngqū."
   },
   {
     "id": 1213,
@@ -284,8 +284,8 @@
     "subname": "Sichuan Giant Panda Sanctuaries",
     "areas": "Sichuan",
     "url": "https://en.wikipedia.org/wiki/Sichuan%20Giant%20Panda%20Sanctuaries",
-    "titleVi": "Sichuan Giant Panda Sanctuaries",
-    "descVi": "Di sản UNESCO tại Sichuan (năm 2006). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Khu bảo tồn gấu trúc Tứ Xuyên",
+    "descVi": "Khu gấu trúc Tứ Xuyên — bảo tồn và biểu tượng quốc gia. Học: 大熊猫 dàxióngmāo, 栖息地 qīxīdì."
   },
   {
     "id": 1114,
@@ -293,8 +293,8 @@
     "subname": "Yin Xu",
     "areas": "Henan",
     "url": "https://en.wikipedia.org/wiki/Yinxu",
-    "titleVi": "Yin Xu",
-    "descVi": "Di sản UNESCO tại Henan (năm 2006). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Ân Khư",
+    "descVi": "Ân Khư — kinh đô Thương, giáp cốt văn. Học: 殷墟 Yīnxū, 甲骨文 jiǎgǔwén."
   },
   {
     "id": 1112,
@@ -302,8 +302,8 @@
     "subname": "Kaiping Diaolou and Villages",
     "areas": "Guangdong",
     "url": "https://whc.unesco.org/en/list/1112",
-    "titleVi": "Kaiping Diaolou and Villages",
-    "descVi": "Di sản UNESCO tại Guangdong (năm 2007). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Điếu lâu Khai Bình",
+    "descVi": "Điếu lâu Khai Bình — tháp phòng thủ kiểu Hoa–Âu. Học: 碉楼 diāolóu, 侨乡 qiáoxiāng."
   },
   {
     "id": 1248,
@@ -311,8 +311,8 @@
     "subname": "South China Karst",
     "areas": "Guangxi",
     "url": "https://en.wikipedia.org/wiki/South%20China%20Karst",
-    "titleVi": "South China Karst",
-    "descVi": "Di sản UNESCO tại Guangxi (năm 2007). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Karst Nam Trung Quốc",
+    "descVi": "Karst Nam Trung — tháp đá, hang và ruộng bậc. Học: 喀斯特 kānsītè, 峰林 fēnglín."
   },
   {
     "id": 1113,
@@ -321,7 +321,7 @@
     "areas": "Fujian",
     "url": "https://en.wikipedia.org/wiki/Fujian%20tulou",
     "titleVi": "Thổ lâu Phúc Kiến",
-    "descVi": "Di sản UNESCO tại Fujian (năm 2008). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Thổ lâu Phúc Kiến — nhà tròn/cộng đồng Hakka. Học: 土楼 tǔlóu, 客家 Kèjiā."
   },
   {
     "id": 1292,
@@ -329,8 +329,8 @@
     "subname": "Mount Sanqingshan National Park",
     "areas": "Jiangxi",
     "url": "https://en.wikipedia.org/wiki/Mount%20Sanqing",
-    "titleVi": "Mount Sanqingshan National Park",
-    "descVi": "Di sản UNESCO tại Jiangxi (năm 2008). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Tam Thanh Sơn",
+    "descVi": "Tam Thanh Sơn — đỉnh đáGranite và đạo giáo. Học: 三清山 Sānqīngshān."
   },
   {
     "id": 1279,
@@ -339,7 +339,7 @@
     "areas": "Shanxi",
     "url": "https://en.wikipedia.org/wiki/Mount%20Wutai",
     "titleVi": "Ngũ Đài Sơn",
-    "descVi": "Di sản UNESCO tại Shanxi (năm 2009). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Ngũ Đài — một trong Tứ đại danh sơn Phật giáo. Học: 五台山 Wǔtáishān, 菩萨 púsà."
   },
   {
     "id": 1335,
@@ -347,8 +347,8 @@
     "subname": "China Danxia",
     "areas": "Guizhou",
     "url": "https://en.wikipedia.org/wiki/China%20Danxia",
-    "titleVi": "China Danxia",
-    "descVi": "Di sản UNESCO tại Guizhou (năm 2010). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Đan Hà Trung Quốc",
+    "descVi": "Địa mạo Đan Hà — núi đỏ và vách đứng. Học: 丹霞 Dānxiá, 地貌 dìmào."
   },
   {
     "id": 1305,
@@ -356,8 +356,8 @@
     "subname": "Historic Monuments of Dengfeng in “The Centre of Heaven and Earth”",
     "areas": "Henan",
     "url": "https://whc.unesco.org/en/list/1305",
-    "titleVi": "Historic Monuments of Dengfeng in “The Centre of Heaven and Earth”",
-    "descVi": "Di sản UNESCO tại Henan (năm 2010). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Đăng Phong · “Thiên địa chi trung”",
+    "descVi": "Đăng Phong — “trung tâm trời đất”, chùa Thiếu Lâm và đài quan. Học: 登封 Dēngfēng, 少林 Shàolín."
   },
   {
     "id": 1334,
@@ -366,7 +366,7 @@
     "areas": "Zhejiang",
     "url": "https://whc.unesco.org/en/list/1334",
     "titleVi": "Tây Hồ Hàng Châu",
-    "descVi": "Di sản UNESCO tại Zhejiang (năm 2011). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Tây Hồ — cảnh quan thơ, đê và chùa Hàng Châu. Học: 西湖 Xīhú, 杭州 Hángzhōu."
   },
   {
     "id": 1388,
@@ -374,8 +374,8 @@
     "subname": "Chengjiang Fossil Site",
     "areas": "Yunnan",
     "url": "https://en.wikipedia.org/wiki/Chengjiang%20Fossil%20Site",
-    "titleVi": "Chengjiang Fossil Site",
-    "descVi": "Di sản UNESCO tại Yunnan (năm 2012). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Di chỉ hóa thạch Trừng Giang",
+    "descVi": "Trừng Giang — hóa thạch kỷ Cambri. Học: 澄江 Chéngjiāng, 寒武纪 Hánwǔjì."
   },
   {
     "id": 1389,
@@ -383,8 +383,8 @@
     "subname": "Site of Xanadu",
     "areas": "Inner Mongolia",
     "url": "https://en.wikipedia.org/wiki/Shangdu",
-    "titleVi": "Site of Xanadu",
-    "descVi": "Di sản UNESCO tại Inner Mongolia (năm 2012). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Thượng Đô (Nguyên)",
+    "descVi": "Thượng Đô — kinh mùa hè nhà Nguyên trên thảo nguyên. Học: 元上都 Yuán Shàngdū."
   },
   {
     "id": 1111,
@@ -392,8 +392,8 @@
     "subname": "Honghe Hani Rice Terraces",
     "areas": "Yunnan",
     "url": "https://en.wikipedia.org/wiki/Honghe%20Hani%20Rice%20Terraces",
-    "titleVi": "Ruộng bậc thang Hà Ni",
-    "descVi": "Di sản UNESCO tại Yunnan (năm 2013). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Ruộng bậc thang Hà Ni · Hồng Hà",
+    "descVi": "Ruộng bậc thang Hà Ni — hệ sinh thái–văn hóa. Học: 梯田 tītián, 哈尼 Hāní."
   },
   {
     "id": 1414,
@@ -401,8 +401,8 @@
     "subname": "Xinjiang Tianshan",
     "areas": "Xinjiang",
     "url": "https://en.wikipedia.org/wiki/Tian%20Shan",
-    "titleVi": "Xinjiang Tianshan",
-    "descVi": "Di sản UNESCO tại Xinjiang (năm 2013). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Thiên Sơn Tân Cương",
+    "descVi": "Thiên Sơn Tân Cương — núi, đồng cỏ và hồ. Học: 天山 Tiānshān, 新疆 Xīnjiāng."
   },
   {
     "id": 1442,
@@ -410,8 +410,8 @@
     "subname": "Silk Roads: the Routes Network of Chang'an-Tianshan Corridor",
     "areas": "Shaanxi",
     "url": "https://en.wikipedia.org/wiki/Silk%20Roads%3A%20the%20Routes%20Network%20of%20Chang'an-Tianshan%20Corridor",
-    "titleVi": "Con đường Tơ lụa Trường An–Thiên Sơn",
-    "descVi": "Di sản UNESCO tại Shaanxi (năm 2014). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Con đường Tơ lụa · Trường An–Thiên Sơn",
+    "descVi": "Hành lang Trường An–Thiên Sơn — mạng lưới Tơ lụa. Học: 丝绸之路 Sīchóu zhī lù."
   },
   {
     "id": 1443,
@@ -420,7 +420,7 @@
     "areas": "Zhejiang",
     "url": "https://en.wikipedia.org/wiki/Grand%20Canal%20(China)",
     "titleVi": "Đại Vận Hà",
-    "descVi": "Di sản UNESCO tại Zhejiang (năm 2014). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "descVi": "Đại Vận Hà — kênh nối Bắc–Nam hàng nghìn năm. Học: 大运河 Dà Yùnhé, 漕运 cáoyùn."
   },
   {
     "id": 1474,
@@ -428,7 +428,619 @@
     "subname": "Tusi Sites",
     "areas": "Hunan",
     "url": "https://en.wikipedia.org/wiki/Tusi%20Sites",
-    "titleVi": "Tusi Sites",
-    "descVi": "Di sản UNESCO tại Hunan (năm 2015). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+    "titleVi": "Di chỉ Thổ ty",
+    "descVi": "Di chỉ Thổ ty — quản trị biên miền tây nam. Học: 土司 tǔsī, 土司城 tǔsīchéng."
+  },
+  {
+    "id": 1509,
+    "name": "湖北神农架国家公园",
+    "subname": "Hubei Shennongjia",
+    "areas": "Hubei",
+    "url": "https://whc.unesco.org/en/list/1509",
+    "titleVi": "Thần Nông Giá (Hồ Bắc)",
+    "descVi": "Thần Nông Giá — rừng nguyên sinh và truyền thuyết Thần Nông. Học: 神农架 Shénnóngjià."
+  },
+  {
+    "id": 1508,
+    "name": "花山岩画",
+    "subname": "Zuojiang Huashan Rock Art Cultural Landscape",
+    "areas": "Guangxi",
+    "url": "https://en.wikipedia.org/wiki/Zuojiang%20Huashan%20Rock%20Art",
+    "titleVi": "Hoa Sơn nham họa · Tả Giang",
+    "descVi": "Hoa Sơn — nham họa dân tộc Lạc Việt ven sông. Học: 花山 Huāshān, 岩画 yánhuà."
+  },
+  {
+    "id": 1541,
+    "name": "鼓浪屿",
+    "subname": "Kulangsu, a Historic International Settlement",
+    "areas": "Fujian",
+    "url": "https://en.wikipedia.org/wiki/Gulangyu",
+    "titleVi": "Cổ Lãng Dữ",
+    "descVi": "Cổ Lãng Dữ — đảo quốc tế hóa gần Hạ Môn. Học: 鼓浪屿 Gǔlàngyǔ, 租界 zūjiè."
+  },
+  {
+    "id": 1540,
+    "name": "可可西里",
+    "subname": "Qinghai Hoh Xil",
+    "areas": "Qinghai",
+    "url": "https://en.wikipedia.org/wiki/Hoh%20Xil",
+    "titleVi": "Koha Xil · Thanh Hải",
+    "descVi": "Koha Xil — cao nguyên và linh dương Tây Tạng. Học: 可可西里 Kěkěxīlǐ, 藏羚羊 zànglíngyáng."
+  },
+  {
+    "id": 1559,
+    "name": "梵净山",
+    "subname": "Fanjingshan",
+    "areas": "Guizhou",
+    "url": "https://en.wikipedia.org/wiki/Fanjingshan",
+    "titleVi": "Phạn Tịnh Sơn",
+    "descVi": "Phạn Tịnh Sơn — núi Phật giáo và đa dạng sinh học Quý Châu. Học: 梵净山 Fànjìngshān."
+  },
+  {
+    "id": 1592,
+    "name": "良渚古城遗址",
+    "subname": "Archaeological Ruins of Liangzhu City",
+    "areas": "Zhejiang",
+    "url": "https://en.wikipedia.org/wiki/Archaeological%20ruins%20of%20Liangzhu%20City",
+    "titleVi": "Di chỉ thành Lương Chử",
+    "descVi": "Lương Chử — văn minh Ngọc & thành cổ gần Hàng Châu. Học: 良渚 Liángzhǔ, 玉器 yùqì."
+  },
+  {
+    "id": 1606,
+    "name": "中国黄（渤）海候鸟栖息地（第一期）",
+    "subname": "Migratory Bird Sanctuaries along the Coast of Yellow Sea-Bohai Gulf of China (Phase I)",
+    "areas": "Jiangsu",
+    "url": "https://whc.unesco.org/en/list/1606",
+    "titleVi": "Khu chim di trú Hoàng Hải–Bột Hải",
+    "descVi": "Bãi triều Hoàng Hải–Bột Hải — điểm dừng chim di trú. Học: 候鸟 hòuniǎo, 湿地 shīdì."
+  },
+  {
+    "id": 1561,
+    "name": "泉州：宋元中国的世界海洋商贸中心",
+    "subname": "Quanzhou: Emporium of the World in Song-Yuan China",
+    "areas": "Fujian",
+    "url": "https://en.wikipedia.org/wiki/Quanzhou",
+    "titleVi": "Tuyền Châu · thương cảng Tống–Nguyên",
+    "descVi": "Tuyền Châu — cảng biển toàn cầu thời Tống–Nguyên. Học: 泉州 Quánzhōu, 海丝 hǎisī."
+  },
+  {
+    "id": 1665,
+    "name": "普洱景迈山古茶林文化景观",
+    "subname": "Cultural Landscape of Old Tea Forests of the Jingmai Mountain in Pu’er",
+    "areas": "Yunnan",
+    "url": "https://whc.unesco.org/en/list/1665",
+    "titleVi": "Rừng trà cổ Cảnh Mại · Phổ Nhĩ",
+    "descVi": "Cảnh Mại — rừng trà cổ và văn hóa dân tộc Phổ Nhĩ. Học: 普洱 Pǔ'ěr, 古茶林 gǔchálín."
+  },
+  {
+    "id": 1638,
+    "name": "巴丹吉林沙漠",
+    "subname": "Badain Jaran Desert",
+    "areas": "Inner Mongolia",
+    "url": "https://en.wikipedia.org/wiki/Badain%20Jaran%20Desert",
+    "titleVi": "Sa mạc Badain Jaran",
+    "descVi": "Badain Jaran — đụn cát cao và hồ sa mạc Nội Mông. Học: 沙漠 shāmò, 沙丘 shāqiū."
+  },
+  {
+    "id": 1714,
+    "name": "北京中轴线",
+    "subname": "Central Axis of Beijing",
+    "areas": "Beijing",
+    "url": "https://en.wikipedia.org/wiki/Beijing%20Central%20Axis",
+    "titleVi": "Trục trung tâm Bắc Kinh",
+    "descVi": "Trục trung tâm Bắc Kinh — quy hoạch đô thị đế chế. Học: 中轴线 zhōngzhóuxiàn, 城市规划 chéngshì guīhuà."
+  },
+  {
+    "id": 1736,
+    "name": "西夏王陵",
+    "subname": "Xixia Imperial Tombs",
+    "areas": "Ningxia",
+    "url": "https://en.wikipedia.org/wiki/Western%20Xia%20mausoleums",
+    "titleVi": "Lăng Tây Hạ",
+    "descVi": "Lăng Tây Hạ (Ninh Hạ) — vương triều Đảng Hạng. Học: 西夏 Xīxià, 王陵 wánglíng."
+  },
+  {
+    "id": 1765,
+    "name": "景德镇手工瓷业遗存",
+    "subname": "Jingdezhen Handicraft Porcelain Industry Sites",
+    "areas": "Jiangxi",
+    "url": "https://whc.unesco.org/en/list/1765",
+    "titleVi": "Di chỉ nghề sứ Cảnh Đức Trấn",
+    "descVi": "Cảnh Đức Trấn — kinh đô sứ thủ công. Học: 景德镇 Jǐngdézhèn, 瓷器 cíqì, 窑 yáo."
+  },
+  {
+    "id": 9001,
+    "name": "春节 · 年味",
+    "subname": "Tết Nguyên Đán — đỏ, câu đối, đoàn tụ",
+    "areas": "Beijing",
+    "url": "https://zh.wikipedia.org/wiki/%E6%98%A5%E8%8A%82",
+    "titleVi": "Tết Nguyên Đán (Xuân Tiết)",
+    "descVi": "Lễ lớn nhất trong năm: đỏ may mắn, câu đối, bánh chưng/bánh tét Trung Hoa, đoàn tụ gia đình. Học: 春节 Chūnjié, 红包 hóngbāo, 团圆 tuányuán."
+  },
+  {
+    "id": 9002,
+    "name": "中秋 · 月饼",
+    "subname": "Trung Thu — trăng tròn và bánh nướng",
+    "areas": "Guangdong",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E7%A7%8B%E8%8A%82",
+    "titleVi": "Tết Trung Thu & bánh trung thu",
+    "descVi": "Đêm trăng tròn, sum họp, bánh trung thu và câu chuyện Hằng Nga. Học: 中秋 Zhōngqiū, 月饼 yuèbǐng, 团圆 tuányuán."
+  },
+  {
+    "id": 9003,
+    "name": "端午节 · 龙舟",
+    "subname": "Đoan Ngọ — thuyền rồng & bánh lá",
+    "areas": "Hubei",
+    "url": "https://zh.wikipedia.org/wiki/%E7%AB%AF%E5%8D%88%E8%8A%82",
+    "titleVi": "Tết Đoan Ngọ · thuyền rồng",
+    "descVi": "Tưởng nhớ Khuất Nguyên: đua thuyền rồng, bánh ú lá tre. Học: 端午 Duānwǔ, 龙舟 lóngzhōu, 粽子 zòngzi."
+  },
+  {
+    "id": 9004,
+    "name": "京剧",
+    "subname": "Kinh kịch — mặt nạ, thanh sắc, võ",
+    "areas": "Beijing",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BA%AC%E5%89%A7",
+    "titleVi": "Kinh kịch (Jingju)",
+    "descVi": "Nghệ thuật sân khấu kinh điển Bắc Kinh: vai sinh–đán–tịnh–sửu, mặt nạ và nhịp trống. Học: 京剧 Jīngjù, 脸谱 liǎnpǔ."
+  },
+  {
+    "id": 9005,
+    "name": "书法 · 文房四宝",
+    "subname": "Thư pháp — bút mực giấy nghiên",
+    "areas": "Zhejiang",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B9%A6%E6%B3%95",
+    "titleVi": "Thư pháp & văn phòng tứ bảo",
+    "descVi": "Nét chữ là văn hóa học đường: bút, mực, giấy, nghiên. Học: 书法 shūfǎ, 毛笔 máobǐ, 墨 mò."
+  },
+  {
+    "id": 9006,
+    "name": "茶道 · 功夫茶",
+    "subname": "Trà công phu — Phúc Kiến & Quảng Đông",
+    "areas": "Fujian",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8A%9F%E5%A4%AB%E8%8C%B6",
+    "titleVi": "Trà công phu (Gongfu tea)",
+    "descVi": "Pha trà chậm bằng ấm nhỏ: hương, nước, nghi thức. Học: 功夫茶 gōngfūchá, 茶杯 chábēi, 茶叶 cháyè."
+  },
+  {
+    "id": 9007,
+    "name": "川菜 · 麻辣",
+    "subname": "Món Tứ Xuyên — tê cay",
+    "areas": "Sichuan",
+    "url": "https://zh.wikipedia.org/wiki/%E5%B7%9D%E8%8F%9C",
+    "titleVi": "Ẩm thực Xuyên · cay tê",
+    "descVi": "Hoa tiêu và ớt tạo vị 麻辣. Học: 川菜 Chuāncài, 麻辣 málà, 火锅 huǒguō."
+  },
+  {
+    "id": 9008,
+    "name": "粤菜 · 早茶",
+    "subname": "Điểm tâm Quảng Đông — yum cha",
+    "areas": "Guangdong",
+    "url": "https://zh.wikipedia.org/wiki/%E7%B2%A5",
+    "titleVi": "Điểm tâm Quảng · trà sáng",
+    "descVi": "Dimsum và trà sáng: há cảo, bánh bao, trà ô long. Học: 早茶 zǎochá, 点心 diǎnxīn, 虾饺 xiājiǎo."
+  },
+  {
+    "id": 9009,
+    "name": "丝绸之路 · 市集",
+    "subname": "Chợ Tơ lụa — hương liệu & vải",
+    "areas": "Xinjiang",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%9D%E7%BB%B8%E4%B9%8B%E8%B7%AF",
+    "titleVi": "Chợ trên Con đường Tơ lụa",
+    "descVi": "Giao thương xuyên lục địa: lụa, gia vị, nhạc cụ. Học: 集市 jíshì, 丝绸 sīchóu, 香料 xiāngliào."
+  },
+  {
+    "id": 9010,
+    "name": "江南水乡",
+    "subname": "Thủy hương Giang Nam — kênh & cầu đá",
+    "areas": "Jiangsu",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%8D%97",
+    "titleVi": "Thủy hương Giang Nam",
+    "descVi": "Phố cổ ven kênh: Châu Trang, Đồng Lý, Wuzhen. Học: 水乡 shuǐxiāng, 小桥 xiǎoqiáo, 乌篷船 wūpéngchuán."
+  },
+  {
+    "id": 9011,
+    "name": "兵马俑 · 秦风",
+    "subname": "Phong vị Tần — thống nhất & chữ viết",
+    "areas": "Shaanxi",
+    "url": "https://zh.wikipedia.org/wiki/%E7%A7%A6",
+    "titleVi": "Phong vị Tần & chữ viết thống nhất",
+    "descVi": "Ngoài binh mã: thống nhất đo lường và chữ viết. Học: 统一 tǒngyī, 文字 wénzì, 秦朝 Qíncháo."
+  },
+  {
+    "id": 9012,
+    "name": "太极 · 养生",
+    "subname": "Thái cực quyền — hơi thở & cân bằng",
+    "areas": "Henan",
+    "url": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E6%9E%81%E6%8B%B3",
+    "titleVi": "Thái cực quyền",
+    "descVi": "Từ Trần Gia Câu đến công viên sáng: chậm, liền mạch. Học: 太极 tàijí, 气 qì, 养生 yǎngshēng."
+  },
+  {
+    "id": 9013,
+    "name": "园林美学",
+    "subname": "Thẩm mỹ vườn — giả sơn & mặt nước",
+    "areas": "Jiangsu",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9B%AD%E6%9E%97",
+    "titleVi": "Thẩm mỹ vườn Trung Hoa",
+    "descVi": "Tạo cảnh nhỏ thấy lớn: đá, nước, hành lang, khung cửa. Học: 借景 jièjǐng, 亭 tíng, 廊 láng."
+  },
+  {
+    "id": 9014,
+    "name": "青花瓷",
+    "subname": "Thanh hoa — xanh coban trên sứ trắng",
+    "areas": "Jiangxi",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E8%8A%B1%E7%93%B7",
+    "titleVi": "Sứ thanh hoa",
+    "descVi": "Hoa văn xanh trên nền trắng — biểu tượng xuất khẩu. Học: 青花 qīnghuā, 瓷器 cíqì, 纹样 wényàng."
+  },
+  {
+    "id": 9015,
+    "name": "唐人街记忆",
+    "subname": "Hoa kiều — ngôn ngữ & quán ăn",
+    "areas": "Guangdong",
+    "url": "https://zh.wikipedia.org/wiki/%E5%94%90%E4%BA%BA%E8%A1%97",
+    "titleVi": "Ký ức phố người Hoa",
+    "descVi": "Mạng lưới Hoa kiều từ Quảng Đông–Phúc Kiến ra thế giới. Học: 华侨 huáqiáo, 唐人街 Tángrénjiē."
+  },
+  {
+    "id": 9016,
+    "name": "蒙古包 · 草原",
+    "subname": "Lều Ger & đời sống thảo nguyên",
+    "areas": "Inner Mongolia",
+    "url": "https://zh.wikipedia.org/wiki/%E8%92%99%E5%8F%A4%E5%8C%85",
+    "titleVi": "Lều Mông Cổ & thảo nguyên",
+    "descVi": "Nhà di động, sữa chua, cưỡi ngựa. Học: 草原 cǎoyuán, 蒙古包 Měnggǔbāo, 骑马 qímǎ."
+  },
+  {
+    "id": 9017,
+    "name": "藏传佛教艺术",
+    "subname": "Nghệ thuật Phật giáo Tạng — thangka & chùa",
+    "areas": "Tibet",
+    "url": "https://zh.wikipedia.org/wiki/%E8%97%8F%E4%BC%A0%E4%BD%9B%E6%95%99",
+    "titleVi": "Nghệ thuật Phật giáo Tạng",
+    "descVi": "Thangka, pháp khí, kiến trúc chùa vàng. Học: 唐卡 tángkǎ, 寺庙 sìmiào, 喇嘛 lǎma."
+  },
+  {
+    "id": 9018,
+    "name": "上海海派",
+    "subname": "Hải phái — hiện đại & tạp văn hóa",
+    "areas": "Shanghai",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E6%B4%BE%E6%96%87%E5%8C%96",
+    "titleVi": "Văn hóa Hải phái Thượng Hải",
+    "descVi": "Giao thoa Đông–Tây: Bund, shikumen, điện ảnh. Học: 海派 hǎipài, 石库门 shíkùmén, 外滩 Wàitān."
+  },
+  {
+    "id": 9019,
+    "name": "东北年俗",
+    "subname": "Phong tục năm mới Đông Bắc",
+    "areas": "Liaoning",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%8C%97",
+    "titleVi": "Phong tục năm mới Đông Bắc",
+    "descVi": "Lễ hội băng tuyết, múa sư tử, ẩm thực nặng. Học: 东北 Dōngběi, 冰灯 bīngdēng, 二人转 èrrénzhuàn."
+  },
+  {
+    "id": 9020,
+    "name": "海南椰风",
+    "subname": "Hải Nam — biển, dừa, dân tộc Li",
+    "areas": "Hainan",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E5%8D%97%E7%9C%81",
+    "titleVi": "Hải Nam · gió dừa",
+    "descVi": "Đảo nhiệt đới: dừa, hải sản, văn hóa Li–Miao. Học: 海南 Hǎinán, 椰子 yēzi, 黎族 Lízú."
+  },
+  {
+    "id": 9021,
+    "name": "天津曲艺",
+    "subname": "Khúc nghệ Thiên Tân — xiangsheng",
+    "areas": "Tianjin",
+    "url": "https://zh.wikipedia.org/wiki/%E7%9B%B8%E5%A3%B0",
+    "titleVi": "Tương thanh & khúc nghệ Thiên Tân",
+    "descVi": "Xiangsheng (tương thanh) — hài thoại nhịp nhanh. Học: 相声 xiàngsheng, 捧哏 pěnggén, 逗哏 dòugén."
+  },
+  {
+    "id": 9022,
+    "name": "徽商 · 商路",
+    "subname": "Thương nhân An Huy — đạo kinh doanh",
+    "areas": "Anhui",
+    "url": "https://zh.wikipedia.org/wiki/%E5%BE%BD%E5%95%86",
+    "titleVi": "Huy thương · đạo làm ăn",
+    "descVi": "Thương nhân Huy Châu: chữ tín, hội quán, mạng lưới. Học: 徽商 Huīshāng, 诚信 chéngxìn, 会馆 huìguǎn."
+  },
+  {
+    "id": 9023,
+    "name": "南京云锦",
+    "subname": "Vân cẩm Nam Kinh — gấm cung đình",
+    "areas": "Jiangsu",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BA%91%E9%94%A6",
+    "titleVi": "Vân cẩm Nam Kinh",
+    "descVi": "Kỹ thuật dệt gấm phức tạp từng dành cho cung đình. Học: 云锦 yúnjǐn, 织造 zhīzào, 丝绸 sīchóu."
+  },
+  {
+    "id": 9024,
+    "name": "敦煌乐舞",
+    "subname": "Nhạc múa Đôn Hoàng — bay thiên",
+    "areas": "Gansu",
+    "url": "https://zh.wikipedia.org/wiki/%E9%A3%9E%E5%A4%A9",
+    "titleVi": "Nhạc múa Đôn Hoàng",
+    "descVi": "Hình tượng phi thiên từ bích họa hang động. Học: 飞天 fēitiān, 壁画 bìhuà, 乐舞 yuèwǔ."
+  },
+  {
+    "id": 9025,
+    "name": "香港茶餐厅",
+    "subname": "Trà餐厅 — văn hóa ẩm thực đô thị",
+    "areas": "Hong Kong",
+    "url": "https://zh.wikipedia.org/wiki/%E8%8C%B6%E9%A4%90%E5%BB%B3",
+    "titleVi": "Trà餐厅 Hồng Kông",
+    "descVi": "Quán trà–cơm đô thị: sữa trà, mì, không khí nhanh. Học: 茶餐厅 chacáantīng, 奶茶 nǎichá."
+  },
+  {
+    "id": 9026,
+    "name": "西安回民街",
+    "subname": "Phố Hồi · bánh và hương liệu",
+    "areas": "Shaanxi",
+    "url": "https://zh.wikipedia.org/wiki/%E5%9B%9E%E6%B0%91%E8%A1%97",
+    "titleVi": "Phố Hồi dân Tây An",
+    "descVi": "Ẩm thực đường phố và cộng đồng Hồi quanh cổ thành. Học: 回民街 Huímínjiē, 羊肉泡馍 yángròu pàomó."
+  },
+  {
+    "id": 9027,
+    "name": "苏州评弹",
+    "subname": "Bình đàn — kể chuyện bằng đàn",
+    "areas": "Jiangsu",
+    "url": "https://zh.wikipedia.org/wiki/%E8%AF%84%E5%BC%B9",
+    "titleVi": "Bình đàn Tô Châu",
+    "descVi": "Nghệ thuật kể chuyện Giang Nam với đàn tỳ bà / tam huyền. Học: 评弹 píngtán, 故事 gùshi."
+  },
+  {
+    "id": 9028,
+    "name": "哈尔滨冰雪",
+    "subname": "Lễ hội băng tuyết Cáp Nhĩ Tân",
+    "areas": "Heilongjiang",
+    "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%B0%94%E6%BB%A8%E5%9B%BD%E9%99%85%E5%86%B0%E9%9B%AA%E8%8A%82",
+    "titleVi": "Lễ hội băng tuyết Cáp Nhĩ Tân",
+    "descVi": "Điêu khắc băng và ánh đèn mùa đông Đông Bắc. Học: 冰雪节 Bīngxuě jié, 冰雕 bīngdiāo."
+  },
+  {
+    "id": 9029,
+    "name": "桂林山水",
+    "subname": "Sơn thủy Quế Lâm — thơ điêu khắc đá",
+    "areas": "Guangxi",
+    "url": "https://zh.wikipedia.org/wiki/%E6%A1%82%E6%9E%97%E5%B1%B1%E6%B0%B4",
+    "titleVi": "Sơn thủy Quế Lâm",
+    "descVi": "Hình tượng “núi nhọn, sông lục” trong thơ họa. Học: 桂林 Guìlín, 山水 shānshuǐ, 漓江 Líjiāng."
+  },
+  {
+    "id": 9030,
+    "name": "成都慢生活",
+    "subname": "Trà quán & tốc độ sống Thành Đô",
+    "areas": "Sichuan",
+    "url": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD",
+    "titleVi": "Nhịp sống chậm Thành Đô",
+    "descVi": "Trà quán vỉa hè, mạt chược, đồ cay — nhịp đô thị khác Bắc Kinh. Học: 茶馆 cháguǎn, 悠闲 yōuxián, 摆龙门阵 bǎi lóngménzhèn."
+  },
+  {
+    "id": 9031,
+    "name": "元宵节 · 灯会",
+    "subname": "Nguyên Tiêu — đèn lồng & bánh ngọt",
+    "areas": "Beijing",
+    "url": "https://zh.wikipedia.org/wiki/%E5%85%83%E5%AE%B5%E8%8A%82",
+    "titleVi": "Tết Nguyên Tiêu · hội đèn",
+    "descVi": "Rằm tháng Giêng: đèn lồng, câu đố, bánh ngọt nhân. Học: 元宵 Yuánxiāo, 灯笼 dēnglong, 汤圆 tāngyuán."
+  },
+  {
+    "id": 9032,
+    "name": "清明 · 踏青",
+    "subname": "Thanh Minh — tảo mộ & dạo xuân",
+    "areas": "Jiangsu",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%98%8E%E8%8A%82",
+    "titleVi": "Tiết Thanh Minh",
+    "descVi": "Tảo mộ, ăn bánh xanh, đi dạo mùa xuân. Học: 清明 Qīngmíng, 扫墓 sǎomù, 踏青 tàqīng."
+  },
+  {
+    "id": 9033,
+    "name": "重阳 · 登高",
+    "subname": "Trùng Dương — leo cao",
+    "areas": "Shandong",
+    "url": "https://zh.wikipedia.org/wiki/%E9%87%8D%E9%98%B3%E8%8A%82",
+    "titleVi": "Tết Trùng Dương",
+    "descVi": "Leo núi, hoa cúc, kính già. Học: 重阳 Chóngyáng, 登高 dēnggāo, 菊花 júhuā."
+  },
+  {
+    "id": 9034,
+    "name": "相声与评书",
+    "subname": "Tương thanh & bình thư",
+    "areas": "Beijing",
+    "url": "https://zh.wikipedia.org/wiki/%E8%AF%84%E4%B9%A6",
+    "titleVi": "Tương thanh & kể chuyện",
+    "descVi": "Nghệ thuật miệng Bắc Kinh: nhịp, cười, nhân vật. Học: 评书 píngshū, 相声 xiàngsheng, 捧场 pěngchǎng."
+  },
+  {
+    "id": 9035,
+    "name": "围棋与象棋",
+    "subname": "Cờ vây & cờ tướng",
+    "areas": "Henan",
+    "url": "https://zh.wikipedia.org/wiki/%E5%9B%B4%E6%A3%8B",
+    "titleVi": "Cờ vây và cờ tướng",
+    "descVi": "Trò chơi chiến lược cổ: bàn cờ, quân, thế. Học: 围棋 wéiqí, 象棋 xiàngqí, 棋盘 qípán."
+  },
+  {
+    "id": 9036,
+    "name": "中医入门",
+    "subname": "Đông y — khí huyết & thảo dược",
+    "areas": "Sichuan",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8C%BB",
+    "titleVi": "Nhập môn Đông y",
+    "descVi": "Khái niệm khí, huyệt, thuốc Bắc phổ biến. Học: 中医 Zhōngyī, 气血 qìxuè, 草药 cǎoyào."
+  },
+  {
+    "id": 9037,
+    "name": "京剧脸谱颜色",
+    "subname": "Màu mặt nạ Kinh kịch",
+    "areas": "Beijing",
+    "url": "https://zh.wikipedia.org/wiki/%E8%84%B8%E8%B0%B1",
+    "titleVi": "Màu sắc mặt nạ Kinh kịch",
+    "descVi": "Đỏ trung thành, trắng gian, đen ngay thẳng. Học: 红色 hóngsè, 白色 báisè, 黑色 hēisè, 忠奸 zhōngjiān."
+  },
+  {
+    "id": 9038,
+    "name": "苏绣与顾绣",
+    "subname": "Thêu Tô · kim chỉ Giang Nam",
+    "areas": "Jiangsu",
+    "url": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E7%BB%A3",
+    "titleVi": "Thêu Tô Châu",
+    "descVi": "Thêu hai mặt, họa tiết hoa chim. Học: 苏绣 Sūxiù, 刺绣 cìxiù, 丝线 sīxiàn."
+  },
+  {
+    "id": 9039,
+    "name": "剪纸艺术",
+    "subname": "Cắt giấy — đỏ cửa sổ",
+    "areas": "Shaanxi",
+    "url": "https://zh.wikipedia.org/wiki/%E5%89%AA%E7%BA%B8",
+    "titleVi": "Nghệ thuật cắt giấy",
+    "descVi": "Họa tiết Tết trên cửa sổ giấy đỏ. Học: 剪纸 jiǎnzhǐ, 窗花 chuānghuā, 对称 duìchèn."
+  },
+  {
+    "id": 9040,
+    "name": "皮影戏",
+    "subname": "Múa rối bóng",
+    "areas": "Shaanxi",
+    "url": "https://zh.wikipedia.org/wiki/%E7%9A%AE%E5%BD%B1%E6%88%8F",
+    "titleVi": "Hí rối bóng",
+    "descVi": "Hình da thú, đèn dầu, kể chuyện. Học: 皮影 píyǐng, 戏台 xìtái, 灯影 dēngyǐng."
+  },
+  {
+    "id": 9041,
+    "name": "潮汕工夫茶",
+    "subname": "Trà Triều Sán",
+    "areas": "Guangdong",
+    "url": "https://zh.wikipedia.org/wiki/%E6%BD%AE%E6%B1%95",
+    "titleVi": "Trà công phu Triều Sán",
+    "descVi": "Nghi thức trà đậm đà miền duyên hải. Học: 潮汕 Cháoshàn, 乌龙 wūlóng, 冲茶 chōngchá."
+  },
+  {
+    "id": 9042,
+    "name": "东北二人转",
+    "subname": "Nghệ thuật kể hát Đông Bắc",
+    "areas": "Jilin",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E4%BA%BA%E8%BD%AC",
+    "titleVi": "Errenzhuan · Đông Bắc",
+    "descVi": "Đôi nghệ sĩ hát–kể hài hước. Học: 二人转 èrrénzhuàn, 东北话 Dōngběihuà, 幽默 yōumò."
+  },
+  {
+    "id": 9043,
+    "name": "西湖龙井",
+    "subname": "Trà Long Tỉnh Tây Hồ",
+    "areas": "Zhejiang",
+    "url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E4%BA%95%E8%8C%B6",
+    "titleVi": "Long Tỉnh · trà Tây Hồ",
+    "descVi": "Trà xanh danh tiếng quanh Hàng Châu. Học: 龙井 Lóngjǐng, 绿茶 lǜchá, 茶园 cháyuán."
+  },
+  {
+    "id": 9044,
+    "name": "敦煌飞天课",
+    "subname": "Học từ bích họa phi thiên",
+    "areas": "Gansu",
+    "url": "https://zh.wikipedia.org/wiki/%E9%A3%9E%E5%A4%A9",
+    "titleVi": "Bài học phi thiên Đôn Hoàng",
+    "descVi": "Tư thế bay, dải lụa, nhạc cụ trên tường hang. Học: 飞天 fēitiān, 飘带 piāodài, 乐伎 yuèjì."
+  },
+  {
+    "id": 9045,
+    "name": "客家围屋",
+    "subname": "Nhà vây Hakka",
+    "areas": "Guangdong",
+    "url": "https://zh.wikipedia.org/wiki/%E5%9B%B4%E5%B1%8B",
+    "titleVi": "Nhà vây khách gia",
+    "descVi": "Kiến trúc phòng thủ cộng đồng Hakka (ngoài thổ lâu). Học: 围屋 wéiwū, 客家 Kèjiā, 宗族 zōngzú."
+  },
+  {
+    "id": 9046,
+    "name": "苗族银饰",
+    "subname": "Trang sức bạc dân tộc Miao",
+    "areas": "Guizhou",
+    "url": "https://zh.wikipedia.org/wiki/%E8%8B%97%E6%97%8F",
+    "titleVi": "Bạc trang sức Miao",
+    "descVi": "Mũ bạc, vòng, lễ hội dân tộc. Học: 苗族 Miáozú, 银饰 yínshì, 节日 jiérì."
+  },
+  {
+    "id": 9047,
+    "name": "维吾尔木卡姆",
+    "subname": "Muqam — nhạc Tân Cương",
+    "areas": "Xinjiang",
+    "url": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E5%90%BE%E5%B0%94%E6%9C%A8%E5%8D%A1%E5%A7%86",
+    "titleVi": "Muqam Uyghur",
+    "descVi": "Bộ nhạc–múa cổ điển Tân Cương. Học: 木卡姆 mùkǎmǔ, 维吾尔 Wéiwú'ěr, 乐器 yuèqì."
+  },
+  {
+    "id": 9048,
+    "name": "南京盐水鸭",
+    "subname": "Vịt muối Nam Kinh",
+    "areas": "Jiangsu",
+    "url": "https://zh.wikipedia.org/wiki/%E7%9B%90%E6%B0%B4%E9%B8%AD",
+    "titleVi": "Vịt muối Nam Kinh",
+    "descVi": "Đặc sản ẩm thực Giang Tô. Học: 盐水鸭 yánshuǐyā, 南京 Nánjīng, 美食 měishí."
+  },
+  {
+    "id": 9049,
+    "name": "青岛啤酒与海风",
+    "subname": "Thanh Đảo — bia & gió biển",
+    "areas": "Shandong",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%B8%82",
+    "titleVi": "Thanh Đảo · biển và bia",
+    "descVi": "Thành phố cảng, kiến trúc thuộc địa, lễ hội bia. Học: 青岛 Qīngdǎo, 啤酒 píjiǔ, 海风 hǎifēng."
+  },
+  {
+    "id": 9050,
+    "name": "天津狗不理",
+    "subname": "Bánh bao Gǒubùlǐ",
+    "areas": "Tianjin",
+    "url": "https://zh.wikipedia.org/wiki/%E7%8B%97%E4%B8%8D%E7%90%86",
+    "titleVi": "Bánh bao Gǒubùlǐ Thiên Tân",
+    "descVi": "Thương hiệu dimsum Bắc phương nổi tiếng. Học: 包子 bāozi, 天津 Tiānjīn, 老字号 lǎozìhào."
+  },
+  {
+    "id": 9051,
+    "name": "洛阳牡丹",
+    "subname": "Mẫu đơn Lạc Dương",
+    "areas": "Henan",
+    "url": "https://zh.wikipedia.org/wiki/%E7%89%A1%E4%B8%B9",
+    "titleVi": "Hoa mẫu đơn Lạc Dương",
+    "descVi": "Lễ hội hoa, biểu tượng phú quý. Học: 牡丹 mǔdan, 洛阳 Luòyáng, 花会 huāhuì."
+  },
+  {
+    "id": 9052,
+    "name": "武夷岩茶课",
+    "subname": "Học trà đá Vũ Di",
+    "areas": "Fujian",
+    "url": "https://zh.wikipedia.org/wiki/%E5%B2%A9%E8%8C%B6",
+    "titleVi": "Trà đá Vũ Di",
+    "descVi": "Hương khoáng của núi đá Phúc Kiến. Học: 岩茶 yánchá, 大红袍 Dàhóngpáo, 茶香 cháxiāng."
+  },
+  {
+    "id": 9053,
+    "name": "哈尔滨俄式风情",
+    "subname": "Cáp Nhĩ Tân — dấu ấn Nga",
+    "areas": "Heilongjiang",
+    "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82",
+    "titleVi": "Phong vị Nga ở Cáp Nhĩ Tân",
+    "descVi": "Nhà thờ, bánh mì, đại lộ trung ương. Học: 哈尔滨 Hā'ěrbīn, 面包 miànbāo, 建筑 jiànzhù."
+  },
+  {
+    "id": 9054,
+    "name": "厦门南音",
+    "subname": "Nam âm Hạ Môn",
+    "areas": "Fujian",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E9%9F%B3",
+    "titleVi": "Nam âm · nhạc cổ Phúc Kiến",
+    "descVi": "Nhạc thính phòng Min Nam cổ. Học: 南音 Nányīn, 厦门 Xiàmén, 古乐 gǔyuè."
+  },
+  {
+    "id": 9055,
+    "name": "长沙湘菜夜市",
+    "subname": "Ẩm thực Hồ Nam về đêm",
+    "areas": "Hunan",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B9%98%E8%8F%9C",
+    "titleVi": "Ẩm thực Tương · đêm Trường Sa",
+    "descVi": "Cay, lên men, nhịp chợ đêm. Học: 湘菜 Xiāngcài, 辣椒 làjiāo, 夜市 yèshì."
   }
 ]

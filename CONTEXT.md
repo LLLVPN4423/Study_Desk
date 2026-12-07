@@ -2,7 +2,7 @@
 
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
-**Last updated:** 2026-12-08 (ZH + Culture CN + Premium Library redesign)
+**Last updated:** 2026-12-08 (Culture JP+CN enrich ~115 each)
 **HEAD at last note:** `5e1ac1f`
 
 ---
@@ -92,6 +92,13 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 ---
 
 ## Changelog
+
+### 2026-12-08 — Culture JP + CN enrich (both atlases)
+- **Why:** Cả Nhật và Trung đều cảm giác quá ít dữ liệu Culture — cần làm giàu cả hai, không chỉ cân bằng CN→JP.
+- **JP:** Giữ 60 Japan Heritage + **55** câu chuyện Study Desk (Tết, trà đạo, ẩm thực, lễ hội, đảo, thủ công…) → **~115**; rebuild `culture-desk-layer`.
+- **CN:** Full UNESCO Atlas **61** (bỏ slice 48) + mô tả/tip riêng + **~55** câu chuyện Study Desk → **~116**; phủ 7 macro-region.
+- **Files:** `enrich-japan-culture-stories.mjs`, `build-china-culture.mjs`, `append-cn-culture-stories.mjs`, `japan-heritage-seed.json`, `culture-desk-layer.json`, `china-heritage-seed.json`, `culture-cn-desk-layer.json`, `culture/page.tsx`, `DATA_SOURCE_LICENSE.md`, `CONTEXT.md`
+- **Gates:** region counts; `tsc`
 
 ### 2026-12-08 — Premium Digital Library redesign
 - **Why:** Elevate visual identity to Ivory Library / Midnight Archive editorial product.

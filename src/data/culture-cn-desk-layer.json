@@ -2,371 +2,930 @@
   "byId": {
     "437": {
       "themes": [
-        "Nho giáo",
-        "Núi thiêng"
+        "Núi thiêng",
+        "Lễ tế"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Thái Sơn”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Thái Sơn” với vùng Sơn Đông trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "438": {
       "themes": [
-        "Kinh thành",
-        "Hoàng gia"
+        "Phòng thủ",
+        "Biểu tượng"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Vạn Lý Trường Thành”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Vạn Lý Trường Thành” với vùng Bắc Kinh trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "439": {
       "themes": [
         "Kinh thành",
         "Hoàng gia"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Cố Cung Bắc Kinh & Thẩm Dương”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Cố Cung Bắc Kinh & Thẩm Dương” với vùng Bắc Kinh trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "440": {
       "themes": [
+        "Phật giáo",
         "Tơ lụa"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Hang Mạc Cao”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Hang Mạc Cao” với vùng Cam Túc trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "441": {
       "themes": [
         "Cổ đại",
         "Tơ lụa"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Lăng Tần Thủy Hoàng”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Lăng Tần Thủy Hoàng” với vùng Thiểm Tây trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "449": {
       "themes": [
         "Kinh thành",
         "Hoàng gia"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Di chỉ người Bắc Kinh · Chu Khẩu Điếm”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Di chỉ người Bắc Kinh · Chu Khẩu Điếm” với vùng Bắc Kinh trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "547": {
       "themes": [
         "Thôn cổ",
         "Núi"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Hoàng Sơn”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Hoàng Sơn” với vùng An Huy trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "637": {
       "themes": [
         "Thiên nhiên",
         "Phật giáo"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Cửu Trại Câu”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Cửu Trại Câu” với vùng Tứ Xuyên trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "638": {
       "themes": [
         "Thiên nhiên",
         "Phật giáo"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Hoàng Long”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Hoàng Long” với vùng Tứ Xuyên trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "640": {
       "themes": [
-        "Thiên nhiên"
+        "Thiên nhiên",
+        "Thổ ty"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Vũ Lăng Nguyên”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Vũ Lăng Nguyên” với vùng Hồ Nam trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "703": {
       "themes": [
-        "Hoàng gia"
+        "Hoàng gia",
+        "Nghỉ dưỡng"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Tị Thử Sơn Trang Thừa Đức”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Tị Thử Sơn Trang Thừa Đức” với vùng Hà Bắc trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "704": {
       "themes": [
         "Nho giáo",
-        "Núi thiêng"
+        "Lễ"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Khổng Miếu · Khổng Lâm · Khổng Phủ (Khúc Phụ)”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Khổng Miếu · Khổng Lâm · Khổng Phủ (Khúc Phụ)” với vùng Sơn Đông trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "705": {
       "themes": [
         "Đạo giáo",
         "Thiên nhiên"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Vũ Đang Sơn · kiến trúc cổ”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Vũ Đang Sơn · kiến trúc cổ” với vùng Hồ Bắc trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "707": {
       "themes": [
-        "Phật giáo"
+        "Phật giáo",
+        "Cao nguyên"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Cung Potala · Lhasa”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Cung Potala · Lhasa” với vùng Tây Tạng trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "778": {
       "themes": [
         "Núi",
-        "Nghề"
+        "Nghề sứ"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Lư Sơn”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Lư Sơn” với vùng Giang Tây trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "779": {
       "themes": [
         "Thiên nhiên",
         "Phật giáo"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Nga My Sơn · Phật lớn Lạc Sơn”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Nga My Sơn · Phật lớn Lạc Sơn” với vùng Tứ Xuyên trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "811": {
       "themes": [
         "Thiên nhiên",
         "Dân tộc"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Cổ trấn Lệ Giang”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Cổ trấn Lệ Giang” với vùng Vân Nam trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "812": {
       "themes": [
         "Đền",
         "Thạch窟"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Cổ thành Bình Dao”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Cổ thành Bình Dao” với vùng Sơn Tây trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "813": {
       "themes": [
         "Vườn",
-        "Kênh"
+        "Văn nhân"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Vườn cổ Tô Châu”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Vườn cổ Tô Châu” với vùng Giang Tô trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "880": {
       "themes": [
         "Kinh thành",
         "Hoàng gia"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Di Hòa Viên”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Di Hòa Viên” với vùng Bắc Kinh trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "881": {
       "themes": [
         "Kinh thành",
         "Hoàng gia"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Thiên Đàn”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Thiên Đàn” với vùng Bắc Kinh trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "911": {
       "themes": [
         "Kiến trúc",
         "Biển"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Vũ Di Sơn”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Vũ Di Sơn” với vùng Phúc Kiến trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "912": {
       "themes": [
         "Thạch khắc"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Đại Túc thạch khắc”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Đại Túc thạch khắc” với vùng Trùng Khánh trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1001": {
       "themes": [
         "Thiên nhiên",
         "Phật giáo"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Thanh Thành Sơn · Đô Giang Yển”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Thanh Thành Sơn · Đô Giang Yển” với vùng Tứ Xuyên trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1002": {
       "themes": [
         "Thôn cổ",
         "Núi"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Làng cổ An Huy · Tây Đệ & Hồng Thôn”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Làng cổ An Huy · Tây Đệ & Hồng Thôn” với vùng An Huy trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1003": {
       "themes": [
-        "Khảo cổ"
+        "Khảo cổ",
+        "Kinh đô"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Long Môn thạch窟”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Long Môn thạch窟” với vùng Hà Nam trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1004": {
       "themes": [
         "Đạo giáo",
         "Thiên nhiên"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Lăng mộ hoàng gia Minh–Thanh”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Lăng mộ hoàng gia Minh–Thanh” với vùng Hồ Bắc trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1039": {
       "themes": [
         "Đền",
         "Thạch窟"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Vân Cương thạch窟”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Vân Cương thạch窟” với vùng Sơn Tây trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1083": {
       "themes": [
         "Thiên nhiên",
         "Dân tộc"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Tam Giang Tịnh Lưu (Vân Nam)”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Tam Giang Tịnh Lưu (Vân Nam)” với vùng Vân Nam trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1110": {
       "themes": [
-        "Thương mại"
+        "Giao thoa",
+        "Hải ngoại"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Trung tâm lịch sử Ma Cao”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Trung tâm lịch sử Ma Cao” với vùng Quảng Đông trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1111": {
       "themes": [
-        "Thiên nhiên",
+        "Ruộng bậc",
         "Dân tộc"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Ruộng bậc thang Hà Ni · Hồng Hà”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Ruộng bậc thang Hà Ni · Hồng Hà” với vùng Vân Nam trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1112": {
       "themes": [
-        "Thương mại"
+        "Thương mại",
+        "Hải ngoại"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Điếu lâu Khai Bình”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Điếu lâu Khai Bình” với vùng Quảng Đông trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1113": {
       "themes": [
         "Kiến trúc",
-        "Biển"
+        "Hakka"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Thổ lâu Phúc Kiến”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Thổ lâu Phúc Kiến” với vùng Phúc Kiến trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1114": {
       "themes": [
-        "Khảo cổ"
+        "Khảo cổ",
+        "Giáp cốt"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Ân Khư”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Ân Khư” với vùng Hà Nam trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1135": {
       "themes": [
-        "Khảo cổ"
+        "Khảo cổ",
+        "Đông Bắc"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Cố đô & lăng Koguryo”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Cố đô & lăng Koguryo” với vùng Cát Lâm trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1213": {
       "themes": [
         "Thiên nhiên",
         "Phật giáo"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Khu bảo tồn gấu trúc Tứ Xuyên”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Khu bảo tồn gấu trúc Tứ Xuyên” với vùng Tứ Xuyên trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1248": {
       "themes": [
-        "Karst"
+        "Karst",
+        "Nham họa"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Karst Nam Trung Quốc”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Karst Nam Trung Quốc” với vùng Quảng Tây trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1279": {
       "themes": [
         "Đền",
         "Thạch窟"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Ngũ Đài Sơn”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Ngũ Đài Sơn” với vùng Sơn Tây trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1292": {
       "themes": [
         "Núi",
-        "Nghề"
+        "Nghề sứ"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Tam Thanh Sơn”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Tam Thanh Sơn” với vùng Giang Tây trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1305": {
       "themes": [
-        "Khảo cổ"
+        "Khảo cổ",
+        "Kinh đô"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Đăng Phong · “Thiên địa chi trung””, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Đăng Phong · “Thiên địa chi trung”” với vùng Hà Nam trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1334": {
       "themes": [
         "Cảnh quan",
-        "Di sản"
+        "Thơ"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Tây Hồ Hàng Châu”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Tây Hồ Hàng Châu” với vùng Chiết Giang trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1335": {
       "themes": [
-        "Thiên nhiên"
+        "Thiên nhiên",
+        "Đan Hà"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Đan Hà Trung Quốc”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Đan Hà Trung Quốc” với vùng Quý Châu trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1388": {
       "themes": [
         "Thiên nhiên",
         "Dân tộc"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Di chỉ hóa thạch Trừng Giang”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Di chỉ hóa thạch Trừng Giang” với vùng Vân Nam trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1389": {
       "themes": [
-        "Thiên nhiên"
+        "Thảo nguyên",
+        "Sa mạc"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Thượng Đô (Nguyên)”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Thượng Đô (Nguyên)” với vùng Nội Mông trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1414": {
       "themes": [
-        "Tơ lụa"
+        "Tơ lụa",
+        "Núi"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Thiên Sơn Tân Cương”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Thiên Sơn Tân Cương” với vùng Tân Cương trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1442": {
       "themes": [
-        "Cổ đại",
-        "Tơ lụa"
+        "Tơ lụa",
+        "Giao thương"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Con đường Tơ lụa · Trường An–Thiên Sơn”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Con đường Tơ lụa · Trường An–Thiên Sơn” với vùng Thiểm Tây trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
     "1443": {
+      "themes": [
+        "Kênh",
+        "Giao thương"
+      ],
+      "tipVi": "Đọc to tên ZH của “Đại Vận Hà”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Đại Vận Hà” với vùng Chiết Giang trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
+    },
+    "1474": {
+      "themes": [
+        "Thiên nhiên",
+        "Thổ ty"
+      ],
+      "tipVi": "Đọc to tên ZH của “Di chỉ Thổ ty”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Di chỉ Thổ ty” với vùng Hồ Nam trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
+    },
+    "1508": {
+      "themes": [
+        "Karst",
+        "Nham họa"
+      ],
+      "tipVi": "Đọc to tên ZH của “Hoa Sơn nham họa · Tả Giang”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Hoa Sơn nham họa · Tả Giang” với vùng Quảng Tây trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
+    },
+    "1509": {
+      "themes": [
+        "Đạo giáo",
+        "Thiên nhiên"
+      ],
+      "tipVi": "Đọc to tên ZH của “Thần Nông Giá (Hồ Bắc)”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Thần Nông Giá (Hồ Bắc)” với vùng Hồ Bắc trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
+    },
+    "1540": {
+      "themes": [
+        "Cao nguyên",
+        "Động vật"
+      ],
+      "tipVi": "Đọc to tên ZH của “Koha Xil · Thanh Hải”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Koha Xil · Thanh Hải” với vùng Thanh Hải trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
+    },
+    "1541": {
+      "themes": [
+        "Kiến trúc",
+        "Biển"
+      ],
+      "tipVi": "Đọc to tên ZH của “Cổ Lãng Dữ”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Cổ Lãng Dữ” với vùng Phúc Kiến trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
+    },
+    "1559": {
+      "themes": [
+        "Thiên nhiên",
+        "Đan Hà"
+      ],
+      "tipVi": "Đọc to tên ZH của “Phạn Tịnh Sơn”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Phạn Tịnh Sơn” với vùng Quý Châu trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
+    },
+    "1561": {
+      "themes": [
+        "Cảng biển",
+        "Tống–Nguyên"
+      ],
+      "tipVi": "Đọc to tên ZH của “Tuyền Châu · thương cảng Tống–Nguyên”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Tuyền Châu · thương cảng Tống–Nguyên” với vùng Phúc Kiến trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
+    },
+    "1592": {
       "themes": [
         "Cảnh quan",
         "Di sản"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Di chỉ thành Lương Chử”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Di chỉ thành Lương Chử” với vùng Chiết Giang trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
     },
-    "1474": {
+    "1606": {
       "themes": [
-        "Thiên nhiên"
+        "Vườn",
+        "Kênh"
       ],
-      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
-      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+      "tipVi": "Đọc to tên ZH của “Khu chim di trú Hoàng Hải–Bột Hải”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Khu chim di trú Hoàng Hải–Bột Hải” với vùng Giang Tô trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
+    },
+    "1638": {
+      "themes": [
+        "Thảo nguyên",
+        "Sa mạc"
+      ],
+      "tipVi": "Đọc to tên ZH của “Sa mạc Badain Jaran”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Sa mạc Badain Jaran” với vùng Nội Mông trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
+    },
+    "1665": {
+      "themes": [
+        "Thiên nhiên",
+        "Dân tộc"
+      ],
+      "tipVi": "Đọc to tên ZH của “Rừng trà cổ Cảnh Mại · Phổ Nhĩ”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Rừng trà cổ Cảnh Mại · Phổ Nhĩ” với vùng Vân Nam trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
+    },
+    "1714": {
+      "themes": [
+        "Đô thị",
+        "Hoàng gia"
+      ],
+      "tipVi": "Đọc to tên ZH của “Trục trung tâm Bắc Kinh”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Trục trung tâm Bắc Kinh” với vùng Bắc Kinh trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
+    },
+    "1736": {
+      "themes": [
+        "Lăng mộ",
+        "Tây Hạ"
+      ],
+      "tipVi": "Đọc to tên ZH của “Lăng Tây Hạ”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Lăng Tây Hạ” với vùng Ninh Hạ trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
+    },
+    "1765": {
+      "themes": [
+        "Nghề sứ",
+        "Thủ công"
+      ],
+      "tipVi": "Đọc to tên ZH của “Di chỉ nghề sứ Cảnh Đức Trấn”, ghi pinyin, rồi thêm 1 thẻ track ZH.",
+      "angleVi": "Góc Study Desk: gắn “Di chỉ nghề sứ Cảnh Đức Trấn” với vùng Giang Tây trên bản đồ Culture CN — 1 địa danh + 1 từ khóa văn hóa."
+    },
+    "9001": {
+      "themes": [
+        "Lễ hội",
+        "Gia đình"
+      ],
+      "tipVi": "Học 5 từ Tết → thêm thẻ ZH → ôn trước mùa lễ.",
+      "angleVi": "Góc Desk: gắn 春节 với thói quen chào hỏi và màu đỏ trên thẻ SRS."
+    },
+    "9002": {
+      "themes": [
+        "Lễ hội",
+        "Ẩm thực"
+      ],
+      "tipVi": "Đọc to 月饼 + nghĩa VI; thêm 1 thẻ hình ảnh trong đầu.",
+      "angleVi": "Góc Desk: so sánh Trung Thu ZH với Tết Trung thu VN trên cùng 1 thẻ."
+    },
+    "9003": {
+      "themes": [
+        "Lễ hội",
+        "Truyền thuyết"
+      ],
+      "tipVi": "Ba từ: 龙舟 / 粽子 / 屈原 — thêm thẻ rồi ôn track ZH.",
+      "angleVi": "Góc Desk: nối lễ hội với địa danh Sở (Hồ Bắc / Hồ Nam)."
+    },
+    "9004": {
+      "themes": [
+        "Nghệ thuật",
+        "Sân khấu"
+      ],
+      "tipVi": "Học tên 4 loại vai; nghe 1 đoạn ngắn rồi ghi thẻ.",
+      "angleVi": "Góc Desk: dùng 脸谱 làm neo từ vựng màu sắc + nhân vật."
+    },
+    "9005": {
+      "themes": [
+        "Thư pháp",
+        "Học đường"
+      ],
+      "tipVi": "Chép 3 chữ giản thể chậm → thêm thẻ “nét + nghĩa”.",
+      "angleVi": "Góc Desk: gắn thư pháp với luyện hanzi trên /learn/hanzi."
+    },
+    "9006": {
+      "themes": [
+        "Trà",
+        "Nghi thức"
+      ],
+      "tipVi": "Học bộ từ trà: 茶 / 壶 / 泡 — rồi thêm thẻ.",
+      "angleVi": "Góc Desk: nối với Vũ Di Sơn / Phổ Nhĩ khi xem di sản trà."
+    },
+    "9007": {
+      "themes": [
+        "Ẩm thực",
+        "Vùng miền"
+      ],
+      "tipVi": "3 món + 3 từ vị giác → flashcard ẩm thực.",
+      "angleVi": "Góc Desk: dùng thực đơn ảo để luyện từ nhà hàng ZH."
+    },
+    "9008": {
+      "themes": [
+        "Ẩm thực",
+        "Hoa Nam"
+      ],
+      "tipVi": "Đặt tên 4 món dimsum bằng ZH trên thẻ.",
+      "angleVi": "Góc Desk: luyện hội thoại quán trà ngắn (点菜)."
+    },
+    "9009": {
+      "themes": [
+        "Tơ lụa",
+        "Giao thương"
+      ],
+      "tipVi": "Học từ chợ: hỏi giá + tên hàng.",
+      "angleVi": "Góc Desk: đọc lại di sản Silk Roads rồi thêm 2 thẻ hàng hóa."
+    },
+    "9010": {
+      "themes": [
+        "Cảnh quan",
+        "Thị trấn cổ"
+      ],
+      "tipVi": "3 địa danh Giang Nam + 1 câu mô tả cảnh.",
+      "angleVi": "Góc Desk: gắn với vườn Tô Châu / Đại Vận Hà trên bản đồ Hoa Đông."
+    },
+    "9011": {
+      "themes": [
+        "Cổ đại",
+        "Chữ viết"
+      ],
+      "tipVi": "Đọc 秦 + 汉 cạnh nhau; ghi thẻ triều đại ngắn.",
+      "angleVi": "Góc Desk: sau lăng Tần, thêm thẻ “thống nhất chữ”."
+    },
+    "9012": {
+      "themes": [
+        "Võ thuật",
+        "Sức khỏe"
+      ],
+      "tipVi": "Học động từ chuyển động: 转 / 推 / 收.",
+      "angleVi": "Góc Desk: nối với Đăng Phong / Vũ Đang trên bản đồ."
+    },
+    "9013": {
+      "themes": [
+        "Vườn",
+        "Thẩm mỹ"
+      ],
+      "tipVi": "3 từ kiến trúc vườn → thẻ kèm ảnh trí nhớ.",
+      "angleVi": "Góc Desk: đọc Classical Gardens of Suzhou rồi luyện từ vườn."
+    },
+    "9014": {
+      "themes": [
+        "Nghề sứ",
+        "Mỹ thuật"
+      ],
+      "tipVi": "Học từ màu + họa tiết trên một chiếc đĩa ảo.",
+      "angleVi": "Góc Desk: gắn với di sản Cảnh Đức Trấn vừa thêm."
+    },
+    "9015": {
+      "themes": [
+        "Hải ngoại",
+        "Di cư"
+      ],
+      "tipVi": "So sánh 广东话 / 普通话 trên 1 thẻ ghi chú.",
+      "angleVi": "Góc Desk: nối Khai Bình Diaolou với câu chuyện hải ngoại."
+    },
+    "9016": {
+      "themes": [
+        "Dân tộc",
+        "Thảo nguyên"
+      ],
+      "tipVi": "3 từ đời sống du mục → thẻ kèm vùng Nội Mông.",
+      "angleVi": "Góc Desk: xem Thượng Đô / Badain Jaran rồi luyện từ thảo nguyên."
+    },
+    "9017": {
+      "themes": [
+        "Phật giáo",
+        "Nghệ thuật"
+      ],
+      "tipVi": "Đọc tên Potala bằng ZH + pinyin trước khi thêm thẻ.",
+      "angleVi": "Góc Desk: sau Potala, thêm 2 từ nghệ thuật Tạng."
+    },
+    "9018": {
+      "themes": [
+        "Thành phố",
+        "Hiện đại"
+      ],
+      "tipVi": "Học địa danh Bund / 外滩 + 1 tính từ thành phố.",
+      "angleVi": "Góc Desk: Hoa Đông không chỉ di sản cổ — thêm góc đô thị."
+    },
+    "9019": {
+      "themes": [
+        "Lễ hội",
+        "Đông Bắc"
+      ],
+      "tipVi": "2 từ tuyết/băng + 1 nghệ thuật dân gian.",
+      "angleVi": "Góc Desk: làm đầy vùng Đông Bắc trên bản đồ Culture CN."
+    },
+    "9020": {
+      "themes": [
+        "Biển",
+        "Dân tộc"
+      ],
+      "tipVi": "Học từ biển & trái cây nhiệt đới.",
+      "angleVi": "Góc Desk: bổ sung Hoa Nam khi UNESCO ít điểm trên đảo."
+    },
+    "9021": {
+      "themes": [
+        "Nghệ thuật",
+        "Hài thoại"
+      ],
+      "tipVi": "Nghe 1 đoạn ngắn; ghi 3 từ cười/nhịp.",
+      "angleVi": "Góc Desk: luyện nghe khẩu ngữ Bắc phương qua khúc nghệ."
+    },
+    "9022": {
+      "themes": [
+        "Thương mại",
+        "Thôn cổ"
+      ],
+      "tipVi": "2 từ đạo đức kinh doanh + 1 địa danh làng cổ.",
+      "angleVi": "Góc Desk: đọc Tây Đệ/Hồng Thôn rồi thêm góc thương nhân."
+    },
+    "9023": {
+      "themes": [
+        "Thủ công",
+        "Tơ lụa"
+      ],
+      "tipVi": "Học từ dệt: 丝 / 织 / 锦.",
+      "angleVi": "Góc Desk: gắn thủ công Giang Tô với vườn & kênh Hoa Đông."
+    },
+    "9024": {
+      "themes": [
+        "Nghệ thuật",
+        "Tơ lụa"
+      ],
+      "tipVi": "Sau hang Mạc Cao: thêm thẻ 飞天 + mô tả ngắn.",
+      "angleVi": "Góc Desk: biến di sản hang động thành từ nghệ thuật sống."
+    },
+    "9025": {
+      "themes": [
+        "Ẩm thực",
+        "Đô thị"
+      ],
+      "tipVi": "Học cách gọi món nhanh: 请给我…",
+      "angleVi": "Góc Desk: làm giàu Hoa Nam với góc Hồng Kông hiện đại."
+    },
+    "9026": {
+      "themes": [
+        "Ẩm thực",
+        "Cộng đồng"
+      ],
+      "tipVi": "2 món Tây An + pinyin rõ ràng.",
+      "angleVi": "Góc Desk: sau Tần / Tơ lụa, thêm góc đời sống phố."
+    },
+    "9027": {
+      "themes": [
+        "Nghệ thuật",
+        "Giang Nam"
+      ],
+      "tipVi": "Nghe 1 phút; ghi 2 từ tường thuật.",
+      "angleVi": "Góc Desk: nối nghệ thuật kể chuyện với vườn & thủy hương."
+    },
+    "9028": {
+      "themes": [
+        "Lễ hội",
+        "Đông Bắc"
+      ],
+      "tipVi": "Từ mùa đông: 冷 / 雪 / 灯.",
+      "angleVi": "Góc Desk: phủ thêm điểm văn hóa cho Hắc Long Giang trên map."
+    },
+    "9029": {
+      "themes": [
+        "Cảnh quan",
+        "Thơ"
+      ],
+      "tipVi": "Học cặp 山 / 水 và 1 câu tả cảnh ngắn.",
+      "angleVi": "Góc Desk: bổ sung cảm nhận văn hóa bên cạnh di sản karst."
+    },
+    "9030": {
+      "themes": [
+        "Đời sống",
+        "Thành phố"
+      ],
+      "tipVi": "3 từ nhịp sống chậm → thẻ hội thoại quán trà.",
+      "angleVi": "Góc Desk: cân bằng thiên nhiên Tứ Xuyên với văn hóa phố."
+    },
+    "9031": {
+      "themes": [
+        "Lễ hội",
+        "Đèn"
+      ],
+      "tipVi": "Học 灯笼 + 汤圆 rồi thêm thẻ ZH.",
+      "angleVi": "Góc Desk: nối Nguyên Tiêu với nhịp Tết đã học (春节)."
+    },
+    "9032": {
+      "themes": [
+        "Lễ hội",
+        "Gia đình"
+      ],
+      "tipVi": "3 từ Thanh Minh → thẻ theo mùa.",
+      "angleVi": "Góc Desk: lịch nông nghiệp Trung Hoa trên thẻ Review."
+    },
+    "9033": {
+      "themes": [
+        "Lễ hội",
+        "Núi"
+      ],
+      "tipVi": "Gắn 登高 với Thái Sơn / núi thiêng.",
+      "angleVi": "Góc Desk: lễ hội + địa danh núi trên bản đồ Hoa Bắc/Đông."
+    },
+    "9034": {
+      "themes": [
+        "Nghệ thuật",
+        "Khẩu ngữ"
+      ],
+      "tipVi": "Nghe 1 đoạn; ghi 3 từ hội thoại.",
+      "angleVi": "Góc Desk: luyện nghe khẩu ngữ sau Kinh kịch."
+    },
+    "9035": {
+      "themes": [
+        "Trò chơi",
+        "Trí tuệ"
+      ],
+      "tipVi": "Học tên quân cờ tướng cơ bản.",
+      "angleVi": "Góc Desk: từ vựng “bàn cờ” gắn văn hóa học đường."
+    },
+    "9036": {
+      "themes": [
+        "Sức khỏe",
+        "Tri thức"
+      ],
+      "tipVi": "3 từ cơ thể + 1 từ thuốc thảo.",
+      "angleVi": "Góc Desk: nối với Thái cực / dưỡng sinh đã có."
+    },
+    "9037": {
+      "themes": [
+        "Nghệ thuật",
+        "Màu sắc"
+      ],
+      "tipVi": "Học màu + tính cách nhân vật trên 1 thẻ.",
+      "angleVi": "Góc Desk: mở rộng thẻ 京剧 đã có."
+    },
+    "9038": {
+      "themes": [
+        "Thủ công",
+        "Giang Nam"
+      ],
+      "tipVi": "Từ chỉ / thêu / họa tiết.",
+      "angleVi": "Góc Desk: thủ công Giang Tô cạnh vườn & vân cẩm."
+    },
+    "9039": {
+      "themes": [
+        "Thủ công",
+        "Lễ hội"
+      ],
+      "tipVi": "Học động từ 剪 + danh từ trang trí.",
+      "angleVi": "Góc Desk: gắn với Tết và phong tục dân gian."
+    },
+    "9040": {
+      "themes": [
+        "Nghệ thuật",
+        "Dân gian"
+      ],
+      "tipVi": "2 từ sân khấu dân gian → thẻ.",
+      "angleVi": "Góc Desk: nghệ thuật Thiểm Tây ngoài binh mã."
+    },
+    "9041": {
+      "themes": [
+        "Trà",
+        "Hoa Nam"
+      ],
+      "tipVi": "So sánh với trà Phúc Kiến trên 1 thẻ.",
+      "angleVi": "Góc Desk: mở rộng lớp trà đã có ở Hoa Nam."
+    },
+    "9042": {
+      "themes": [
+        "Nghệ thuật",
+        "Đông Bắc"
+      ],
+      "tipVi": "1 từ phương ngữ + 1 từ sân khấu.",
+      "angleVi": "Góc Desk: làm dày vùng Đông Bắc trên map."
+    },
+    "9043": {
+      "themes": [
+        "Trà",
+        "Cảnh quan"
+      ],
+      "tipVi": "Nối 龙井 với di sản Tây Hồ.",
+      "angleVi": "Góc Desk: cảnh quan + ẩm thực Chiết Giang."
+    },
+    "9044": {
+      "themes": [
+        "Nghệ thuật",
+        "Tơ lụa"
+      ],
+      "tipVi": "Sau Mạc Cao: thêm 2 từ nghệ thuật.",
+      "angleVi": "Góc Desk: lớp sâu hơn cho mục nhạc múa Đôn Hoàng."
+    },
+    "9045": {
+      "themes": [
+        "Kiến trúc",
+        "Hakka"
+      ],
+      "tipVi": "So sánh 围屋 / 土楼 trên thẻ.",
+      "angleVi": "Góc Desk: mở rộng kiến trúc Hoa Nam."
+    },
+    "9046": {
+      "themes": [
+        "Dân tộc",
+        "Thủ công"
+      ],
+      "tipVi": "3 từ trang phục dân tộc.",
+      "angleVi": "Góc Desk: làm giàu Quý Châu ngoài Đan Hà/Phạn Tịnh."
+    },
+    "9047": {
+      "themes": [
+        "Âm nhạc",
+        "Dân tộc"
+      ],
+      "tipVi": "1 nhạc cụ + 1 từ dân tộc.",
+      "angleVi": "Góc Desk: văn hóa sống trên hành lang Tơ lụa."
+    },
+    "9048": {
+      "themes": [
+        "Ẩm thực",
+        "Thành phố"
+      ],
+      "tipVi": "Từ món ăn + địa danh.",
+      "angleVi": "Góc Desk: ẩm thực cạnh vân cẩm & thủy hương."
+    },
+    "9049": {
+      "themes": [
+        "Thành phố",
+        "Biển"
+      ],
+      "tipVi": "Từ biển + thành phố Sơn Đông.",
+      "angleVi": "Góc Desk: cân bằng Nho giáo Sơn Đông với đô thị hiện đại."
+    },
+    "9050": {
+      "themes": [
+        "Ẩm thực",
+        "Thương hiệu"
+      ],
+      "tipVi": "Học 包子 + cách gọi món.",
+      "angleVi": "Góc Desk: ẩm thực Hoa Bắc cạnh khúc nghệ."
+    },
+    "9051": {
+      "themes": [
+        "Lễ hội",
+        "Hoa"
+      ],
+      "tipVi": "Nối với Long Môn / cố đô Hà Nam.",
+      "angleVi": "Góc Desk: văn hóa hoa cạnh thạch窟."
+    },
+    "9052": {
+      "themes": [
+        "Trà",
+        "Núi"
+      ],
+      "tipVi": "Sau di sản Vũ Di: thêm thẻ trà.",
+      "angleVi": "Góc Desk: lớp trà sâu cho Hoa Đông."
+    },
+    "9053": {
+      "themes": [
+        "Thành phố",
+        "Giao thoa"
+      ],
+      "tipVi": "2 từ kiến trúc + 1 món.",
+      "angleVi": "Góc Desk: Đông Bắc ngoài tuyết — giao thoa văn hóa."
+    },
+    "9054": {
+      "themes": [
+        "Âm nhạc",
+        "Biển"
+      ],
+      "tipVi": "Nối với Cổ Lãng Dữ / Tuyền Châu.",
+      "angleVi": "Góc Desk: âm nhạc duyên hải Hoa Đông."
+    },
+    "9055": {
+      "themes": [
+        "Ẩm thực",
+        "Đêm"
+      ],
+      "tipVi": "So sánh 川菜 / 湘菜 trên thẻ.",
+      "angleVi": "Góc Desk: làm đầy Hoa Trung bằng đời sống phố."
     }
   }
 }

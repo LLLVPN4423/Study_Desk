@@ -486,6 +486,456 @@
       ],
       "tipVi": "Học JP: ghi tên nghề + một vật liệu → ôn như từ vựng đời sống.",
       "angleVi": "Góc Study Desk: đọc chậm “Cảnh quan đồi nho” — gắn thủ công với địa danh quanh 山梨, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9001": {
+      "themes": [
+        "Tâm linh",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Oshōgatsu · năm mới Nhật” — gắn tâm linh với địa danh quanh 東京, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9002": {
+      "themes": [
+        "Học đường"
+      ],
+      "tipVi": "Học JP: đây là “meta” học đường Nhật — ghi 1 thành ngữ/ý niệm lễ nghĩa.",
+      "angleVi": "Góc Study Desk: đọc chậm “Sakura và hanami” — gắn học đường với địa danh quanh 東京, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9003": {
+      "themes": [
+        "Biển",
+        "Tâm linh",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Bon Odori · múa lễ Bon” — gắn biển với địa danh quanh 徳島, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9004": {
+      "themes": [
+        "Trà",
+        "Tâm linh",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: đọc tên lò/trà to → thêm thẻ Desk (địa danh + 1 động từ lịch sự).",
+      "angleVi": "Góc Study Desk: đọc chậm “Trà đạo (Chanoyu)” — gắn trà với địa danh quanh 京, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9005": {
+      "themes": [
+        "Thành phố",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: nối tên thành/phố với kanji đã học → thêm thẻ gốc culture.",
+      "angleVi": "Góc Study Desk: đọc chậm “Văn hóa sushi” — gắn thành phố với địa danh quanh 東京, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9006": {
+      "themes": [
+        "Biển",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Ramen vùng miền” — gắn biển với địa danh quanh 北海, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9007": {
+      "themes": [
+        "Học đường"
+      ],
+      "tipVi": "Học JP: đây là “meta” học đường Nhật — ghi 1 thành ngữ/ý niệm lễ nghĩa.",
+      "angleVi": "Góc Study Desk: đọc chậm “Onsen và sentō” — gắn học đường với địa danh quanh 大分, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9008": {
+      "themes": [
+        "Tâm linh",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Tham bái đền Shinto” — gắn tâm linh với địa danh quanh 三重, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9009": {
+      "themes": [
+        "Tâm linh",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Chùa và thiền” — gắn tâm linh với địa danh quanh 京, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9010": {
+      "themes": [
+        "Biển",
+        "Thành phố",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Ukiyo-e” — gắn biển với địa danh quanh 東京, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9011": {
+      "themes": [
+        "Học đường"
+      ],
+      "tipVi": "Học JP: đây là “meta” học đường Nhật — ghi 1 thành ngữ/ý niệm lễ nghĩa.",
+      "angleVi": "Góc Study Desk: đọc chậm “Haiku” — gắn học đường với địa danh quanh 東京, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9012": {
+      "themes": [
+        "Học đường"
+      ],
+      "tipVi": "Học JP: đây là “meta” học đường Nhật — ghi 1 thành ngữ/ý niệm lễ nghĩa.",
+      "angleVi": "Góc Study Desk: đọc chậm “Shodō · thư đạo” — gắn học đường với địa danh quanh 奈良, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9013": {
+      "themes": [
+        "Biển",
+        "Tâm linh",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Kimono và yukata” — gắn biển với địa danh quanh 京, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9014": {
+      "themes": [
+        "Tâm linh",
+        "Thành phố",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Matsuri và mikoshi” — gắn tâm linh với địa danh quanh 大阪, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9015": {
+      "themes": [
+        "Học đường"
+      ],
+      "tipVi": "Học JP: đây là “meta” học đường Nhật — ghi 1 thành ngữ/ý niệm lễ nghĩa.",
+      "angleVi": "Góc Study Desk: đọc chậm “Kabuki” — gắn học đường với địa danh quanh 東京, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9016": {
+      "themes": [
+        "Học đường"
+      ],
+      "tipVi": "Học JP: đây là “meta” học đường Nhật — ghi 1 thành ngữ/ý niệm lễ nghĩa.",
+      "angleVi": "Góc Study Desk: đọc chậm “Noh và Kyōgen” — gắn học đường với địa danh quanh 京, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9017": {
+      "themes": [
+        "Biển",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Nền tảng washoku” — gắn biển với địa danh quanh 石川, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9018": {
+      "themes": [
+        "Học đường"
+      ],
+      "tipVi": "Học JP: đây là “meta” học đường Nhật — ghi 1 thành ngữ/ý niệm lễ nghĩa.",
+      "angleVi": "Góc Study Desk: đọc chậm “Văn hóa bento” — gắn học đường với địa danh quanh 東京, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9019": {
+      "themes": [
+        "Biển",
+        "Đường xưa",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Tín ngưỡng núi Phú Sĩ” — gắn biển với địa danh quanh 静岡, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9020": {
+      "themes": [
+        "Biển",
+        "Tâm linh",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Văn hóa Ainu Hokkaido” — gắn biển với địa danh quanh 北海, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9021": {
+      "themes": [
+        "Học đường",
+        "Đảo"
+      ],
+      "tipVi": "Học JP: đây là “meta” học đường Nhật — ghi 1 thành ngữ/ý niệm lễ nghĩa.",
+      "angleVi": "Góc Study Desk: đọc chậm “Văn hóa Ryukyu · Okinawa” — gắn học đường với địa danh quanh 沖縄, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9022": {
+      "themes": [
+        "Tâm linh",
+        "Đất & lúa",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Nebuta và mùa đông Tohoku” — gắn tâm linh với địa danh quanh 青森, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9023": {
+      "themes": [
+        "Thủ công",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: ghi tên nghề + một vật liệu → ôn như từ vựng đời sống.",
+      "angleVi": "Góc Study Desk: đọc chậm “Nghề thủ công Kanazawa” — gắn thủ công với địa danh quanh 石川, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9024": {
+      "themes": [
+        "Biển",
+        "Đường xưa",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Du hành đảo Seto Inland Sea” — gắn biển với địa danh quanh 香川, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9025": {
+      "themes": [
+        "Biển",
+        "Tâm linh",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Hiroshima và văn hóa hòa bình” — gắn biển với địa danh quanh 広島, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9026": {
+      "themes": [
+        "Đất & lúa",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: từ nông nghiệp/đất thường gặp N5–N4 — thêm 2 thẻ từ câu chuyện.",
+      "angleVi": "Góc Study Desk: đọc chậm “Nagoya-meshi” — gắn đất & lúa với địa danh quanh 愛知, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9027": {
+      "themes": [
+        "Thành phố",
+        "Đường xưa",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: nối tên thành/phố với kanji đã học → thêm thẻ gốc culture.",
+      "angleVi": "Góc Study Desk: đọc chậm “Tiếng cười Osaka · manzai” — gắn thành phố với địa danh quanh 大阪, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9028": {
+      "themes": [
+        "Biển",
+        "Tâm linh",
+        "Thành phố"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Kamakura · võ sĩ và chùa” — gắn biển với địa danh quanh 神奈川, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9029": {
+      "themes": [
+        "Tâm linh",
+        "Đường xưa",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Nikkō Tōshōgū” — gắn tâm linh với địa danh quanh 栃木, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9030": {
+      "themes": [
+        "Học đường"
+      ],
+      "tipVi": "Học JP: đây là “meta” học đường Nhật — ghi 1 thành ngữ/ý niệm lễ nghĩa.",
+      "angleVi": "Góc Study Desk: đọc chậm “Shirakawa-go · nhà mái tranh” — gắn học đường với địa danh quanh 岐阜, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9031": {
+      "themes": [
+        "Tâm linh",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Kinkaku & Ginkaku” — gắn tâm linh với địa danh quanh 京, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9032": {
+      "themes": [
+        "Học đường"
+      ],
+      "tipVi": "Học JP: đây là “meta” học đường Nhật — ghi 1 thành ngữ/ý niệm lễ nghĩa.",
+      "angleVi": "Góc Study Desk: đọc chậm “Nara · hươu và cố đô” — gắn học đường với địa danh quanh 奈良, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9033": {
+      "themes": [
+        "Học đường"
+      ],
+      "tipVi": "Học JP: đây là “meta” học đường Nhật — ghi 1 thành ngữ/ý niệm lễ nghĩa.",
+      "angleVi": "Góc Study Desk: đọc chậm “Shinkansen và văn hóa đi tàu” — gắn học đường với địa danh quanh 静岡, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9034": {
+      "themes": [
+        "Học đường"
+      ],
+      "tipVi": "Học JP: đây là “meta” học đường Nhật — ghi 1 thành ngữ/ý niệm lễ nghĩa.",
+      "angleVi": "Góc Study Desk: đọc chậm “Văn hóa konbini” — gắn học đường với địa danh quanh 東京, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9035": {
+      "themes": [
+        "Học đường"
+      ],
+      "tipVi": "Học JP: đây là “meta” học đường Nhật — ghi 1 thành ngữ/ý niệm lễ nghĩa.",
+      "angleVi": "Góc Study Desk: đọc chậm “Kyūshoku · cơm trường” — gắn học đường với địa danh quanh 長野, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9036": {
+      "themes": [
+        "Tâm linh",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Hanabi · lễ hội pháo hoa” — gắn tâm linh với địa danh quanh 新潟, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9037": {
+      "themes": [
+        "Thủ công",
+        "Thành phố",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: ghi tên nghề + một vật liệu → ôn như từ vựng đời sống.",
+      "angleVi": "Góc Study Desk: đọc chậm “Phố thành (jōkamachi)” — gắn thủ công với địa danh quanh 長野, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9038": {
+      "themes": [
+        "Thủ công",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: ghi tên nghề + một vật liệu → ôn như từ vựng đời sống.",
+      "angleVi": "Góc Study Desk: đọc chậm “Miso và nước tương” — gắn thủ công với địa danh quanh 千葉, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9039": {
+      "themes": [
+        "Trà",
+        "Thủ công",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: đọc tên lò/trà to → thêm thẻ Desk (địa danh + 1 động từ lịch sự).",
+      "angleVi": "Góc Study Desk: đọc chậm “Làng gốm Arita / Imari” — gắn trà với địa danh quanh 佐賀, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9040": {
+      "themes": [
+        "Tâm linh",
+        "Thành phố",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Kendō và budō” — gắn tâm linh với địa danh quanh 茨城, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9041": {
+      "themes": [
+        "Học đường"
+      ],
+      "tipVi": "Học JP: đây là “meta” học đường Nhật — ghi 1 thành ngữ/ý niệm lễ nghĩa.",
+      "angleVi": "Góc Study Desk: đọc chậm “Manga và anime” — gắn học đường với địa danh quanh 東京, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9042": {
+      "themes": [
+        "Học đường",
+        "Đảo"
+      ],
+      "tipVi": "Học JP: đây là “meta” học đường Nhật — ghi 1 thành ngữ/ý niệm lễ nghĩa.",
+      "angleVi": "Góc Study Desk: đọc chậm “Thẩm mỹ vườn Nhật” — gắn học đường với địa danh quanh 石川, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9043": {
+      "themes": [
+        "Tâm linh",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Momiji · lá đỏ mùa thu” — gắn tâm linh với địa danh quanh 京, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9044": {
+      "themes": [
+        "Đường xưa",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: nhớ 1 địa danh trên đường xưa → dùng làm flashcard lộ trình.",
+      "angleVi": "Góc Study Desk: đọc chậm “Cuộc sống yukiguni” — gắn đường xưa với địa danh quanh 新潟, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9045": {
+      "themes": [
+        "Biển",
+        "Thành phố",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Yokohama · phố cảng” — gắn biển với địa danh quanh 神奈川, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9046": {
+      "themes": [
+        "Biển",
+        "Tâm linh",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Izumo Taisha” — gắn biển với địa danh quanh 島根, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9047": {
+      "themes": [
+        "Biển",
+        "Tâm linh",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Konpira-san · cầu thang hành hương” — gắn biển với địa danh quanh 香川, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9048": {
+      "themes": [
+        "Biển",
+        "Đất & lúa",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Nagasaki · cửa ngõ quốc tế” — gắn biển với địa danh quanh 長崎, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9049": {
+      "themes": [
+        "Thành phố",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: nối tên thành/phố với kanji đã học → thêm thẻ gốc culture.",
+      "angleVi": "Góc Study Desk: đọc chậm “Tohoku · phục hồi và gắn kết” — gắn thành phố với địa danh quanh 宮城, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9050": {
+      "themes": [
+        "Thủ công",
+        "Tâm linh",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: ghi tên nghề + một vật liệu → ôn như từ vựng đời sống.",
+      "angleVi": "Góc Study Desk: đọc chậm “Washi và người thợ” — gắn thủ công với địa danh quanh 福井, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9051": {
+      "themes": [
+        "Biển",
+        "Tâm linh",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Sapporo Snow Festival” — gắn biển với địa danh quanh 北海, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9052": {
+      "themes": [
+        "Biển",
+        "Thành phố",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: lấy 2 từ biển/cảng trong câu chuyện → gắn nghĩa VI ngắn trên thẻ.",
+      "angleVi": "Góc Study Desk: đọc chậm “Kobe · ijinkan và cảng” — gắn biển với địa danh quanh 兵庫, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9053": {
+      "themes": [
+        "Tâm linh",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Kōyasan · tu học trên núi” — gắn tâm linh với địa danh quanh 和歌山, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9054": {
+      "themes": [
+        "Tâm linh",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: chép 1 cụm lễ/đền (JP) → nghĩa VI theo góc văn hóa, không dịch máy.",
+      "angleVi": "Góc Study Desk: đọc chậm “Namahage · Akita” — gắn tâm linh với địa danh quanh 秋田, rồi lưu thẻ để ôn cùng lộ trình JP."
+    },
+    "9055": {
+      "themes": [
+        "Thành phố",
+        "Học đường"
+      ],
+      "tipVi": "Học JP: nối tên thành/phố với kanji đã học → thêm thẻ gốc culture.",
+      "angleVi": "Góc Study Desk: đọc chậm “Gyoza Utsunomiya” — gắn thành phố với địa danh quanh 栃木, rồi lưu thẻ để ôn cùng lộ trình JP."
     }
   }
 }
