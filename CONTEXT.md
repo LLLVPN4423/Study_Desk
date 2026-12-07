@@ -2,8 +2,8 @@
 
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
-**Last updated:** 2026-12-08 (Premium Digital Library redesign)
-**HEAD at last note:** `e4485bc`
+**Last updated:** 2026-12-08 (ZH + Culture CN + Premium Library redesign)
+**HEAD at last note:** `5e1ac1f`
 
 ---
 
@@ -98,12 +98,14 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 - **Change:** New semantic tokens (`--folio`, `--gilt`, deeper forest accent); Fraunces for display titles only; shell rail + chips/buttons/panels; Landing/Auth folio; Learn intent magazine cards; Culture atlas heroes on tokens; less identical-card chrome.
 - **Files:** `globals.css`, `design-system.mdc`, `storage-keys.ts`, `BgColorPicker.tsx`, `page.tsx` (landing), `auth/page.tsx`, `CONTEXT.md`
 - **Gates:** `tsc`; browser light/dark smoke
+- **Commit:** `5e1ac1f` (bundled)
 
 ### 2026-12-08 — Culture focused layout overflow fix
 - **Why:** CN focused view crushed search/theme chips into a 1-letter column over the map at mid widths.
 - **Change:** Side tools stack vertically (no `1fr auto` beside huge chip row); safer focused grid + stack ≤1180px; page/workspace `overflow-x: clip` / `min-width: 0`.
 - **Files:** `globals.css`, `CONTEXT.md`
 - **Gates:** visual Culture CN focused region
+- **Commit:** `5e1ac1f` (bundled)
 
 ### 2026-12-08 — ZH full curriculum + China map
 - **Why:** Complete Mandarin learning data (vocab/grammar/hanzi/HSK1–6) + Culture CN map like Japan.
@@ -112,6 +114,7 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 - **Scripts:** `build-hsk-seeds.mjs` (1–6), `build-hsk-hanzi.mjs`, `build-grammar-zh.mjs`, `rebuild-china-region-paths.mjs`.
 - **Files:** seeds JSON, `curriculum-lazy.ts`, `lessons.ts`, `roadmap.ts`, Learn/Culture/Hanzi pages, `china-regions.ts`, `DATA_SOURCE_LICENSE.md`, `CONTEXT.md`
 - **Gates:** `tsc`; browser smoke Learn ZH + Culture CN map
+- **Commit:** `5e1ac1f` (bundled)
 
 ### 2026-12-08 — Learn ZH (HSK) + Culture Trung
 - **Why:** Add Mandarin track + China culture beside JP/EN; free data only.
@@ -120,6 +123,7 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 - **Docs:** `docs/DATA_SOURCE_LICENSE.md`; build scripts `build-hsk-seeds.mjs`, `build-china-culture.mjs`.
 - **Files:** `learn-store-core.ts`, `vocab-seeds.ts`, `learn-store.ts`, `roadmap.ts`, Learn/Culture pages, `DeskStudio.tsx`, seeds JSON, `CONTEXT.md`
 - **Gates:** `tsc`; browser Culture CN (Trung → Add study card → review status); Learn `?track=zh`
+- **Commit:** `5e1ac1f` (bundled)
 
 ### 2026-12-08 — Studio source switch + list polish
 - **Why:** Switching files felt broken (leave/disk dialog blocked every click); source rows looked crude (active green blob).
