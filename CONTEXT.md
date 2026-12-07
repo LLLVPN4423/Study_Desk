@@ -93,6 +93,12 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 
 ## Changelog
 
+### 2026-12-08 — Studio source switch + list polish
+- **Why:** Switching files felt broken (leave/disk dialog blocked every click); source rows looked crude (active green blob).
+- **Change:** Selecting another source auto-flushes to desk then switches; disk save prompt only on leave Studio / new note; compact flex source rows + `.studio-source-main` styles.
+- **Files:** `DeskStudio.tsx`, `globals.css`, `CONTEXT.md`
+- **Gates:** `tsc`
+
 ### 2026-12-08 — Desk Studio calm editor chrome
 - **Why:** File editors (TipTap / Word / PDF / image) + action dump felt inconsistent and crowded.
 - **Change:** Unified file chrome (kind + name + Save + ⋯ menu); secondary actions (rename/download/replace/delete/write-disk) in overflow; SRS collapsed under disclosure; quieter rich toolbar (no duplicate Save / no hint banner); theme-token work surfaces.

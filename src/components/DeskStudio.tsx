@@ -521,62 +521,111 @@ export function DeskStudio({
     else onCreateNote();
   }
 
-  function requestLeave(action: LeaveAction) {
-    if (!file) {
-      executeLeave(action);
-      return;
-    }
-
-    let liveDirty = false;
+  function collectLeaveDraft(): {
+    liveDirty: boolean;
+    draft: {
+      fileId: string;
+      content?: string;
+      notes?: string;
+      pdfAnnotations?: unknown[];
+    };
+  } {
     const draft: {
       fileId: string;
       content?: string;
       notes?: string;
       pdfAnnotations?: unknown[];
     } = {
-      ...(pending.current?.fileId === file.id ? pending.current : { fileId: file.id }),
-      fileId: file.id,
+      ...(pending.current?.fileId === file!.id ? pending.current : { fileId: file!.id }),
+      fileId: file!.id,
     };
+    let liveDirty = false;
 
-    if (file.kind === "note" || file.kind === "doc") {
+    if (file!.kind === "note" || file!.kind === "doc") {
       const live = richRef.current?.getContent() ?? content;
-      if (live !== (file.content || "")) {
+      if (live !== (file!.content || "")) {
         liveDirty = true;
         setContent(live);
         draft.content = live;
       }
     }
 
-    if (file.kind === "pdf") {
-      // Không flush→schedule (tránh luôn dirty); chỉ đọc và so sánh
+    if (file!.kind === "pdf") {
       const liveAnns = (pdfRef.current?.getAnnotations() ??
-        file.pdfAnnotations ??
+        file!.pdfAnnotations ??
         []) as unknown[];
-      if (!annsEqual(liveAnns, file.pdfAnnotations as unknown[] | undefined)) {
+      if (!annsEqual(liveAnns, file!.pdfAnnotations as unknown[] | undefined)) {
         liveDirty = true;
         draft.pdfAnnotations = liveAnns;
       }
     }
 
-    if (notes !== (file.notes || "")) {
+    if (notes !== (file!.notes || "")) {
       liveDirty = true;
       draft.notes = notes;
     }
 
-    // Đã sửa trong phiên (autosave bàn có thể xong rồi) → vẫn hỏi lưu / ghi máy
-    const sessionDirty = editDirtyRef.current;
-    const dirty =
-      liveDirty ||
-      sessionDirty ||
-      saveState === "dirty" ||
-      Boolean(pending.current);
+    return { liveDirty, draft };
+  }
 
-    if (!dirty) {
+  /** Đổi nguồn: luôn flush lên bàn rồi chuyển — không chặn bằng hộp «lưu ra máy». */
+  function switchSource(nextId: string) {
+    if (!file || nextId === file.id) {
+      onSelect(nextId);
+      return;
+    }
+    const { liveDirty, draft } = collectLeaveDraft();
+    if (
+      liveDirty ||
+      draft.content !== undefined ||
+      draft.pdfAnnotations !== undefined ||
+      draft.notes !== undefined
+    ) {
+      pending.current = draft;
+    }
+    flushPending();
+    // Bản trên bàn đã giữ; hỏi ghi máy chỉ khi đóng Studio / tạo note mới.
+    clearEdited();
+    setSaveState("idle");
+    onSelect(nextId);
+  }
+
+  function requestLeave(action: LeaveAction) {
+    if (!file) {
       executeLeave(action);
       return;
     }
 
-    if (liveDirty || draft.content !== undefined || draft.pdfAnnotations !== undefined || draft.notes !== undefined) {
+    if (action.kind === "select") {
+      switchSource(action.id);
+      return;
+    }
+
+    const { liveDirty, draft } = collectLeaveDraft();
+
+    // Đóng Studio / tạo note: hỏi khi còn nháp hoặc đã sửa mà chưa ghi máy (nếu đã gắn / cần gắn).
+    const sessionDirty = editDirtyRef.current;
+    const browserDirty =
+      liveDirty || saveState === "dirty" || Boolean(pending.current);
+    const shouldPrompt =
+      browserDirty ||
+      (sessionDirty &&
+        (linkedToDisk ||
+          file.kind === "note" ||
+          file.kind === "doc" ||
+          file.kind === "pdf"));
+
+    if (!shouldPrompt) {
+      executeLeave(action);
+      return;
+    }
+
+    if (
+      liveDirty ||
+      draft.content !== undefined ||
+      draft.pdfAnnotations !== undefined ||
+      draft.notes !== undefined
+    ) {
       pending.current = draft;
     }
     setLeavePrompt(action);
@@ -1131,7 +1180,7 @@ export function DeskStudio({
                     className="studio-source-main"
                     onClick={() => {
                       if (f.id === activeId) return;
-                      requestLeave({ kind: "select", id: f.id });
+                      switchSource(f.id);
                     }}
                   >
                     <span className={`file-icon ${fileIconClass(f.kind)}`}>
