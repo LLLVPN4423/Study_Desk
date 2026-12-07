@@ -3,7 +3,7 @@
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
 **Last updated:** 2026-12-08 (Culture JP+CN enrich ~115 each)
-**HEAD at last note:** `5e1ac1f`
+**HEAD at last note:** `d98fdd4`
 
 ---
 
@@ -99,6 +99,7 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 - **CN:** Full UNESCO Atlas **61** (bỏ slice 48) + mô tả/tip riêng + **~55** câu chuyện Study Desk → **~116**; phủ 7 macro-region.
 - **Files:** `enrich-japan-culture-stories.mjs`, `build-china-culture.mjs`, `append-cn-culture-stories.mjs`, `japan-heritage-seed.json`, `culture-desk-layer.json`, `china-heritage-seed.json`, `culture-cn-desk-layer.json`, `culture/page.tsx`, `DATA_SOURCE_LICENSE.md`, `CONTEXT.md`
 - **Gates:** region counts; `tsc`
+- **Commit:** `d98fdd4`
 
 ### 2026-12-08 — Premium Digital Library redesign
 - **Why:** Elevate visual identity to Ivory Library / Midnight Archive editorial product.
