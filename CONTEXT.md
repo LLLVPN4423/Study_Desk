@@ -3,7 +3,7 @@
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
 **Last updated:** 2026-12-08 (Culture split pane + filter menu)
-**HEAD at last note:** `d7ff4cd`
+**HEAD at last note:** `0ecf1ca`
 
 ---
 
