@@ -30,12 +30,25 @@ Band mocks in `mocks-by-band.json` are generated unofficial practice (not JLPT/I
 
 Study Desk also tracks **primary-level vocab cover %**, supports **load-full-level** SRS fill, and **band promote** when path progress + mocks pass thresholds — still unofficial practice.
 
-## Japan Heritage
+## Japan Heritage + Culture JP
 
 Culture explorer seed: [code4fukui/japan-heritage](https://github.com/code4fukui/japan-heritage) (MIT).  
-Static subset in `src/data/japan-heritage-seed.json`. Official story links go to Agency for Cultural Affairs pages.
+Base stories in `src/data/japan-heritage-seed.json` plus Study Desk original culture notes (festivals, food, arts). Official story links go to Agency for Cultural Affairs pages where applicable.
 
 Japan region map outlines: simplified GeoJSON adapted from [aoheart/Japan-regions](https://github.com/aoheart/Japan-regions) (OSM / name-suggestion-index). Paths baked into `src/data/japan-region-paths.json`.
+
+## Chinese (HSK 3.0)
+
+- Word lists / pinyin / EN gloss: [itsyujay/hsk3-vocabulary](https://github.com/itsyujay/hsk3-vocabulary) (**CC BY 4.0** — credit HanziDrill / itsyujay) → `hsk{1..6}-seed.json`, `hsk-hanzi-{1..6}.json`
+- Vietnamese senses (when present): [OpenCidian](https://github.com/OpenCidian/opencidian-data) (**CC BY-SA 4.0**)
+- Grammar drills: Study Desk original HSK-style items (`grammar-zh.json`) — not official HSK exams
+
+See also [`docs/DATA_SOURCE_LICENSE.md`](docs/DATA_SOURCE_LICENSE.md).
+
+## Culture — China
+
+- UNESCO World Heritage list via [Atlas of China](https://www.atlasofchina.com/) open data (**CC BY 4.0**) → `china-heritage-seed.json` (+ Study Desk editorial stories)
+- China macro-region map: province outlines via [Aliyun Datav areas_v3](https://geo.datav.aliyun.com/areas_v3/bound/100000_full.json), dissolved to 7 regions → `china-region-paths.json`
 
 ## Photography
 

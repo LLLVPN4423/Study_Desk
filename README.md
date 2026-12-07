@@ -1,29 +1,29 @@
 # Study Desk
 
-Personal study workspace for documents and audio, plus placement-driven **Japanese** (JLPT-oriented) and **English** (IELTS/CEFR-oriented, Phase 2) learning paths with FSRS reviews.
+Calm personal study workspace — **Desk** (files / PDF / notes / audio) + **Learn** (JP · EN · ZH) + **Culture** atlas (Japan & China) → flashcards. Local-first; optional Vercel deploy.
 
-**Unofficial practice — not affiliated with JLPT/IELTS.**
+**Live:** https://study-desk-livid.vercel.app · **Repo:** https://github.com/LLLVPN4423/Study_Desk
 
-- **Local app:** `D:\download\study-desk`
-- **GitHub:** https://github.com/LLLVPN4423/Study_Desk.git
-- **UI reference:** Figma Make export in [`docs/figma`](docs/figma)
-- **Agent context (read first):** [`CONTEXT.md`](CONTEXT.md) — living brief + changelog for Cursor agents
+**Unofficial practice — not affiliated with JLPT / IELTS / HSK.**
 
-## Stack choice (Phase 1)
+- **Agent brief:** [`CONTEXT.md`](CONTEXT.md) (read first for Cursor agents)
+- **Licenses / sources:** [`ATTRIBUTION.md`](ATTRIBUTION.md) · [`docs/DATA_SOURCE_LICENSE.md`](docs/DATA_SOURCE_LICENSE.md)
+- **In-app guide:** `/help` (VI/EN)
 
-**Next.js only** (App Router). No ASP.NET in Phase 1.
+## What’s in the app
 
-| Layer | Choice | Cost |
-|-------|--------|------|
-| Web | Next.js 16 + TypeScript + Tailwind 4 | Free |
-| Session / desk / SRS | Browser `localStorage` (Phase 1) | Free |
-| SRS algorithm | `src/lib/fsrs-lite.ts` (swap to `ts-fsrs` when installed) | Free |
-| JP vocab | OpenJLPT seed JSON (CC BY-SA 4.0) | Free |
-| Audio | `howler.js` | Free |
-| Host (optional) | Vercel Hobby | Free |
-| DB later | Neon Free `DATABASE_URL` | Free tier |
-
-Cloud Postgres + Better Auth can replace local session later without changing the UI.
+| Area | Shipped |
+|------|---------|
+| **Desk** | Studio editor, PDF/audio, tasks, focus timer, themes (Ivory Library / Midnight Archive) |
+| **Learn JP** | OpenJLPT N5–N1 vocab / grammar / kanji · placement · FSRS · mocks |
+| **Learn EN** | CEFR-J-style A1–C2 · placement · FSRS · mocks |
+| **Learn ZH** | HSK 3.0 bands 1–6 (~5.4k words) · grammar · hanzi · placement · FSRS · mocks |
+| **Culture** | Nhật / Trung toggle · region map (left) + stories (right) · search + **Filter** menu · add study cards |
+| **Culture JP** | ~115 stories (Japan Heritage + Study Desk notes) · 8 regions |
+| **Culture CN** | ~116 stories (UNESCO Atlas + Study Desk notes) · 7 regions |
+| **Skills** | Vietnamese beginner libraries (`/learn/library`) |
+| **Settings** | Backup / restore v2 (localStorage + IndexedDB blobs) |
+| **Rooms** | Meet/Zoom URL (LiveKit stub only) |
 
 ## Quick start
 
@@ -34,54 +34,22 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
-1. **Start free** → create a local session  
-2. **Desk** → upload PDF/MP3, folders/tags, tasks, Pomodoro, themes, Meet/Zoom link, highlight→card  
-3. **Learn JP** → placement → roadmap → SRS (OpenJLPT) → grammar → timed mock  
-4. **Learn EN** → placement → roadmap → SRS (CEFR-J A1/A2) → grammar → timed mock  
-5. Free = **1 active path**; Settings → enable **Pro flag** to keep JP+EN and extra mocks
+1. **Start free** → local session (browser)  
+2. **Desk** → open files, Studio, tasks, focus  
+3. **Learn** → pick JP / EN / ZH → placement → path → review  
+4. **Culture** → Nhật or Trung → tap a region → browse cards → **Thêm thẻ học**  
+5. **Guide** (`/help`) → full walkthrough + short tour  
 
-## Env
+## Stack
 
-Copy [`.env.example`](.env.example). Phase 1 runs without secrets. Optional later:
+| Layer | Choice |
+|-------|--------|
+| App | Next.js 16 + TypeScript |
+| State | `localStorage` + IndexedDB (local-first) |
+| SRS | `ts-fsrs` |
+| Host (optional) | Vercel Hobby — live URL above |
 
-```
-DATABASE_URL=postgresql://...
-BETTER_AUTH_SECRET=generate-me
-```
-
-## Freemium (Free flags)
-
-- 1 desk, ~50MB / 20 files  
-- 1 active JP path  
-- 20 SRS reviews / day  
-- 30 dictionary lookups / day  
-
-## Data attribution
-
-See [ATTRIBUTION.md](ATTRIBUTION.md). OpenJLPT is CC BY-SA 4.0.
-
-## Phase status
-
-- **P1 done:** desk basics + JP path MVP  
-- **Shipped:** JP OpenJLPT vocab/grammar/kanji N5–N1; EN CEFR-J+Octanove A1–C2 (~9.9k) + grammar A1–C2; placement + mocks theo band; FSRS; culture; rooms; backup; `/help` + tour  
-- **$0 default:** `npm run dev` trên máy — không cần host/cloud  
-
-## Hosting hợp lý (khi muốn share link — vẫn free)
-
-| Mục tiêu | Gợi ý | Tiền |
-|----------|--------|------|
-| Chỉ tự học trên PC | `npm run dev` / `npm run build && npm start` local | 0đ |
-| Demo online cho portfolio | **Vercel Hobby** (free) deploy Next.js | 0đ |
-| Auth/DB nhiều máy sau này | Neon Free + Better Auth | 0đ (free tier) |
-| Phòng học video | Meet/Zoom link (đã có) hoặc LiveKit Cloud free tier sau | 0đ |
-| **Không cần ngay** | SePay, R2 trả phí, AI trả phí | tránh |
-
-**Khuyến nghị hiện tại:** giữ local + backup JSON. Deploy Vercel chỉ khi cần URL công khai.
-
-## MiniHongo
-
-**Not required** for the web app. Optional mobile/API module — see [docs/MINIHONGO-MODULE.md](docs/MINIHONGO-MODULE.md).  
-
+Phase 1 runs without paid APIs. Optional later: Neon + Better Auth (see `.env.example`).
 
 ## Scripts
 
@@ -89,7 +57,17 @@ See [ATTRIBUTION.md](ATTRIBUTION.md). OpenJLPT is CC BY-SA 4.0.
 |--------|---------|
 | `npm run dev` | Dev server |
 | `npm run build` | Production build |
-| `npm run start` | Start production server |
-| `npm run lint` | ESLint |
+| `npm run start` | Production server |
+| `npx tsc --noEmit` | Typecheck gate |
+| `npm run smoke:precommit` | Local smoke pack |
 
-Do not commit `.env`, `uploads/`, or large user files.
+Do not commit `.env`, `uploads/`, `.commit-wip/`, `tmp/`, or large user files.
+
+## Data attribution (short)
+
+- **JP:** OpenJLPT (CC BY-SA 4.0) · Japan Heritage seed (MIT / code4fukui)  
+- **EN:** CEFR-J / Open Language Profiles (+ Octanove C1/C2)  
+- **ZH:** itsyujay HSK3 vocabulary (CC BY 4.0) · OpenCidian VI (CC BY-SA 4.0)  
+- **Culture CN:** Atlas of China UNESCO open data (CC BY 4.0) + Study Desk editorial stories  
+
+Full notes: [`ATTRIBUTION.md`](ATTRIBUTION.md).

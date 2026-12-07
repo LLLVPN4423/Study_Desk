@@ -2,8 +2,8 @@
 
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
-**Last updated:** 2026-12-08 (Help guide Culture JP+CN)
-**HEAD at last note:** `30e1caa`
+**Last updated:** 2026-12-08 (GitHub README / attribution refresh)
+**HEAD at last note:** `24b49bf`
 
 ---
 
@@ -92,6 +92,12 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 ---
 
 ## Changelog
+
+### 2026-12-08 — GitHub README + attribution up to date
+- **Why:** Trang GitHub còn README cũ (chỉ JP/EN, chưa ZH/Culture atlas/UI mới).
+- **Change:** Rewrite `README.md`; extend `ATTRIBUTION.md` (HSK, Culture CN); set repo description via `gh`.
+- **Files:** `README.md`, `ATTRIBUTION.md`, `CONTEXT.md`
+- **Gates:** push `master`
 
 ### 2026-12-08 — Help / i18n Culture atlas guide
 - **Why:** Hướng dẫn vẫn mô tả Culture chỉ Nhật + chip lọc cũ; cần khớp atlas JP/CN và UI search+Lọc.
