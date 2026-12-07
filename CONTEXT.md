@@ -3,7 +3,7 @@
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
 **Last updated:** 2026-12-08 (Help guide Culture JP+CN)
-**HEAD at last note:** `bb06629`
+**HEAD at last note:** `30e1caa`
 
 ---
 
@@ -98,6 +98,7 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 - **Change:** `help-content` (overview/learn/culture + tour); i18n `cultureTitle/Sub/Eyebrow` + `cultureIntroJp|Cn`; Culture page dùng intro theo locale.
 - **Files:** `help-content.ts`, `i18n.tsx`, `culture/page.tsx`, `CONTEXT.md`
 - **Gates:** `tsc`
+- **Commit:** `30e1caa`
 
 ### 2026-12-08 — Culture split pane + compact filter
 - **Why:** Muốn giữ map trái / thẻ phải khi chọn vùng; tags không được phình che list — gom vào nút Lọc + search gọn ngang.
