@@ -3,7 +3,7 @@
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
 **Last updated:** 2026-12-08 (Culture focused region list layout)
-**HEAD at last note:** `e5b7393`
+**HEAD at last note:** `f766ec9`
 
 ---
 
@@ -98,6 +98,7 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 - **Change:** Focused = map + hero slim phía trên, **danh sách thẻ full-width** bên dưới; chủ đề dùng `<select>` khi focused / >8 theme; theme pool theo vùng; bỏ side-pane scroll tù.
 - **Files:** `culture/page.tsx`, `globals.css`, `CONTEXT.md`
 - **Gates:** `tsc`
+- **Commit:** `f766ec9`
 
 ### 2026-12-08 — Culture cards responsive redesign
 - **Why:** Thẻ Culture CN lỗi/tràn chữ; thẻ JP tù túng khi đã ~115 mục — cần hierarchy gọn và co giãn theo viewport.
