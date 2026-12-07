@@ -139,3 +139,55 @@ export function chinaAreasToVi(areas: string): string {
     })
     .join(", ");
 }
+
+/** Compact place label for culture cards (Vietnamese region / area only). */
+export function chinaAreasShort(areas: string): string {
+  const parts = String(areas || "")
+    .split(/[,;/|]+/)
+    .map((s) => s.trim())
+    .filter(Boolean);
+  if (!parts.length) return "";
+  const labels = parts.map((p) => {
+    const id = areaToRegion.get(p.toLowerCase());
+    const reg = id ? CHINA_REGIONS.find((r) => r.id === id) : undefined;
+    if (reg) return reg.nameVi;
+    return REGION_EN_VI[p] || p;
+  });
+  return [...new Set(labels)].slice(0, 2).join(" · ");
+}
+
+const REGION_EN_VI: Record<string, string> = {
+  Anhui: "An Huy",
+  Beijing: "Bắc Kinh",
+  Chongqing: "Trùng Khánh",
+  Fujian: "Phúc Kiến",
+  Gansu: "Cam Túc",
+  Guangdong: "Quảng Đông",
+  Guangxi: "Quảng Tây",
+  Guizhou: "Quý Châu",
+  Hainan: "Hải Nam",
+  Hebei: "Hà Bắc",
+  Heilongjiang: "Hắc Long Giang",
+  Henan: "Hà Nam",
+  "Hong Kong": "Hồng Kông",
+  Hubei: "Hồ Bắc",
+  Hunan: "Hồ Nam",
+  "Inner Mongolia": "Nội Mông",
+  Jiangsu: "Giang Tô",
+  Jiangxi: "Giang Tây",
+  Jilin: "Cát Lâm",
+  Liaoning: "Liêu Ninh",
+  Macao: "Ma Cao",
+  Ningxia: "Ninh Hạ",
+  Qinghai: "Thanh Hải",
+  Shaanxi: "Thiểm Tây",
+  Shandong: "Sơn Đông",
+  Shanghai: "Thượng Hải",
+  Shanxi: "Sơn Tây",
+  Sichuan: "Tứ Xuyên",
+  Tianjin: "Thiên Tân",
+  Tibet: "Tây Tạng",
+  Xinjiang: "Tân Cương",
+  Yunnan: "Vân Nam",
+  Zhejiang: "Chiết Giang",
+};

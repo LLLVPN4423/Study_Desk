@@ -39,7 +39,7 @@ export function listCultureCnStories(): CultureCnStory[] {
       angleVi:
         note?.angleVi ||
         "Góc Study Desk: biến câu chuyện di sản Trung thành thẻ học của bạn.",
-      deskLabel: "Biên tập Study Desk · CN",
+      deskLabel: item.id >= 9000 ? "Câu chuyện" : "UNESCO",
     };
   });
 }

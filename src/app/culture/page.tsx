@@ -9,6 +9,7 @@ import { JapanRegionMap } from "@/components/JapanRegionMap";
 import { RequireAuth } from "@/components/RequireAuth";
 import {
   CHINA_REGIONS,
+  chinaAreasShort,
   chinaAreasToVi,
   chinaItemInRegion,
   type ChinaRegionId,
@@ -17,6 +18,7 @@ import {
   PREF_VI,
   REGIONS,
   itemInRegion,
+  prefsShort,
   prefsToVi,
   type RegionId,
 } from "@/data/japan-regions";
@@ -103,8 +105,17 @@ function CultureCard({
     }
   }
 
-  const placeLabel =
-    locale === "jp" ? prefsToVi(i.areas) : chinaAreasToVi(i.areas);
+  const placeShort =
+    locale === "jp" ? prefsShort(i.areas) : chinaAreasShort(i.areas);
+  const themes = i.themes.slice(0, compact ? 2 : 3);
+  const themeExtra = Math.max(0, i.themes.length - themes.length);
+  const nativeLang = locale === "cn" ? "zh-Hans" : "ja";
+  const subIsEn = locale === "cn" && i.id < 9000;
+  const showSub =
+    Boolean(i.subname) &&
+    i.subname !== i.name &&
+    i.subname !== i.titleVi &&
+    !compact;
 
   return (
     <article
@@ -115,47 +126,56 @@ function CultureCard({
       }
       id={`culture-item-${i.id}`}
       data-culture-id={i.id}
+      data-locale={locale}
     >
-      <div className="culture-card-top">
+      <header className="culture-card-head">
         <span className="culture-desk-badge">{i.deskLabel}</span>
-        <span className="culture-card-id">#{i.id}</span>
-      </div>
-      <h3>{i.titleVi || i.name}</h3>
-      <p className="culture-ja" lang={locale === "cn" ? "zh-Hans" : "ja"}>
+        {placeShort ? (
+          <span className="culture-card-place" title={placeShort}>
+            {placeShort}
+          </span>
+        ) : null}
+      </header>
+      <h3 className="culture-card-title">{i.titleVi || i.name}</h3>
+      <p className="culture-native" lang={nativeLang}>
         {i.name}
       </p>
-      {i.themes.length ? (
+      {showSub ? (
+        <p
+          className="culture-subline"
+          lang={subIsEn ? "en" : nativeLang}
+          title={i.subname}
+        >
+          {i.subname}
+        </p>
+      ) : null}
+      {themes.length ? (
         <div className="culture-theme-row" aria-label="Chủ đề">
-          {i.themes.map((th) => (
+          {themes.map((th) => (
             <span key={th} className="culture-theme-chip">
               {th}
             </span>
           ))}
+          {themeExtra > 0 ? (
+            <span className="culture-theme-chip is-more">+{themeExtra}</span>
+          ) : null}
         </div>
       ) : null}
       {i.descVi ? <p className="culture-desc">{i.descVi}</p> : null}
-      {!compact && i.angleVi ? (
-        <p className="culture-angle">{i.angleVi}</p>
+      {!compact && (i.tipVi || i.angleVi) ? (
+        <details className="culture-more">
+          <summary>Góc học & gợi ý</summary>
+          {i.tipVi ? (
+            <p className="culture-tip">
+              <strong>Gợi ý</strong> {i.tipVi}
+            </p>
+          ) : null}
+          {i.angleVi ? <p className="culture-angle">{i.angleVi}</p> : null}
+        </details>
       ) : null}
-      {!compact && i.tipVi ? (
-        <p className="culture-tip">
-          <strong>Gợi ý học</strong> {i.tipVi}
-        </p>
+      {compact && i.tipVi ? (
+        <p className="culture-tip culture-tip-compact">{i.tipVi}</p>
       ) : null}
-      {i.subname && !compact ? (
-        <p className="culture-sub" lang={locale === "cn" ? "en" : "ja"}>
-          {i.subname}
-        </p>
-      ) : null}
-      <small className="culture-places">
-        {placeLabel}
-        {!compact && locale === "jp" ? (
-          <span className="culture-areas-ja" lang="ja">
-            {" "}
-            · {i.areas}
-          </span>
-        ) : null}
-      </small>
       <div className="culture-card-actions">
         <button
           type="button"

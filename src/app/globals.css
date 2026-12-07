@@ -3086,39 +3086,39 @@ input[type="checkbox"]:checked::after {
   flex: 1;
 }
 .culture-side-scroll .culture-grid {
-  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
-  gap: 8px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: 10px;
   margin-top: 0;
 }
 .culture-side-scroll .culture-card {
-  padding: 10px 12px;
-  gap: 4px;
-  border-radius: 10px;
+  padding: 12px 13px;
+  gap: 6px;
+  border-radius: 12px;
 }
-.culture-side-scroll .culture-card h3 { font-size: 14px; line-height: 1.3; }
-.culture-side-scroll .culture-ja { font-size: 11px; }
+.culture-side-scroll .culture-card-title {
+  font-size: 14px;
+  line-height: 1.3;
+  -webkit-line-clamp: 2;
+}
+.culture-side-scroll .culture-native { font-size: 12px; -webkit-line-clamp: 1; }
 .culture-side-scroll .culture-desc {
-  font-size: 11px;
-  line-height: 1.4;
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-.culture-side-scroll .culture-angle,
-.culture-side-scroll .culture-tip,
-.culture-side-scroll .culture-sub { display: none; }
-.culture-side-scroll .culture-places { font-size: 10px; }
-.culture-side-scroll .culture-areas-ja { display: none; }
-.culture-side-scroll .culture-add-btn {
-  min-height: 32px;
   font-size: 12px;
+  line-height: 1.4;
+  -webkit-line-clamp: 2;
 }
-.culture-side-scroll .culture-desk-badge { font-size: 9px; padding: 3px 7px; }
+.culture-side-scroll .culture-tip-compact {
+  font-size: 11px;
+  -webkit-line-clamp: 2;
+}
+.culture-side-scroll .culture-add-btn {
+  min-height: 34px;
+  font-size: 12px;
+  flex: 1 1 auto;
+}
+.culture-side-scroll .culture-desk-badge { font-size: 10px; padding: 3px 8px; }
 .culture-side-scroll .culture-card .text-button {
   font-size: 12px;
   padding: 2px 0;
-  justify-self: start;
 }
 .culture-below { margin-top: 8px; }
 .catalog-filters {
@@ -3157,10 +3157,15 @@ input[type="checkbox"]:checked::after {
   overflow-wrap: anywhere;
 }
 .culture-filter-status strong { color: var(--ink); }
+.culture-below,
+.culture-side-scroll {
+  container-type: inline-size;
+  container-name: culture-list;
+}
 .culture-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 272px), 1fr));
+  gap: 14px;
   margin-top: 14px;
 }
 .culture-desk-intro {
@@ -3210,104 +3215,230 @@ input[type="checkbox"]:checked::after {
   max-width: 100%;
 }
 .culture-card {
-  padding: 18px;
+  --culture-card-pad: 16px;
+  padding: var(--culture-card-pad);
   border: 1px solid color-mix(in srgb, var(--line) 85%, transparent);
   border-radius: var(--radius);
   background: var(--paper);
-  display: grid;
-  gap: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
   min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
   box-shadow: none;
+  container-type: inline-size;
+  container-name: culture-card;
   transition: border-color 0.15s ease, background 0.15s ease;
 }
 .culture-card:hover {
   border-color: color-mix(in srgb, var(--gilt) 32%, var(--line));
   background: color-mix(in srgb, var(--paper) 92%, var(--accent-soft));
 }
-.culture-card-top {
+.culture-card-head {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 8px;
+  min-width: 0;
 }
 .culture-desk-badge {
+  flex: 0 0 auto;
   font-size: 10px;
   font-weight: 650;
-  letter-spacing: 0.03em;
-  text-transform: none;
+  letter-spacing: 0.02em;
   color: var(--accent);
   background: var(--accent-soft);
   border-radius: 999px;
-  padding: 4px 9px;
+  padding: 3px 8px;
+  white-space: nowrap;
 }
-.culture-card-id {
+.culture-card-place {
+  min-width: 0;
+  max-width: 62%;
   font-size: 11px;
+  font-weight: 600;
   color: var(--muted);
-  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
-.culture-card h3 {
+.culture-card-title {
   font-family: var(--font-display-stack);
   font-weight: 600;
   letter-spacing: -0.015em;
-  font-size: 17px;
-  line-height: 1.35;
+  font-size: clamp(15px, 2.2cqi, 17px);
+  line-height: 1.3;
+  margin: 0;
   overflow-wrap: anywhere;
-  margin: 0;
+  word-break: break-word;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
 }
-.culture-ja { font-size: 13px; color: var(--muted); line-height: 1.4; overflow-wrap: anywhere; margin: 0; }
-.culture-desc { font-size: 13px; line-height: 1.55; margin: 0; }
-.culture-angle {
+.culture-native,
+.culture-ja {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.4;
   margin: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+.culture-card[data-locale="cn"] .culture-native {
+  font-size: 14px;
+  color: color-mix(in srgb, var(--ink) 72%, var(--muted));
+  letter-spacing: 0.01em;
+}
+.culture-subline {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.35;
+  color: var(--muted);
+  opacity: 0.9;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.culture-desc {
   font-size: 13px;
   line-height: 1.5;
+  margin: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+}
+.culture-more {
+  margin: 0;
+  min-width: 0;
+  border-radius: var(--radius-sm);
+  background: color-mix(in srgb, var(--surface) 50%, transparent);
+  border: 1px solid color-mix(in srgb, var(--line) 65%, transparent);
+  padding: 0 10px;
+}
+.culture-more > summary {
+  cursor: pointer;
+  list-style: none;
+  font-size: 12px;
+  font-weight: 650;
+  color: var(--accent);
+  padding: 8px 0;
+  user-select: none;
+}
+.culture-more > summary::-webkit-details-marker { display: none; }
+.culture-more[open] {
+  padding-bottom: 10px;
+}
+.culture-more .culture-tip,
+.culture-more .culture-angle {
+  margin-top: 6px;
+}
+.culture-angle {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.45;
   color: color-mix(in srgb, var(--ink) 82%, var(--muted));
-  padding: 10px 12px;
+  padding: 8px 10px;
   border-radius: var(--radius-sm);
   background: color-mix(in srgb, var(--surface) 55%, transparent);
   border-left: 3px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  overflow-wrap: anywhere;
 }
 .culture-tip {
   margin: 0;
   font-size: 12px;
-  line-height: 1.5;
+  line-height: 1.45;
   color: var(--muted);
+  overflow-wrap: anywhere;
 }
 .culture-tip strong {
   color: var(--accent);
   font-weight: 700;
   margin-right: 4px;
 }
+.culture-tip-compact {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
 .culture-theme-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 5px;
+  min-width: 0;
 }
 .culture-theme-chip {
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 600;
-  padding: 3px 8px;
+  padding: 2px 7px;
   border-radius: 999px;
   background: color-mix(in srgb, var(--surface) 80%, var(--paper));
   color: color-mix(in srgb, var(--ink) 75%, var(--muted));
   border: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
-.culture-sub { color: var(--muted); font-size: 12px; margin: 0; }
-.culture-places { color: var(--muted); font-size: 11px; }
+.culture-theme-chip.is-more {
+  background: transparent;
+  border-style: dashed;
+  color: var(--muted);
+}
 .culture-card-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 12px;
-  margin-top: 4px;
+  gap: 8px 10px;
+  margin-top: auto;
+  padding-top: 4px;
   align-items: center;
+  min-width: 0;
 }
 .culture-add-btn {
   min-height: 36px;
   padding: 0 14px;
   font-size: 13px;
+  max-width: 100%;
 }
 .culture-card.is-focus-item {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
+}
+@container culture-card (max-width: 200px) {
+  .culture-card-place { display: none; }
+  .culture-theme-row { display: none; }
+  .culture-tip-compact { display: none; }
+  .culture-card-title { font-size: 13px; -webkit-line-clamp: 2; }
+  .culture-desc { -webkit-line-clamp: 2; font-size: 11px; }
+  .culture-card-actions .text-button { display: none; }
+  .culture-add-btn { width: 100%; justify-content: center; }
+}
+@container culture-list (max-width: 640px) {
+  .culture-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .culture-card {
+    --culture-card-pad: 14px;
+  }
+}
+@container culture-list (min-width: 900px) {
+  .culture-grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  }
+  .culture-desc {
+    -webkit-line-clamp: 5;
+  }
 }
 .culture-banner {
   margin: 0 0 14px;
@@ -3317,7 +3448,6 @@ input[type="checkbox"]:checked::after {
   background: color-mix(in srgb, var(--paper) 88%, var(--accent) 12%);
   font-size: 14px;
 }
-.culture-areas-ja { opacity: 0.75; }
 .culture-empty { margin-top: 18px; color: var(--muted); font-size: 14px; }
 .culture-attrib { margin-top: 24px; font-size: 11px; color: var(--muted); max-width: 62ch; line-height: 1.5; }
 .culture-region-desk {
@@ -3806,7 +3936,7 @@ input[type="checkbox"]:checked::after {
     animation: culture-slide-up 0.35s ease;
   }
   .culture-side-scroll .culture-grid {
-    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
   }
   .culture-map-pane {
     overflow: visible;

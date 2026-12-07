@@ -2,7 +2,7 @@
 
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
-**Last updated:** 2026-12-08 (Culture JP+CN enrich ~115 each)
+**Last updated:** 2026-12-08 (Culture cards responsive redesign)
 **HEAD at last note:** `d98fdd4`
 
 ---
@@ -92,6 +92,12 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 ---
 
 ## Changelog
+
+### 2026-12-08 — Culture cards responsive redesign
+- **Why:** Thẻ Culture CN lỗi/tràn chữ; thẻ JP tù túng khi đã ~115 mục — cần hierarchy gọn và co giãn theo viewport.
+- **Change:** Card mới (badge ngắn UNESCO/Di sản/Câu chuyện, place short, clamp title/native/desc, tip/angle trong `<details>`); `prefsShort` / `chinaAreasShort`; CSS container queries (`culture-list` / `culture-card`) + side-pane minmax rộng hơn; flex card + actions `margin-top: auto`.
+- **Files:** `culture/page.tsx`, `globals.css`, `japan-regions.ts`, `china-regions.ts`, `culture-desk.ts`, `culture-cn-desk.ts`, `CONTEXT.md`
+- **Gates:** `tsc`
 
 ### 2026-12-08 — Culture JP + CN enrich (both atlases)
 - **Why:** Cả Nhật và Trung đều cảm giác quá ít dữ liệu Culture — cần làm giàu cả hai, không chỉ cân bằng CN→JP.

@@ -187,6 +187,14 @@ export function prefsToVi(areas: string): string {
     .join(", ");
 }
 
+/** Compact place for culture cards — max 2 Vietnamese prefecture labels. */
+export function prefsShort(areas: string): string {
+  return parsePrefs(areas)
+    .map((p) => PREF_VI[p] || p.replace(/[都道府県]/g, ""))
+    .slice(0, 2)
+    .join(" · ");
+}
+
 export function regionForPref(pref: string): RegionId | null {
   for (const r of REGIONS) {
     if (r.prefectures.includes(pref)) return r.id;

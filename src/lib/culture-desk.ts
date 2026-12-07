@@ -40,7 +40,7 @@ export function listCultureStories(): CultureStory[] {
       angleVi:
         note?.angleVi ||
         "Góc Study Desk: biến câu chuyện di sản thành thẻ học của bạn.",
-      deskLabel: "Biên tập Study Desk",
+      deskLabel: item.id >= 9000 ? "Câu chuyện" : "Di sản",
     };
   });
 }
