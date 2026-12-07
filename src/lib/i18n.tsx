@@ -57,16 +57,20 @@ const dict = {
     exportBackup: "Xuất bản sao",
     importBackup: "Nhập bản sao",
     hearWord: "Nghe từ (TTS miễn phí)",
-    cultureTitle: "Di sản theo vùng",
+    cultureTitle: "Atlas văn hóa",
     cultureSub:
-      "Bản đồ 8 miền + câu chuyện Japan Heritage được Study Desk biên tập thành góc học JP offline.",
-    cultureEyebrow: "Văn hóa Nhật",
+      "Nhật (8 miền) hoặc Trung (7 vùng): chọn vùng → map trái / thẻ phải. Tìm gọn + nút Lọc chủ đề. Thêm thẻ vào ôn JP hoặc ZH.",
+    cultureEyebrow: "Văn hóa · Nhật & Trung",
     cultureFree: "Miễn phí · seed offline",
     cultureStories: "câu chuyện",
     cultureAddCard: "Thêm thẻ học",
     cultureCardAdded: "Đã thêm thẻ văn hóa vào hàng đợi ôn.",
     cultureCardNeedMeaning: "Mục này thiếu mô tả để tạo thẻ.",
     cultureOpenReview: "Mở ôn tập →",
+    cultureIntroJp:
+      "Japan Heritage + câu chuyện Study Desk (~115). Ô tìm + Lọc; chọn vùng để focus map và danh sách thẻ.",
+    cultureIntroCn:
+      "UNESCO Atlas đủ list + câu chuyện Study Desk (~116). Ô tìm + Lọc; chọn vùng → map trái, thẻ phải.",
     roomsTitle: "Phòng học",
     roomsSub: "LiveKit (tuỳ chọn, free tier) hoặc dán link Meet/Zoom — không bắt buộc trả phí.",
     // Desk
@@ -214,16 +218,20 @@ const dict = {
     exportBackup: "Export backup",
     importBackup: "Import backup",
     hearWord: "Hear word (free TTS)",
-    cultureTitle: "Heritage by region",
+    cultureTitle: "Culture atlas",
     cultureSub:
-      "8-region map plus Japan Heritage stories reframed by Study Desk into offline JP study angles.",
-    cultureEyebrow: "Japanese culture",
+      "Japan (8 regions) or China (7): pick a region → map left / cards right. Compact search + Filter. Add cards to JP or ZH review.",
+    cultureEyebrow: "Culture · Japan & China",
     cultureFree: "Free · offline seed",
     cultureStories: "stories",
     cultureAddCard: "Add study card",
     cultureCardAdded: "Culture card added to review queue.",
     cultureCardNeedMeaning: "This item has no text to build a card.",
     cultureOpenReview: "Open review →",
+    cultureIntroJp:
+      "Japan Heritage + Study Desk stories (~115). Search + Filter; select a region to focus the map and card list.",
+    cultureIntroCn:
+      "Full UNESCO Atlas list + Study Desk stories (~116). Search + Filter; region focus keeps map left, cards right.",
     roomsTitle: "Study rooms",
     roomsSub: "Optional LiveKit (free tier) or paste a Meet/Zoom link — no paid plan required.",
     // Desk

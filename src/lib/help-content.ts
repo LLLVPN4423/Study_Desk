@@ -16,7 +16,7 @@ export function helpSections(lang: Lang): HelpSection[] {
         id: "overview",
         title: "What is Study Desk?",
         paragraphs: [
-          "A calm space for files, focus, and language paths (Japanese & English). Progress stays in your browser (localStorage / IndexedDB) — export a backup from Settings if you change devices.",
+          "A calm space for files, focus, and language paths (Japanese, English, and Mandarin HSK). Progress stays in your browser (localStorage / IndexedDB) — export a backup from Settings if you change devices.",
         ],
         bullets: [
           "Sidebar: Desk · Learn · Culture · Rooms · Settings · Guide",
@@ -47,9 +47,9 @@ export function helpSections(lang: Lang): HelpSection[] {
           "Placement → personalized roadmap → weekly actions. Progress rises only when you really study (rate cards, successful dictionary hits, kanji marked known, grammar correct answers, mock ≥40%). Just opening a page does not count.",
         ],
         bullets: [
-          "JP N5–N1 · EN A1–C2 — placement includes listening TTS",
-          "Creating a path loads 100% primary vocab (slim cards). Cover ≠ learned — track Mastery / Stable",
-          "Level data → sequential lessons (bài); finish one, start the next anytime",
+          "JP N5–N1 · EN A1–C2 · ZH HSK1–6 — placement includes listening TTS where available",
+          "Creating a path loads primary vocab (slim cards). Cover ≠ learned — track Mastery / Stable",
+          "Level data → sequential lessons; finish one, start the next anytime",
           "Path shows lessons — not a vocab/grammar catalog",
           "Promote when mastery ≥85%, stable ≥50%, and mock ≥60%",
           "Free/Pro gates paused — daily caps unlocked (will return later)",
@@ -75,9 +75,16 @@ export function helpSections(lang: Lang): HelpSection[] {
         title: "Culture",
         href: "/culture",
         paragraphs: [
-          "Explore Japan heritage regions and stories — enrichment alongside your path, not an exam cert.",
+          "Offline atlas for Japan and China — heritage stories plus Study Desk learning angles. Enrichment beside your path, not an official exam or tourism cert.",
+          "Toggle Nhật / Trung at the top. On a wide screen, selecting a region keeps the map on the left and stories on the right; on a narrow screen they stack.",
         ],
-        bullets: ["Open the map, pick a region, read stories", "Use search/filters when available"],
+        bullets: [
+          "Japan: ~115 stories (Japan Heritage + Study Desk culture notes) on an 8-region map",
+          "China: ~116 stories (full UNESCO Atlas list + Study Desk notes) on a 7-region map",
+          "Compact search + Filter button (themes live in a menu — no tag flood)",
+          "Open “Góc học & gợi ý” on a card for tips; Add study card → Review (JP or ZH track)",
+          "← Toàn quốc / national view returns to the full map",
+        ],
       },
       {
         id: "rooms",
@@ -107,7 +114,7 @@ export function helpSections(lang: Lang): HelpSection[] {
       id: "overview",
       title: "Study Desk là gì?",
       paragraphs: [
-        "Không gian học bình tĩnh: file, focus và lộ trình tiếng Nhật & Anh. Dữ liệu nằm trên máy bạn (localStorage / IndexedDB) — hãy xuất backup ở Cài đặt nếu đổi thiết bị.",
+        "Không gian học bình tĩnh: file, focus và lộ trình tiếng Nhật, Anh & Trung (HSK). Dữ liệu nằm trên máy bạn (localStorage / IndexedDB) — hãy xuất backup ở Cài đặt nếu đổi thiết bị.",
       ],
       bullets: [
         "Thanh bên: Bàn học · Học · Văn hóa · Phòng học · Cài đặt · Hướng dẫn",
@@ -138,8 +145,8 @@ export function helpSections(lang: Lang): HelpSection[] {
         "Placement → lộ trình cá nhân → việc từng tuần. % chỉ tăng khi học thật (chấm thẻ SRS, tra dictionary có kết quả, đánh dấu kanji biết, trả lời đúng grammar, mock ≥40%). Chỉ mở trang không tính.",
       ],
       bullets: [
-        "JP N5–N1 · EN A1–C2 — placement có nghe TTS",
-        "Tạo path = cover 100% primary (thẻ slim). Cover ≠ đã học — xem Mastery / Stable",
+        "JP N5–N1 · EN A1–C2 · ZH HSK1–6 — placement có nghe TTS (khi có)",
+        "Tạo path = cover primary (thẻ slim). Cover ≠ đã học — xem Mastery / Stable",
         "Dữ liệu cấp → bài học nối tiếp; xong bài này học bài tiếp ngay",
         "Lộ trình hiện bài học — không phải danh mục từ/ngữ pháp",
         "Nâng band khi mastery ≥85%, stable ≥50%, mock ≥60%",
@@ -157,7 +164,7 @@ export function helpSections(lang: Lang): HelpSection[] {
       bullets: [
         "Gợi ý bắt đầu: Quản lý thời gian → rồi chọn chủ đề cần",
         "Mỗi bài: đọc chuyện trước → mở giải thích nếu cần → thẻ → 4 câu kiểm tra",
-        "Thẻ vào bộ ôn FSRS (cùng hệ thống với tiếng Nhật/Anh)",
+        "Thẻ vào bộ ôn FSRS (cùng hệ thống với lộ trình ngôn ngữ)",
         "Dữ liệu chỉ trên máy — không cần cloud",
       ],
     },
@@ -166,9 +173,16 @@ export function helpSections(lang: Lang): HelpSection[] {
       title: "Văn hóa",
       href: "/culture",
       paragraphs: [
-        "Khám phá vùng miền & câu chuyện di sản Nhật — bổ trợ học tập, không phải chứng chỉ thi.",
+        "Atlas offline Nhật & Trung — câu chuyện di sản kèm góc học Study Desk. Bổ trợ lộ trình, không phải chứng chỉ thi hay cẩm nang du lịch.",
+        "Chuyển Nhật / Trung ở đầu trang. Màn rộng: chọn vùng → bản đồ bên trái, thẻ bên phải; màn hẹp: xếp chồng.",
       ],
-      bullets: ["Mở bản đồ, chọn vùng, đọc câu chuyện", "Dùng tìm kiếm/lọc nếu có"],
+      bullets: [
+        "Nhật: ~115 câu chuyện (Japan Heritage + ghi chú Study Desk) · bản đồ 8 miền",
+        "Trung: ~116 câu chuyện (UNESCO Atlas đủ list + ghi chú Study Desk) · bản đồ 7 vùng",
+        "Ô tìm gọn + nút Lọc (chủ đề trong menu — không tràn tag)",
+        "Mở “Góc học & gợi ý” trên thẻ; Thêm thẻ học → Ôn (track JP hoặc ZH)",
+        "← Toàn quốc để trở lại bản đồ đầy đủ",
+      ],
     },
     {
       id: "rooms",
@@ -218,14 +232,14 @@ export function tourSteps(lang: Lang): TourStep[] {
       {
         id: "learn",
         title: "Learn",
-        body: "Placement, roadmap, SRS reviews, grammar, kanji, and mocks.",
+        body: "Placement, roadmap, SRS reviews, grammar, kanji/hanzi, and mocks — JP, EN, or ZH.",
         target: "learn",
         href: "/learn",
       },
       {
         id: "culture",
         title: "Culture",
-        body: "Heritage map and stories — explore Japan beside your path.",
+        body: "Japan & China atlas: pick a region (map left, stories right), search + Filter, add study cards.",
         target: "culture",
         href: "/culture",
       },
@@ -261,14 +275,14 @@ export function tourSteps(lang: Lang): TourStep[] {
     {
       id: "learn",
       title: "Học",
-      body: "Placement, lộ trình, ôn SRS, ngữ pháp, kanji và mock.",
+      body: "Placement, lộ trình, ôn SRS, ngữ pháp, kanji/chữ Hán và mock — JP, EN hoặc ZH.",
       target: "learn",
       href: "/learn",
     },
     {
       id: "culture",
       title: "Văn hóa",
-      body: "Bản đồ di sản và câu chuyện — khám phá Nhật bên cạnh lộ trình.",
+      body: "Atlas Nhật & Trung: chọn vùng (map trái, thẻ phải), tìm + Lọc, thêm thẻ học.",
       target: "culture",
       href: "/culture",
     },

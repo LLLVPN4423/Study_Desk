@@ -501,9 +501,7 @@ function CultureContent() {
             </button>
           </div>
           <p className="culture-desk-intro">
-            {locale === "cn"
-              ? "UNESCO Trung Quốc (đủ Atlas) + câu chuyện văn hóa Study Desk (lễ hội, trà, ẩm thực, nghệ thuật, dân tộc) — mỗi mục có tip học ZH."
-              : "Japan Heritage + câu chuyện văn hóa Study Desk (Tết, trà đạo, ẩm thực, lễ hội, đảo…) — mỗi mục có chủ đề và gợi ý thẻ JP."}
+            {locale === "cn" ? t("cultureIntroCn") : t("cultureIntroJp")}
           </p>
         </div>
         <div className="quota">
