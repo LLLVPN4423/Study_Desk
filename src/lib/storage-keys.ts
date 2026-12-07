@@ -7,6 +7,8 @@ export const STORAGE_KEYS = {
   tourDone: "studydesk.tourDone",
   /** Skills library unit/check progress (local-only). */
   skillsProgress: "studydesk.skillsProgress",
+  /** Last Learn hub intent (review/path/browse) — soft remember only. */
+  learnFocus: "studydesk.learnFocus",
 } as const;
 
 /** Legacy theme ids — still accepted on load and mapped to bgSolid. */

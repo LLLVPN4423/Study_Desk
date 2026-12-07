@@ -132,7 +132,10 @@ export function DeskStudio({
   const [sourceQuery, setSourceQuery] = useState("");
   const [searchOpen, setSearchOpen] = useState(false);
   const [filterMenuOpen, setFilterMenuOpen] = useState(false);
+  const [fileMenuOpen, setFileMenuOpen] = useState(false);
+  const [srsOpen, setSrsOpen] = useState(false);
   const sourceToolbarRef = useRef<HTMLDivElement>(null);
+  const fileMenuRef = useRef<HTMLDivElement>(null);
   const replaceRef = useRef<HTMLInputElement>(null);
   const pdfRef = useRef<StudioPdfHandle | null>(null);
   const richRef = useRef<StudioRichHandle | null>(null);
@@ -776,6 +779,22 @@ export function DeskStudio({
     return () => document.removeEventListener("mousedown", onDoc);
   }, [filterMenuOpen]);
 
+  useEffect(() => {
+    if (!fileMenuOpen) return;
+    function onDoc(e: MouseEvent) {
+      if (!fileMenuRef.current?.contains(e.target as Node)) {
+        setFileMenuOpen(false);
+      }
+    }
+    document.addEventListener("mousedown", onDoc);
+    return () => document.removeEventListener("mousedown", onDoc);
+  }, [fileMenuOpen]);
+
+  useEffect(() => {
+    setFileMenuOpen(false);
+    setSrsOpen(false);
+  }, [activeId]);
+
   const sourceFilterLabel =
     (
       {
@@ -841,6 +860,7 @@ export function DeskStudio({
     setSnippet(q);
     setDraftAnchor({ ...anchor, quote: q });
     setSideTab("learn");
+    setSrsOpen(true);
     setMsg("Đã điền từ vùng chọn — chỉnh nghĩa rồi Thêm thẻ.");
   }
 
@@ -1153,125 +1173,138 @@ export function DeskStudio({
           ) : (
             <>
               <div className="studio-work-toolbar">
-                <div className="file-meta-row">
-                  <span className="chip">{file.tag}</span>
-                  <span className="chip">{kindLabel(file.kind)}</span>
-                  <span className="chip">{formatBytes(file.size)}</span>
-                </div>
-                <div className="studio-doc-tools">
-                  {file.kind === "image" ? (
-                    <>
-                      <button
-                        type="button"
-                        className="chip map-chip"
-                        onClick={() => setImgZoom((z) => Math.max(40, z - 10))}
-                      >
-                        −
-                      </button>
-                      <span className="studio-zoom-label">{imgZoom}%</span>
-                      <button
-                        type="button"
-                        className="chip map-chip"
-                        onClick={() => setImgZoom((z) => Math.min(300, z + 10))}
-                      >
-                        +
-                      </button>
-                      <button
-                        type="button"
-                        className="chip map-chip"
-                        onClick={() => setImgRotate((r) => (r + 90) % 360)}
-                      >
-                        Xoay
-                      </button>
-                      <button
-                        type="button"
-                        className="chip map-chip"
-                        onClick={() => file.dataUrl && window.open(file.dataUrl, "_blank")}
-                      >
-                        Tab mới
-                      </button>
-                    </>
-                  ) : null}
-                  {file.kind === "audio" && file.dataUrl ? (
-                    <button
-                      type="button"
-                      className="chip map-chip active"
-                      onClick={() => play(file.id)}
-                    >
-                      ▶ Nghe
-                    </button>
-                  ) : null}
-                  <Button
-                    variant={saveState === "dirty" ? "primary" : "secondary"}
-                    onClick={() => void saveNow()}
-                    disabled={saveState === "saving"}
-                  >
-                    {saveState === "saving"
-                      ? "Đang lưu…"
-                      : saveState === "dirty"
-                        ? "Lưu"
-                        : linkedToDisk
-                          ? "Đã lưu · máy"
-                          : "Đã lưu"}
-                  </Button>
-                  {!linkedToDisk &&
-                  (file.kind === "pdf" ||
-                    file.kind === "doc" ||
-                    file.kind === "note") ? (
+                <div className="studio-file-chrome">
+                  <div className="studio-file-identity">
+                    <span className="studio-kind-pill">{kindLabel(file.kind)}</span>
+                    <div className="studio-file-identity-text">
+                      <strong title={file.name}>{file.name}</strong>
+                      <small>
+                        {formatBytes(file.size)}
+                        {linkedToDisk ? " · liên kết máy" : ""}
+                        {saveState === "dirty"
+                          ? " · chưa lưu"
+                          : saveState === "saving"
+                            ? " · đang lưu…"
+                            : saveState === "saved"
+                              ? " · đã lưu"
+                              : ""}
+                      </small>
+                    </div>
+                  </div>
+                  <div className="studio-file-actions">
                     <Button
-                      variant="ghost"
-                      onClick={() => void writeOutToDisk()}
+                      variant={saveState === "dirty" ? "primary" : "secondary"}
+                      onClick={() => void saveNow()}
                       disabled={saveState === "saving"}
                     >
-                      Ghi ra máy
+                      {saveState === "saving"
+                        ? "Đang lưu…"
+                        : saveState === "dirty"
+                          ? "Lưu"
+                          : linkedToDisk
+                            ? "Đã lưu"
+                            : "Lưu"}
                     </Button>
-                  ) : null}
-                  <Button
-                    variant="secondary"
-                    icon="edit"
-                    onClick={() => {
-                      const next = window.prompt("Đổi tên", file.name);
-                      if (!next?.trim()) return;
-                      applyPatch({ name: next.trim() });
-                    }}
-                  >
-                    Đổi tên
-                  </Button>
-                  <Button
-                    variant="secondary"
-                    icon="download"
-                    onClick={() => void downloadEdited()}
-                  >
-                    {file.kind === "pdf" || file.kind === "doc" || file.kind === "note"
-                      ? "Tải sửa"
-                      : "Tải"}
-                  </Button>
-                  {(file.sourceDataUrl || file.dataUrl) &&
-                  (file.kind === "doc" || file.kind === "pdf") ? (
-                    <Button
-                      variant="ghost"
-                      onClick={() => {
-                        downloadDeskFile(file, { original: true });
-                      }}
-                    >
-                      Gốc
-                    </Button>
-                  ) : null}
-                  {file.kind !== "note" ? (
-                    <Button variant="secondary" icon="upload" onClick={() => replaceRef.current?.click()}>
-                      Thay
-                    </Button>
-                  ) : null}
-                  <Button variant="danger" icon="trash" onClick={removeActive}>
-                    Xóa
-                  </Button>
-                  <input
-                    ref={replaceRef}
-                    type="file"
-                    hidden
-                    accept={replaceAcceptFor(file.kind)}
-                    onChange={(e) => replaceBinary(e.target.files)}
-                  />
+                    <div className="studio-file-menu-wrap" ref={fileMenuRef}>
+                      <button
+                        type="button"
+                        className="studio-file-more"
+                        aria-expanded={fileMenuOpen}
+                        aria-haspopup="menu"
+                        aria-label="Thêm thao tác file"
+                        onClick={() => setFileMenuOpen((o) => !o)}
+                      >
+                        ⋯
+                      </button>
+                      {fileMenuOpen ? (
+                        <div className="studio-file-menu" role="menu">
+                          {!linkedToDisk &&
+                          (file.kind === "pdf" ||
+                            file.kind === "doc" ||
+                            file.kind === "note") ? (
+                            <button
+                              type="button"
+                              role="menuitem"
+                              disabled={saveState === "saving"}
+                              onClick={() => {
+                                setFileMenuOpen(false);
+                                void writeOutToDisk();
+                              }}
+                            >
+                              Ghi ra máy
+                            </button>
+                          ) : null}
+                          <button
+                            type="button"
+                            role="menuitem"
+                            onClick={() => {
+                              setFileMenuOpen(false);
+                              const next = window.prompt("Đổi tên", file.name);
+                              if (!next?.trim()) return;
+                              applyPatch({ name: next.trim() });
+                            }}
+                          >
+                            Đổi tên
+                          </button>
+                          <button
+                            type="button"
+                            role="menuitem"
+                            onClick={() => {
+                              setFileMenuOpen(false);
+                              void downloadEdited();
+                            }}
+                          >
+                            {file.kind === "pdf" || file.kind === "doc" || file.kind === "note"
+                              ? "Tải bản sửa"
+                              : "Tải về"}
+                          </button>
+                          {(file.sourceDataUrl || file.dataUrl) &&
+                          (file.kind === "doc" || file.kind === "pdf") ? (
+                            <button
+                              type="button"
+                              role="menuitem"
+                              onClick={() => {
+                                setFileMenuOpen(false);
+                                downloadDeskFile(file, { original: true });
+                              }}
+                            >
+                              Tải bản gốc
+                            </button>
+                          ) : null}
+                          {file.kind !== "note" ? (
+                            <button
+                              type="button"
+                              role="menuitem"
+                              onClick={() => {
+                                setFileMenuOpen(false);
+                                replaceRef.current?.click();
+                              }}
+                            >
+                              Thay file
+                            </button>
+                          ) : null}
+                          <button
+                            type="button"
+                            role="menuitem"
+                            className="danger"
+                            onClick={() => {
+                              setFileMenuOpen(false);
+                              removeActive();
+                            }}
+                          >
+                            Xóa
+                          </button>
+                        </div>
+                      ) : null}
+                    </div>
+                    <input
+                      ref={replaceRef}
+                      type="file"
+                      hidden
+                      accept={replaceAcceptFor(file.kind)}
+                      onChange={(e) => replaceBinary(e.target.files)}
+                    />
+                  </div>
                 </div>
               </div>
 
@@ -1320,46 +1353,32 @@ export function DeskStudio({
                 ) : file.kind === "image" ? (
                   file.dataUrl ? (
                     <div className="studio-image-work">
-                      <div className="studio-image-tools">
+                      <div className="studio-image-tools" role="toolbar" aria-label="Công cụ ảnh">
                         <button
                           type="button"
-                          className="chip map-chip"
+                          className="studio-tool-chip"
                           onClick={() => setImgZoom((z) => Math.max(25, z - 10))}
                         >
-                          Zoom −
+                          −
                         </button>
                         <span className="studio-zoom-label">{imgZoom}%</span>
                         <button
                           type="button"
-                          className="chip map-chip"
+                          className="studio-tool-chip"
                           onClick={() => setImgZoom((z) => Math.min(400, z + 10))}
                         >
-                          Zoom +
+                          +
                         </button>
                         <button
                           type="button"
-                          className="chip map-chip"
-                          onClick={() => setImgZoom(100)}
-                        >
-                          100%
-                        </button>
-                        <button
-                          type="button"
-                          className="chip map-chip"
-                          onClick={() => setImgZoom(Math.round((280 / 600) * 100))}
-                        >
-                          Vừa khung
-                        </button>
-                        <button
-                          type="button"
-                          className="chip map-chip"
+                          className="studio-tool-chip"
                           onClick={() => setImgRotate((r) => (r + 90) % 360)}
                         >
-                          Xoay 90°
+                          Xoay
                         </button>
                         <button
                           type="button"
-                          className="chip map-chip"
+                          className="studio-tool-chip"
                           onClick={() => {
                             setImgZoom(100);
                             setImgRotate(0);
@@ -1369,17 +1388,10 @@ export function DeskStudio({
                         </button>
                         <button
                           type="button"
-                          className="chip map-chip"
+                          className="studio-tool-chip"
                           onClick={() => window.open(file.dataUrl, "_blank")}
                         >
                           Tab mới
-                        </button>
-                        <button
-                          type="button"
-                          className="chip map-chip"
-                          onClick={() => downloadDeskFile(file)}
-                        >
-                          Tải ảnh
                         </button>
                       </div>
                       <div className="studio-image-frame">
@@ -1505,73 +1517,66 @@ export function DeskStudio({
                   ) : null}
                 </div>
               </div>
-              <div className="studio-tool-block">
-                <div className="section-head">
-                  <h3>→ SRS</h3>
-                </div>
-                <div className="segmented" style={{ marginBottom: 8 }}>
-                  <button
-                    type="button"
-                    className={track === "jp" ? "active" : ""}
-                    onClick={() => setTrack("jp")}
-                  >
-                    JP
-                  </button>
-                  <button
-                    type="button"
-                    className={track === "en" ? "active" : ""}
-                    onClick={() => setTrack("en")}
-                  >
-                    EN
-                  </button>
-                </div>
-                <label>
-                  Cụm từ
-                  <input
-                    value={snippet}
-                    onChange={(e) => {
-                      setSnippet(e.target.value);
-                      setDraftAnchor(null);
-                    }}
-                    placeholder="Dán…"
-                  />
-                </label>
-                <label>
-                  Nghĩa
-                  <input value={meaning} onChange={(e) => setMeaning(e.target.value)} placeholder="Tùy chọn" />
-                </label>
-                {draftAnchor?.quote ? (
-                  <p style={{ fontSize: 12, color: "var(--muted)", margin: "6px 0" }}>
-                    Nguồn: {draftAnchor.kind}
-                    {draftAnchor.page ? ` · tr.${draftAnchor.page}` : ""} · “
-                    {draftAnchor.quote.slice(0, 60)}
-                    {draftAnchor.quote.length > 60 ? "…" : ""}”
-                  </p>
-                ) : null}
-                <div className="studio-tool-actions" style={{ marginTop: 8, gap: 8, display: "flex", flexWrap: "wrap" }}>
-                  <Button onClick={makeCard}>Thêm thẻ</Button>
-                  {(file?.kind === "note" || file?.kind === "doc") && (
-                    <Button variant="secondary" onClick={fillFromEditorSelection}>
-                      Từ vùng chọn
-                    </Button>
-                  )}
-                </div>
-              </div>
-              {file?.kind === "audio" ? (
-                <div className="studio-tool-block">
-                  <div className="section-head">
-                    <h3>Listening</h3>
+              <details
+                className="studio-tool-disclose"
+                open={srsOpen || Boolean(snippet.trim())}
+                onToggle={(e) => setSrsOpen((e.target as HTMLDetailsElement).open)}
+              >
+                <summary>Thêm thẻ SRS</summary>
+                <div className="studio-tool-block nested">
+                  <div className="segmented" style={{ marginBottom: 8 }}>
+                    <button
+                      type="button"
+                      className={track === "jp" ? "active" : ""}
+                      onClick={() => setTrack("jp")}
+                    >
+                      JP
+                    </button>
+                    <button
+                      type="button"
+                      className={track === "en" ? "active" : ""}
+                      onClick={() => setTrack("en")}
+                    >
+                      EN
+                    </button>
                   </div>
-                  <p className="empty-hint" style={{ margin: 0 }}>
-                    Player ở giữa · tốc độ 0.75×–1.5× · dock giữ nhạc khi đổi file khác.
-                  </p>
-                  {file.dataUrl ? (
-                    <Button variant="secondary" onClick={() => play(file.id)}>
-                      ▶ Phát nền
-                    </Button>
+                  <label>
+                    Cụm từ
+                    <input
+                      value={snippet}
+                      onChange={(e) => {
+                        setSnippet(e.target.value);
+                        setDraftAnchor(null);
+                      }}
+                      placeholder="Dán…"
+                    />
+                  </label>
+                  <label>
+                    Nghĩa
+                    <input
+                      value={meaning}
+                      onChange={(e) => setMeaning(e.target.value)}
+                      placeholder="Tùy chọn"
+                    />
+                  </label>
+                  {draftAnchor?.quote ? (
+                    <p className="studio-anchor-hint">
+                      Nguồn: {draftAnchor.kind}
+                      {draftAnchor.page ? ` · tr.${draftAnchor.page}` : ""} · “
+                      {draftAnchor.quote.slice(0, 60)}
+                      {draftAnchor.quote.length > 60 ? "…" : ""}”
+                    </p>
                   ) : null}
+                  <div className="studio-tool-actions">
+                    <Button onClick={makeCard}>Thêm thẻ</Button>
+                    {(file?.kind === "note" || file?.kind === "doc") && (
+                      <Button variant="secondary" onClick={fillFromEditorSelection}>
+                        Từ vùng chọn
+                      </Button>
+                    )}
+                  </div>
                 </div>
-              ) : null}
+              </details>
               {msg ? <p className="studio-msg">{msg}</p> : null}
             </div>
           ) : null}

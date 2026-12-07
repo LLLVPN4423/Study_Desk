@@ -93,6 +93,17 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 
 ## Changelog
 
+### 2026-12-08 — Desk Studio calm editor chrome
+- **Why:** File editors (TipTap / Word / PDF / image) + action dump felt inconsistent and crowded.
+- **Change:** Unified file chrome (kind + name + Save + ⋯ menu); secondary actions (rename/download/replace/delete/write-disk) in overflow; SRS collapsed under disclosure; quieter rich toolbar (no duplicate Save / no hint banner); theme-token work surfaces.
+- **Files:** `DeskStudio.tsx`, `StudioRichEditor.tsx`, `desk-formats.ts`, `globals.css`, `CONTEXT.md`
+- **Gates:** `tsc`
+
+### 2026-12-08 — Learn intent-first hub
+- **Why:** Full Learn dashboard felt overwhelming on entry.
+- **Change:** `/learn` opens “Bạn muốn học gì?” chooser; load review/path/browse (or full desk) only after pick; `?focus=` deep links.
+- **Files:** `learn/page.tsx`, `storage-keys.ts`, `globals.css`, `CONTEXT.md`
+
 ### 2026-12-07 — Culture Study Desk editorial layer + UI
 - **Why:** Don’t only mirror foreign heritage links — reframe into Study Desk learning assets.
 - **Layer:** `culture-desk-layer.json` (themes, tipVi, angleVi) + `culture-desk.ts`; featured story; theme filter; richer cards; region desk hooks.

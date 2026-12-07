@@ -280,14 +280,10 @@ export const StudioRichEditor = forwardRef<StudioRichHandle, Props>(
     if (format === "plain") {
       return (
         <div className="studio-rich">
-          {hint ? <p className="studio-doc-hint">{hint}</p> : null}
           <div className="studio-rich-toolbar" role="toolbar" aria-label="Công cụ văn bản thuần">
-            <span className="studio-rich-format-pill">TXT / plain</span>
-            {onSave ? (
-              <button type="button" className="active" onClick={() => onSave()} title="Ctrl+S">
-                Lưu
-              </button>
-            ) : null}
+            <span className="studio-rich-format-pill" title={hint || undefined}>
+              TXT
+            </span>
           </div>
           <textarea
             ref={plainTaRef}
@@ -328,15 +324,14 @@ export const StudioRichEditor = forwardRef<StudioRichHandle, Props>(
 
     return (
       <div className="studio-rich">
-        {hint ? <p className="studio-doc-hint">{hint}</p> : null}
         {loadError ? (
           <p className="studio-msg" style={{ margin: "8px 12px" }}>
             Lỗi mở nội dung: {loadError}. Đang dùng chế độ nguồn — sửa HTML rồi «Áp dụng nguồn».
           </p>
         ) : null}
         <div className="studio-rich-toolbar" role="toolbar" aria-label="Công cụ văn bản">
-          <span className="studio-rich-format-pill">
-            {format === "markdown" ? "Markdown" : "HTML / Word"}
+          <span className="studio-rich-format-pill" title={hint || undefined}>
+            {format === "markdown" ? "MD" : "Word"}
           </span>
           <button
             type="button"
@@ -346,7 +341,7 @@ export const StudioRichEditor = forwardRef<StudioRichHandle, Props>(
               else setMode("visual");
             }}
           >
-            Visual
+            Soạn
           </button>
           <button
             type="button"
@@ -363,7 +358,7 @@ export const StudioRichEditor = forwardRef<StudioRichHandle, Props>(
               setMode("source");
             }}
           >
-            {format === "markdown" ? "Nguồn MD" : "Nguồn HTML"}
+            Nguồn
           </button>
           <span className="studio-rich-sep" />
 
@@ -483,20 +478,12 @@ export const StudioRichEditor = forwardRef<StudioRichHandle, Props>(
                 ⫸
               </button>
               <span className="studio-rich-sep" />
-              <button type="button" onClick={() => editor.chain().focus().undo().run()}>
-                Undo
+              <button type="button" onClick={() => editor.chain().focus().undo().run()} title="Hoàn tác">
+                ↶
               </button>
-              <button type="button" onClick={() => editor.chain().focus().redo().run()}>
-                Redo
+              <button type="button" onClick={() => editor.chain().focus().redo().run()} title="Làm lại">
+                ↷
               </button>
-              {onSave ? (
-                <>
-                  <span className="studio-rich-sep" />
-                  <button type="button" className="active" onClick={() => onSave()} title="Ctrl+S">
-                    Lưu
-                  </button>
-                </>
-              ) : null}
             </>
           ) : (
             <button type="button" className="active" onClick={applySource}>

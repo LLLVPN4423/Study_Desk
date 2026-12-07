@@ -1,13 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useMemo, useState } from "react";
 import { AppShell } from "@/components/AppShell";
 import { Button } from "@/components/Button";
 import { Icon, type IconName } from "@/components/Icon";
 import dynamic from "next/dynamic";
 import { RequireAuth } from "@/components/RequireAuth";
+import { STORAGE_KEYS } from "@/lib/storage-keys";
 
 const LearnStats = dynamic(
   () => import("@/components/LearnStats").then((m) => m.LearnStats),
@@ -59,6 +60,25 @@ import { listWeakCards } from "@/lib/error-notebook";
 import { goalsLabel } from "@/lib/path-goals";
 import { useI18n } from "@/lib/i18n";
 
+/** Progressive Learn hub — choose intent before loading the dense desk. */
+type LearnFocus = "home" | "review" | "path" | "browse" | "all";
+
+const FOCUS_VALUES: LearnFocus[] = ["home", "review", "path", "browse", "all"];
+
+function parseFocus(raw: string | null): LearnFocus {
+  if (raw && FOCUS_VALUES.includes(raw as LearnFocus)) return raw as LearnFocus;
+  return "home";
+}
+
+function rememberFocus(focus: LearnFocus) {
+  try {
+    if (focus === "home") sessionStorage.removeItem(STORAGE_KEYS.learnFocus);
+    else sessionStorage.setItem(STORAGE_KEYS.learnFocus, focus);
+  } catch {
+    /* private mode */
+  }
+}
+
 export default function LearnPage() {
   return (
     <RequireAuth>
@@ -81,8 +101,30 @@ export default function LearnPage() {
 
 function LearnContent({ plan }: { plan: "free" | "pro" }) {
   const { t, lang } = useI18n();
+  const router = useRouter();
   const params = useSearchParams();
   const [state, setState] = useState<LearnState | null>(null);
+  const focusFromUrl = params.get("focus");
+  const [focus, setFocusState] = useState<LearnFocus>(() =>
+    focusFromUrl ? parseFocus(focusFromUrl) : "home",
+  );
+
+  useEffect(() => {
+    // Bare /learn always opens the intent chooser; deep links use ?focus=
+    const next = focusFromUrl ? parseFocus(focusFromUrl) : "home";
+    setFocusState(next);
+    rememberFocus(next);
+  }, [focusFromUrl]);
+
+  function setFocus(next: LearnFocus) {
+    setFocusState(next);
+    rememberFocus(next);
+    const q = new URLSearchParams(params.toString());
+    if (next === "home") q.delete("focus");
+    else q.set("focus", next);
+    const qs = q.toString();
+    router.replace(qs ? `/learn?${qs}` : "/learn", { scroll: false });
+  }
 
   useEffect(() => {
     const qTrack = params.get("track");
@@ -289,38 +331,204 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
   const todayMins = minutesToday(state);
   const last7 = activityLast7Days(state);
 
+  const showAll = focus === "all";
+  const showReview = focus === "review" || showAll;
+  const showPath = focus === "path" || showAll;
+  const showBrowse = focus === "browse" || showAll;
+
+  const trackSwitch = (
+    <div className="segmented learn-track-switch">
+      <button
+        type="button"
+        className={track === "jp" ? "active" : ""}
+        onClick={() => switchTrack("jp")}
+      >
+        {t("trackJp")}
+      </button>
+      <button
+        type="button"
+        className={track === "en" ? "active" : ""}
+        onClick={() => switchTrack("en")}
+      >
+        {t("trackEn")}
+      </button>
+    </div>
+  );
+
+  if (focus === "home") {
+    return (
+      <div className="page learn-page learn-intent-page">
+        <div className="page-head learn-welcome">
+          <div>
+            <p className="eyebrow">{t("learnEyebrow")}</p>
+            <h1 className="display-title">
+              {lang === "en" ? "What do you want to study?" : "Bạn muốn học gì?"}
+            </h1>
+            <p className="lede">
+              {lang === "en"
+                ? "Pick one path — we only open that desk. Less noise, clearer next step."
+                : "Chọn một hướng — chỉ mở khung đó. Ít ồn hơn, bước tiếp rõ hơn."}
+            </p>
+          </div>
+          <div className="quota">
+            {freemiumUnlocked() ? "Dev" : plan === "pro" ? "Pro" : "Free"}
+            <br />
+            <strong>
+              {freemiumUnlocked() || plan === "pro" ? "JP + EN" : t("onePath")}
+            </strong>
+          </div>
+        </div>
+
+        {trackSwitch}
+
+        <div className="learn-intent-grid">
+          <button
+            type="button"
+            className="learn-intent-card"
+            onClick={() => setFocus("review")}
+          >
+            <span className="learn-intent-kicker">
+              {lang === "en" ? "Today" : "Hôm nay"}
+            </span>
+            <strong>{lang === "en" ? "Review & weak cards" : "Ôn bài & thẻ yếu"}</strong>
+            <span>
+              {lang === "en"
+                ? `${due} due · ${weakCount} weak`
+                : `${due} đến hạn · ${weakCount} thẻ yếu`}
+            </span>
+          </button>
+
+          <button
+            type="button"
+            className="learn-intent-card"
+            onClick={() => setFocus("path")}
+          >
+            <span className="learn-intent-kicker">
+              {lang === "en" ? "Path" : "Lộ trình"}
+            </span>
+            <strong>
+              {active.placementDone
+                ? lang === "en"
+                  ? `Continue ~${active.band || "band"}`
+                  : `Tiếp tục ~${active.band || "band"}`
+                : lang === "en"
+                  ? "Start placement"
+                  : "Làm placement"}
+            </strong>
+            <span>
+              {active.pathActive
+                ? lang === "en"
+                  ? `${progress}% on path · streak ${streak}d`
+                  : `${progress}% lộ trình · streak ${streak}d`
+                : active.placementDone
+                  ? lang === "en"
+                    ? "Build or extend your lesson path"
+                    : "Xây / nối thêm bài trên path"
+                  : lang === "en"
+                    ? "Find your band, then grow a path"
+                    : "Xác định band rồi xây lộ trình"}
+            </span>
+          </button>
+
+          <Link href="/learn/library" className="learn-intent-card">
+            <span className="learn-intent-kicker">
+              {lang === "en" ? "Discovery" : "Khám phá"}
+            </span>
+            <strong>
+              {lang === "en" ? "Skills libraries" : "Thư viện kỹ năng"}
+            </strong>
+            <span>
+              {lang === "en"
+                ? "Time, logic, money sense, planning…"
+                : "Thời gian, logic, tiền, kế hoạch…"}
+            </span>
+          </Link>
+
+          <button
+            type="button"
+            className="learn-intent-card"
+            onClick={() => setFocus("browse")}
+          >
+            <span className="learn-intent-kicker">
+              {lang === "en" ? "Browse" : "Duyệt"}
+            </span>
+            <strong>
+              {lang === "en" ? "Vocab · grammar · tools" : "Từ · ngữ pháp · công cụ"}
+            </strong>
+            <span>
+              {lang === "en"
+                ? "Open catalogs, dictionary, mocks when you need them"
+                : "Mở catalog, từ điển, mock khi cần"}
+            </span>
+          </button>
+        </div>
+
+        {!active.placementDone ? (
+          <p className="learn-intent-hint">
+            <Link href={`/learn/placement?track=${track}`} className="text-button">
+              {lang === "en"
+                ? "New here? Start with placement →"
+                : "Mới vào? Bắt đầu bằng placement →"}
+            </Link>
+          </p>
+        ) : (
+          <p className="learn-intent-hint">
+            <button
+              type="button"
+              className="text-button"
+              onClick={() => setFocus("all")}
+            >
+              {lang === "en"
+                ? "Show full dashboard (advanced)"
+                : "Xem toàn bộ bảng điều khiển (nâng cao)"}
+            </button>
+          </p>
+        )}
+      </div>
+    );
+  }
+
+  const focusTitle =
+    focus === "review"
+      ? lang === "en"
+        ? "Review"
+        : "Ôn bài"
+      : focus === "path"
+        ? lang === "en"
+          ? "Your path"
+          : "Lộ trình"
+        : focus === "browse"
+          ? lang === "en"
+            ? "Browse & tools"
+            : "Duyệt & công cụ"
+          : t("learnTitle");
+
   return (
     <div className="page learn-page">
-      <div className="page-head learn-welcome">
+      <div className="page-head learn-welcome learn-focus-head">
         <div>
-          <p className="eyebrow">{t("learnEyebrow")}</p>
-          <h1 className="display-title">{t("learnTitle")}</h1>
-          <p className="lede">{t("learnSub")}</p>
+          <button
+            type="button"
+            className="text-button learn-back-intent"
+            onClick={() => setFocus("home")}
+          >
+            {lang === "en" ? "← Choose again" : "← Chọn lại hướng học"}
+          </button>
+          <h1 className="display-title">{focusTitle}</h1>
+          <p className="lede muted">
+            {trackLabel}
+            {active.band ? ` · ~${active.band}` : ""}
+            {focus === "all"
+              ? lang === "en"
+                ? " · full dashboard"
+                : " · toàn bộ bảng điều khiển"
+              : ""}
+          </p>
         </div>
-        <div className="quota">
-          {freemiumUnlocked() ? "Dev" : plan === "pro" ? "Pro" : "Free"}
-          <br />
-          <strong>{freemiumUnlocked() || plan === "pro" ? "JP + EN" : t("onePath")}</strong>
-        </div>
+        <div className="quota learn-focus-tools">{trackSwitch}</div>
       </div>
 
-      <div className="segmented" style={{ marginBottom: 24 }}>
-        <button
-          type="button"
-          className={track === "jp" ? "active" : ""}
-          onClick={() => switchTrack("jp")}
-        >
-          {t("trackJp")}
-        </button>
-        <button
-          type="button"
-          className={track === "en" ? "active" : ""}
-          onClick={() => switchTrack("en")}
-        >
-          {t("trackEn")}
-        </button>
-      </div>
-
+      {showReview ? (
       <section className="learn-today-panel" aria-label={lang === "en" ? "Today" : "Hôm nay"}>
         <div>
           <h2>{lang === "en" ? "Today" : "Hôm nay"}</h2>
@@ -346,7 +554,9 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
           </Link>
         </div>
       </section>
+      ) : null}
 
+      {showPath ? (
       <section className="active-path">
         <div>
           <span className="language-mark">{track === "jp" ? "日" : "EN"}</span>
@@ -458,8 +668,9 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
           ) : null}
         </div>
       </section>
+      ) : null}
 
-      {active.placementDone && buildStats && buildStats.remainingLessons > 0 && buildStats.pathLessonCount === 0 ? (
+      {showPath && active.placementDone && buildStats && buildStats.remainingLessons > 0 && buildStats.pathLessonCount === 0 ? (
         <section className="active-path" style={{ marginTop: 12 }}>
           <div>
             <p className="eyebrow">
@@ -498,7 +709,8 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
         </section>
       ) : null}
 
-      {active.placementDone &&
+      {showPath &&
+      active.placementDone &&
       buildStats &&
       buildStats.pathLessonCount > 0 &&
       buildStats.remainingLessons > 0 ? (
@@ -532,7 +744,7 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
         </p>
       ) : null}
 
-      {promote.ok && promote.next ? (
+      {showPath && promote.ok && promote.next ? (
         <section
           className="active-path"
           style={{ marginTop: 12, borderColor: "var(--accent)" }}
@@ -556,7 +768,7 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
         </section>
       ) : null}
 
-      {hasPath ? (
+      {showPath && hasPath ? (
         <LearnStats
           last7={last7}
           weekPercents={weekPercents}
@@ -565,7 +777,7 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
         />
       ) : null}
 
-      {hasPath && active.roadmap ? (
+      {showPath && hasPath && active.roadmap ? (
         <PathTimeline
           plan={active.roadmap}
           track={track}
@@ -578,81 +790,93 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
         />
       ) : null}
 
-      <h3 className="learn-section-title">{hasPath ? t("pathTools") : t("pathStart")}</h3>
-      <div className="action-grid">
-        {starterActions.map((a) => (
-          <Link key={a.name} href={a.href}>
-            <Icon name={a.icon} />
-            <span>
-              <strong>{a.name}</strong>
-              <small>{a.desc}</small>
-            </span>
-            <Icon name="arrow" />
-          </Link>
-        ))}
-      </div>
-
-      <h3 className="learn-section-title">{t("pathLibrary")}</h3>
-      <div className="action-grid catalog-grid">
-        {catalogActions.map((a) => (
-          <Link key={a.name} href={a.href}>
-            <Icon name={a.icon} />
-            <span>
-              <strong>{a.name}</strong>
-              <small>{a.desc}</small>
-            </span>
-            <Icon name="arrow" />
-          </Link>
-        ))}
-      </div>
-
-      <section className="coming">
-        <span className="language-mark muted">{track === "jp" ? "EN" : "日"}</span>
-        <div>
-          <p className="eyebrow">{otherLabel}</p>
-          <h3>
-            {track === "jp"
-              ? state.en.pathActive
-                ? `~${state.en.band}`
-                : t("pathOtherAlso")
-              : state.jp.pathActive
-                ? `~${state.jp.band}`
-                : t("pathOtherAlso")}
+      {showBrowse ? (
+        <>
+          <h3 className="learn-section-title">
+            {hasPath ? t("pathTools") : t("pathStart")}
           </h3>
-          <p>
-            {t("pathSwitchHint")}
-            {freemiumUnlocked()
-              ? " JP + EN đều mở (gói Free/Pro tạm tắt)."
-              : plan === "free"
-                ? t("pathFreeOne")
-                : t("pathProBoth")}
-          </p>
-        </div>
-        <button type="button" onClick={() => switchTrack(track === "jp" ? "en" : "jp")}>
-          {t("pathSwitch")}
-        </button>
-      </section>
+          <div className="action-grid">
+            {starterActions.map((a) => (
+              <Link key={a.name} href={a.href}>
+                <Icon name={a.icon} />
+                <span>
+                  <strong>{a.name}</strong>
+                  <small>{a.desc}</small>
+                </span>
+                <Icon name="arrow" />
+              </Link>
+            ))}
+          </div>
 
-      {(state.jp.pathActive || state.en.pathActive || state.jp.placementDone || state.en.placementDone) ? (
-        <p style={{ marginTop: 24 }}>
-          <Button
-            variant="ghost"
-            onClick={() => {
-              if (
-                !window.confirm(
-                  lang === "en"
-                    ? "Delete JP and EN paths (cards, roadmap, evidence)?"
-                    : "Xóa hết lộ trình JP và EN (thẻ, roadmap, evidence)?",
-                )
-              ) {
-                return;
-              }
-              setState(resetLanguagePaths());
-            }}
-          >
-            {lang === "en" ? "Delete JP + EN paths" : "Xóa lộ trình JP + EN"}
-          </Button>
-        </p>
+          <h3 className="learn-section-title">{t("pathLibrary")}</h3>
+          <div className="action-grid catalog-grid">
+            {catalogActions.map((a) => (
+              <Link key={a.name} href={a.href}>
+                <Icon name={a.icon} />
+                <span>
+                  <strong>{a.name}</strong>
+                  <small>{a.desc}</small>
+                </span>
+                <Icon name="arrow" />
+              </Link>
+            ))}
+          </div>
+
+          <section className="coming">
+            <span className="language-mark muted">{track === "jp" ? "EN" : "日"}</span>
+            <div>
+              <p className="eyebrow">{otherLabel}</p>
+              <h3>
+                {track === "jp"
+                  ? state.en.pathActive
+                    ? `~${state.en.band}`
+                    : t("pathOtherAlso")
+                  : state.jp.pathActive
+                    ? `~${state.jp.band}`
+                    : t("pathOtherAlso")}
+              </h3>
+              <p>
+                {t("pathSwitchHint")}
+                {freemiumUnlocked()
+                  ? " JP + EN đều mở (gói Free/Pro tạm tắt)."
+                  : plan === "free"
+                    ? t("pathFreeOne")
+                    : t("pathProBoth")}
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={() => switchTrack(track === "jp" ? "en" : "jp")}
+            >
+              {t("pathSwitch")}
+            </button>
+          </section>
+
+          {state.jp.pathActive ||
+          state.en.pathActive ||
+          state.jp.placementDone ||
+          state.en.placementDone ? (
+            <p style={{ marginTop: 24 }}>
+              <Button
+                variant="ghost"
+                onClick={() => {
+                  if (
+                    !window.confirm(
+                      lang === "en"
+                        ? "Delete JP and EN paths (cards, roadmap, evidence)?"
+                        : "Xóa hết lộ trình JP và EN (thẻ, roadmap, evidence)?",
+                    )
+                  ) {
+                    return;
+                  }
+                  setState(resetLanguagePaths());
+                }}
+              >
+                {lang === "en" ? "Delete JP + EN paths" : "Xóa lộ trình JP + EN"}
+              </Button>
+            </p>
+          ) : null}
+        </>
       ) : null}
     </div>
   );

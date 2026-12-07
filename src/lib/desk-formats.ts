@@ -72,15 +72,15 @@ export function textEditFormatOf(name: string, kind?: DeskFileKind): TextEditFor
 
 export function formatToolkitHint(format: TextEditFormat, kind?: DeskFileKind) {
   if (kind === "doc") {
-    return "Word · Ctrl+S ghi đè file đã mở · layout phức tạp có thể giản lược.";
+    return "Word · Ctrl+S lưu · layout phức tạp có thể giản lược.";
   }
   switch (format) {
     case "markdown":
-      return "Markdown · Ctrl+S ghi đè file đã mở từ máy.";
+      return "Markdown · Ctrl+S lưu.";
     case "plain":
-      return "TXT · Ctrl+S ghi đè file đã mở từ máy.";
+      return "TXT · Ctrl+S lưu.";
     default:
-      return "Rich text · Ctrl+S lưu trên bàn / ghi đè nếu đã mở từ máy.";
+      return "Rich text · Ctrl+S lưu.";
   }
 }
 
