@@ -1,0 +1,372 @@
+{
+  "byId": {
+    "437": {
+      "themes": [
+        "Nho giáo",
+        "Núi thiêng"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "438": {
+      "themes": [
+        "Kinh thành",
+        "Hoàng gia"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "439": {
+      "themes": [
+        "Kinh thành",
+        "Hoàng gia"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "440": {
+      "themes": [
+        "Tơ lụa"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "441": {
+      "themes": [
+        "Cổ đại",
+        "Tơ lụa"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "449": {
+      "themes": [
+        "Kinh thành",
+        "Hoàng gia"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "547": {
+      "themes": [
+        "Thôn cổ",
+        "Núi"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "637": {
+      "themes": [
+        "Thiên nhiên",
+        "Phật giáo"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "638": {
+      "themes": [
+        "Thiên nhiên",
+        "Phật giáo"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "640": {
+      "themes": [
+        "Thiên nhiên"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "703": {
+      "themes": [
+        "Hoàng gia"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "704": {
+      "themes": [
+        "Nho giáo",
+        "Núi thiêng"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "705": {
+      "themes": [
+        "Đạo giáo",
+        "Thiên nhiên"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "707": {
+      "themes": [
+        "Phật giáo"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "778": {
+      "themes": [
+        "Núi",
+        "Nghề"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "779": {
+      "themes": [
+        "Thiên nhiên",
+        "Phật giáo"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "811": {
+      "themes": [
+        "Thiên nhiên",
+        "Dân tộc"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "812": {
+      "themes": [
+        "Đền",
+        "Thạch窟"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "813": {
+      "themes": [
+        "Vườn",
+        "Kênh"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "880": {
+      "themes": [
+        "Kinh thành",
+        "Hoàng gia"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "881": {
+      "themes": [
+        "Kinh thành",
+        "Hoàng gia"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "911": {
+      "themes": [
+        "Kiến trúc",
+        "Biển"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "912": {
+      "themes": [
+        "Thạch khắc"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1001": {
+      "themes": [
+        "Thiên nhiên",
+        "Phật giáo"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1002": {
+      "themes": [
+        "Thôn cổ",
+        "Núi"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1003": {
+      "themes": [
+        "Khảo cổ"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1004": {
+      "themes": [
+        "Đạo giáo",
+        "Thiên nhiên"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1039": {
+      "themes": [
+        "Đền",
+        "Thạch窟"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1083": {
+      "themes": [
+        "Thiên nhiên",
+        "Dân tộc"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1110": {
+      "themes": [
+        "Thương mại"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1111": {
+      "themes": [
+        "Thiên nhiên",
+        "Dân tộc"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1112": {
+      "themes": [
+        "Thương mại"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1113": {
+      "themes": [
+        "Kiến trúc",
+        "Biển"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1114": {
+      "themes": [
+        "Khảo cổ"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1135": {
+      "themes": [
+        "Khảo cổ"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1213": {
+      "themes": [
+        "Thiên nhiên",
+        "Phật giáo"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1248": {
+      "themes": [
+        "Karst"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1279": {
+      "themes": [
+        "Đền",
+        "Thạch窟"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1292": {
+      "themes": [
+        "Núi",
+        "Nghề"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1305": {
+      "themes": [
+        "Khảo cổ"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1334": {
+      "themes": [
+        "Cảnh quan",
+        "Di sản"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1335": {
+      "themes": [
+        "Thiên nhiên"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1388": {
+      "themes": [
+        "Thiên nhiên",
+        "Dân tộc"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1389": {
+      "themes": [
+        "Thiên nhiên"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1414": {
+      "themes": [
+        "Tơ lụa"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1442": {
+      "themes": [
+        "Cổ đại",
+        "Tơ lụa"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1443": {
+      "themes": [
+        "Cảnh quan",
+        "Di sản"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    },
+    "1474": {
+      "themes": [
+        "Thiên nhiên"
+      ],
+      "tipVi": "Đọc tên ZH to + thêm thẻ, rồi ôn trong Review track ZH (HSK / desk).",
+      "angleVi": "Góc Study Desk: biến di sản Trung thành thẻ học tiếng Trung của bạn."
+    }
+  }
+}

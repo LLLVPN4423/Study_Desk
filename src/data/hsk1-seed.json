@@ -1,0 +1,5764 @@
+[
+  {
+    "id": "56f7378709",
+    "word": "爱",
+    "reading": "ài",
+    "romaji": "ai4",
+    "meanings": [
+      "yêu",
+      "tình cảm",
+      "có khuynh hướng (làm gì đó)",
+      "to love"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我爱我的家人。",
+        "en": "I love my family."
+      }
+    ]
+  },
+  {
+    "id": "973bb3be77",
+    "word": "八",
+    "reading": "bā",
+    "romaji": "ba1",
+    "meanings": [
+      "tám",
+      "eight"
+    ],
+    "level": "HSK1",
+    "pos": "numeral",
+    "examples": [
+      {
+        "ja": "我们八号去电影院。",
+        "en": "We go to the cinema on the 8th."
+      }
+    ]
+  },
+  {
+    "id": "fff0d1f067",
+    "word": "爸爸",
+    "reading": "bàba",
+    "romaji": "ba4ba5",
+    "meanings": [
+      "(thông tục) cha",
+      "father",
+      "dad"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我爸爸在医院工作。",
+        "en": "My dad works in a hospital."
+      }
+    ]
+  },
+  {
+    "id": "13cd3c1f2c",
+    "word": "吧",
+    "reading": "ba",
+    "romaji": "ba5",
+    "meanings": [
+      "quán bar (từ mượn) (phục vụ đồ uống, hoặc cung cấp truy cập Internet, v.v.)",
+      "hút (thuốc lá, tẩu thuốc, v.v.)",
+      "(từ tượng thanh) bùm",
+      "particle marking a suggestion or soft question"
+    ],
+    "level": "HSK1",
+    "pos": "particle",
+    "examples": [
+      {
+        "ja": "我们去超市买东西吧。",
+        "en": "Let's go shopping at the supermarket."
+      }
+    ]
+  },
+  {
+    "id": "767e3bbc1c",
+    "word": "白天",
+    "reading": "báitiān",
+    "romaji": "bai2tian1",
+    "meanings": [
+      "ban ngày",
+      "trong ngày",
+      "ngày",
+      "daytime"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "白天很热，晚上很冷。",
+        "en": "It is hot in the daytime and cold at night."
+      }
+    ]
+  },
+  {
+    "id": "6280bf96e9",
+    "word": "百",
+    "reading": "bǎi",
+    "romaji": "bai3",
+    "meanings": [
+      "họ Bǎi",
+      "hundred"
+    ],
+    "level": "HSK1",
+    "pos": "numeral",
+    "examples": [
+      {
+        "ja": "一百个学生在这里上课。",
+        "en": "One hundred students have class here."
+      }
+    ]
+  },
+  {
+    "id": "b63815fd8f",
+    "word": "半",
+    "reading": "bàn",
+    "romaji": "ban4",
+    "meanings": [
+      "một nửa",
+      "bán-",
+      "chưa hoàn chỉnh",
+      "half"
+    ],
+    "level": "HSK1",
+    "pos": "numeral",
+    "examples": [
+      {
+        "ja": "现在十二点半。",
+        "en": "It is half past twelve now."
+      }
+    ]
+  },
+  {
+    "id": "4bd98eeb09",
+    "word": "包子",
+    "reading": "bāozi",
+    "romaji": "bao1zi5",
+    "meanings": [
+      "bánh bao (bánh hấp có nhân)",
+      "steamed stuffed bun"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我早上吃了三个包子。",
+        "en": "I ate three steamed buns in the morning."
+      }
+    ]
+  },
+  {
+    "id": "ba6c1e7e69",
+    "word": "杯子",
+    "reading": "bēizi",
+    "romaji": "bei1zi5",
+    "meanings": [
+      "cốc",
+      "ly",
+      "cup",
+      "glass"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "桌子上有一个杯子。",
+        "en": "There is a cup on the table."
+      }
+    ]
+  },
+  {
+    "id": "75f4fef2d9",
+    "word": "本",
+    "reading": "běn",
+    "romaji": "ben3",
+    "meanings": [
+      "(hình thức kết hợp) gốc",
+      "(hình thức kết hợp) nguồn gốc",
+      "(hình thức kết hợp) của mình",
+      "measure word for books and notebooks"
+    ],
+    "level": "HSK1",
+    "pos": "classifier",
+    "examples": [
+      {
+        "ja": "我买了两本书。",
+        "en": "I bought two books."
+      }
+    ]
+  },
+  {
+    "id": "20acfa340c",
+    "word": "边",
+    "reading": "biān",
+    "romaji": "bian1",
+    "meanings": [
+      "bên",
+      "rìa",
+      "lề",
+      "side"
+    ],
+    "level": "HSK1",
+    "pos": "noun,suffix",
+    "examples": [
+      {
+        "ja": "杯子在桌子上边。",
+        "en": "The cup is on top of the table."
+      }
+    ]
+  },
+  {
+    "id": "81ea65c6ec",
+    "word": "病",
+    "reading": "bìng",
+    "romaji": "bing4",
+    "meanings": [
+      "bệnh",
+      "bệnh tật",
+      "ngã bệnh",
+      "illness"
+    ],
+    "level": "HSK1",
+    "pos": "noun,verb",
+    "examples": [
+      {
+        "ja": "他生病了，不能来上课。",
+        "en": "He is ill and cannot come to class."
+      }
+    ]
+  },
+  {
+    "id": "06084f4b9a",
+    "word": "不",
+    "reading": "bù",
+    "romaji": "bu4",
+    "meanings": [
+      "không",
+      "(hình thức kết hợp) không",
+      "not (negation)"
+    ],
+    "level": "HSK1",
+    "pos": "adverb",
+    "examples": [
+      {
+        "ja": "我不是学生，我是老师。",
+        "en": "I am not a student, I am a teacher."
+      }
+    ]
+  },
+  {
+    "id": "29b026850d",
+    "word": "不客气",
+    "reading": "bú kèqi",
+    "romaji": "bu2 ke4qi5",
+    "meanings": [
+      "không có chi",
+      "đừng nhắc đến",
+      "không lịch sự",
+      "you're welcome"
+    ],
+    "level": "HSK1",
+    "pos": "",
+    "examples": [
+      {
+        "ja": "不客气，你多吃一点儿。",
+        "en": "You're welcome, please eat a little more."
+      }
+    ]
+  },
+  {
+    "id": "dc4f03cc3e",
+    "word": "不要",
+    "reading": "búyào",
+    "romaji": "bu2yao4",
+    "meanings": [
+      "đừng!",
+      "do not (ask somebody to not do something)"
+    ],
+    "level": "HSK1",
+    "pos": "adverb",
+    "examples": [
+      {
+        "ja": "上课的时候不要打电话。",
+        "en": "Do not make phone calls during class."
+      }
+    ]
+  },
+  {
+    "id": "293ccd3663",
+    "word": "菜",
+    "reading": "cài",
+    "romaji": "cai4",
+    "meanings": [
+      "rau (LT:棵 (kē))",
+      "món ăn (LT:样 (yàng),道 (dào),盘 (pán))",
+      "(kỹ năng, v.v.) yếu",
+      "dish"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "这个菜很好吃。",
+        "en": "This dish is very tasty."
+      }
+    ]
+  },
+  {
+    "id": "90291afc8d",
+    "word": "茶",
+    "reading": "chá",
+    "romaji": "cha2",
+    "meanings": [
+      "trà",
+      "cây trà",
+      "tea"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "你喜欢喝茶吗？",
+        "en": "Do you like drinking tea?"
+      }
+    ]
+  },
+  {
+    "id": "2d180f5697",
+    "word": "唱",
+    "reading": "chàng",
+    "romaji": "chang4",
+    "meanings": [
+      "hát",
+      "gọi to",
+      "xướng",
+      "to sing"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "他喜欢唱中国歌。",
+        "en": "He likes to sing Chinese songs."
+      }
+    ]
+  },
+  {
+    "id": "f89ed73a00",
+    "word": "超市",
+    "reading": "chāoshì",
+    "romaji": "chao1shi4",
+    "meanings": [
+      "siêu thị (viết tắt của 超级市场 (chāo jí shì chǎng))",
+      "supermarket"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "超市里的东西很便宜。",
+        "en": "Things in the supermarket are very cheap."
+      }
+    ]
+  },
+  {
+    "id": "c42344b503",
+    "word": "车",
+    "reading": "chē",
+    "romaji": "che1",
+    "meanings": [
+      "họ Chē",
+      "vehicle",
+      "car"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我星期六坐车去上学。",
+        "en": "I take a vehicle to school on Saturdays."
+      }
+    ]
+  },
+  {
+    "id": "9bb47996ab",
+    "word": "吃",
+    "reading": "chī",
+    "romaji": "chi1",
+    "meanings": [
+      "ăn",
+      "ăn ở (nhà ăn, v.v.)",
+      "tiêu diệt",
+      "to eat"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我们都爱吃中国菜。",
+        "en": "We all love to eat Chinese food."
+      }
+    ]
+  },
+  {
+    "id": "ae83261ffb",
+    "word": "出租车",
+    "reading": "chūzūchē",
+    "romaji": "chu1zu1che1",
+    "meanings": [
+      "taxi",
+      "xe thuê (Đài Loan)"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我们坐出租车去电影院。",
+        "en": "We take a taxi to the cinema."
+      }
+    ]
+  },
+  {
+    "id": "494cdea340",
+    "word": "穿",
+    "reading": "chuān",
+    "romaji": "chuan1",
+    "meanings": [
+      "mặc",
+      "mang",
+      "mặc vào",
+      "to wear"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "今天很冷，我穿了三件衣服。",
+        "en": "It is cold today, so I put on three pieces of clothing."
+      }
+    ]
+  },
+  {
+    "id": "1c40fe5da8",
+    "word": "打电话",
+    "reading": "dǎ diànhuà",
+    "romaji": "da3 dian4hua4",
+    "meanings": [
+      "gọi điện thoại",
+      "to make a phone call"
+    ],
+    "level": "HSK1",
+    "pos": "",
+    "examples": [
+      {
+        "ja": "我给妈妈打电话。",
+        "en": "I am making a phone call to Mom."
+      }
+    ]
+  },
+  {
+    "id": "927e6c81a1",
+    "word": "大",
+    "reading": "dà",
+    "romaji": "da4",
+    "meanings": [
+      "to",
+      "lớn tuổi hơn",
+      "người lớn nhất (như trong 大姐 (dà jiě))",
+      "big"
+    ],
+    "level": "HSK1",
+    "pos": "adjective",
+    "examples": [
+      {
+        "ja": "这个学校很大。",
+        "en": "This school is very big."
+      }
+    ]
+  },
+  {
+    "id": "8ef5e67deb",
+    "word": "大家",
+    "reading": "dàjiā",
+    "romaji": "da4jia1",
+    "meanings": [
+      "mọi người",
+      "gia đình có ảnh hưởng",
+      "đại gia",
+      "everybody"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "大家好，我是新学生。",
+        "en": "Hello everyone, I am a new student."
+      }
+    ]
+  },
+  {
+    "id": "61b90eb87e",
+    "word": "大学",
+    "reading": "dàxué",
+    "romaji": "da4xue2",
+    "meanings": [
+      "Đại học, một trong Tứ thư 四书 (Sì shū) của Nho giáo",
+      "university"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我在大学学习汉语。",
+        "en": "I study Chinese at a university."
+      }
+    ]
+  },
+  {
+    "id": "f463dae476",
+    "word": "大学生",
+    "reading": "dàxuéshēng",
+    "romaji": "da4xue2sheng1",
+    "meanings": [
+      "sinh viên đại học",
+      "sinh viên cao đẳng",
+      "university student"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我儿子是大学生。",
+        "en": "My son is a university student."
+      }
+    ]
+  },
+  {
+    "id": "fcfead859b",
+    "word": "到",
+    "reading": "dào",
+    "romaji": "dao4",
+    "meanings": [
+      "đến",
+      "rời đi đến",
+      "đến (một nơi)",
+      "to arrive"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "他几点到学校？",
+        "en": "What time does he get to school?"
+      }
+    ]
+  },
+  {
+    "id": "d44d6efabf",
+    "word": "的",
+    "reading": "de",
+    "romaji": "de5",
+    "meanings": [
+      "của",
+      "(dùng sau định ngữ)",
+      "(dùng để tạo thành cụm danh từ)",
+      "particle marking possession or attributes"
+    ],
+    "level": "HSK1",
+    "pos": "particle",
+    "examples": [
+      {
+        "ja": "这个杯子是我的。",
+        "en": "This cup is mine."
+      }
+    ]
+  },
+  {
+    "id": "431fca977c",
+    "word": "弟弟",
+    "reading": "dìdi",
+    "romaji": "di4di5",
+    "meanings": [
+      "em trai",
+      "younger brother"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我弟弟今年八岁。",
+        "en": "My younger brother is eight years old this year."
+      }
+    ]
+  },
+  {
+    "id": "76fd572b8a",
+    "word": "第",
+    "reading": "dì",
+    "romaji": "di4",
+    "meanings": [
+      "(tiền tố chỉ số thứ tự, như trong 第六 (dì liù) \"thứ sáu\")",
+      "(văn học) thứ hạng mà thí sinh đỗ đạt trong kỳ thi đình được xếp vào",
+      "(cũ) nơi ở của quan chức cao cấp",
+      "prefix forming ordinal numbers (第一 'first')"
+    ],
+    "level": "HSK1",
+    "pos": "prefix",
+    "examples": [
+      {
+        "ja": "我是第一个到学校的。",
+        "en": "I was the first one to get to school."
+      }
+    ]
+  },
+  {
+    "id": "d360f7b865",
+    "word": "点",
+    "reading": "diǎn",
+    "romaji": "dian3",
+    "meanings": [
+      "điểm",
+      "chấm",
+      "giọt",
+      "o'clock (hour)"
+    ],
+    "level": "HSK1",
+    "pos": "classifier",
+    "examples": [
+      {
+        "ja": "现在五点了，我们回家吧。",
+        "en": "It is five o'clock now; let's go home."
+      }
+    ]
+  },
+  {
+    "id": "965faabaed",
+    "word": "电话",
+    "reading": "diànhuà",
+    "romaji": "dian4hua4",
+    "meanings": [
+      "điện thoại",
+      "cuộc gọi điện thoại",
+      "số điện thoại",
+      "telephone"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "妈妈的电话在桌子上。",
+        "en": "Mom's phone is on the table."
+      }
+    ]
+  },
+  {
+    "id": "78eb993889",
+    "word": "电脑",
+    "reading": "diànnǎo",
+    "romaji": "dian4nao3",
+    "meanings": [
+      "máy tính",
+      "computer"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我的电脑很新。",
+        "en": "My computer is very new."
+      }
+    ]
+  },
+  {
+    "id": "9f1096180b",
+    "word": "电视",
+    "reading": "diànshì",
+    "romaji": "dian4shi4",
+    "meanings": [
+      "truyền hình",
+      "television",
+      "TV"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "他晚上在家看电视。",
+        "en": "He watches TV at home in the evening."
+      }
+    ]
+  },
+  {
+    "id": "e7ea98a3a0",
+    "word": "电影",
+    "reading": "diànyǐng",
+    "romaji": "dian4ying3",
+    "meanings": [
+      "phim",
+      "movie",
+      "film"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我喜欢看中国电影。",
+        "en": "I like watching Chinese movies."
+      }
+    ]
+  },
+  {
+    "id": "4216d8900d",
+    "word": "电影院",
+    "reading": "diànyǐngyuàn",
+    "romaji": "dian4ying3yuan4",
+    "meanings": [
+      "rạp chiếu phim",
+      "cinema"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "电影院里有很多人。",
+        "en": "There are many people in the cinema."
+      }
+    ]
+  },
+  {
+    "id": "ff501b4450",
+    "word": "店",
+    "reading": "diàn",
+    "romaji": "dian4",
+    "meanings": [
+      "quán trọ",
+      "(hình thức kết hợp) cửa hàng",
+      "shop",
+      "store"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "这家店卖的衣服很贵。",
+        "en": "The clothes sold in this shop are very expensive."
+      }
+    ]
+  },
+  {
+    "id": "91d13ff8b8",
+    "word": "东西",
+    "reading": "dōngxi",
+    "romaji": "dong1xi5",
+    "meanings": [
+      "đông và tây",
+      "thing",
+      "stuff"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "超市的东西很便宜。",
+        "en": "Things in the supermarket are cheap."
+      }
+    ]
+  },
+  {
+    "id": "14720fee21",
+    "word": "都",
+    "reading": "dōu",
+    "romaji": "dou1",
+    "meanings": [
+      "họ Dū",
+      "all",
+      "both"
+    ],
+    "level": "HSK1",
+    "pos": "adverb",
+    "examples": [
+      {
+        "ja": "我们都是他的学生。",
+        "en": "We are all his students."
+      }
+    ]
+  },
+  {
+    "id": "bf603c46fd",
+    "word": "读",
+    "reading": "dú",
+    "romaji": "du2",
+    "meanings": [
+      "dấu phẩy",
+      "cụm từ được ngắt bởi quãng dừng",
+      "to read",
+      "to study (at school)"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我会读一点儿汉字。",
+        "en": "I can read a little Chinese."
+      }
+    ]
+  },
+  {
+    "id": "e0b2dede79",
+    "word": "读书",
+    "reading": "dúshū",
+    "romaji": "du2shu1",
+    "meanings": [
+      "đọc sách",
+      "học",
+      "học ở trường",
+      "to read (a book)"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我女儿天天在家读书。",
+        "en": "My daughter reads at home every day."
+      }
+    ]
+  },
+  {
+    "id": "931a2a59e2",
+    "word": "对",
+    "reading": "duì",
+    "romaji": "dui4",
+    "meanings": [
+      "đúng",
+      "hướng đến",
+      "về",
+      "right"
+    ],
+    "level": "HSK1",
+    "pos": "adjective,preposition",
+    "examples": [
+      {
+        "ja": "对，他是我哥哥。",
+        "en": "Right, he is my older brother."
+      }
+    ]
+  },
+  {
+    "id": "a5850d7c34",
+    "word": "对不起",
+    "reading": "duìbuqǐ",
+    "romaji": "dui4bu5qi3",
+    "meanings": [
+      "Tôi xin lỗi",
+      "làm (ai đó) thất vọng",
+      "sorry",
+      "excuse me"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "对不起，我来晚了。",
+        "en": "Sorry, I came late."
+      }
+    ]
+  },
+  {
+    "id": "fe3a23177d",
+    "word": "多",
+    "reading": "duō",
+    "romaji": "duo1",
+    "meanings": [
+      "nhiều",
+      "quá nhiều",
+      "(sau một số) ... lẻ",
+      "many"
+    ],
+    "level": "HSK1",
+    "pos": "adjective,verb,pronoun",
+    "examples": [
+      {
+        "ja": "学校里的人很多。",
+        "en": "There are many people in the school."
+      }
+    ]
+  },
+  {
+    "id": "490b981662",
+    "word": "多少",
+    "reading": "duōshao",
+    "romaji": "duo1shao5",
+    "meanings": [
+      "số lượng",
+      "phần nào",
+      "how many",
+      "how much"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "这件衣服多少钱？",
+        "en": "How much is this piece of clothing?"
+      }
+    ]
+  },
+  {
+    "id": "d81387e10c",
+    "word": "儿子",
+    "reading": "érzi",
+    "romaji": "er2zi5",
+    "meanings": [
+      "con trai",
+      "son"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我儿子会开车。",
+        "en": "My son can drive."
+      }
+    ]
+  },
+  {
+    "id": "706590a229",
+    "word": "二",
+    "reading": "èr",
+    "romaji": "er4",
+    "meanings": [
+      "hai",
+      "2",
+      "(tiếng Bắc Kinh) ngu ngốc",
+      "two"
+    ],
+    "level": "HSK1",
+    "pos": "numeral",
+    "examples": [
+      {
+        "ja": "今年二月我来中国。",
+        "en": "This February I am coming to China."
+      }
+    ]
+  },
+  {
+    "id": "9a40ae563a",
+    "word": "饭",
+    "reading": "fàn",
+    "romaji": "fan4",
+    "meanings": [
+      "cơm đã nấu",
+      "bữa ăn",
+      "(từ mượn) fan",
+      "cooked rice"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我们中午十二点吃午饭。",
+        "en": "We eat lunch at twelve o'clock at noon."
+      }
+    ]
+  },
+  {
+    "id": "0c9a6ee7d5",
+    "word": "饭店",
+    "reading": "fàndiàn",
+    "romaji": "fan4dian4",
+    "meanings": [
+      "nhà hàng",
+      "khách sạn",
+      "restaurant",
+      "hotel"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "饭店的菜很好吃。",
+        "en": "The food in the restaurant is very tasty."
+      }
+    ]
+  },
+  {
+    "id": "e182b38e9d",
+    "word": "房间",
+    "reading": "fángjiān",
+    "romaji": "fang2jian1",
+    "meanings": [
+      "phòng",
+      "room"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我的房间很小，桌子很大。",
+        "en": "My room is very small, but the table is very big."
+      }
+    ]
+  },
+  {
+    "id": "278a3e8552",
+    "word": "飞机",
+    "reading": "fēijī",
+    "romaji": "fei1ji1",
+    "meanings": [
+      "máy bay",
+      "airplane"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我坐飞机去看我妈妈。",
+        "en": "I take a plane to see my mom."
+      }
+    ]
+  },
+  {
+    "id": "7dd0e712be",
+    "word": "非常",
+    "reading": "fēicháng",
+    "romaji": "fei1chang2",
+    "meanings": [
+      "rất",
+      "khác thường",
+      "very",
+      "extremely"
+    ],
+    "level": "HSK1",
+    "pos": "adverb",
+    "examples": [
+      {
+        "ja": "今天的天气非常好。",
+        "en": "The weather today is extremely good."
+      }
+    ]
+  },
+  {
+    "id": "70cee73fd7",
+    "word": "分",
+    "reading": "fēn",
+    "romaji": "fen1",
+    "meanings": [
+      "chia",
+      "phân phối",
+      "phân biệt (tốt và xấu)",
+      "minute (of the hour)"
+    ],
+    "level": "HSK1",
+    "pos": "classifier",
+    "examples": [
+      {
+        "ja": "现在八点十分。",
+        "en": "It is ten past eight now."
+      }
+    ]
+  },
+  {
+    "id": "711f0563d9",
+    "word": "分钟",
+    "reading": "fēnzhōng",
+    "romaji": "fen1zhong1",
+    "meanings": [
+      "phút",
+      "minute (unit of time)"
+    ],
+    "level": "HSK1",
+    "pos": "classifier",
+    "examples": [
+      {
+        "ja": "上课四十分钟。",
+        "en": "The class lasts forty minutes."
+      }
+    ]
+  },
+  {
+    "id": "bca963be2b",
+    "word": "高兴",
+    "reading": "gāoxìng",
+    "romaji": "gao1xing4",
+    "meanings": [
+      "vui",
+      "vui vẻ",
+      "sẵn lòng (làm gì đó)",
+      "happy"
+    ],
+    "level": "HSK1",
+    "pos": "adjective",
+    "examples": [
+      {
+        "ja": "我非常高兴见到你。",
+        "en": "I am very happy to meet you."
+      }
+    ]
+  },
+  {
+    "id": "34cb61db6b",
+    "word": "哥哥",
+    "reading": "gēge",
+    "romaji": "ge1ge5",
+    "meanings": [
+      "anh trai",
+      "older brother"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我哥哥在超市工作。",
+        "en": "My older brother works in a supermarket."
+      }
+    ]
+  },
+  {
+    "id": "7c2176458c",
+    "word": "歌",
+    "reading": "gē",
+    "romaji": "ge1",
+    "meanings": [
+      "bài hát",
+      "hát",
+      "song"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我喜欢唱中国歌。",
+        "en": "I like to sing Chinese songs."
+      }
+    ]
+  },
+  {
+    "id": "b5a377d6c5",
+    "word": "个",
+    "reading": "gè",
+    "romaji": "ge4",
+    "meanings": [
+      "dùng trong 自个儿 (zì gě r)",
+      "general measure word"
+    ],
+    "level": "HSK1",
+    "pos": "classifier",
+    "examples": [
+      {
+        "ja": "我买了个大苹果。",
+        "en": "I bought a big apple."
+      }
+    ]
+  },
+  {
+    "id": "359a20fa9d",
+    "word": "给",
+    "reading": "gěi",
+    "romaji": "gei3",
+    "meanings": [
+      "cho",
+      "để",
+      "cho lợi ích của",
+      "to give"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "妈妈给我买了一本书。",
+        "en": "Mom bought a book for me."
+      }
+    ]
+  },
+  {
+    "id": "c856f78150",
+    "word": "工作",
+    "reading": "gōngzuò",
+    "romaji": "gong1zuo4",
+    "meanings": [
+      "làm việc",
+      "(máy móc) vận hành",
+      "công việc",
+      "work"
+    ],
+    "level": "HSK1",
+    "pos": "verb,noun",
+    "examples": [
+      {
+        "ja": "我爸爸的工作很忙。",
+        "en": "My dad's work is very busy."
+      }
+    ]
+  },
+  {
+    "id": "8148d22469",
+    "word": "公司",
+    "reading": "gōngsī",
+    "romaji": "gong1si1",
+    "meanings": [
+      "công ty",
+      "company",
+      "firm"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我爸爸在一家公司上班。",
+        "en": "My dad works at a company."
+      }
+    ]
+  },
+  {
+    "id": "10f1700573",
+    "word": "狗",
+    "reading": "gǒu",
+    "romaji": "gou3",
+    "meanings": [
+      "chó",
+      "dog"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "这只狗是我家的。",
+        "en": "This dog is from my family."
+      }
+    ]
+  },
+  {
+    "id": "619d4d91bc",
+    "word": "贵",
+    "reading": "guì",
+    "romaji": "gui4",
+    "meanings": [
+      "đắt",
+      "(hình thức kết hợp) được coi trọng",
+      "(hình thức kết hợp) quý tộc",
+      "expensive"
+    ],
+    "level": "HSK1",
+    "pos": "adjective",
+    "examples": [
+      {
+        "ja": "这个杯子太贵了。",
+        "en": "This cup is too expensive."
+      }
+    ]
+  },
+  {
+    "id": "ebeb1f0b72",
+    "word": "国",
+    "reading": "guó",
+    "romaji": "guo2",
+    "meanings": [
+      "họ Guó",
+      "country",
+      "nation"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我们国家很大。",
+        "en": "Our country is very big."
+      }
+    ]
+  },
+  {
+    "id": "746718588c",
+    "word": "还",
+    "reading": "hái",
+    "romaji": "hai2",
+    "meanings": [
+      "họ Huán",
+      "still",
+      "also",
+      "yet"
+    ],
+    "level": "HSK1",
+    "pos": "adverb",
+    "examples": [
+      {
+        "ja": "他还在学校学习。",
+        "en": "He is still studying at school."
+      }
+    ]
+  },
+  {
+    "id": "c548e6dd58",
+    "word": "孩子",
+    "reading": "háizi",
+    "romaji": "hai2zi5",
+    "meanings": [
+      "trẻ em",
+      "child",
+      "children"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我的孩子在学校上学。",
+        "en": "My child goes to school."
+      }
+    ]
+  },
+  {
+    "id": "678f51b3ce",
+    "word": "汉语",
+    "reading": "Hànyǔ",
+    "romaji": "han4yu3",
+    "meanings": [
+      "Ngôn ngữ tiếng Trung",
+      "Chinese (the language)"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "他的汉语很好。",
+        "en": "His Chinese is very good."
+      }
+    ]
+  },
+  {
+    "id": "0db3230473",
+    "word": "汉字",
+    "reading": "Hànzì",
+    "romaji": "han4zi4",
+    "meanings": [
+      "chữ Hán",
+      "Nhật: kanji",
+      "Hàn: hanja",
+      "Chinese character"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我会写一百个汉字。",
+        "en": "I can write one hundred Chinese characters."
+      }
+    ]
+  },
+  {
+    "id": "d948b1e8a4",
+    "word": "好",
+    "reading": "hǎo",
+    "romaji": "hao3",
+    "meanings": [
+      "tốt",
+      "thích hợp",
+      "(trước động từ) dễ",
+      "good"
+    ],
+    "level": "HSK1",
+    "pos": "adjective",
+    "examples": [
+      {
+        "ja": "他写的字很好。",
+        "en": "The characters he writes are very good."
+      }
+    ]
+  },
+  {
+    "id": "c0e44e88c8",
+    "word": "好吃",
+    "reading": "hǎochī",
+    "romaji": "hao3chi1",
+    "meanings": [
+      "ngon",
+      "tasty",
+      "delicious"
+    ],
+    "level": "HSK1",
+    "pos": "adjective",
+    "examples": [
+      {
+        "ja": "妈妈做的饭真好吃。",
+        "en": "The food Mom makes is really tasty."
+      }
+    ]
+  },
+  {
+    "id": "47f74ec7c6",
+    "word": "好看",
+    "reading": "hǎokàn",
+    "romaji": "hao3kan4",
+    "meanings": [
+      "ưa nhìn",
+      "xinh đẹp",
+      "hay (phim, sách, chương trình TV, v.v.)",
+      "good-looking"
+    ],
+    "level": "HSK1",
+    "pos": "adjective",
+    "examples": [
+      {
+        "ja": "这件衣服很好看。",
+        "en": "This piece of clothing looks very nice."
+      }
+    ]
+  },
+  {
+    "id": "90192d63fc",
+    "word": "好听",
+    "reading": "hǎotīng",
+    "romaji": "hao3ting1",
+    "meanings": [
+      "nghe hay",
+      "pleasant to hear",
+      "nice-sounding"
+    ],
+    "level": "HSK1",
+    "pos": "adjective",
+    "examples": [
+      {
+        "ja": "她唱的歌很好听。",
+        "en": "The songs she sings sound very nice."
+      }
+    ]
+  },
+  {
+    "id": "b570e5c827",
+    "word": "好玩儿",
+    "reading": "hǎowánr",
+    "romaji": "hao3wan2r",
+    "meanings": [
+      "biến thể er hoá của 好玩 (hǎo wán)",
+      "fun",
+      "amusing"
+    ],
+    "level": "HSK1",
+    "pos": "adjective",
+    "examples": [
+      {
+        "ja": "小猫很好玩儿。",
+        "en": "The little cat is great fun."
+      }
+    ]
+  },
+  {
+    "id": "2bc6591fa9",
+    "word": "号",
+    "reading": "hào",
+    "romaji": "hao4",
+    "meanings": [
+      "gầm",
+      "kêu",
+      "date (day of month)",
+      "number"
+    ],
+    "level": "HSK1",
+    "pos": "noun,classifier",
+    "examples": [
+      {
+        "ja": "明天是八月八号。",
+        "en": "Tomorrow is August 8th."
+      }
+    ]
+  },
+  {
+    "id": "e7ac4f8569",
+    "word": "喝",
+    "reading": "hē",
+    "romaji": "he1",
+    "meanings": [
+      "uống",
+      "biến thể của 嗬 (hē)",
+      "to drink"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "他喝了很多水。",
+        "en": "He drank a lot of water."
+      }
+    ]
+  },
+  {
+    "id": "912b83ed10",
+    "word": "和",
+    "reading": "hé",
+    "romaji": "he2",
+    "meanings": [
+      "biến thể cũ của 和 (hé)",
+      "and",
+      "with"
+    ],
+    "level": "HSK1",
+    "pos": "preposition,conjunction",
+    "examples": [
+      {
+        "ja": "我和爸爸在家看电视。",
+        "en": "Dad and I are watching TV at home."
+      }
+    ]
+  },
+  {
+    "id": "d581784aca",
+    "word": "很",
+    "reading": "hěn",
+    "romaji": "hen3",
+    "meanings": [
+      "(phó từ mức độ)",
+      "khá",
+      "rất",
+      "very"
+    ],
+    "level": "HSK1",
+    "pos": "adverb",
+    "examples": [
+      {
+        "ja": "他妹妹很高兴。",
+        "en": "His younger sister is very happy."
+      }
+    ]
+  },
+  {
+    "id": "3716657231",
+    "word": "后",
+    "reading": "hòu",
+    "romaji": "hou4",
+    "meanings": [
+      "họ Hòu",
+      "after",
+      "behind",
+      "back"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "晚饭后我们去超市。",
+        "en": "After dinner we go to the supermarket."
+      }
+    ]
+  },
+  {
+    "id": "4dfd57b9d4",
+    "word": "回",
+    "reading": "huí",
+    "romaji": "hui2",
+    "meanings": [
+      "xoay vòng",
+      "quay lại",
+      "quay quanh",
+      "to return"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我十月回家看妈妈。",
+        "en": "I go home in October to see my mom."
+      }
+    ]
+  },
+  {
+    "id": "3faee0d52c",
+    "word": "会",
+    "reading": "huì",
+    "romaji": "hui4",
+    "meanings": [
+      "có thể",
+      "có khả năng",
+      "gặp gỡ",
+      "can"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "他会说一点儿汉语。",
+        "en": "He can speak a little Chinese."
+      }
+    ]
+  },
+  {
+    "id": "8b18c26cfa",
+    "word": "火车",
+    "reading": "huǒchē",
+    "romaji": "huo3che1",
+    "meanings": [
+      "tàu hỏa",
+      "train"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我坐火车去学校。",
+        "en": "I go to school by train."
+      }
+    ]
+  },
+  {
+    "id": "4bab8be31a",
+    "word": "鸡蛋",
+    "reading": "jīdàn",
+    "romaji": "ji1dan4",
+    "meanings": [
+      "trứng (gà)",
+      "trứng gà",
+      "egg"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我早上吃了一个鸡蛋。",
+        "en": "I ate an egg in the morning."
+      }
+    ]
+  },
+  {
+    "id": "d284951f2b",
+    "word": "几",
+    "reading": "jǐ",
+    "romaji": "ji3",
+    "meanings": [
+      "bàn nhỏ",
+      "how many",
+      "a few"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun,numeral",
+    "examples": [
+      {
+        "ja": "你家有几口人？",
+        "en": "How many people are in your family?"
+      }
+    ]
+  },
+  {
+    "id": "12cfad6fb2",
+    "word": "家",
+    "reading": "jiā",
+    "romaji": "jia1",
+    "meanings": [
+      "dùng trong 家伙 (jiā huo) và 家俱 (jiā jù)",
+      "home",
+      "family",
+      "measure for businesses"
+    ],
+    "level": "HSK1",
+    "pos": "noun,classifier",
+    "examples": [
+      {
+        "ja": "我下午四点回家。",
+        "en": "I go home at four in the afternoon."
+      }
+    ]
+  },
+  {
+    "id": "45c29ec6e2",
+    "word": "家人",
+    "reading": "jiārén",
+    "romaji": "jia1ren2",
+    "meanings": [
+      "thành viên gia đình",
+      "(cũ) người hầu",
+      "family members"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我和家人在饭店吃饭。",
+        "en": "I eat at the restaurant with my family."
+      }
+    ]
+  },
+  {
+    "id": "a0b7a4495b",
+    "word": "见",
+    "reading": "jiàn",
+    "romaji": "jian4",
+    "meanings": [
+      "thấy",
+      "gặp",
+      "dường như",
+      "to see"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "很高兴见到你。",
+        "en": "I am very happy to meet you."
+      }
+    ]
+  },
+  {
+    "id": "ce53df0c35",
+    "word": "件",
+    "reading": "jiàn",
+    "romaji": "jian4",
+    "meanings": [
+      "món",
+      "thành phần",
+      "lượng từ cho sự kiện, đồ vật, quần áo, v.v.",
+      "measure for clothes and matters"
+    ],
+    "level": "HSK1",
+    "pos": "classifier",
+    "examples": [
+      {
+        "ja": "他买了两件新衣服。",
+        "en": "He bought two new pieces of clothing."
+      }
+    ]
+  },
+  {
+    "id": "3e9bb70c0f",
+    "word": "饺子",
+    "reading": "jiǎozi",
+    "romaji": "jiao3zi5",
+    "meanings": [
+      "bánh sủi cảo",
+      "bánh hấp",
+      "dumpling (jiǎozi)"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我们晚上吃饺子。",
+        "en": "We eat dumplings in the evening."
+      }
+    ]
+  },
+  {
+    "id": "91088a693e",
+    "word": "叫",
+    "reading": "jiào",
+    "romaji": "jiao4",
+    "meanings": [
+      "kêu",
+      "gọi",
+      "đặt hàng",
+      "to be called"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我打电话叫出租车。",
+        "en": "I phone for a taxi."
+      }
+    ]
+  },
+  {
+    "id": "9c35ff2236",
+    "word": "姐姐",
+    "reading": "jiějie",
+    "romaji": "jie3jie5",
+    "meanings": [
+      "chị gái",
+      "older sister"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我姐姐今年二十岁。",
+        "en": "My older sister is twenty years old this year."
+      }
+    ]
+  },
+  {
+    "id": "0e638f1fb5",
+    "word": "今年",
+    "reading": "jīnnián",
+    "romaji": "jin1nian2",
+    "meanings": [
+      "năm nay",
+      "this year"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "今年他二十岁了。",
+        "en": "He is twenty years old this year."
+      }
+    ]
+  },
+  {
+    "id": "e3f05a3821",
+    "word": "今天",
+    "reading": "jīntiān",
+    "romaji": "jin1tian1",
+    "meanings": [
+      "hôm nay",
+      "thời điểm hiện tại",
+      "today"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "今天是星期日。",
+        "en": "Today is Sunday."
+      }
+    ]
+  },
+  {
+    "id": "7e36864ae4",
+    "word": "九",
+    "reading": "jiǔ",
+    "romaji": "jiu3",
+    "meanings": [
+      "chín",
+      "9",
+      "nine"
+    ],
+    "level": "HSK1",
+    "pos": "numeral",
+    "examples": [
+      {
+        "ja": "现在九点多了。",
+        "en": "It is now a bit past nine."
+      }
+    ]
+  },
+  {
+    "id": "8cc8eb2332",
+    "word": "觉得",
+    "reading": "juéde",
+    "romaji": "jue2de5",
+    "meanings": [
+      "nghĩ rằng ...",
+      "cảm thấy (không thoải mái, v.v.)",
+      "to think",
+      "to feel"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我觉得这个菜很好吃。",
+        "en": "I think this dish is very tasty."
+      }
+    ]
+  },
+  {
+    "id": "bf45a3d6ef",
+    "word": "开",
+    "reading": "kāi",
+    "romaji": "kai1",
+    "meanings": [
+      "mở (ngoại động từ hoặc nội động từ)",
+      "(tàu thuyền, xe cộ, quân đội, v.v.) bắt đầu",
+      "bật",
+      "to open"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我爸爸会开出租车。",
+        "en": "My dad can drive a taxi."
+      }
+    ]
+  },
+  {
+    "id": "18272f8900",
+    "word": "开车",
+    "reading": "kāichē",
+    "romaji": "kai1che1",
+    "meanings": [
+      "lái xe",
+      "to drive a car"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我爸爸开车去上班。",
+        "en": "My dad drives to work."
+      }
+    ]
+  },
+  {
+    "id": "16cffc7a7e",
+    "word": "看",
+    "reading": "kàn",
+    "romaji": "kan4",
+    "meanings": [
+      "chăm sóc",
+      "trông nom",
+      "theo dõi",
+      "to look at"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我喜欢在晚上看书。",
+        "en": "I like reading in the evening."
+      }
+    ]
+  },
+  {
+    "id": "58bf6aa89a",
+    "word": "看病",
+    "reading": "kànbìng",
+    "romaji": "kan4bing4",
+    "meanings": [
+      "đi khám bệnh",
+      "khám bệnh nhân",
+      "to see a doctor"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "他病了，要去医院看病。",
+        "en": "He is ill and has to go to the hospital to see a doctor."
+      }
+    ]
+  },
+  {
+    "id": "9b8cfb52cc",
+    "word": "看见",
+    "reading": "kànjiàn",
+    "romaji": "kan4jian4",
+    "meanings": [
+      "nhìn thấy",
+      "bắt gặp",
+      "to see",
+      "to catch sight of"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我看见了一只小猫。",
+        "en": "I saw a little cat."
+      }
+    ]
+  },
+  {
+    "id": "0fa95de654",
+    "word": "可以",
+    "reading": "kěyǐ",
+    "romaji": "ke3yi3",
+    "meanings": [
+      "có thể",
+      "được",
+      "khả thi",
+      "can"
+    ],
+    "level": "HSK1",
+    "pos": "verb,adjective",
+    "examples": [
+      {
+        "ja": "我可以坐在这儿吗？",
+        "en": "May I sit here?"
+      }
+    ]
+  },
+  {
+    "id": "4611058496",
+    "word": "课",
+    "reading": "kè",
+    "romaji": "ke4",
+    "meanings": [
+      "môn học",
+      "khoá học",
+      "lớp",
+      "class"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "今天下午没有课。",
+        "en": "There are no classes this afternoon."
+      }
+    ]
+  },
+  {
+    "id": "cef0ef36cc",
+    "word": "口",
+    "reading": "kǒu",
+    "romaji": "kou3",
+    "meanings": [
+      "miệng",
+      "lượng từ cho những thứ có miệng (người, động vật nuôi, đại bác, giếng, v.v.)",
+      "lượng từ cho vết cắn hoặc ngụm",
+      "measure for family members"
+    ],
+    "level": "HSK1",
+    "pos": "noun,classifier",
+    "examples": [
+      {
+        "ja": "我们家有三口人。",
+        "en": "There are three people in my family."
+      }
+    ]
+  },
+  {
+    "id": "2e11177fc6",
+    "word": "块",
+    "reading": "kuài",
+    "romaji": "kuai4",
+    "meanings": [
+      "cục",
+      "lượng từ cho miếng vải, bánh, xà phòng, v.v.",
+      "(thông tục) lượng từ cho tiền và đơn vị tiền tệ",
+      "yuan (colloquial money unit)"
+    ],
+    "level": "HSK1",
+    "pos": "classifier",
+    "examples": [
+      {
+        "ja": "这个包子三块钱。",
+        "en": "This steamed bun costs three yuan."
+      }
+    ]
+  },
+  {
+    "id": "c97e5253ba",
+    "word": "来",
+    "reading": "lái",
+    "romaji": "lai2",
+    "meanings": [
+      "đến",
+      "(dùng thay cho động từ cụ thể hơn)",
+      "lại đây (bổ ngữ hướng chỉ động tác về phía người nói, như trong 回来 (hui2lai5))",
+      "to come"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "你来我家吃饭吧。",
+        "en": "Come to my home and eat."
+      }
+    ]
+  },
+  {
+    "id": "d5714509e8",
+    "word": "老师",
+    "reading": "lǎoshī",
+    "romaji": "lao3shi1",
+    "meanings": [
+      "giáo viên",
+      "teacher"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我的老师会说汉语。",
+        "en": "My teacher can speak Chinese."
+      }
+    ]
+  },
+  {
+    "id": "8f4c5ec306",
+    "word": "了",
+    "reading": "le",
+    "romaji": "le5",
+    "meanings": [
+      "(trợ từ chỉ hành động đã hoàn thành)",
+      "(trợ từ ngữ khí chỉ sự thay đổi trạng thái, tình huống hiện tại)",
+      "(trợ từ ngữ khí nhấn mạnh mệnh đề đứng trước)",
+      "particle marking completion or a new situation"
+    ],
+    "level": "HSK1",
+    "pos": "particle",
+    "examples": [
+      {
+        "ja": "妈妈的病好了。",
+        "en": "Mom's illness is better now."
+      }
+    ]
+  },
+  {
+    "id": "12b93b9bd1",
+    "word": "冷",
+    "reading": "lěng",
+    "romaji": "leng3",
+    "meanings": [
+      "họ Lěng",
+      "cold"
+    ],
+    "level": "HSK1",
+    "pos": "adjective",
+    "examples": [
+      {
+        "ja": "今天真冷，要多穿衣服。",
+        "en": "It is really cold today; wear more clothes."
+      }
+    ]
+  },
+  {
+    "id": "621ba0deb1",
+    "word": "里",
+    "reading": "lǐ",
+    "romaji": "li3",
+    "meanings": [
+      "biến thể của 里 (lǐ)",
+      "in",
+      "inside"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "学校里有三百个学生。",
+        "en": "There are three hundred students in the school."
+      }
+    ]
+  },
+  {
+    "id": "21089b9777",
+    "word": "两",
+    "reading": "liǎng",
+    "romaji": "liang3",
+    "meanings": [
+      "hai",
+      "cả hai",
+      "một vài",
+      "two (for quantities)"
+    ],
+    "level": "HSK1",
+    "pos": "numeral",
+    "examples": [
+      {
+        "ja": "我有两个孩子。",
+        "en": "I have two children."
+      }
+    ]
+  },
+  {
+    "id": "51143c19f6",
+    "word": "零",
+    "reading": "líng",
+    "romaji": "ling2",
+    "meanings": [
+      "không",
+      "số không",
+      "ký hiệu không",
+      "zero"
+    ],
+    "level": "HSK1",
+    "pos": "numeral",
+    "examples": [
+      {
+        "ja": "现在十二点零五分。",
+        "en": "It is now five past twelve."
+      }
+    ]
+  },
+  {
+    "id": "93145eb457",
+    "word": "六",
+    "reading": "liù",
+    "romaji": "liu4",
+    "meanings": [
+      "sáu",
+      "6",
+      "six"
+    ],
+    "level": "HSK1",
+    "pos": "numeral",
+    "examples": [
+      {
+        "ja": "我早上六点起床。",
+        "en": "I get up at six in the morning."
+      }
+    ]
+  },
+  {
+    "id": "a886d8427c",
+    "word": "妈妈",
+    "reading": "māma",
+    "romaji": "ma1ma5",
+    "meanings": [
+      "mẹ",
+      "má",
+      "mother",
+      "mom"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我妈妈做的饭很好吃。",
+        "en": "The food my mom makes is very tasty."
+      }
+    ]
+  },
+  {
+    "id": "d0a1948275",
+    "word": "吗",
+    "reading": "ma",
+    "romaji": "ma5",
+    "meanings": [
+      "(thông tục) gì?",
+      "question particle"
+    ],
+    "level": "HSK1",
+    "pos": "particle",
+    "examples": [
+      {
+        "ja": "他是你的同学吗？",
+        "en": "Is he your classmate?"
+      }
+    ]
+  },
+  {
+    "id": "9d273faf82",
+    "word": "买",
+    "reading": "mǎi",
+    "romaji": "mai3",
+    "meanings": [
+      "mua",
+      "mua sắm",
+      "to buy"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "妈妈去买水果。",
+        "en": "Mom goes to buy fruit."
+      }
+    ]
+  },
+  {
+    "id": "64bfebba8d",
+    "word": "卖",
+    "reading": "mài",
+    "romaji": "mai4",
+    "meanings": [
+      "bán",
+      "phản bội",
+      "không tiếc công sức",
+      "to sell"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "超市卖水果和牛奶。",
+        "en": "The supermarket sells fruit and milk."
+      }
+    ]
+  },
+  {
+    "id": "7c2f13c5c7",
+    "word": "忙",
+    "reading": "máng",
+    "romaji": "mang2",
+    "meanings": [
+      "bận",
+      "vội vã",
+      "vội vàng",
+      "busy"
+    ],
+    "level": "HSK1",
+    "pos": "adjective,verb",
+    "examples": [
+      {
+        "ja": "这星期我很忙。",
+        "en": "I am very busy this week."
+      }
+    ]
+  },
+  {
+    "id": "0fbe1f2b6e",
+    "word": "猫",
+    "reading": "māo",
+    "romaji": "mao1",
+    "meanings": [
+      "mèo (LT: 只 (zhī))",
+      "(phương ngữ) trốn",
+      "(từ mượn) (thông tục) modem",
+      "cat"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "小猫在椅子上睡觉。",
+        "en": "The little cat is sleeping on the chair."
+      }
+    ]
+  },
+  {
+    "id": "5d9e91cd13",
+    "word": "没关系",
+    "reading": "méi guānxi",
+    "romaji": "mei2 guan1xi5",
+    "meanings": [
+      "không sao đâu",
+      "it doesn't matter",
+      "never mind"
+    ],
+    "level": "HSK1",
+    "pos": "",
+    "examples": [
+      {
+        "ja": "没关系，明天再说。",
+        "en": "It doesn't matter; let's talk about it tomorrow."
+      }
+    ]
+  },
+  {
+    "id": "b8d53a9b5b",
+    "word": "没事",
+    "reading": "méishì",
+    "romaji": "mei2shi4",
+    "meanings": [
+      "không quan trọng",
+      "không có gì",
+      "đừng bận tâm",
+      "it's nothing"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "没事，我的手机还在。",
+        "en": "It's fine; my phone is still here."
+      }
+    ]
+  },
+  {
+    "id": "42e6c5aed4",
+    "word": "没有",
+    "reading": "méiyǒu",
+    "romaji": "mei2you3",
+    "meanings": [
+      "không có",
+      "không tồn tại",
+      "chưa",
+      "to not have"
+    ],
+    "level": "HSK1",
+    "pos": "verb,adverb",
+    "examples": [
+      {
+        "ja": "学校里没有书店。",
+        "en": "There is no bookstore in the school."
+      }
+    ]
+  },
+  {
+    "id": "7ae1f9b703",
+    "word": "妹妹",
+    "reading": "mèimei",
+    "romaji": "mei4mei5",
+    "meanings": [
+      "em gái",
+      "phụ nữ trẻ",
+      "younger sister"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我妹妹今年五岁了。",
+        "en": "My younger sister is five years old this year."
+      }
+    ]
+  },
+  {
+    "id": "8f9a7470c3",
+    "word": "们",
+    "reading": "men",
+    "romaji": "men5",
+    "meanings": [
+      "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+      "plural suffix for people"
+    ],
+    "level": "HSK1",
+    "pos": "suffix",
+    "examples": [
+      {
+        "ja": "孩子们都很好。",
+        "en": "The children are all well."
+      }
+    ]
+  },
+  {
+    "id": "c98a15d088",
+    "word": "米饭",
+    "reading": "mǐfàn",
+    "romaji": "mi3fan4",
+    "meanings": [
+      "(cơm) đã nấu",
+      "cooked rice"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "米饭和面包都很好吃。",
+        "en": "Both rice and bread are very tasty."
+      }
+    ]
+  },
+  {
+    "id": "ab1b8db4c3",
+    "word": "面包",
+    "reading": "miànbāo",
+    "romaji": "mian4bao1",
+    "meanings": [
+      "bánh mì",
+      "bread"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "早饭我吃面包和鸡蛋。",
+        "en": "For breakfast I eat bread and eggs."
+      }
+    ]
+  },
+  {
+    "id": "d5c1e2fc7f",
+    "word": "面条儿",
+    "reading": "miàntiáor",
+    "romaji": "mian4tiao2r",
+    "meanings": [
+      "biến thể er hoá của 面条 (miàn tiáo)",
+      "noodles"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我喜欢吃面条儿。",
+        "en": "I like eating noodles."
+      }
+    ]
+  },
+  {
+    "id": "cf019cf836",
+    "word": "名字",
+    "reading": "míngzi",
+    "romaji": "ming2zi5",
+    "meanings": [
+      "tên (của người hoặc vật)",
+      "name"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我妹妹的名字很好听。",
+        "en": "My younger sister's name sounds very nice."
+      }
+    ]
+  },
+  {
+    "id": "27fe318633",
+    "word": "明年",
+    "reading": "míngnián",
+    "romaji": "ming2nian2",
+    "meanings": [
+      "năm sau",
+      "next year"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "明年我要去中国学习。",
+        "en": "Next year I am going to China to study."
+      }
+    ]
+  },
+  {
+    "id": "bb2f8c042e",
+    "word": "明天",
+    "reading": "míngtiān",
+    "romaji": "ming2tian1",
+    "meanings": [
+      "ngày mai",
+      "tomorrow"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "明天我要去书店。",
+        "en": "Tomorrow I am going to the bookstore."
+      }
+    ]
+  },
+  {
+    "id": "6f69e262e6",
+    "word": "哪",
+    "reading": "nǎ",
+    "romaji": "na3",
+    "meanings": [
+      "như thế nào",
+      "cái nào",
+      "which",
+      "what"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "你要买哪个杯子？",
+        "en": "Which cup do you want to buy?"
+      }
+    ]
+  },
+  {
+    "id": "9cf9f4765f",
+    "word": "哪个",
+    "reading": "nǎge",
+    "romaji": "na3ge5",
+    "meanings": [
+      "nào",
+      "ai",
+      "which one"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "哪个杯子是你的？",
+        "en": "Which cup is yours?"
+      }
+    ]
+  },
+  {
+    "id": "dfa1a00ae9",
+    "word": "哪里",
+    "reading": "nǎlǐ",
+    "romaji": "na3li3",
+    "meanings": [
+      "ở đâu?",
+      "một nơi nào đó",
+      "bất kỳ nơi nào",
+      "where (formal)"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "你要去哪里吃饭？",
+        "en": "Where are you going to eat?"
+      }
+    ]
+  },
+  {
+    "id": "135e31803f",
+    "word": "哪儿",
+    "reading": "nǎr",
+    "romaji": "na3r",
+    "meanings": [
+      "ở đâu?",
+      "bất cứ đâu",
+      "(dùng trong câu hỏi tu từ) làm sao có thể ...?",
+      "where (colloquial)"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "你的手机在哪儿？",
+        "en": "Where is your mobile phone?"
+      }
+    ]
+  },
+  {
+    "id": "c467631d8a",
+    "word": "哪些",
+    "reading": "nǎxiē",
+    "romaji": "na3xie1",
+    "meanings": [
+      "những cái nào?",
+      "ai?",
+      "gì?",
+      "which ones"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "哪些书是你的？",
+        "en": "Which books are yours?"
+      }
+    ]
+  },
+  {
+    "id": "50cac0ac6f",
+    "word": "那",
+    "reading": "nà",
+    "romaji": "na4",
+    "meanings": [
+      "họ Nā",
+      "that",
+      "then"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "那本书是我弟弟的。",
+        "en": "That book belongs to my younger brother."
+      }
+    ]
+  },
+  {
+    "id": "dacf75b961",
+    "word": "那边",
+    "reading": "nàbiān",
+    "romaji": "na4bian1",
+    "meanings": [
+      "đằng kia",
+      "ở đằng đó",
+      "over there"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "我的学校在那边。",
+        "en": "My school is over there."
+      }
+    ]
+  },
+  {
+    "id": "b4c3b8a2e5",
+    "word": "那个",
+    "reading": "nàge",
+    "romaji": "na4ge5",
+    "meanings": [
+      "cái đó",
+      "điều đó",
+      "cái kia (trái với cái này)",
+      "that one"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "那个苹果是我的。",
+        "en": "That apple is mine."
+      }
+    ]
+  },
+  {
+    "id": "c851576933",
+    "word": "那里",
+    "reading": "nàlǐ",
+    "romaji": "na4li3",
+    "meanings": [
+      "ở đó",
+      "there (formal)"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "那里有很多人。",
+        "en": "There are many people there."
+      }
+    ]
+  },
+  {
+    "id": "9e1d8d7623",
+    "word": "那儿",
+    "reading": "nàr",
+    "romaji": "na4r",
+    "meanings": [
+      "ở đó",
+      "there (colloquial)"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "你的电脑在那儿。",
+        "en": "Your computer is over there."
+      }
+    ]
+  },
+  {
+    "id": "344ca0f079",
+    "word": "那些",
+    "reading": "nàxiē",
+    "romaji": "na4xie1",
+    "meanings": [
+      "những cái đó",
+      "those"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "那些孩子是我的学生。",
+        "en": "Those children are my students."
+      }
+    ]
+  },
+  {
+    "id": "05d2fe46ce",
+    "word": "男",
+    "reading": "nán",
+    "romaji": "nan2",
+    "meanings": [
+      "nam",
+      "Nam tước, cấp thấp nhất trong năm cấp bậc quý tộc 五等爵位 (wǔ děng jué wèi)",
+      "male",
+      "man"
+    ],
+    "level": "HSK1",
+    "pos": "adjective",
+    "examples": [
+      {
+        "ja": "这个男学生是我的弟弟。",
+        "en": "This male student is my younger brother."
+      }
+    ]
+  },
+  {
+    "id": "1e4321867b",
+    "word": "男朋友",
+    "reading": "nánpéngyou",
+    "romaji": "nan2peng2you5",
+    "meanings": [
+      "bạn trai",
+      "boyfriend"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "她的男朋友会开车。",
+        "en": "Her boyfriend can drive."
+      }
+    ]
+  },
+  {
+    "id": "4471a81ecb",
+    "word": "呢",
+    "reading": "ne",
+    "romaji": "ne5",
+    "meanings": [
+      "trợ từ chỉ rằng câu hỏi được hỏi trước đó áp dụng cho từ đứng trước (\"Còn ...?\", \"Và ...?\")",
+      "trợ từ để hỏi về địa điểm (\"Ở đâu ...?\")",
+      "trợ từ biểu thị ngắt quãng, nhấn mạnh từ đứng trước và cho người nghe thời gian tiếp nhận (\"được không?\", \"bạn hiểu không?\")",
+      "particle for elliptical questions or ongoing action"
+    ],
+    "level": "HSK1",
+    "pos": "particle",
+    "examples": [
+      {
+        "ja": "你去超市，妈妈呢？",
+        "en": "You are going to the supermarket; what about Mom?"
+      }
+    ]
+  },
+  {
+    "id": "7b03c1d8f9",
+    "word": "能",
+    "reading": "néng",
+    "romaji": "neng2",
+    "meanings": [
+      "họ Néng",
+      "can",
+      "to be able to"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "今天我不能来上课。",
+        "en": "I cannot come to class today."
+      }
+    ]
+  },
+  {
+    "id": "e3e0306ebb",
+    "word": "你",
+    "reading": "nǐ",
+    "romaji": "ni3",
+    "meanings": [
+      "bạn (ngôi thứ hai thông dụng, khác với kính trọng 您 (nín))",
+      "you"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "你好，我们去看电影。",
+        "en": "Hello, let's go to the movies."
+      }
+    ]
+  },
+  {
+    "id": "b6ef5a0eb9",
+    "word": "你好",
+    "reading": "nǐ hǎo",
+    "romaji": "ni3 hao3",
+    "meanings": [
+      "xin chào",
+      "chào",
+      "hello"
+    ],
+    "level": "HSK1",
+    "pos": "",
+    "examples": [
+      {
+        "ja": "你好！很高兴认识你。",
+        "en": "Hello! I am very glad to meet you."
+      }
+    ]
+  },
+  {
+    "id": "5ddf61f3d4",
+    "word": "你们",
+    "reading": "nǐmen",
+    "romaji": "ni3men5",
+    "meanings": [
+      "các bạn (số nhiều)",
+      "you (plural)"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "你们明天几点来？",
+        "en": "What time are you all coming tomorrow?"
+      }
+    ]
+  },
+  {
+    "id": "89508755f0",
+    "word": "年",
+    "reading": "nián",
+    "romaji": "nian2",
+    "meanings": [
+      "họ Nián",
+      "year",
+      "measure for age"
+    ],
+    "level": "HSK1",
+    "pos": "noun,classifier",
+    "examples": [
+      {
+        "ja": "我学汉语学了三年。",
+        "en": "I have studied Chinese for three years."
+      }
+    ]
+  },
+  {
+    "id": "dfd33d5a81",
+    "word": "您",
+    "reading": "nín",
+    "romaji": "nin2",
+    "meanings": [
+      "bạn (kính trọng, trái với thân mật 你 (nǐ))",
+      "you (polite)"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "请问，您要买什么？",
+        "en": "Excuse me, what would you like to buy?"
+      }
+    ]
+  },
+  {
+    "id": "7a7aacef39",
+    "word": "牛奶",
+    "reading": "niúnǎi",
+    "romaji": "niu2nai3",
+    "meanings": [
+      "sữa bò",
+      "milk"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我早上喝牛奶，晚上喝茶。",
+        "en": "I drink milk in the morning and tea in the evening."
+      }
+    ]
+  },
+  {
+    "id": "ef3318affc",
+    "word": "女",
+    "reading": "nǚ",
+    "romaji": "nv3",
+    "meanings": [
+      "nữ",
+      "phụ nữ",
+      "con gái",
+      "female"
+    ],
+    "level": "HSK1",
+    "pos": "adjective",
+    "examples": [
+      {
+        "ja": "这个女学生是我的妹妹。",
+        "en": "This female student is my younger sister."
+      }
+    ]
+  },
+  {
+    "id": "736ee105ce",
+    "word": "女儿",
+    "reading": "nǚ’ér",
+    "romaji": "nv3’er2",
+    "meanings": [
+      "con gái",
+      "daughter"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我的女儿很喜欢唱歌。",
+        "en": "My daughter loves singing."
+      }
+    ]
+  },
+  {
+    "id": "66e912ed9f",
+    "word": "女朋友",
+    "reading": "nǚpéngyou",
+    "romaji": "nv3peng2you5",
+    "meanings": [
+      "bạn gái",
+      "girlfriend"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "他的女朋友会做饭。",
+        "en": "His girlfriend can cook."
+      }
+    ]
+  },
+  {
+    "id": "d09a243132",
+    "word": "女士",
+    "reading": "nǚshì",
+    "romaji": "nv3shi4",
+    "meanings": [
+      "quý bà",
+      "phu nhân",
+      "cô",
+      "lady"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "女士，请问您要买什么？",
+        "en": "Madam, may I ask what you would like to buy?"
+      }
+    ]
+  },
+  {
+    "id": "401b92888a",
+    "word": "朋友",
+    "reading": "péngyou",
+    "romaji": "peng2you5",
+    "meanings": [
+      "bạn",
+      "friend"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "他是我在中国认识的朋友。",
+        "en": "He is a friend I made in China."
+      }
+    ]
+  },
+  {
+    "id": "b3cdb826ee",
+    "word": "便宜",
+    "reading": "piányi",
+    "romaji": "pian2yi5",
+    "meanings": [
+      "thuận tiện",
+      "cheap",
+      "inexpensive"
+    ],
+    "level": "HSK1",
+    "pos": "adjective",
+    "examples": [
+      {
+        "ja": "这里的苹果很便宜。",
+        "en": "The apples here are very cheap."
+      }
+    ]
+  },
+  {
+    "id": "d6f2249eed",
+    "word": "漂亮",
+    "reading": "piàoliang",
+    "romaji": "piao4liang5",
+    "meanings": [
+      "xinh đẹp",
+      "pretty",
+      "beautiful"
+    ],
+    "level": "HSK1",
+    "pos": "adjective",
+    "examples": [
+      {
+        "ja": "她穿的这件衣服真漂亮。",
+        "en": "The clothes she is wearing are really pretty."
+      }
+    ]
+  },
+  {
+    "id": "9b6aba0861",
+    "word": "苹果",
+    "reading": "píngguǒ",
+    "romaji": "ping2guo3",
+    "meanings": [
+      "quả táo",
+      "apple"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我买了五个苹果。",
+        "en": "I bought five apples."
+      }
+    ]
+  },
+  {
+    "id": "5082a70a4f",
+    "word": "七",
+    "reading": "qī",
+    "romaji": "qi1",
+    "meanings": [
+      "bảy",
+      "7",
+      "seven"
+    ],
+    "level": "HSK1",
+    "pos": "numeral",
+    "examples": [
+      {
+        "ja": "他的儿子今年七岁了。",
+        "en": "His son is seven years old this year."
+      }
+    ]
+  },
+  {
+    "id": "e41f249cb7",
+    "word": "起床",
+    "reading": "qǐchuáng",
+    "romaji": "qi3chuang2",
+    "meanings": [
+      "thức dậy",
+      "to get up",
+      "to get out of bed"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我明天六点要起床。",
+        "en": "I have to get up at six tomorrow."
+      }
+    ]
+  },
+  {
+    "id": "1c220b0bb5",
+    "word": "千",
+    "reading": "qiān",
+    "romaji": "qian1",
+    "meanings": [
+      "một nghìn",
+      "thousand"
+    ],
+    "level": "HSK1",
+    "pos": "numeral",
+    "examples": [
+      {
+        "ja": "这本书有两千个汉字。",
+        "en": "This book has two thousand Chinese characters."
+      }
+    ]
+  },
+  {
+    "id": "8396793934",
+    "word": "前",
+    "reading": "qián",
+    "romaji": "qian2",
+    "meanings": [
+      "trước",
+      "phía trước",
+      "tiến lên",
+      "before"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "椅子在桌子前。",
+        "en": "The chair is in front of the table."
+      }
+    ]
+  },
+  {
+    "id": "c28688213d",
+    "word": "钱",
+    "reading": "qián",
+    "romaji": "qian2",
+    "meanings": [
+      "họ Qián",
+      "money"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "买这本书要多少钱？",
+        "en": "How much does this book cost?"
+      }
+    ]
+  },
+  {
+    "id": "e5468e000c",
+    "word": "请",
+    "reading": "qǐng",
+    "romaji": "qing3",
+    "meanings": [
+      "mời",
+      "mời mọc",
+      "xin (làm gì đó)",
+      "please"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "请他来我家吃饭。",
+        "en": "Invite him to my home for dinner."
+      }
+    ]
+  },
+  {
+    "id": "2f53c54e65",
+    "word": "请问",
+    "reading": "qǐngwèn",
+    "romaji": "qing3wen4",
+    "meanings": [
+      "xin lỗi, cho tôi hỏi...?",
+      "excuse me, may I ask"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "请问，学校在哪里？",
+        "en": "Excuse me, where is the school?"
+      }
+    ]
+  },
+  {
+    "id": "e9d31706db",
+    "word": "去",
+    "reading": "qù",
+    "romaji": "qu4",
+    "meanings": [
+      "đi",
+      "đi đến (một nơi)",
+      "(về thời gian, v.v.) trước",
+      "to go"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我下午去书店买书。",
+        "en": "In the afternoon I go to the bookstore to buy books."
+      }
+    ]
+  },
+  {
+    "id": "2994f53dd9",
+    "word": "去年",
+    "reading": "qùnián",
+    "romaji": "qu4nian2",
+    "meanings": [
+      "năm ngoái",
+      "last year"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "去年我来中国学习汉语。",
+        "en": "Last year I came to China to study Chinese."
+      }
+    ]
+  },
+  {
+    "id": "e09517448d",
+    "word": "热",
+    "reading": "rè",
+    "romaji": "re4",
+    "meanings": [
+      "hâm nóng",
+      "làm nóng",
+      "nóng (thời tiết)",
+      "hot"
+    ],
+    "level": "HSK1",
+    "pos": "adjective",
+    "examples": [
+      {
+        "ja": "茶很热，我很喜欢。",
+        "en": "The tea is very hot; I like it a lot."
+      }
+    ]
+  },
+  {
+    "id": "1672619592",
+    "word": "人",
+    "reading": "rén",
+    "romaji": "ren2",
+    "meanings": [
+      "người",
+      "person",
+      "people"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "超市里有很多人。",
+        "en": "There are many people in the supermarket."
+      }
+    ]
+  },
+  {
+    "id": "e847fc51db",
+    "word": "认识",
+    "reading": "rènshi",
+    "romaji": "ren4shi5",
+    "meanings": [
+      "biết",
+      "nhận ra",
+      "quen thuộc",
+      "to know (a person)"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "你认识我的老师吗？",
+        "en": "Do you know my teacher?"
+      }
+    ]
+  },
+  {
+    "id": "3af0958adb",
+    "word": "日",
+    "reading": "rì",
+    "romaji": "ri4",
+    "meanings": [
+      "mặt trời",
+      "ngày",
+      "ngày, ngày trong tháng",
+      "day"
+    ],
+    "level": "HSK1",
+    "pos": "classifier",
+    "examples": [
+      {
+        "ja": "今天是十月一日。",
+        "en": "Today is October 1st."
+      }
+    ]
+  },
+  {
+    "id": "0365a61c0c",
+    "word": "三",
+    "reading": "sān",
+    "romaji": "san1",
+    "meanings": [
+      "họ Sān",
+      "three"
+    ],
+    "level": "HSK1",
+    "pos": "numeral",
+    "examples": [
+      {
+        "ja": "我有三个好朋友。",
+        "en": "I have three good friends."
+      }
+    ]
+  },
+  {
+    "id": "9edb7207e4",
+    "word": "商店",
+    "reading": "shāngdiàn",
+    "romaji": "shang1dian4",
+    "meanings": [
+      "cửa hàng",
+      "shop",
+      "store"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我去商店买牛奶。",
+        "en": "I go to the shop to buy milk."
+      }
+    ]
+  },
+  {
+    "id": "3bd007bb5e",
+    "word": "上",
+    "reading": "shàng",
+    "romaji": "shang4",
+    "meanings": [
+      "dùng trong 上声 (shǎng shēng)",
+      "on",
+      "up",
+      "previous"
+    ],
+    "level": "HSK1",
+    "pos": "noun,verb",
+    "examples": [
+      {
+        "ja": "我的杯子在桌子上。",
+        "en": "My cup is on the table."
+      }
+    ]
+  },
+  {
+    "id": "2643cf8442",
+    "word": "上班",
+    "reading": "shàngbān",
+    "romaji": "shang4ban1",
+    "meanings": [
+      "đi làm",
+      "đi trực",
+      "bắt đầu làm việc",
+      "to go to work"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "他八点开车去上班。",
+        "en": "He drives to work at eight."
+      }
+    ]
+  },
+  {
+    "id": "8ff5aba21f",
+    "word": "上课",
+    "reading": "shàngkè",
+    "romaji": "shang4ke4",
+    "meanings": [
+      "đi học",
+      "tham dự lớp",
+      "học hoặc dạy một lớp",
+      "to have class"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我们八点半上课。",
+        "en": "We start class at half past eight."
+      }
+    ]
+  },
+  {
+    "id": "0300a36e78",
+    "word": "上午",
+    "reading": "shàngwǔ",
+    "romaji": "shang4wu3",
+    "meanings": [
+      "buổi sáng",
+      "morning (before noon)"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "上午我在家看书。",
+        "en": "In the morning I read at home."
+      }
+    ]
+  },
+  {
+    "id": "05a2d58dc7",
+    "word": "上学",
+    "reading": "shàngxué",
+    "romaji": "shang4xue2",
+    "meanings": [
+      "đi học",
+      "theo học",
+      "to go to school",
+      "to attend school"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "孩子们早上八点上学。",
+        "en": "The children go to school at eight in the morning."
+      }
+    ]
+  },
+  {
+    "id": "a914667122",
+    "word": "少",
+    "reading": "shǎo",
+    "romaji": "shao3",
+    "meanings": [
+      "ít",
+      "hơn",
+      "thiếu",
+      "few"
+    ],
+    "level": "HSK1",
+    "pos": "adjective,verb",
+    "examples": [
+      {
+        "ja": "今天来上课的人很少。",
+        "en": "Few people came to class today."
+      }
+    ]
+  },
+  {
+    "id": "2e5c3c1aab",
+    "word": "谁",
+    "reading": "shéi/shuí",
+    "romaji": "shei2/shuí",
+    "meanings": [
+      "ai",
+      "cũng đọc là shuí",
+      "who",
+      "whom"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "谁的杯子在桌子上？",
+        "en": "Whose cup is on the table?"
+      }
+    ]
+  },
+  {
+    "id": "ec6b66e212",
+    "word": "什么",
+    "reading": "shénme",
+    "romaji": "shen2me5",
+    "meanings": [
+      "gì?",
+      "điều gì đó",
+      "what"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "你晚饭想吃什么？",
+        "en": "What do you want to eat for dinner?"
+      }
+    ]
+  },
+  {
+    "id": "552c10bab2",
+    "word": "生病",
+    "reading": "shēngbìng",
+    "romaji": "sheng1bing4",
+    "meanings": [
+      "bị ốm",
+      "to fall ill",
+      "to be ill"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "他生病了，今天不能上课。",
+        "en": "He is ill and cannot have class today."
+      }
+    ]
+  },
+  {
+    "id": "166b66b609",
+    "word": "十",
+    "reading": "shí",
+    "romaji": "shi2",
+    "meanings": [
+      "mười",
+      "10",
+      "ten"
+    ],
+    "level": "HSK1",
+    "pos": "numeral",
+    "examples": [
+      {
+        "ja": "我买了十件衣服。",
+        "en": "I bought ten pieces of clothing."
+      }
+    ]
+  },
+  {
+    "id": "d7bae7bfc6",
+    "word": "时候",
+    "reading": "shíhou",
+    "romaji": "shi2hou5",
+    "meanings": [
+      "thời gian",
+      "khoảng thời gian",
+      "khoảnh khắc",
+      "time"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "上课的时候不能吃东西。",
+        "en": "You cannot eat during class."
+      }
+    ]
+  },
+  {
+    "id": "cf549f2e91",
+    "word": "时间",
+    "reading": "shíjiān",
+    "romaji": "shi2jian1",
+    "meanings": [
+      "(khái niệm) thời gian",
+      "(khoảng thời gian)",
+      "(thời điểm) thời gian",
+      "time"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我没有时间看电视。",
+        "en": "I have no time to watch TV."
+      }
+    ]
+  },
+  {
+    "id": "39fe6aed99",
+    "word": "事",
+    "reading": "shì",
+    "romaji": "shi4",
+    "meanings": [
+      "sự việc",
+      "điều",
+      "mục",
+      "matter"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我有事，不能来。",
+        "en": "I have something on and cannot come."
+      }
+    ]
+  },
+  {
+    "id": "450b458151",
+    "word": "是",
+    "reading": "shì",
+    "romaji": "shi4",
+    "meanings": [
+      "là (chỉ theo sau bởi danh từ)",
+      "đúng",
+      "sự thừa nhận tôn kính một mệnh lệnh: rất tốt",
+      "to be"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我的老师是中国人。",
+        "en": "My teacher is Chinese."
+      }
+    ]
+  },
+  {
+    "id": "abe5196ff5",
+    "word": "手机",
+    "reading": "shǒujī",
+    "romaji": "shou3ji1",
+    "meanings": [
+      "điện thoại di động",
+      "mobile phone"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我的手机不见了。",
+        "en": "My mobile phone is missing."
+      }
+    ]
+  },
+  {
+    "id": "84ba1fe072",
+    "word": "书",
+    "reading": "shū",
+    "romaji": "shu1",
+    "meanings": [
+      "viết tắt của 书经 (Shū jīng)",
+      "book"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我想买这本汉语书。",
+        "en": "I want to buy this Chinese textbook."
+      }
+    ]
+  },
+  {
+    "id": "bd528d9a52",
+    "word": "书店",
+    "reading": "shūdiàn",
+    "romaji": "shu1dian4",
+    "meanings": [
+      "nhà sách",
+      "bookstore"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我想去书店买汉语书。",
+        "en": "I want to go to the bookstore to buy a Chinese book."
+      }
+    ]
+  },
+  {
+    "id": "2c071d9ee3",
+    "word": "水",
+    "reading": "shuǐ",
+    "romaji": "shui3",
+    "meanings": [
+      "họ Shuǐ",
+      "water"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "没有水，我们不能做饭。",
+        "en": "Without water we cannot cook."
+      }
+    ]
+  },
+  {
+    "id": "ac218ec39c",
+    "word": "水果",
+    "reading": "shuǐguǒ",
+    "romaji": "shui3guo3",
+    "meanings": [
+      "trái cây",
+      "fruit"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "妈妈买了很多水果。",
+        "en": "Mom bought a lot of fruit."
+      }
+    ]
+  },
+  {
+    "id": "be8d6fd653",
+    "word": "睡",
+    "reading": "shuì",
+    "romaji": "shui4",
+    "meanings": [
+      "ngủ",
+      "nằm xuống",
+      "to sleep"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "孩子睡了八个小时。",
+        "en": "The child slept for eight hours."
+      }
+    ]
+  },
+  {
+    "id": "a607d96eea",
+    "word": "睡觉",
+    "reading": "shuìjiào",
+    "romaji": "shui4jiao4",
+    "meanings": [
+      "đi ngủ",
+      "ngủ",
+      "to sleep",
+      "to go to bed"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我晚上十点睡觉。",
+        "en": "I go to bed at ten in the evening."
+      }
+    ]
+  },
+  {
+    "id": "340b7c1a04",
+    "word": "说",
+    "reading": "shuō",
+    "romaji": "shuo1",
+    "meanings": [
+      "thuyết phục",
+      "to say",
+      "to speak"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "他说的汉语很好听。",
+        "en": "The Chinese he speaks sounds very nice."
+      }
+    ]
+  },
+  {
+    "id": "1a8e654de1",
+    "word": "说话",
+    "reading": "shuōhuà",
+    "romaji": "shuo1hua4",
+    "meanings": [
+      "nói",
+      "trò chuyện",
+      "buôn chuyện",
+      "to speak"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "上课的时候不要说话。",
+        "en": "Do not talk during class."
+      }
+    ]
+  },
+  {
+    "id": "5d042878d0",
+    "word": "四",
+    "reading": "sì",
+    "romaji": "si4",
+    "meanings": [
+      "bốn",
+      "4",
+      "four"
+    ],
+    "level": "HSK1",
+    "pos": "numeral",
+    "examples": [
+      {
+        "ja": "桌子上有四个苹果。",
+        "en": "There are four apples on the table."
+      }
+    ]
+  },
+  {
+    "id": "67d8ea9786",
+    "word": "岁",
+    "reading": "suì",
+    "romaji": "sui4",
+    "meanings": [
+      "biến thể của 岁 (suì), năm",
+      "tuổi",
+      "year (of age)"
+    ],
+    "level": "HSK1",
+    "pos": "classifier",
+    "examples": [
+      {
+        "ja": "我今年二十岁了。",
+        "en": "I am twenty years old this year."
+      }
+    ]
+  },
+  {
+    "id": "5a6bd38682",
+    "word": "他",
+    "reading": "tā",
+    "romaji": "ta1",
+    "meanings": [
+      "anh ấy",
+      "(dùng trước tên ai đó để nhấn mạnh)",
+      "(dùng như một tân ngữ không có nghĩa)",
+      "he"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "他是我的汉语老师。",
+        "en": "He is my Chinese teacher."
+      }
+    ]
+  },
+  {
+    "id": "7784f2a241",
+    "word": "他们",
+    "reading": "tāmen",
+    "romaji": "ta1men5",
+    "meanings": [
+      "họ",
+      "they",
+      "them"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "他们都是我的同学。",
+        "en": "They are all my classmates."
+      }
+    ]
+  },
+  {
+    "id": "5330304c71",
+    "word": "它",
+    "reading": "tā",
+    "romaji": "ta1",
+    "meanings": [
+      "nó",
+      "it (for things and animals)"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "那只狗是我的，它很小。",
+        "en": "That dog is mine; it is very small."
+      }
+    ]
+  },
+  {
+    "id": "c3168dadf2",
+    "word": "它们",
+    "reading": "tāmen",
+    "romaji": "ta1men5",
+    "meanings": [
+      "chúng",
+      "they (for things and animals)"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "这些苹果很大，它们很便宜。",
+        "en": "These apples are big; they are very cheap."
+      }
+    ]
+  },
+  {
+    "id": "41674ce36e",
+    "word": "她",
+    "reading": "tā",
+    "romaji": "ta1",
+    "meanings": [
+      "cô ấy",
+      "she",
+      "her"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "她是我的妹妹。",
+        "en": "She is my younger sister."
+      }
+    ]
+  },
+  {
+    "id": "96444d712f",
+    "word": "她们",
+    "reading": "tāmen",
+    "romaji": "ta1men5",
+    "meanings": [
+      "họ",
+      "they (for women)"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "她们是我的姐姐和妹妹。",
+        "en": "They are my older sister and younger sister."
+      }
+    ]
+  },
+  {
+    "id": "8f047ca673",
+    "word": "太",
+    "reading": "tài",
+    "romaji": "tai4",
+    "meanings": [
+      "cao nhất",
+      "vĩ đại",
+      "quá (nhiều)",
+      "too"
+    ],
+    "level": "HSK1",
+    "pos": "adverb",
+    "examples": [
+      {
+        "ja": "这个苹果太贵了。",
+        "en": "This apple is too expensive."
+      }
+    ]
+  },
+  {
+    "id": "cddb18c876",
+    "word": "天",
+    "reading": "tiān",
+    "romaji": "tian1",
+    "meanings": [
+      "ngày",
+      "trời",
+      "thượng đế",
+      "day"
+    ],
+    "level": "HSK1",
+    "pos": "noun,classifier",
+    "examples": [
+      {
+        "ja": "他在中国住了三天。",
+        "en": "He stayed in China for three days."
+      }
+    ]
+  },
+  {
+    "id": "b276295e89",
+    "word": "天气",
+    "reading": "tiānqì",
+    "romaji": "tian1qi4",
+    "meanings": [
+      "thời tiết",
+      "weather"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "今天天气不冷不热。",
+        "en": "The weather today is neither cold nor hot."
+      }
+    ]
+  },
+  {
+    "id": "55c500df1e",
+    "word": "听",
+    "reading": "tīng",
+    "romaji": "ting1",
+    "meanings": [
+      "cười (cổ đại)",
+      "to listen",
+      "to hear"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我喜欢听汉语歌。",
+        "en": "I like listening to Chinese songs."
+      }
+    ]
+  },
+  {
+    "id": "bcdec70104",
+    "word": "听见",
+    "reading": "tīngjiàn",
+    "romaji": "ting1jian4",
+    "meanings": [
+      "nghe thấy",
+      "to hear"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我听见他在唱歌。",
+        "en": "I heard him singing."
+      }
+    ]
+  },
+  {
+    "id": "4ffc786a29",
+    "word": "同学",
+    "reading": "tóngxué",
+    "romaji": "tong2xue2",
+    "meanings": [
+      "học cùng trường",
+      "bạn học",
+      "bạn cùng lớp",
+      "classmate"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我的同学都很会唱歌。",
+        "en": "All my classmates sing very well."
+      }
+    ]
+  },
+  {
+    "id": "c6d2643b05",
+    "word": "外",
+    "reading": "wài",
+    "romaji": "wai4",
+    "meanings": [
+      "bên ngoài",
+      "thêm vào",
+      "ngoại",
+      "outside"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "他们都是外国人。",
+        "en": "They are all foreigners."
+      }
+    ]
+  },
+  {
+    "id": "57db21957a",
+    "word": "外边",
+    "reading": "wàibian",
+    "romaji": "wai4bian5",
+    "meanings": [
+      "bên ngoài",
+      "bề mặt ngoài",
+      "nước ngoài",
+      "outside"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "外边下雪了，很冷。",
+        "en": "It is snowing outside; it's very cold."
+      }
+    ]
+  },
+  {
+    "id": "b3079e0758",
+    "word": "玩",
+    "reading": "wán",
+    "romaji": "wan2",
+    "meanings": [
+      "chơi",
+      "vui đùa",
+      "bỡn cợt",
+      "to play"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "孩子们喜欢玩。",
+        "en": "The children like to play."
+      }
+    ]
+  },
+  {
+    "id": "10acefd167",
+    "word": "晚",
+    "reading": "wǎn",
+    "romaji": "wan3",
+    "meanings": [
+      "buổi tối",
+      "đêm",
+      "muộn",
+      "late"
+    ],
+    "level": "HSK1",
+    "pos": "adjective",
+    "examples": [
+      {
+        "ja": "他今天来晚了。",
+        "en": "He came late today."
+      }
+    ]
+  },
+  {
+    "id": "9579a586e3",
+    "word": "晚饭",
+    "reading": "wǎnfàn",
+    "romaji": "wan3fan4",
+    "meanings": [
+      "bữa tối",
+      "cơm tối",
+      "bữa ăn tối",
+      "dinner"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "晚饭我们吃米饭和鸡蛋。",
+        "en": "For dinner we eat rice and eggs."
+      }
+    ]
+  },
+  {
+    "id": "731eddcd21",
+    "word": "晚上",
+    "reading": "wǎnshang",
+    "romaji": "wan3shang5",
+    "meanings": [
+      "buổi tối",
+      "đêm",
+      "vào buổi tối",
+      "evening"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "晚上我和妈妈喝茶。",
+        "en": "In the evening I drink tea with my mom."
+      }
+    ]
+  },
+  {
+    "id": "27c57e234f",
+    "word": "喂",
+    "reading": "wèi",
+    "romaji": "wei4",
+    "meanings": [
+      "a lô (khi trả lời điện thoại)",
+      "hello (on the phone)",
+      "to feed"
+    ],
+    "level": "HSK1",
+    "pos": "interjection",
+    "examples": [
+      {
+        "ja": "喂，你妈妈在家吗？",
+        "en": "Hello, is your mom at home?"
+      }
+    ]
+  },
+  {
+    "id": "89b8b3461b",
+    "word": "问",
+    "reading": "wèn",
+    "romaji": "wen4",
+    "meanings": [
+      "hỏi",
+      "to ask"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我去问我的老师。",
+        "en": "I go to ask my teacher."
+      }
+    ]
+  },
+  {
+    "id": "e0da809d95",
+    "word": "问题",
+    "reading": "wèntí",
+    "romaji": "wen4ti2",
+    "meanings": [
+      "câu hỏi",
+      "vấn đề",
+      "chủ đề",
+      "question"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "这个问题很好。",
+        "en": "This is a very good question."
+      }
+    ]
+  },
+  {
+    "id": "b0ce575152",
+    "word": "我",
+    "reading": "wǒ",
+    "romaji": "wo3",
+    "meanings": [
+      "tôi",
+      "I",
+      "me"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "我很喜欢学汉语。",
+        "en": "I really like learning Chinese."
+      }
+    ]
+  },
+  {
+    "id": "5306580fa2",
+    "word": "我们",
+    "reading": "wǒmen",
+    "romaji": "wo3men5",
+    "meanings": [
+      "chúng tôi",
+      "we",
+      "us"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "我们星期日去看电影。",
+        "en": "We go to the movies on Sundays."
+      }
+    ]
+  },
+  {
+    "id": "502508808a",
+    "word": "五",
+    "reading": "wǔ",
+    "romaji": "wu3",
+    "meanings": [
+      "năm",
+      "5",
+      "five"
+    ],
+    "level": "HSK1",
+    "pos": "numeral",
+    "examples": [
+      {
+        "ja": "我有五本汉语书。",
+        "en": "I have five Chinese books."
+      }
+    ]
+  },
+  {
+    "id": "a313e02f72",
+    "word": "午饭",
+    "reading": "wǔfàn",
+    "romaji": "wu3fan4",
+    "meanings": [
+      "bữa trưa",
+      "lunch"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "中午我和爸爸吃午饭。",
+        "en": "At noon I have lunch with my dad."
+      }
+    ]
+  },
+  {
+    "id": "3a1cb2411f",
+    "word": "喜欢",
+    "reading": "xǐhuan",
+    "romaji": "xi3huan5",
+    "meanings": [
+      "thích",
+      "to like",
+      "to be fond of"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "孩子们都很喜欢猫。",
+        "en": "The children all like cats very much."
+      }
+    ]
+  },
+  {
+    "id": "7bd90a43b0",
+    "word": "下",
+    "reading": "xià",
+    "romaji": "xia4",
+    "meanings": [
+      "xuống",
+      "hướng xuống",
+      "dưới",
+      "down"
+    ],
+    "level": "HSK1",
+    "pos": "noun,verb,classifier",
+    "examples": [
+      {
+        "ja": "桌子下有一只猫。",
+        "en": "There is a cat under the table."
+      }
+    ]
+  },
+  {
+    "id": "52d57d31a6",
+    "word": "下班",
+    "reading": "xiàbān",
+    "romaji": "xia4ban1",
+    "meanings": [
+      "tan làm",
+      "tan ca",
+      "to finish work",
+      "to get off work"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我爸爸六点下班回家。",
+        "en": "My dad gets off work and comes home at six."
+      }
+    ]
+  },
+  {
+    "id": "2c2ec4488b",
+    "word": "下课",
+    "reading": "xiàkè",
+    "romaji": "xia4ke4",
+    "meanings": [
+      "tan học",
+      "ra khỏi lớp",
+      "(nghĩa bóng) (đặc biệt là huấn luyện viên thể thao) bị sa thải",
+      "to finish class"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "下课了，我们去吃饭吧。",
+        "en": "Class is over; let's go eat."
+      }
+    ]
+  },
+  {
+    "id": "edff4bcea0",
+    "word": "下午",
+    "reading": "xiàwǔ",
+    "romaji": "xia4wu3",
+    "meanings": [
+      "buổi chiều",
+      "p.m.",
+      "afternoon"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "下午三点我去超市。",
+        "en": "I go to the supermarket at three in the afternoon."
+      }
+    ]
+  },
+  {
+    "id": "29bf031dda",
+    "word": "下雨",
+    "reading": "xià yǔ",
+    "romaji": "xia4 yu3",
+    "meanings": [
+      "trời mưa",
+      "to rain"
+    ],
+    "level": "HSK1",
+    "pos": "",
+    "examples": [
+      {
+        "ja": "今天下午会下雨吗？",
+        "en": "Will it rain this afternoon?"
+      }
+    ]
+  },
+  {
+    "id": "51a799a87e",
+    "word": "先生",
+    "reading": "xiānsheng",
+    "romaji": "xian1sheng5",
+    "meanings": [
+      "giáo viên",
+      "quý ông",
+      "chồng",
+      "mister"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "先生，你要买什么？",
+        "en": "Sir, what would you like to buy?"
+      }
+    ]
+  },
+  {
+    "id": "c652862817",
+    "word": "现在",
+    "reading": "xiànzài",
+    "romaji": "xian4zai4",
+    "meanings": [
+      "bây giờ",
+      "hiện tại",
+      "lúc này",
+      "now"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "现在是上课时间。",
+        "en": "It is class time now."
+      }
+    ]
+  },
+  {
+    "id": "2d7f778cf2",
+    "word": "想",
+    "reading": "xiǎng",
+    "romaji": "xiang3",
+    "meanings": [
+      "nghĩ (về)",
+      "nghĩ đến",
+      "nghĩ (rằng)",
+      "to want"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我很想我的家人。",
+        "en": "I really miss my family."
+      }
+    ]
+  },
+  {
+    "id": "b677c8f6a4",
+    "word": "小",
+    "reading": "xiǎo",
+    "romaji": "xiao3",
+    "meanings": [
+      "nhỏ",
+      "bé",
+      "một vài",
+      "small"
+    ],
+    "level": "HSK1",
+    "pos": "adjective,prefix",
+    "examples": [
+      {
+        "ja": "这个房间太小了。",
+        "en": "This room is too small."
+      }
+    ]
+  },
+  {
+    "id": "bcea66a856",
+    "word": "小朋友",
+    "reading": "xiǎopéngyǒu",
+    "romaji": "xiao3peng2you3",
+    "meanings": [
+      "trẻ em",
+      "child (form of address)",
+      "little friend"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "小朋友们在唱歌。",
+        "en": "The children are singing."
+      }
+    ]
+  },
+  {
+    "id": "ac21ad7e18",
+    "word": "小时",
+    "reading": "xiǎoshí",
+    "romaji": "xiao3shi2",
+    "meanings": [
+      "giờ",
+      "hour"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "课有两个小时。",
+        "en": "The class lasts two hours."
+      }
+    ]
+  },
+  {
+    "id": "7373d85471",
+    "word": "小学",
+    "reading": "xiǎoxué",
+    "romaji": "xiao3xue2",
+    "meanings": [
+      "trường tiểu học",
+      "primary school",
+      "elementary school"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我的孩子在小学上学。",
+        "en": "My child goes to primary school."
+      }
+    ]
+  },
+  {
+    "id": "7a12b28d5f",
+    "word": "小学生",
+    "reading": "xiǎoxuéshēng",
+    "romaji": "xiao3xue2sheng1",
+    "meanings": [
+      "học sinh tiểu học",
+      "trẻ em đi học",
+      "(nghĩa bóng) người mới bắt đầu",
+      "primary school student"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "小学生们都在学校。",
+        "en": "The primary school students are all at school."
+      }
+    ]
+  },
+  {
+    "id": "da50becff5",
+    "word": "些",
+    "reading": "xiē",
+    "romaji": "xie1",
+    "meanings": [
+      "lượng từ chỉ số lượng nhỏ lớn hơn 1: một ít, một vài, một số",
+      "some",
+      "a few (measure)"
+    ],
+    "level": "HSK1",
+    "pos": "classifier",
+    "examples": [
+      {
+        "ja": "我想买一些水果。",
+        "en": "I want to buy some fruit."
+      }
+    ]
+  },
+  {
+    "id": "b1ff91b69a",
+    "word": "写",
+    "reading": "xiě",
+    "romaji": "xie3",
+    "meanings": [
+      "viết",
+      "to write"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "请写你的名字。",
+        "en": "Please write your name."
+      }
+    ]
+  },
+  {
+    "id": "87c46c6dc6",
+    "word": "谢谢",
+    "reading": "xièxie",
+    "romaji": "xie4xie5",
+    "meanings": [
+      "cảm ơn",
+      "cảm ơn bạn",
+      "thank you",
+      "thanks"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "谢谢你的苹果。",
+        "en": "Thank you for the apple."
+      }
+    ]
+  },
+  {
+    "id": "7855a79faa",
+    "word": "新",
+    "reading": "xīn",
+    "romaji": "xin1",
+    "meanings": [
+      "viết tắt của Tân Cương 新疆 (Xin1jiang1)",
+      "viết tắt của Singapore 新加坡 (Xin1jia1po1)",
+      "họ Xīn",
+      "new"
+    ],
+    "level": "HSK1",
+    "pos": "adjective",
+    "examples": [
+      {
+        "ja": "这是一本新汉语书。",
+        "en": "This is a new Chinese textbook."
+      }
+    ]
+  },
+  {
+    "id": "140ac6499e",
+    "word": "星期",
+    "reading": "xīngqī",
+    "romaji": "xing1qi1",
+    "meanings": [
+      "tuần",
+      "ngày trong tuần",
+      "Chủ nhật",
+      "week"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "这个星期我很忙。",
+        "en": "I am very busy this week."
+      }
+    ]
+  },
+  {
+    "id": "3742eacb93",
+    "word": "星期日",
+    "reading": "xīngqīrì",
+    "romaji": "xing1qi1ri4",
+    "meanings": [
+      "chủ nhật",
+      "Sunday"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "星期日我不去学校。",
+        "en": "On Sundays I do not go to school."
+      }
+    ]
+  },
+  {
+    "id": "57e62f9afe",
+    "word": "星期天",
+    "reading": "xīngqītiān",
+    "romaji": "xing1qi1tian1",
+    "meanings": [
+      "Chủ Nhật",
+      "Sunday (colloquial)"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "星期天我们不去上班。",
+        "en": "We do not go to work on Sundays."
+      }
+    ]
+  },
+  {
+    "id": "27c9b81266",
+    "word": "休息",
+    "reading": "xiūxi",
+    "romaji": "xiu1xi5",
+    "meanings": [
+      "nghỉ",
+      "nghỉ ngơi",
+      "to rest",
+      "to take a break"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "工作两个小时，休息十分钟。",
+        "en": "Work for two hours, then rest for ten minutes."
+      }
+    ]
+  },
+  {
+    "id": "cfcd87817f",
+    "word": "学",
+    "reading": "xué",
+    "romaji": "xue2",
+    "meanings": [
+      "học",
+      "học tập",
+      "bắt chước",
+      "to learn"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我想学做中国菜。",
+        "en": "I want to learn to cook Chinese food."
+      }
+    ]
+  },
+  {
+    "id": "7439b17118",
+    "word": "学生",
+    "reading": "xuéshēng",
+    "romaji": "xue2sheng1",
+    "meanings": [
+      "học sinh",
+      "trẻ đi học",
+      "student"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我们学校有五百个学生。",
+        "en": "Our school has five hundred students."
+      }
+    ]
+  },
+  {
+    "id": "5daf31a1d4",
+    "word": "学习",
+    "reading": "xuéxí",
+    "romaji": "xue2xi2",
+    "meanings": [
+      "học",
+      "tìm hiểu",
+      "to study",
+      "to learn"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我们学习汉语。",
+        "en": "We study Chinese."
+      }
+    ]
+  },
+  {
+    "id": "68c4aec6a3",
+    "word": "学校",
+    "reading": "xuéxiào",
+    "romaji": "xue2xiao4",
+    "meanings": [
+      "trường học",
+      "school"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我们的学校很大很漂亮。",
+        "en": "Our school is big and beautiful."
+      }
+    ]
+  },
+  {
+    "id": "77bd605472",
+    "word": "雪",
+    "reading": "xuě",
+    "romaji": "xue3",
+    "meanings": [
+      "họ Xuě",
+      "snow"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "外边的雪很大。",
+        "en": "The snow outside is very heavy."
+      }
+    ]
+  },
+  {
+    "id": "f2e00db9b8",
+    "word": "要",
+    "reading": "yào",
+    "romaji": "yao4",
+    "meanings": [
+      "(hình thức kết hợp) yêu cầu",
+      "to want",
+      "to be going to",
+      "need"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "明天我要去买水果。",
+        "en": "Tomorrow I am going to buy fruit."
+      }
+    ]
+  },
+  {
+    "id": "3edf070293",
+    "word": "也",
+    "reading": "yě",
+    "romaji": "ye3",
+    "meanings": [
+      "họ Yě",
+      "also",
+      "too"
+    ],
+    "level": "HSK1",
+    "pos": "adverb",
+    "examples": [
+      {
+        "ja": "他也喜欢看中国电影。",
+        "en": "He also likes watching Chinese movies."
+      }
+    ]
+  },
+  {
+    "id": "156469d7a7",
+    "word": "一",
+    "reading": "yī",
+    "romaji": "yi1",
+    "meanings": [
+      "một",
+      "đơn",
+      "một cái (mạo từ)",
+      "one"
+    ],
+    "level": "HSK1",
+    "pos": "numeral",
+    "examples": [
+      {
+        "ja": "他有一个中国朋友。",
+        "en": "He has a Chinese friend."
+      }
+    ]
+  },
+  {
+    "id": "82e9e0546e",
+    "word": "一半",
+    "reading": "yíbàn",
+    "romaji": "yi2ban4",
+    "meanings": [
+      "một nửa",
+      "half (of something)"
+    ],
+    "level": "HSK1",
+    "pos": "numeral",
+    "examples": [
+      {
+        "ja": "我吃了一半米饭。",
+        "en": "I ate half of the rice."
+      }
+    ]
+  },
+  {
+    "id": "89ff547a37",
+    "word": "一点儿",
+    "reading": "yìdiǎnr",
+    "romaji": "yi4dian3r",
+    "meanings": [
+      "biến thể er hoá của 一点 (yī diǎn)",
+      "a little",
+      "a bit"
+    ],
+    "level": "HSK1",
+    "pos": "numeral-classifier",
+    "examples": [
+      {
+        "ja": "请再给我一点儿米饭。",
+        "en": "Please give me a little more rice."
+      }
+    ]
+  },
+  {
+    "id": "e686bb69d0",
+    "word": "一下",
+    "reading": "yíxià",
+    "romaji": "yi2xia4",
+    "meanings": [
+      "(dùng sau động từ) thử xem",
+      "làm (gì đó một chút để thử)",
+      "một lần",
+      "once"
+    ],
+    "level": "HSK1",
+    "pos": "numeral-classifier",
+    "examples": [
+      {
+        "ja": "我看一下你的手机。",
+        "en": "Let me take a quick look at your phone."
+      }
+    ]
+  },
+  {
+    "id": "b40e002fc4",
+    "word": "一些",
+    "reading": "yìxiē",
+    "romaji": "yi4xie1",
+    "meanings": [
+      "một số",
+      "một vài",
+      "một ít",
+      "some"
+    ],
+    "level": "HSK1",
+    "pos": "numeral-classifier",
+    "examples": [
+      {
+        "ja": "我想问一些问题。",
+        "en": "I want to ask some questions."
+      }
+    ]
+  },
+  {
+    "id": "f986c04c36",
+    "word": "衣服",
+    "reading": "yīfu",
+    "romaji": "yi1fu5",
+    "meanings": [
+      "quần áo",
+      "clothes",
+      "clothing"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "天冷了，要多穿衣服。",
+        "en": "It's getting cold; wear more clothes."
+      }
+    ]
+  },
+  {
+    "id": "86769b4e21",
+    "word": "医生",
+    "reading": "yīshēng",
+    "romaji": "yi1sheng1",
+    "meanings": [
+      "bác sĩ",
+      "doctor"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "他想去医院看医生。",
+        "en": "He wants to go to the hospital to see a doctor."
+      }
+    ]
+  },
+  {
+    "id": "dcfb36aaca",
+    "word": "医院",
+    "reading": "yīyuàn",
+    "romaji": "yi1yuan4",
+    "meanings": [
+      "bệnh viện",
+      "hospital"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "医院里人很多。",
+        "en": "There are many people in the hospital."
+      }
+    ]
+  },
+  {
+    "id": "4ddaeec6ab",
+    "word": "椅子",
+    "reading": "yǐzi",
+    "romaji": "yi3zi5",
+    "meanings": [
+      "ghế",
+      "chair"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "椅子上有我的衣服。",
+        "en": "My clothes are on the chair."
+      }
+    ]
+  },
+  {
+    "id": "2b0dd57797",
+    "word": "有",
+    "reading": "yǒu",
+    "romaji": "you3",
+    "meanings": [
+      "có",
+      "(dạng kết hợp) có",
+      "to have",
+      "there is/are"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我有一个问题。",
+        "en": "I have a question."
+      }
+    ]
+  },
+  {
+    "id": "bcc29171e2",
+    "word": "有的",
+    "reading": "yǒude",
+    "romaji": "you3de5",
+    "meanings": [
+      "(có) một số (người...)",
+      "một số (tồn tại)",
+      "some (people or things)"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "有的人喜欢喝茶。",
+        "en": "Some people like drinking tea."
+      }
+    ]
+  },
+  {
+    "id": "99f64de3f8",
+    "word": "有点儿",
+    "reading": "yǒudiǎnr",
+    "romaji": "you3dian3r",
+    "meanings": [
+      "hơi",
+      "một chút",
+      "phần nào",
+      "a bit"
+    ],
+    "level": "HSK1",
+    "pos": "adverb",
+    "examples": [
+      {
+        "ja": "今天有点儿冷。",
+        "en": "It is a bit cold today."
+      }
+    ]
+  },
+  {
+    "id": "d5c080396d",
+    "word": "有些",
+    "reading": "yǒuxiē",
+    "romaji": "you3xie1",
+    "meanings": [
+      "một số",
+      "hơi",
+      "some",
+      "somewhat"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "有些人不喜欢下雨天。",
+        "en": "Some people do not like rainy days."
+      }
+    ]
+  },
+  {
+    "id": "5f1e3cf171",
+    "word": "雨",
+    "reading": "yǔ",
+    "romaji": "yu3",
+    "meanings": [
+      "mưa",
+      "rain"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "下雨了，我不能去学校。",
+        "en": "It is raining; I cannot go to school."
+      }
+    ]
+  },
+  {
+    "id": "5345f838b9",
+    "word": "元",
+    "reading": "yuán",
+    "romaji": "yuan2",
+    "meanings": [
+      "họ Yuán",
+      "triều Nguyên (1279-1368)",
+      "yuan (Chinese currency unit)"
+    ],
+    "level": "HSK1",
+    "pos": "classifier",
+    "examples": [
+      {
+        "ja": "这个杯子二十元。",
+        "en": "This cup costs twenty yuan."
+      }
+    ]
+  },
+  {
+    "id": "98290c2a3d",
+    "word": "月",
+    "reading": "yuè",
+    "romaji": "yue4",
+    "meanings": [
+      "mặt trăng",
+      "tháng",
+      "hàng tháng",
+      "month"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "十月我去中国学习。",
+        "en": "In October I go to China to study."
+      }
+    ]
+  },
+  {
+    "id": "870c6dc32b",
+    "word": "再",
+    "reading": "zài",
+    "romaji": "zai4",
+    "meanings": [
+      "lại",
+      "lần thứ hai",
+      "rồi sau đó (sau việc gì đó, và chỉ sau đó)",
+      "again"
+    ],
+    "level": "HSK1",
+    "pos": "adverb",
+    "examples": [
+      {
+        "ja": "这个问题明天再说。",
+        "en": "Let's talk about this question tomorrow."
+      }
+    ]
+  },
+  {
+    "id": "5bdf92aaa2",
+    "word": "再见",
+    "reading": "zàijiàn",
+    "romaji": "zai4jian4",
+    "meanings": [
+      "tạm biệt",
+      "gặp lại sau",
+      "goodbye",
+      "see you again"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "时间不早了，再见！",
+        "en": "It's getting late; goodbye!"
+      }
+    ]
+  },
+  {
+    "id": "81f5b2fb9b",
+    "word": "在",
+    "reading": "zài",
+    "romaji": "zai4",
+    "meanings": [
+      "tồn tại",
+      "(ai đó hoặc cái gì đó) ở (vị trí)",
+      "(dùng trước động từ để chỉ hành động đang diễn ra)",
+      "at"
+    ],
+    "level": "HSK1",
+    "pos": "verb,preposition,adverb",
+    "examples": [
+      {
+        "ja": "他在医院工作。",
+        "en": "He works in a hospital."
+      }
+    ]
+  },
+  {
+    "id": "6e7114deb1",
+    "word": "早",
+    "reading": "zǎo",
+    "romaji": "zao3",
+    "meanings": [
+      "sớm",
+      "buổi sáng",
+      "Chào buổi sáng!",
+      "early"
+    ],
+    "level": "HSK1",
+    "pos": "adjective",
+    "examples": [
+      {
+        "ja": "今天他很早起床。",
+        "en": "He gets up very early today."
+      }
+    ]
+  },
+  {
+    "id": "896e97e44c",
+    "word": "早饭",
+    "reading": "zǎofàn",
+    "romaji": "zao3fan4",
+    "meanings": [
+      "bữa sáng",
+      "breakfast"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "早饭我吃了两个包子。",
+        "en": "I ate two steamed buns for breakfast."
+      }
+    ]
+  },
+  {
+    "id": "b012d205ee",
+    "word": "早上",
+    "reading": "zǎoshang",
+    "romaji": "zao3shang5",
+    "meanings": [
+      "buổi sáng sớm",
+      "early morning"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "早上我七点起床。",
+        "en": "I get up at seven in the morning."
+      }
+    ]
+  },
+  {
+    "id": "ca15f7b426",
+    "word": "怎么",
+    "reading": "zěnme",
+    "romaji": "zen3me5",
+    "meanings": [
+      "như thế nào?",
+      "cái gì?",
+      "tại sao?",
+      "how"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "你的名字怎么写？",
+        "en": "How do you write your name?"
+      }
+    ]
+  },
+  {
+    "id": "b4dc3448b0",
+    "word": "怎么样",
+    "reading": "zěnmeyàng",
+    "romaji": "zen3me5yang4",
+    "meanings": [
+      "như thế nào?",
+      "thế nào?",
+      "ra sao?",
+      "how is it"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "你的汉语怎么样？",
+        "en": "How is your Chinese?"
+      }
+    ]
+  },
+  {
+    "id": "f1b5369971",
+    "word": "找",
+    "reading": "zhǎo",
+    "romaji": "zhao3",
+    "meanings": [
+      "cố gắng tìm",
+      "tìm",
+      "đến gặp ai đó",
+      "to look for"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我在找我的手机。",
+        "en": "I am looking for my mobile phone."
+      }
+    ]
+  },
+  {
+    "id": "754491eb4a",
+    "word": "这",
+    "reading": "zhè",
+    "romaji": "zhe4",
+    "meanings": [
+      "(đại từ) này",
+      "(hình thức kết hợp) này",
+      "this"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "这是我妈妈的杯子。",
+        "en": "This is my mom's cup."
+      }
+    ]
+  },
+  {
+    "id": "597d5da7ad",
+    "word": "这边",
+    "reading": "zhèbiān",
+    "romaji": "zhe4bian1",
+    "meanings": [
+      "bên này",
+      "ở đây",
+      "here",
+      "this side"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "我的杯子在这边。",
+        "en": "My cup is over here."
+      }
+    ]
+  },
+  {
+    "id": "ccda81794e",
+    "word": "这个",
+    "reading": "zhège",
+    "romaji": "zhe4ge5",
+    "meanings": [
+      "(đại từ) này",
+      "(tính từ) này",
+      "this one"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "这个字我不认识。",
+        "en": "I don't recognize this character."
+      }
+    ]
+  },
+  {
+    "id": "2749f6a9ee",
+    "word": "这里",
+    "reading": "zhèlǐ",
+    "romaji": "zhe4li3",
+    "meanings": [
+      "biến thể của 这里 (zhè lǐ)",
+      "here"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "这里的衣服很便宜。",
+        "en": "The clothes here are very cheap."
+      }
+    ]
+  },
+  {
+    "id": "8f1a72e96e",
+    "word": "这儿",
+    "reading": "zhèr",
+    "romaji": "zhe4r",
+    "meanings": [
+      "ở đây",
+      "here (colloquial)"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "你坐在这儿吧。",
+        "en": "Please sit here."
+      }
+    ]
+  },
+  {
+    "id": "ea2db60024",
+    "word": "这些",
+    "reading": "zhèxiē",
+    "romaji": "zhe4xie1",
+    "meanings": [
+      "những... này",
+      "these"
+    ],
+    "level": "HSK1",
+    "pos": "pronoun",
+    "examples": [
+      {
+        "ja": "这些都是我买的菜。",
+        "en": "All of these are the vegetables I bought."
+      }
+    ]
+  },
+  {
+    "id": "ebb994ebb4",
+    "word": "真",
+    "reading": "zhēn",
+    "romaji": "zhen1",
+    "meanings": [
+      "thật",
+      "sự thật",
+      "quả thật",
+      "really"
+    ],
+    "level": "HSK1",
+    "pos": "adverb",
+    "examples": [
+      {
+        "ja": "这个电影真好看。",
+        "en": "This movie is really good to watch."
+      }
+    ]
+  },
+  {
+    "id": "cac5b20c34",
+    "word": "正在",
+    "reading": "zhèngzài",
+    "romaji": "zheng4zai4",
+    "meanings": [
+      "đang ở (thời điểm đó)",
+      "ngay tại (nơi đó)",
+      "đang trong quá trình (làm gì đó)",
+      "in the middle of (doing something)"
+    ],
+    "level": "HSK1",
+    "pos": "adverb",
+    "examples": [
+      {
+        "ja": "他正在打电话。",
+        "en": "He is making a phone call right now."
+      }
+    ]
+  },
+  {
+    "id": "f14b94dc32",
+    "word": "只",
+    "reading": "zhī",
+    "romaji": "zhi1",
+    "meanings": [
+      "chỉ",
+      "chỉ đơn thuần",
+      "chỉ là",
+      "measure for animals and one of a pair"
+    ],
+    "level": "HSK1",
+    "pos": "classifier",
+    "examples": [
+      {
+        "ja": "我家有一只小猫。",
+        "en": "There is a little cat at my home."
+      }
+    ]
+  },
+  {
+    "id": "ab37eddf8e",
+    "word": "知道",
+    "reading": "zhīdào",
+    "romaji": "zhi1dao4",
+    "meanings": [
+      "biết",
+      "cũng đọc là zhī dao",
+      "to know",
+      "to be aware of"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我知道他在哪里工作。",
+        "en": "I know where he works."
+      }
+    ]
+  },
+  {
+    "id": "f57661c907",
+    "word": "中国",
+    "reading": "Zhōngguó",
+    "romaji": "zhong1guo2",
+    "meanings": [
+      "Trung Quốc",
+      "China"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "中国有很多好吃的东西。",
+        "en": "China has many tasty things."
+      }
+    ]
+  },
+  {
+    "id": "d3184af48b",
+    "word": "中文",
+    "reading": "Zhōngwén",
+    "romaji": "zhong1wen2",
+    "meanings": [
+      "ngôn ngữ Trung Quốc",
+      "Chinese (the language, written)"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我爸爸会说中文。",
+        "en": "My dad can speak Chinese."
+      }
+    ]
+  },
+  {
+    "id": "88c71a2ff0",
+    "word": "中午",
+    "reading": "zhōngwǔ",
+    "romaji": "zhong1wu3",
+    "meanings": [
+      "buổi trưa",
+      "trưa",
+      "noon",
+      "midday"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "中午我们吃什么？",
+        "en": "What shall we eat at noon?"
+      }
+    ]
+  },
+  {
+    "id": "60cc66149a",
+    "word": "中学",
+    "reading": "zhōngxué",
+    "romaji": "zhong1xue2",
+    "meanings": [
+      "trường trung học",
+      "middle school",
+      "secondary school"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我的姐姐在中学上学。",
+        "en": "My older sister goes to middle school."
+      }
+    ]
+  },
+  {
+    "id": "ffa320fd98",
+    "word": "中学生",
+    "reading": "zhōngxuéshēng",
+    "romaji": "zhong1xue2sheng1",
+    "meanings": [
+      "học sinh trung học",
+      "học sinh cấp ba",
+      "middle school student"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "我的弟弟是中学生。",
+        "en": "My younger brother is a middle school student."
+      }
+    ]
+  },
+  {
+    "id": "70fe97fbc9",
+    "word": "住",
+    "reading": "zhù",
+    "romaji": "zhu4",
+    "meanings": [
+      "sống",
+      "ở",
+      "lưu lại",
+      "to live"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "我们住在学校里。",
+        "en": "We live on the school campus."
+      }
+    ]
+  },
+  {
+    "id": "395e2a3aae",
+    "word": "桌子",
+    "reading": "zhuōzi",
+    "romaji": "zhuo1zi5",
+    "meanings": [
+      "bàn",
+      "bàn làm việc",
+      "table",
+      "desk"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "桌子上有两个苹果。",
+        "en": "There are two apples on the table."
+      }
+    ]
+  },
+  {
+    "id": "2282dd590e",
+    "word": "字",
+    "reading": "zì",
+    "romaji": "zi4",
+    "meanings": [
+      "chữ",
+      "ký hiệu",
+      "kí tự",
+      "character"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "这个字很好写。",
+        "en": "This character is easy to write."
+      }
+    ]
+  },
+  {
+    "id": "05ea331745",
+    "word": "昨天",
+    "reading": "zuótiān",
+    "romaji": "zuo2tian1",
+    "meanings": [
+      "hôm qua",
+      "yesterday"
+    ],
+    "level": "HSK1",
+    "pos": "noun",
+    "examples": [
+      {
+        "ja": "昨天我看了中国电影。",
+        "en": "Yesterday I watched a Chinese movie."
+      }
+    ]
+  },
+  {
+    "id": "d681a49242",
+    "word": "坐",
+    "reading": "zuò",
+    "romaji": "zuo4",
+    "meanings": [
+      "họ Zuò",
+      "to sit",
+      "to take (a bus)"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "你坐在这儿喝茶吧。",
+        "en": "Please sit here and have some tea."
+      }
+    ]
+  },
+  {
+    "id": "17db9b9516",
+    "word": "做",
+    "reading": "zuò",
+    "romaji": "zuo4",
+    "meanings": [
+      "làm",
+      "viết",
+      "to do",
+      "to make"
+    ],
+    "level": "HSK1",
+    "pos": "verb",
+    "examples": [
+      {
+        "ja": "你昨天在做什么？",
+        "en": "What were you doing yesterday?"
+      }
+    ]
+  },
+  {
+    "id": "5000b05cd8",
+    "word": "做饭",
+    "reading": "zuò fàn",
+    "romaji": "zuo4 fan4",
+    "meanings": [
+      "chuẩn bị bữa ăn",
+      "nấu ăn",
+      "to cook",
+      "to prepare a meal"
+    ],
+    "level": "HSK1",
+    "pos": "",
+    "examples": [
+      {
+        "ja": "今天晚上我来做饭。",
+        "en": "I will cook dinner tonight."
+      }
+    ]
+  }
+]

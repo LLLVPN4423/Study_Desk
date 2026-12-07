@@ -20,8 +20,19 @@ function jpBandsFor(band: string): string[] {
   return ["N1", "N2"];
 }
 
+function zhBandsFor(band: string): string[] {
+  const u = (band || "HSK1").toUpperCase();
+  if (u === "HSK1") return ["HSK1"];
+  if (u === "HSK2") return ["HSK2", "HSK1"];
+  if (u === "HSK3") return ["HSK3", "HSK2"];
+  if (u === "HSK4") return ["HSK4", "HSK3"];
+  if (u === "HSK5") return ["HSK5", "HSK4"];
+  return ["HSK6", "HSK5"];
+}
+
 function bandsForTrack(track: TrackId, band: string | null): string[] {
   if (track === "jp") return jpBandsFor(band || "N5");
+  if (track === "zh") return zhBandsFor(band || "HSK1");
   return [band || "A1"];
 }
 
@@ -41,12 +52,20 @@ export async function bootstrapLearn(
   const rawEmpty =
     typeof window !== "undefined" && !localStorage.getItem(STORAGE_KEYS.learn);
 
-  if (rawEmpty || (!t.pathActive && !state.jp.pathActive && !state.en.pathActive)) {
+  if (
+    rawEmpty ||
+    (!t.pathActive &&
+      !state.jp.pathActive &&
+      !state.en.pathActive &&
+      !state.zh?.pathActive)
+  ) {
     await Promise.all([
       ensureVocabBand("jp", "N5"),
       ensureVocabBand("en", "A1"),
+      ensureVocabBand("zh", "HSK1"),
       ensureGlossTrack("jp"),
       ensureGlossTrack("en"),
+      ensureGlossTrack("zh"),
     ]);
     return;
   }
@@ -61,17 +80,20 @@ export async function bootstrapLearn(
   }
 
   const bands = bandsForTrack(track, t.band);
-  const other: TrackId = track === "jp" ? "en" : "jp";
-  const otherT = getTrack(state, other);
+  const others: TrackId[] =
+    track === "jp" ? ["en", "zh"] : track === "en" ? ["jp", "zh"] : ["jp", "en"];
   const tasks: Promise<void>[] = [
     ...bands.map((b) => ensureVocabBand(track as SeedTrack, b)),
     ensureGlossTrack(track),
   ];
-  if (otherT.pathActive && otherT.band) {
-    for (const b of bandsForTrack(other, otherT.band)) {
-      tasks.push(ensureVocabBand(other as SeedTrack, b));
+  for (const other of others) {
+    const otherT = getTrack(state, other);
+    if (otherT.pathActive && otherT.band) {
+      for (const b of bandsForTrack(other, otherT.band)) {
+        tasks.push(ensureVocabBand(other as SeedTrack, b));
+      }
+      tasks.push(ensureGlossTrack(other));
     }
-    tasks.push(ensureGlossTrack(other));
   }
   if (track === "jp") {
     tasks.push(ensureKanjiGloss());

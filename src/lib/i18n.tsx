@@ -119,6 +119,7 @@ const dict = {
     catalogMocks: "Mocks",
     trackJp: "Tiếng Nhật",
     trackEn: "Tiếng Anh",
+    trackZh: "Tiếng Trung",
     // Settings
     settingsEyebrow: "Cài đặt",
     settingsTitle: "Tài khoản",
@@ -275,6 +276,7 @@ const dict = {
     catalogMocks: "Mocks",
     trackJp: "Japanese",
     trackEn: "English",
+    trackZh: "Chinese",
     // Settings
     settingsEyebrow: "Settings",
     settingsTitle: "Account",

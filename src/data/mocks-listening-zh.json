@@ -1,0 +1,32 @@
+{
+  "id": "zh-listen-hsk1",
+  "title": "HSK1 · Nghe nhanh",
+  "track": "zh",
+  "band": "HSK1",
+  "minutes": 6,
+  "disclaimer": "TTS trình duyệt · không phải đề HSK chính thức.",
+  "mode": "listening",
+  "questions": [
+    {
+      "id": "zh-l1",
+      "prompt": "Bạn nghe thấy từ nào?",
+      "speak": "你好",
+      "choices": ["你好", "谢谢", "再见", "对不起"],
+      "answer": 0
+    },
+    {
+      "id": "zh-l2",
+      "prompt": "Bạn nghe thấy từ nào?",
+      "speak": "中国",
+      "choices": ["中国", "日本", "美国", "越南"],
+      "answer": 0
+    },
+    {
+      "id": "zh-l3",
+      "prompt": "Bạn nghe thấy từ nào?",
+      "speak": "学习",
+      "choices": ["学习", "工作", "休息", "睡觉"],
+      "answer": 0
+    }
+  ]
+}

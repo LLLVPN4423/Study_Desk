@@ -1,0 +1,434 @@
+[
+  {
+    "id": 439,
+    "name": "北京及沈阳的明清皇家宫殿",
+    "subname": "Imperial Palaces of the Ming and Qing Dynasties in Beijing and Shenyang",
+    "areas": "Beijing",
+    "url": "https://en.wikipedia.org/wiki/Imperial%20Palaces%20of%20the%20Ming%20and%20Qing%20Dynasties%20in%20Beijing%20and%20Shenyang",
+    "titleVi": "Cố Cung Bắc Kinh & Thẩm Dương",
+    "descVi": "Di sản UNESCO tại Beijing (năm 1987). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 441,
+    "name": "秦始皇陵",
+    "subname": "Mausoleum of the First Qin Emperor",
+    "areas": "Shaanxi",
+    "url": "https://en.wikipedia.org/wiki/Mausoleum%20of%20Qin%20Shi%20Huang",
+    "titleVi": "Lăng Tần Thủy Hoàng",
+    "descVi": "Di sản UNESCO tại Shaanxi (năm 1987). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 440,
+    "name": "莫高窟",
+    "subname": "Mogao Caves",
+    "areas": "Gansu",
+    "url": "https://en.wikipedia.org/wiki/Mogao%20Caves",
+    "titleVi": "Hang Mạc Cao",
+    "descVi": "Di sản UNESCO tại Gansu (năm 1987). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 437,
+    "name": "泰山",
+    "subname": "Mount Tai",
+    "areas": "Shandong",
+    "url": "https://en.wikipedia.org/wiki/Mount%20Tai",
+    "titleVi": "Thái Sơn",
+    "descVi": "Di sản UNESCO tại Shandong (năm 1987). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 449,
+    "name": "周口店遗址",
+    "subname": "Peking Man Site at Zhoukoudian",
+    "areas": "Beijing",
+    "url": "https://en.wikipedia.org/wiki/Zhoukoudian%20Peking%20Man%20Site",
+    "titleVi": "Di chỉ người Bắc Kinh Chu Khẩu Điếm",
+    "descVi": "Di sản UNESCO tại Beijing (năm 1987). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 438,
+    "name": "长城",
+    "subname": "The Great Wall",
+    "areas": "Beijing",
+    "url": "https://en.wikipedia.org/wiki/Great%20Wall%20of%20China",
+    "titleVi": "Vạn Lý Trường Thành",
+    "descVi": "Di sản UNESCO tại Beijing (năm 1987). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 547,
+    "name": "黄山",
+    "subname": "Huangshan",
+    "areas": "Anhui",
+    "url": "https://en.wikipedia.org/wiki/Huangshan",
+    "titleVi": "Hoàng Sơn",
+    "descVi": "Di sản UNESCO tại Anhui (năm 1990). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 638,
+    "name": "黄龙风景名胜区",
+    "subname": "Huanglong Scenic and Historic Interest Area",
+    "areas": "Sichuan",
+    "url": "https://en.wikipedia.org/wiki/Huanglong%20Scenic%20and%20Historic%20Interest%20Area",
+    "titleVi": "Hoàng Long",
+    "descVi": "Di sản UNESCO tại Sichuan (năm 1992). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 637,
+    "name": "九寨沟风景名胜区",
+    "subname": "Jiuzhaigou Valley Scenic and Historic Interest Area",
+    "areas": "Sichuan",
+    "url": "https://en.wikipedia.org/wiki/Jiuzhaigou",
+    "titleVi": "Cửu Trại Câu",
+    "descVi": "Di sản UNESCO tại Sichuan (năm 1992). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 640,
+    "name": "武陵源",
+    "subname": "Wulingyuan Scenic and Historic Interest Area",
+    "areas": "Hunan",
+    "url": "https://en.wikipedia.org/wiki/Wulingyuan",
+    "titleVi": "Vũ Lăng Nguyên",
+    "descVi": "Di sản UNESCO tại Hunan (năm 1992). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 705,
+    "name": "武当山古建筑群",
+    "subname": "Ancient Building Complex in the Wudang Mountains",
+    "areas": "Hubei",
+    "url": "https://whc.unesco.org/en/list/705",
+    "titleVi": "Ancient Building Complex in the Wudang Mountains",
+    "descVi": "Di sản UNESCO tại Hubei (năm 1994). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 703,
+    "name": "承德避暑山庄和外八庙",
+    "subname": "Chengde Mountain Resort and its outlying temples",
+    "areas": "Hebei",
+    "url": "https://en.wikipedia.org/wiki/Chengde%20Mountain%20Resort",
+    "titleVi": "Chengde Mountain Resort and its outlying temples",
+    "descVi": "Di sản UNESCO tại Hebei (năm 1994). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 707,
+    "name": "拉萨布达拉宫历史建筑群",
+    "subname": "Historic Ensemble of the Potala Palace, Lhasa",
+    "areas": "Tibet",
+    "url": "https://en.wikipedia.org/wiki/Potala%20Palace",
+    "titleVi": "Cung Potala (Lhasa)",
+    "descVi": "Di sản UNESCO tại Tibet (năm 1994). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 704,
+    "name": "曲阜的孔庙、孔林、孔府",
+    "subname": "Temple and Cemetery of Confucius and the Kong Family Mansion in Qufu",
+    "areas": "Shandong",
+    "url": "https://en.wikipedia.org/wiki/Temple%20and%20Cemetery%20of%20Confucius%20and%20the%20Kong%20Family%20Mansion%20in%20Qufu",
+    "titleVi": "Khổng Miếu · Khổng Lâm · Khổng Phủ",
+    "descVi": "Di sản UNESCO tại Shandong (năm 1994). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 778,
+    "name": "庐山国家公园",
+    "subname": "Lushan National Park",
+    "areas": "Jiangxi",
+    "url": "https://en.wikipedia.org/wiki/Mount%20Lu",
+    "titleVi": "Lushan National Park",
+    "descVi": "Di sản UNESCO tại Jiangxi (năm 1996). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 779,
+    "name": "峨眉山—乐山大佛",
+    "subname": "Mount Emei Scenic Area, including Leshan Giant Buddha Scenic Area",
+    "areas": "Sichuan",
+    "url": "https://en.wikipedia.org/wiki/Mount%20Emei",
+    "titleVi": "Nga My Sơn · Phật Lạc Sơn",
+    "descVi": "Di sản UNESCO tại Sichuan (năm 1996). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 812,
+    "name": "平遥古城",
+    "subname": "Ancient City of Ping Yao",
+    "areas": "Shanxi",
+    "url": "https://whc.unesco.org/en/list/812",
+    "titleVi": "Cổ thành Bình Dao",
+    "descVi": "Di sản UNESCO tại Shanxi (năm 1997). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 813,
+    "name": "苏州园林",
+    "subname": "Classical Gardens of Suzhou",
+    "areas": "Jiangsu",
+    "url": "https://en.wikipedia.org/wiki/Classical%20Gardens%20of%20Suzhou",
+    "titleVi": "Vườn cổ Tô Châu",
+    "descVi": "Di sản UNESCO tại Jiangsu (năm 1997). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 811,
+    "name": "丽江古城",
+    "subname": "Old Town of Lijiang",
+    "areas": "Yunnan",
+    "url": "https://en.wikipedia.org/wiki/Old%20Town%20of%20Lijiang",
+    "titleVi": "Cổ trấn Lệ Giang",
+    "descVi": "Di sản UNESCO tại Yunnan (năm 1997). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 880,
+    "name": "颐和园",
+    "subname": "Summer Palace",
+    "areas": "Beijing",
+    "url": "https://en.wikipedia.org/wiki/Summer%20Palace",
+    "titleVi": "Di Hòa Viên",
+    "descVi": "Di sản UNESCO tại Beijing (năm 1998). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 881,
+    "name": "天坛",
+    "subname": "Temple of Heaven",
+    "areas": "Beijing",
+    "url": "https://en.wikipedia.org/wiki/Temple%20of%20Heaven",
+    "titleVi": "Thiên Đàn",
+    "descVi": "Di sản UNESCO tại Beijing (năm 1998). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 912,
+    "name": "大足石刻",
+    "subname": "Dazu Rock Carvings",
+    "areas": "Chongqing",
+    "url": "https://en.wikipedia.org/wiki/Dazu%20Rock%20Carvings",
+    "titleVi": "Đại Túc thạch khắc",
+    "descVi": "Di sản UNESCO tại Chongqing (năm 1999). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 911,
+    "name": "武夷山",
+    "subname": "Wuyi Mountains",
+    "areas": "Fujian",
+    "url": "https://en.wikipedia.org/wiki/Wuyi%20Mountains",
+    "titleVi": "Wuyi Mountains",
+    "descVi": "Di sản UNESCO tại Fujian (năm 1999). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1002,
+    "name": "皖南古村落西递和宏村",
+    "subname": "Ancient Villages in Southern Anhui - Xidi and Hongcun",
+    "areas": "Anhui",
+    "url": "https://whc.unesco.org/en/list/1002",
+    "titleVi": "Ancient Villages in Southern Anhui - Xidi and Hongcun",
+    "descVi": "Di sản UNESCO tại Anhui (năm 2000). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1004,
+    "name": "明清皇家陵寝",
+    "subname": "Imperial Tombs of the Ming and Qing Dynasties",
+    "areas": "Hubei",
+    "url": "https://en.wikipedia.org/wiki/Imperial%20Tombs%20of%20the%20Ming%20and%20Qing%20Dynasties",
+    "titleVi": "Imperial Tombs of the Ming and Qing Dynasties",
+    "descVi": "Di sản UNESCO tại Hubei (năm 2000). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1003,
+    "name": "龙门石窟",
+    "subname": "Longmen Grottoes",
+    "areas": "Henan",
+    "url": "https://en.wikipedia.org/wiki/Longmen%20Grottoes",
+    "titleVi": "Long Môn thạch窟",
+    "descVi": "Di sản UNESCO tại Henan (năm 2000). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1001,
+    "name": "青城山—都江堰",
+    "subname": "Mount Qingcheng and the Dujiangyan Irrigation System",
+    "areas": "Sichuan",
+    "url": "https://whc.unesco.org/en/list/1001",
+    "titleVi": "Mount Qingcheng and the Dujiangyan Irrigation System",
+    "descVi": "Di sản UNESCO tại Sichuan (năm 2000). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1039,
+    "name": "云冈石窟",
+    "subname": "Yungang Grottoes",
+    "areas": "Shanxi",
+    "url": "https://en.wikipedia.org/wiki/Yungang%20Grottoes",
+    "titleVi": "Vân Cương thạch窟",
+    "descVi": "Di sản UNESCO tại Shanxi (năm 2001). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1083,
+    "name": "云南三江并流保护区",
+    "subname": "Three Parallel Rivers of Yunnan Protected Areas",
+    "areas": "Yunnan",
+    "url": "https://en.wikipedia.org/wiki/Three%20Parallel%20Rivers",
+    "titleVi": "Three Parallel Rivers of Yunnan Protected Areas",
+    "descVi": "Di sản UNESCO tại Yunnan (năm 2003). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1135,
+    "name": "高句丽王城、王陵及贵族墓葬",
+    "subname": "Capital Cities and Tombs of the Ancient Koguryo Kingdom",
+    "areas": "Jilin",
+    "url": "https://en.wikipedia.org/wiki/Capital%20Cities%20and%20Tombs%20of%20the%20Ancient%20Koguryo%20Kingdom",
+    "titleVi": "Capital Cities and Tombs of the Ancient Koguryo Kingdom",
+    "descVi": "Di sản UNESCO tại Jilin (năm 2004). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1110,
+    "name": "澳门历史城区",
+    "subname": "Historic Centre of Macao",
+    "areas": "Guangdong",
+    "url": "https://en.wikipedia.org/wiki/Historic%20Centre%20of%20Macau",
+    "titleVi": "Historic Centre of Macao",
+    "descVi": "Di sản UNESCO tại Guangdong (năm 2005). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1213,
+    "name": "四川大熊猫栖息地",
+    "subname": "Sichuan Giant Panda Sanctuaries",
+    "areas": "Sichuan",
+    "url": "https://en.wikipedia.org/wiki/Sichuan%20Giant%20Panda%20Sanctuaries",
+    "titleVi": "Sichuan Giant Panda Sanctuaries",
+    "descVi": "Di sản UNESCO tại Sichuan (năm 2006). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1114,
+    "name": "殷墟",
+    "subname": "Yin Xu",
+    "areas": "Henan",
+    "url": "https://en.wikipedia.org/wiki/Yinxu",
+    "titleVi": "Yin Xu",
+    "descVi": "Di sản UNESCO tại Henan (năm 2006). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1112,
+    "name": "开平碉楼与村落",
+    "subname": "Kaiping Diaolou and Villages",
+    "areas": "Guangdong",
+    "url": "https://whc.unesco.org/en/list/1112",
+    "titleVi": "Kaiping Diaolou and Villages",
+    "descVi": "Di sản UNESCO tại Guangdong (năm 2007). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1248,
+    "name": "中国南方喀斯特",
+    "subname": "South China Karst",
+    "areas": "Guangxi",
+    "url": "https://en.wikipedia.org/wiki/South%20China%20Karst",
+    "titleVi": "South China Karst",
+    "descVi": "Di sản UNESCO tại Guangxi (năm 2007). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1113,
+    "name": "福建土楼",
+    "subname": "Fujian Tulou sites",
+    "areas": "Fujian",
+    "url": "https://en.wikipedia.org/wiki/Fujian%20tulou",
+    "titleVi": "Thổ lâu Phúc Kiến",
+    "descVi": "Di sản UNESCO tại Fujian (năm 2008). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1292,
+    "name": "三清山",
+    "subname": "Mount Sanqingshan National Park",
+    "areas": "Jiangxi",
+    "url": "https://en.wikipedia.org/wiki/Mount%20Sanqing",
+    "titleVi": "Mount Sanqingshan National Park",
+    "descVi": "Di sản UNESCO tại Jiangxi (năm 2008). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1279,
+    "name": "五台山",
+    "subname": "Mount Wutai",
+    "areas": "Shanxi",
+    "url": "https://en.wikipedia.org/wiki/Mount%20Wutai",
+    "titleVi": "Ngũ Đài Sơn",
+    "descVi": "Di sản UNESCO tại Shanxi (năm 2009). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1335,
+    "name": "中国丹霞",
+    "subname": "China Danxia",
+    "areas": "Guizhou",
+    "url": "https://en.wikipedia.org/wiki/China%20Danxia",
+    "titleVi": "China Danxia",
+    "descVi": "Di sản UNESCO tại Guizhou (năm 2010). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1305,
+    "name": "登封“天地之中”历史建筑群",
+    "subname": "Historic Monuments of Dengfeng in “The Centre of Heaven and Earth”",
+    "areas": "Henan",
+    "url": "https://whc.unesco.org/en/list/1305",
+    "titleVi": "Historic Monuments of Dengfeng in “The Centre of Heaven and Earth”",
+    "descVi": "Di sản UNESCO tại Henan (năm 2010). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1334,
+    "name": "杭州西湖文化景观",
+    "subname": "West Lake Cultural Landscape of Hangzhou",
+    "areas": "Zhejiang",
+    "url": "https://whc.unesco.org/en/list/1334",
+    "titleVi": "Tây Hồ Hàng Châu",
+    "descVi": "Di sản UNESCO tại Zhejiang (năm 2011). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1388,
+    "name": "澄江化石地",
+    "subname": "Chengjiang Fossil Site",
+    "areas": "Yunnan",
+    "url": "https://en.wikipedia.org/wiki/Chengjiang%20Fossil%20Site",
+    "titleVi": "Chengjiang Fossil Site",
+    "descVi": "Di sản UNESCO tại Yunnan (năm 2012). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1389,
+    "name": "元上都",
+    "subname": "Site of Xanadu",
+    "areas": "Inner Mongolia",
+    "url": "https://en.wikipedia.org/wiki/Shangdu",
+    "titleVi": "Site of Xanadu",
+    "descVi": "Di sản UNESCO tại Inner Mongolia (năm 2012). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1111,
+    "name": "红河哈尼梯田",
+    "subname": "Honghe Hani Rice Terraces",
+    "areas": "Yunnan",
+    "url": "https://en.wikipedia.org/wiki/Honghe%20Hani%20Rice%20Terraces",
+    "titleVi": "Ruộng bậc thang Hà Ni",
+    "descVi": "Di sản UNESCO tại Yunnan (năm 2013). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1414,
+    "name": "新疆天山",
+    "subname": "Xinjiang Tianshan",
+    "areas": "Xinjiang",
+    "url": "https://en.wikipedia.org/wiki/Tian%20Shan",
+    "titleVi": "Xinjiang Tianshan",
+    "descVi": "Di sản UNESCO tại Xinjiang (năm 2013). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1442,
+    "name": "丝绸之路：长安—天山廊道的路网",
+    "subname": "Silk Roads: the Routes Network of Chang'an-Tianshan Corridor",
+    "areas": "Shaanxi",
+    "url": "https://en.wikipedia.org/wiki/Silk%20Roads%3A%20the%20Routes%20Network%20of%20Chang'an-Tianshan%20Corridor",
+    "titleVi": "Con đường Tơ lụa Trường An–Thiên Sơn",
+    "descVi": "Di sản UNESCO tại Shaanxi (năm 2014). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1443,
+    "name": "大运河",
+    "subname": "The Grand Canal",
+    "areas": "Zhejiang",
+    "url": "https://en.wikipedia.org/wiki/Grand%20Canal%20(China)",
+    "titleVi": "Đại Vận Hà",
+    "descVi": "Di sản UNESCO tại Zhejiang (năm 2014). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  },
+  {
+    "id": 1474,
+    "name": "土司遗址",
+    "subname": "Tusi Sites",
+    "areas": "Hunan",
+    "url": "https://en.wikipedia.org/wiki/Tusi%20Sites",
+    "titleVi": "Tusi Sites",
+    "descVi": "Di sản UNESCO tại Hunan (năm 2015). Học ZH: đọc tên chữ Hán → pinyin → thêm thẻ SRS."
+  }
+]

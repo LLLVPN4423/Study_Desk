@@ -16,6 +16,7 @@ import {
   recordMockEvidence,
   recordMockTaken,
   recordStudyMinutes,
+  parseTrackParam,
   type TrackId,
 } from "@/lib/learn-store";
 import { bandsForTrack, resolveMockPack, type MockPack } from "@/lib/mocks-band";
@@ -43,7 +44,7 @@ export default function MocksPage() {
 
 function MocksContent({ plan }: { plan: "free" | "pro" }) {
   const params = useSearchParams();
-  const track = (params.get("track") === "en" ? "en" : "jp") as TrackId;
+  const track = parseTrackParam(params.get("track"));
   const modeParam = params.get("mode") === "listening" ? "listening" : "vocab";
   const bandParam = params.get("band");
   const [mode, setMode] = useState<"vocab" | "listening">(modeParam);

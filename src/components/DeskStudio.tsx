@@ -1555,7 +1555,7 @@ export function DeskStudio({
                       variant="ghost"
                       onClick={() =>
                         listenOnce(
-                          track === "jp" ? "ja-JP" : "en-US",
+                          track === "jp" ? "ja-JP" : track === "zh" ? "zh-CN" : "en-US",
                           (text) => schedule("notes", `${notes}${notes ? "\n" : ""}${text}`),
                           (err) => setMsg(err),
                         )
@@ -1587,6 +1587,13 @@ export function DeskStudio({
                       onClick={() => setTrack("en")}
                     >
                       EN
+                    </button>
+                    <button
+                      type="button"
+                      className={track === "zh" ? "active" : ""}
+                      onClick={() => setTrack("zh")}
+                    >
+                      ZH
                     </button>
                   </div>
                   <label>

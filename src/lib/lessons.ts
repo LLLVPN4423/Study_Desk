@@ -4,6 +4,13 @@
  */
 import grammarEn from "@/data/grammar-en.json";
 import grammarJp from "@/data/grammar-jp.json";
+import grammarZh from "@/data/grammar-zh.json";
+import hanzi1 from "@/data/hsk-hanzi-1.json";
+import hanzi2 from "@/data/hsk-hanzi-2.json";
+import hanzi3 from "@/data/hsk-hanzi-3.json";
+import hanzi4 from "@/data/hsk-hanzi-4.json";
+import hanzi5 from "@/data/hsk-hanzi-5.json";
+import hanzi6 from "@/data/hsk-hanzi-6.json";
 import kanjiN1 from "@/data/openjlpt-kanji-n1.json";
 import kanjiN2 from "@/data/openjlpt-kanji-n2.json";
 import kanjiN3 from "@/data/openjlpt-kanji-n3.json";
@@ -14,9 +21,11 @@ import {
   enPrimaryLevel,
   jpVocabLevels,
   primaryLevelPool,
+  zhPrimaryLevel,
   type TrackId,
   type VocabSeed,
 } from "./roadmap";
+import { JP_BANDS, EN_BANDS, ZH_BANDS } from "./vocab-seeds";
 import {
   normalizePathGoals,
   type PathGoals,
@@ -58,8 +67,6 @@ const VOCAB_PER = 20;
 const GRAMMAR_PER = 6;
 const KANJI_PER = 12;
 
-const JP_BANDS = ["N5", "N4", "N3", "N2", "N1"] as const;
-const EN_BANDS = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
 
 const KANJI_BY_LEVEL: Record<string, KanjiRow[]> = {
   N5: kanjiN5 as KanjiRow[],
@@ -67,6 +74,15 @@ const KANJI_BY_LEVEL: Record<string, KanjiRow[]> = {
   N3: kanjiN3 as KanjiRow[],
   N2: kanjiN2 as KanjiRow[],
   N1: kanjiN1 as KanjiRow[],
+};
+
+const HANZI_BY_LEVEL: Record<string, KanjiRow[]> = {
+  HSK1: hanzi1 as KanjiRow[],
+  HSK2: hanzi2 as KanjiRow[],
+  HSK3: hanzi3 as KanjiRow[],
+  HSK4: hanzi4 as KanjiRow[],
+  HSK5: hanzi5 as KanjiRow[],
+  HSK6: hanzi6 as KanjiRow[],
 };
 
 function chunk<T>(arr: T[], size: number): T[][] {
@@ -79,10 +95,12 @@ function padIndex(n: number): string {
   return String(n).padStart(3, "0");
 }
 
-function kindLabel(kind: LessonKind, band: string, n: number): string {
+function kindLabel(kind: LessonKind, band: string, n: number, track?: TrackId): string {
   if (kind === "vocab") return `Từ vựng ${band} · nhóm ${n}`;
   if (kind === "grammar") return `Ngữ pháp ${band} · nhóm ${n}`;
-  if (kind === "kanji") return `Kanji ${band} · nhóm ${n}`;
+  if (kind === "kanji") {
+    return track === "zh" ? `Chữ Hán ${band} · nhóm ${n}` : `Kanji ${band} · nhóm ${n}`;
+  }
   if (kind === "listening") return `Nghe ${band}`;
   return `Mock ${band}`;
 }
@@ -112,8 +130,15 @@ function vocabLessons(track: TrackId, band: string): Lesson[] {
 }
 
 function grammarLessons(track: TrackId, band: string): Lesson[] {
-  const primary = track === "jp" ? jpVocabLevels(band).primary : enPrimaryLevel(band);
-  const bank = (track === "jp" ? grammarJp : grammarEn) as GrammarRow[];
+  const primary =
+    track === "jp"
+      ? jpVocabLevels(band).primary
+      : track === "zh"
+        ? zhPrimaryLevel(band)
+        : enPrimaryLevel(band);
+  const bank = (
+    track === "jp" ? grammarJp : track === "zh" ? grammarZh : grammarEn
+  ) as GrammarRow[];
   const rows = bank.filter((g) => g.level === primary);
   return chunk(rows, GRAMMAR_PER).map((slice, i) => {
     const index = i + 1;
@@ -123,7 +148,7 @@ function grammarLessons(track: TrackId, band: string): Lesson[] {
       band,
       kind: "grammar" as const,
       index,
-      title: kindLabel("grammar", band, index),
+      title: kindLabel("grammar", band, index, track),
       estMinutes: estFor("grammar", slice.length),
       items: slice.map((g) => ({ type: "grammar" as const, sourceId: g.id })),
     };
@@ -141,11 +166,32 @@ function kanjiLessons(band: string): Lesson[] {
       band,
       kind: "kanji" as const,
       index,
-      title: kindLabel("kanji", band, index),
+      title: kindLabel("kanji", band, index, "jp"),
       estMinutes: estFor("kanji", slice.length),
       items: slice.map((k) => ({
         type: "kanji" as const,
         sourceId: `kanji:${k.character}`,
+      })),
+    };
+  });
+}
+
+function hanziLessons(band: string): Lesson[] {
+  const primary = zhPrimaryLevel(band);
+  const rows = HANZI_BY_LEVEL[primary] || [];
+  return chunk(rows, KANJI_PER).map((slice, i) => {
+    const index = i + 1;
+    return {
+      id: `zh-${band}-kanji-${padIndex(index)}`,
+      track: "zh" as const,
+      band,
+      kind: "kanji" as const,
+      index,
+      title: kindLabel("kanji", band, index, "zh"),
+      estMinutes: estFor("kanji", slice.length),
+      items: slice.map((k) => ({
+        type: "kanji" as const,
+        sourceId: `hanzi:${k.character}`,
       })),
     };
   });
@@ -193,6 +239,12 @@ function buildAll(): Lesson[] {
     out.push(...vocabLessons("en", band));
     out.push(...grammarLessons("en", band));
     out.push(...mockLessons("en", band));
+  }
+  for (const band of ZH_BANDS) {
+    out.push(...vocabLessons("zh", band));
+    out.push(...grammarLessons("zh", band));
+    out.push(...hanziLessons(band));
+    out.push(...mockLessons("zh", band));
   }
   return out;
 }
@@ -265,9 +317,9 @@ export function suggestLessons(
   limit?: number,
 ): Lesson[] {
   const goals = normalizePathGoals(goalsInput);
-  // Full band cover for level-up: vocab spine + grammar (+ kanji JP) + nghe/mock
+  // Full band cover for level-up: vocab spine + grammar (+ kanji/hanzi) + nghe/mock
   const wantKinds: LessonKind[] = ["vocab", "grammar"];
-  if (track === "jp") wantKinds.push("kanji");
+  if (track === "jp" || track === "zh") wantKinds.push("kanji");
   wantKinds.push("listening", "mock");
 
   const byKind = new Map<LessonKind, Lesson[]>();
@@ -298,5 +350,7 @@ export function suggestLessons(
 }
 
 export function bandsForLessons(track: TrackId): readonly string[] {
-  return track === "jp" ? JP_BANDS : EN_BANDS;
+  if (track === "jp") return JP_BANDS;
+  if (track === "zh") return ZH_BANDS;
+  return EN_BANDS;
 }

@@ -9,7 +9,8 @@ import { Icon } from "@/components/Icon";
 import { RequireAuth } from "@/components/RequireAuth";
 import jpQuestions from "@/data/placement-jp.json";
 import enQuestions from "@/data/placement-en.json";
-import { savePlacement, type TrackId } from "@/lib/learn-store";
+import zhQuestions from "@/data/placement-zh.json";
+import { parseTrackParam, savePlacement, type TrackId } from "@/lib/learn-store";
 import {
   DEFAULT_PATH_GOALS,
   type PathGoalFocus,
@@ -53,14 +54,16 @@ export default function PlacementPage() {
 function PlacementContent() {
   const router = useRouter();
   const params = useSearchParams();
-  const track = (params.get("track") === "en" ? "en" : "jp") as TrackId;
-  const bank = (track === "jp" ? jpQuestions : enQuestions) as PlacementQuestion[];
+  const track = parseTrackParam(params.get("track"));
+  const bank = (
+    track === "zh" ? zhQuestions : track === "en" ? enQuestions : jpQuestions
+  ) as PlacementQuestion[];
 
   const stages = useMemo(() => buildPlacementStages(track, bank), [track, bank]);
   const [phase, setPhase] = useState<Phase>("goals");
   const [goalsDraft, setGoalsDraft] = useState<PathGoals>({
     ...DEFAULT_PATH_GOALS,
-    focus: track === "jp" ? "jlpt" : "exam_en",
+    focus: track === "jp" ? "jlpt" : track === "zh" ? "hsk" : "exam_en",
   });
 
   const [queue, setQueue] = useState<PlacementQuestion[]>([]);

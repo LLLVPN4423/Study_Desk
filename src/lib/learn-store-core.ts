@@ -29,9 +29,21 @@ import {
   type SourceAnchor,
 } from "./card-provenance";
 
-export type TrackId = "jp" | "en";
+export type TrackId = "jp" | "en" | "zh";
+export const TRACK_IDS: readonly TrackId[] = ["jp", "en", "zh"] as const;
 export type { RoadmapPlan };
 export type { SourceAnchor } from "./card-provenance";
+
+export function isTrackId(v: unknown): v is TrackId {
+  return v === "jp" || v === "en" || v === "zh";
+}
+
+export function parseTrackParam(
+  v: string | null | undefined,
+  fallback: TrackId = "jp",
+): TrackId {
+  return isTrackId(v) ? v : fallback;
+}
 
 export type SerializedCard = {
   sourceId: string;
@@ -83,6 +95,7 @@ export type LearnState = {
   preferredTrack: TrackId;
   jp: TrackState;
   en: TrackState;
+  zh: TrackState;
   reviewsToday: number;
   newCardsToday: number;
   lookupsToday: number;
@@ -121,6 +134,7 @@ export function defaultLearn(): LearnState {
     preferredTrack: "jp",
     jp: emptyTrack(),
     en: emptyTrack(),
+    zh: emptyTrack(),
     reviewsToday: 0,
     newCardsToday: 0,
     lookupsToday: 0,
@@ -148,6 +162,8 @@ export function normalize(state: LearnState): LearnState {
   let next = { ...state };
   if (!next.jp) next.jp = emptyTrack();
   if (!next.en) next.en = emptyTrack();
+  if (!next.zh) next.zh = emptyTrack();
+  if (!isTrackId(next.preferredTrack)) next.preferredTrack = "jp";
   next.jp = ensureTrackFields({
     ...next.jp,
     roadmap: next.jp.roadmap === undefined ? null : next.jp.roadmap,
@@ -155,6 +171,10 @@ export function normalize(state: LearnState): LearnState {
   next.en = ensureTrackFields({
     ...next.en,
     roadmap: next.en.roadmap === undefined ? null : next.en.roadmap,
+  });
+  next.zh = ensureTrackFields({
+    ...next.zh,
+    roadmap: next.zh.roadmap === undefined ? null : next.zh.roadmap,
   });
   if (!Array.isArray(next.activityLog)) next.activityLog = [];
   if (typeof next.newCardsToday !== "number") next.newCardsToday = 0;
@@ -168,10 +188,12 @@ export function normalize(state: LearnState): LearnState {
     };
   }
   if (next.pathsEpoch !== LEARN_PATHS_EPOCH) {
+    // Wipe curriculum tracks on epoch bump; keep additive zh slot empty if missing.
     next = {
       ...next,
       jp: emptyTrack(),
       en: emptyTrack(),
+      zh: emptyTrack(),
       reviewsToday: 0,
       newCardsToday: 0,
       lookupsToday: 0,
@@ -187,7 +209,7 @@ export function normalize(state: LearnState): LearnState {
 
 function migrate(raw: Record<string, unknown>): LearnState {
   const base = defaultLearn();
-  if (raw.jp || raw.en) {
+  if (raw.jp || raw.en || raw.zh) {
     const state = normalize({ ...base, ...(raw as unknown as LearnState) });
     state.jp.cards = state.jp.cards.map((c) => ({
       ...c,
@@ -195,6 +217,11 @@ function migrate(raw: Record<string, unknown>): LearnState {
     }));
     state.en.cards = state.en.cards.map((c) => ({
       ...c,
+      card: coerceSnapshot(c.card as CardSnapshot),
+    }));
+    state.zh.cards = (state.zh.cards || []).map((c) => ({
+      ...c,
+      track: "zh" as const,
       card: coerceSnapshot(c.card as CardSnapshot),
     }));
     return state;
@@ -244,7 +271,16 @@ export function saveLearn(state: LearnState) {
 }
 
 export function getTrack(state: LearnState, track: TrackId): TrackState {
-  return track === "jp" ? state.jp : state.en;
+  if (track === "zh") return state.zh;
+  if (track === "en") return state.en;
+  return state.jp;
+}
+
+/** Deactivate pathActive on every track except `track`. */
+export function deactivateOtherPaths(state: LearnState, track: TrackId) {
+  for (const id of TRACK_IDS) {
+    if (id !== track) getTrack(state, id).pathActive = false;
+  }
 }
 
 export function addManualCard(input: {

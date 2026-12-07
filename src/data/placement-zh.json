@@ -1,0 +1,176 @@
+[
+  {
+    "id": "zh-hsk1-v1",
+    "bandHint": "HSK1",
+    "label": "Vocab",
+    "prompt": "“你好” nghĩa là gì?",
+    "choices": ["Xin chào", "Cảm ơn", "Tạm biệt", "Xin lỗi"],
+    "answer": 0
+  },
+  {
+    "id": "zh-hsk1-v2",
+    "bandHint": "HSK1",
+    "label": "Vocab",
+    "prompt": "“谢谢” nghĩa là gì?",
+    "choices": ["Xin lỗi", "Cảm ơn", "Không sao", "Được"],
+    "answer": 1
+  },
+  {
+    "id": "zh-hsk1-g1",
+    "bandHint": "HSK1",
+    "label": "Grammar",
+    "prompt": "Điền: 我 ___ 学生。",
+    "choices": ["是", "很", "的", "了"],
+    "answer": 0
+  },
+  {
+    "id": "zh-hsk1-l1",
+    "bandHint": "HSK1",
+    "label": "Listen",
+    "prompt": "Bạn nghe thấy từ nào?",
+    "speak": "朋友",
+    "choices": ["朋友", "妈妈", "水", "书"],
+    "answer": 0
+  },
+  {
+    "id": "zh-hsk2-v1",
+    "bandHint": "HSK2",
+    "label": "Vocab",
+    "prompt": "“因为” gần nghĩa nào?",
+    "choices": ["Bởi vì", "Nhưng", "Nếu", "Vì vậy"],
+    "answer": 0
+  },
+  {
+    "id": "zh-hsk2-v2",
+    "bandHint": "HSK2",
+    "label": "Vocab",
+    "prompt": "“可能” nghĩa là?",
+    "choices": ["Có thể", "Phải", "Không bao giờ", "Ngay lập tức"],
+    "answer": 0
+  },
+  {
+    "id": "zh-hsk2-g1",
+    "bandHint": "HSK2",
+    "label": "Grammar",
+    "prompt": "Câu đúng:",
+    "choices": ["我比他高。", "我他比高。", "比我他高。", "高我比他。"],
+    "answer": 0
+  },
+  {
+    "id": "zh-hsk2-l1",
+    "bandHint": "HSK2",
+    "label": "Listen",
+    "prompt": "Bạn nghe thấy từ nào?",
+    "speak": "运动",
+    "choices": ["运动", "休息", "工作", "吃饭"],
+    "answer": 0
+  },
+  {
+    "id": "zh-hsk3-v1",
+    "bandHint": "HSK3",
+    "label": "Vocab",
+    "prompt": "“决定” nghĩa là?",
+    "choices": ["Quyết định", "Ngẫu nhiên", "Quên", "Nhớ"],
+    "answer": 0
+  },
+  {
+    "id": "zh-hsk3-v2",
+    "bandHint": "HSK3",
+    "label": "Vocab",
+    "prompt": "“环境” nghĩa là?",
+    "choices": ["Môi trường", "Thời tiết", "Gia đình", "Trường học"],
+    "answer": 0
+  },
+  {
+    "id": "zh-hsk3-g1",
+    "bandHint": "HSK3",
+    "label": "Grammar",
+    "prompt": "Điền: 他把书 ___ 在桌子上。",
+    "choices": ["放", "是", "很", "吗"],
+    "answer": 0
+  },
+  {
+    "id": "zh-hsk3-l1",
+    "bandHint": "HSK3",
+    "label": "Listen",
+    "prompt": "Bạn nghe thấy từ nào?",
+    "speak": "文化",
+    "choices": ["文化", "历史", "经济", "科学"],
+    "answer": 0
+  },
+  {
+    "id": "zh-hsk4-v1",
+    "bandHint": "HSK4",
+    "label": "Vocab",
+    "prompt": "“虽然” gần nghĩa nào?",
+    "choices": ["Mặc dù", "Bởi vì", "Nếu", "Cho nên"],
+    "answer": 0
+  },
+  {
+    "id": "zh-hsk4-g1",
+    "bandHint": "HSK4",
+    "label": "Grammar",
+    "prompt": "Cặp đúng:",
+    "choices": ["只要…就…", "只要…才…", "只有…就…", "无论…就…"],
+    "answer": 0
+  },
+  {
+    "id": "zh-hsk4-l1",
+    "bandHint": "HSK4",
+    "label": "Listen",
+    "prompt": "Bạn nghe thấy từ nào?",
+    "speak": "责任",
+    "choices": ["责任", "任务", "作业", "工作"],
+    "answer": 0
+  },
+  {
+    "id": "zh-hsk5-v1",
+    "bandHint": "HSK5",
+    "label": "Vocab",
+    "prompt": "“逐渐” nghĩa là?",
+    "choices": ["Dần dần", "Đột nhiên", "Ngay lập tức", "Hiếm khi"],
+    "answer": 0
+  },
+  {
+    "id": "zh-hsk5-g1",
+    "bandHint": "HSK5",
+    "label": "Grammar",
+    "prompt": "Điền: 太晚了，___ 会迟到。",
+    "choices": ["否则", "从而", "然而", "况且"],
+    "answer": 0
+  },
+  {
+    "id": "zh-hsk5-l1",
+    "bandHint": "HSK5",
+    "label": "Listen",
+    "prompt": "Bạn nghe thấy từ nào?",
+    "speak": "辩论",
+    "choices": ["辩论", "讨论", "讲话", "聊天"],
+    "answer": 0
+  },
+  {
+    "id": "zh-hsk6-v1",
+    "bandHint": "HSK6",
+    "label": "Vocab",
+    "prompt": "“未免” gần nghĩa nào?",
+    "choices": ["E rằng hơi…", "Chắc chắn", "Không bao giờ", "Ngay lập tức"],
+    "answer": 0
+  },
+  {
+    "id": "zh-hsk6-g1",
+    "bandHint": "HSK6",
+    "label": "Grammar",
+    "prompt": "Cặp đúng:",
+    "choices": ["之所以…是因为…", "之所以…所以…", "因为…之所以…", "如果…是因为…"],
+    "answer": 0
+  },
+  {
+    "id": "zh-hsk6-l1",
+    "bandHint": "HSK6",
+    "label": "Listen",
+    "prompt": "Bạn nghe thấy từ nào?",
+    "speak": "洞察",
+    "choices": ["洞察", "观察", "看见", "发现"],
+    "answer": 0
+  }
+]

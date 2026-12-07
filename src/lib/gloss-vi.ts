@@ -127,7 +127,8 @@ const EN_WORD_VI: Record<string, string> = {
   their: "của họ",
 };
 
-export function isGlossTrackReady(track: "jp" | "en"): boolean {
+export function isGlossTrackReady(track: "jp" | "en" | "zh"): boolean {
+  if (track === "zh") return true; // VI already in HSK seeds
   return track === "jp" ? jpReady : enReady;
 }
 
@@ -135,7 +136,8 @@ export function isKanjiGlossReady(): boolean {
   return kanjiReady;
 }
 
-export async function ensureGlossTrack(track: "jp" | "en"): Promise<void> {
+export async function ensureGlossTrack(track: "jp" | "en" | "zh"): Promise<void> {
+  if (track === "zh") return;
   if (track === "jp") {
     if (jpReady) return;
     if (!jpPending) {
@@ -195,10 +197,11 @@ export function posToVi(pos: string | undefined | null): string | null {
 }
 
 export function getVocabGlossVi(
-  track: "jp" | "en",
+  track: "jp" | "en" | "zh",
   sourceId: string,
   opts?: { word?: string },
 ): VocabGlossVi | null {
+  if (track === "zh") return null;
   const hit = (track === "jp" ? JP : EN)[sourceId];
   if (!hit?.vi?.trim()) return null;
   if (!isUsableViGloss(hit.vi, opts)) return null;
@@ -206,9 +209,10 @@ export function getVocabGlossVi(
 }
 
 export function getGrammarGlossVi(
-  track: "jp" | "en",
+  track: "jp" | "en" | "zh",
   id: string,
 ): GrammarGlossVi | null {
+  if (track === "zh") return null;
   const hit = (track === "jp" ? G_JP : G_EN)[id];
   if (!hit?.vi?.trim()) return null;
   if (!VI_DIACRITIC.test(hit.vi) && /[A-Za-z]{4}/.test(hit.vi)) return null;
@@ -243,7 +247,7 @@ export function displayKanjiMeanings(
  * Meanings shown on SRS / dictionary — Vietnamese first.
  */
 export function displayMeanings(
-  track: "jp" | "en",
+  track: "jp" | "en" | "zh",
   sourceId: string,
   fallbackEn: string[],
   opts?: { word?: string; pos?: string },
@@ -254,6 +258,12 @@ export function displayMeanings(
     const posVi = posToVi(opts?.pos);
     if (posVi) out.push(posVi);
     return out;
+  }
+
+  // HSK seeds already carry VI (+ EN) in meanings — prefer first usable rows.
+  if (track === "zh" && fallbackEn?.length) {
+    const cleaned = fallbackEn.filter((m) => m && m.trim());
+    if (cleaned.length) return cleaned.slice(0, 3);
   }
 
   if (track === "en" && opts?.word) {
@@ -292,14 +302,14 @@ export function displayMeanings(
 }
 
 export function displayExampleVi(
-  track: "jp" | "en",
+  track: "jp" | "en" | "zh",
   sourceId: string,
 ): string | undefined {
   return getVocabGlossVi(track, sourceId)?.exampleVi;
 }
 
 export function displayGrammarMeaning(
-  track: "jp" | "en",
+  track: "jp" | "en" | "zh",
   id: string,
   fallbackEn: string,
 ): string {
@@ -307,7 +317,7 @@ export function displayGrammarMeaning(
 }
 
 export function displayGrammarNote(
-  track: "jp" | "en",
+  track: "jp" | "en" | "zh",
   id: string,
   fallbackEn?: string,
 ): string | undefined {

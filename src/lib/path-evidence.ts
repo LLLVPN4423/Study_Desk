@@ -112,7 +112,7 @@ export type PathAdvice = {
 };
 
 export function buildPathAdvice(input: {
-  track: "jp" | "en";
+  track: "jp" | "en" | "zh";
   band: string | null;
   overall: number;
   weekPct: number;

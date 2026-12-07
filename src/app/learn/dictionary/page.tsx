@@ -15,6 +15,7 @@ import {
   loadLearn,
   recordLookup,
   searchVocab,
+  parseTrackParam,
   type TrackId,
   type VocabSeed,
 } from "@/lib/learn-store";
@@ -42,7 +43,7 @@ export default function DictionaryPage() {
 function DictionaryContent() {
   const { t } = useI18n();
   const params = useSearchParams();
-  const track = (params.get("track") === "en" ? "en" : "jp") as TrackId;
+  const track = parseTrackParam(params.get("track"));
   const [q, setQ] = useState("");
   const [results, setResults] = useState<VocabSeed[]>([]);
   const [used, setUsed] = useState(() => loadLearn().lookupsToday);

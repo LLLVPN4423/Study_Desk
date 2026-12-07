@@ -16,6 +16,7 @@ import {
   isLessonDone,
   isLessonInPath,
   loadLearn,
+  parseTrackParam,
   type TrackId,
 } from "@/lib/learn-store";
 
@@ -50,7 +51,7 @@ export default function LessonsPage() {
 
 function LessonsContent() {
   const params = useSearchParams();
-  const track = (params.get("track") === "en" ? "en" : "jp") as TrackId;
+  const track = parseTrackParam(params.get("track"));
   const state = loadLearn();
   const t = track === "jp" ? state.jp : state.en;
   const bands = bandsForLessons(track);

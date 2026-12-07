@@ -8,15 +8,17 @@ export type EpochLearnProbe = {
   preferredTrack?: string;
   jp?: { cards?: unknown[]; pathActive?: boolean; roadmap?: unknown | null };
   en?: { cards?: unknown[]; pathActive?: boolean; roadmap?: unknown | null };
+  zh?: { cards?: unknown[]; pathActive?: boolean; roadmap?: unknown | null };
 };
 
 /** True when the payload has user learning data worth preserving across epoch bumps. */
 export function shouldPreserveLearnOnEpochMismatch(parsed: EpochLearnProbe): boolean {
   const jpCards = Array.isArray(parsed.jp?.cards) ? parsed.jp.cards.length : 0;
   const enCards = Array.isArray(parsed.en?.cards) ? parsed.en.cards.length : 0;
-  if (jpCards + enCards > 0) return true;
-  if (parsed.jp?.pathActive || parsed.en?.pathActive) return true;
-  if (parsed.jp?.roadmap || parsed.en?.roadmap) return true;
+  const zhCards = Array.isArray(parsed.zh?.cards) ? parsed.zh.cards.length : 0;
+  if (jpCards + enCards + zhCards > 0) return true;
+  if (parsed.jp?.pathActive || parsed.en?.pathActive || parsed.zh?.pathActive) return true;
+  if (parsed.jp?.roadmap || parsed.en?.roadmap || parsed.zh?.roadmap) return true;
   return false;
 }
 
@@ -46,8 +48,8 @@ export function prepareLearnForRestore<T extends EpochLearnProbe>(
 
 export type EpochGateDecision =
   | { action: "unchanged" }
-  | { action: "preserve"; preferredTrack: "jp" | "en" }
-  | { action: "seed-beginner"; preferredTrack: "jp" | "en" };
+  | { action: "preserve"; preferredTrack: "jp" | "en" | "zh" }
+  | { action: "seed-beginner"; preferredTrack: "jp" | "en" | "zh" };
 
 /** Mirrors loadLearn epoch branch without touching localStorage. */
 export function decideEpochGate(
@@ -55,7 +57,9 @@ export function decideEpochGate(
   currentEpoch: number,
 ): EpochGateDecision {
   const preferred =
-    parsed.preferredTrack === "en" || parsed.preferredTrack === "jp"
+    parsed.preferredTrack === "en" ||
+    parsed.preferredTrack === "jp" ||
+    parsed.preferredTrack === "zh"
       ? parsed.preferredTrack
       : "jp";
   if (parsed.pathsEpoch === currentEpoch) return { action: "unchanged" };

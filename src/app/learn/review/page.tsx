@@ -28,6 +28,7 @@ import {
   vocabIdsProgress,
   type DailyStudyProgress,
   type TodayPlan,
+  parseTrackParam,
   type TrackId,
 } from "@/lib/learn-store";
 import { getLesson, lessonVocabIds } from "@/lib/lessons";
@@ -60,7 +61,7 @@ export default function ReviewPage() {
 function ReviewContent() {
   const { t } = useI18n();
   const params = useSearchParams();
-  const track = (params.get("track") === "en" ? "en" : "jp") as TrackId;
+  const track = parseTrackParam(params.get("track"));
   const lessonIdParam = params.get("lessonId");
   const [queue, setQueue] = useState<ReturnType<typeof studyQueue>>([]);
   const [index, setIndex] = useState(0);

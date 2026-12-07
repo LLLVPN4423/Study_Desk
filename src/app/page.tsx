@@ -40,6 +40,9 @@ export default function LandingPage() {
       </header>
       <section className="hero">
         <div className="hero-copy">
+          <p className="eyebrow">
+            {lang === "en" ? "A personal digital library" : "Thư viện số cá nhân"}
+          </p>
           <h1 className="wordmark">
             Study
             <br />

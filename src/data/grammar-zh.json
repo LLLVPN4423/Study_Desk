@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "g-zh-001",
+    "level": "HSK1",
+    "pattern": "是",
+    "prompt": "我____学生。",
+    "meaning": "là / equative",
+    "choices": [
+      "是",
+      "在",
+      "有",
+      "很"
+    ],
+    "answer": 0,
+    "note": "Study Desk · HSK-style · N + 是 + N · Tôi là học sinh.",
+    "tags": [
+      "copula"
+    ]
+  },
+  {
+    "id": "g-zh-002",
+    "level": "HSK1",
+    "pattern": "很",
+    "prompt": "她____高兴。",
+    "meaning": "rất (trạng thái tính từ)",
+    "choices": [
+      "是",
+      "很",
+      "的",
+      "了"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Adj thường cần 很 khi vị ngữ.",
+    "tags": [
+      "degree"
+    ]
+  },
+  {
+    "id": "g-zh-003",
+    "level": "HSK1",
+    "pattern": "不",
+    "prompt": "我____喜欢咖啡。",
+    "meaning": "phủ định",
+    "choices": [
+      "没",
+      "不",
+      "别",
+      "无"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 不 phủ định thói quen / ý muốn.",
+    "tags": [
+      "negation"
+    ]
+  },
+  {
+    "id": "g-zh-004",
+    "level": "HSK1",
+    "pattern": "没",
+    "prompt": "我____有书。",
+    "meaning": "phủ định có / hoàn thành",
+    "choices": [
+      "不",
+      "没",
+      "别",
+      "未"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 没(有) phủ định sở hữu / quá khứ.",
+    "tags": [
+      "negation"
+    ]
+  },
+  {
+    "id": "g-zh-005",
+    "level": "HSK1",
+    "pattern": "在 + địa điểm",
+    "prompt": "书____桌子上。",
+    "meaning": "ở tại",
+    "choices": [
+      "是",
+      "有",
+      "在",
+      "给"
+    ],
+    "answer": 2,
+    "note": "Study Desk · HSK-style · Chủ ngữ + 在 + nơi.",
+    "tags": [
+      "location"
+    ]
+  },
+  {
+    "id": "g-zh-006",
+    "level": "HSK1",
+    "pattern": "有",
+    "prompt": "我____两个朋友。",
+    "meaning": "có",
+    "choices": [
+      "是",
+      "在",
+      "有",
+      "做"
+    ],
+    "answer": 2,
+    "note": "Study Desk · HSK-style · 有 = tồn tại / sở hữu.",
+    "tags": [
+      "existence"
+    ]
+  },
+  {
+    "id": "g-zh-007",
+    "level": "HSK1",
+    "pattern": "的 (sở hữu)",
+    "prompt": "这是我____书。",
+    "meaning": "của",
+    "choices": [
+      "地",
+      "得",
+      "的",
+      "了"
+    ],
+    "answer": 2,
+    "note": "Study Desk · HSK-style · N1 + 的 + N2.",
+    "tags": [
+      "particle"
+    ]
+  },
+  {
+    "id": "g-zh-008",
+    "level": "HSK1",
+    "pattern": "吗",
+    "prompt": "你是老师____？",
+    "meaning": "câu hỏi yes/no",
+    "choices": [
+      "呢",
+      "吧",
+      "吗",
+      "啊"
+    ],
+    "answer": 2,
+    "note": "Study Desk · HSK-style · Cuối câu + 吗.",
+    "tags": [
+      "question"
+    ]
+  },
+  {
+    "id": "g-zh-009",
+    "level": "HSK1",
+    "pattern": "呢",
+    "prompt": "我很好，你____？",
+    "meaning": "còn… thì sao?",
+    "choices": [
+      "吗",
+      "呢",
+      "吧",
+      "了"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Hỏi lại đối phương.",
+    "tags": [
+      "question"
+    ]
+  },
+  {
+    "id": "g-zh-010",
+    "level": "HSK1",
+    "pattern": "了 (hoàn thành)",
+    "prompt": "我吃____。",
+    "meaning": "đã…",
+    "choices": [
+      "的",
+      "了",
+      "过",
+      "着"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Động từ + 了: hoàn tất / đổi trạng thái.",
+    "tags": [
+      "aspect"
+    ]
+  },
+  {
+    "id": "g-zh-011",
+    "level": "HSK1",
+    "pattern": "也",
+    "prompt": "我也____学生。",
+    "meaning": "cũng",
+    "choices": [
+      "是",
+      "很",
+      "在",
+      "有"
+    ],
+    "answer": 0,
+    "note": "Study Desk · HSK-style · 也 đứng trước vị ngữ.",
+    "tags": [
+      "addition"
+    ]
+  },
+  {
+    "id": "g-zh-012",
+    "level": "HSK1",
+    "pattern": "都",
+    "prompt": "我们____喜欢茶。",
+    "meaning": "đều",
+    "choices": [
+      "也",
+      "都",
+      "很",
+      "才"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 都 = tất cả đều.",
+    "tags": [
+      "quantity"
+    ]
+  },
+  {
+    "id": "g-zh-013",
+    "level": "HSK1",
+    "pattern": "量词 个",
+    "prompt": "一____人",
+    "meaning": "lượng từ",
+    "choices": [
+      "本",
+      "个",
+      "只",
+      "条"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 个 dùng rộng với người/đồ.",
+    "tags": [
+      "measure"
+    ]
+  },
+  {
+    "id": "g-zh-014",
+    "level": "HSK1",
+    "pattern": "量词 本",
+    "prompt": "两____书",
+    "meaning": "lượng từ sách",
+    "choices": [
+      "个",
+      "本",
+      "张",
+      "支"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 本 cho sách.",
+    "tags": [
+      "measure"
+    ]
+  },
+  {
+    "id": "g-zh-015",
+    "level": "HSK1",
+    "pattern": "想 + V",
+    "prompt": "我想____水。",
+    "meaning": "muốn làm",
+    "choices": [
+      "喝",
+      "吃了",
+      "是",
+      "在"
+    ],
+    "answer": 0,
+    "note": "Study Desk · HSK-style · 想 + động từ.",
+    "tags": [
+      "modal"
+    ]
+  },
+  {
+    "id": "g-zh-016",
+    "level": "HSK1",
+    "pattern": "会",
+    "prompt": "我会____汉语。",
+    "meaning": "biết làm / sẽ",
+    "choices": [
+      "说",
+      "是",
+      "在",
+      "有"
+    ],
+    "answer": 0,
+    "note": "Study Desk · HSK-style · 会 = kỹ năng hoặc tương lai gần.",
+    "tags": [
+      "modal"
+    ]
+  },
+  {
+    "id": "g-zh-017",
+    "level": "HSK1",
+    "pattern": "能",
+    "prompt": "你____帮我吗？",
+    "meaning": "có thể",
+    "choices": [
+      "会",
+      "能",
+      "想",
+      "要"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 能 = khả năng / điều kiện cho phép.",
+    "tags": [
+      "modal"
+    ]
+  },
+  {
+    "id": "g-zh-018",
+    "level": "HSK1",
+    "pattern": "和",
+    "prompt": "我____他是朋友。",
+    "meaning": "và",
+    "choices": [
+      "跟",
+      "和",
+      "给",
+      "对"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · N + 和 + N.",
+    "tags": [
+      "conjunction"
+    ]
+  },
+  {
+    "id": "g-zh-019",
+    "level": "HSK1",
+    "pattern": "几 / 多少",
+    "prompt": "你有____本书？",
+    "meaning": "bao nhiêu",
+    "choices": [
+      "什么",
+      "几",
+      "哪",
+      "谁"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 几 + lượng từ cho số nhỏ.",
+    "tags": [
+      "question"
+    ]
+  },
+  {
+    "id": "g-zh-020",
+    "level": "HSK1",
+    "pattern": "什么",
+    "prompt": "这是____？",
+    "meaning": "cái gì",
+    "choices": [
+      "谁",
+      "哪儿",
+      "什么",
+      "怎么"
+    ],
+    "answer": 2,
+    "note": "Study Desk · HSK-style · 什么 hỏi sự vật.",
+    "tags": [
+      "question"
+    ]
+  },
+  {
+    "id": "g-zh-021",
+    "level": "HSK2",
+    "pattern": "正在…",
+    "prompt": "他____看书。",
+    "meaning": "đang…",
+    "choices": [
+      "已经",
+      "正在",
+      "刚刚",
+      "还"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 正在 + V = đang diễn ra.",
+    "tags": [
+      "aspect"
+    ]
+  },
+  {
+    "id": "g-zh-022",
+    "level": "HSK2",
+    "pattern": "着",
+    "prompt": "门开____。",
+    "meaning": "trạng thái tiếp diễn",
+    "choices": [
+      "了",
+      "过",
+      "着",
+      "的"
+    ],
+    "answer": 2,
+    "note": "Study Desk · HSK-style · V + 着: duy trì trạng thái.",
+    "tags": [
+      "aspect"
+    ]
+  },
+  {
+    "id": "g-zh-023",
+    "level": "HSK2",
+    "pattern": "过",
+    "prompt": "我去____北京。",
+    "meaning": "đã từng",
+    "choices": [
+      "了",
+      "过",
+      "着",
+      "的"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · V + 过: kinh nghiệm.",
+    "tags": [
+      "aspect"
+    ]
+  },
+  {
+    "id": "g-zh-024",
+    "level": "HSK2",
+    "pattern": "比",
+    "prompt": "今天____昨天冷。",
+    "meaning": "so sánh hơn",
+    "choices": [
+      "跟",
+      "比",
+      "和",
+      "对"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · A 比 B + adj.",
+    "tags": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "g-zh-025",
+    "level": "HSK2",
+    "pattern": "从…到…",
+    "prompt": "____家____学校很近。",
+    "meaning": "từ… đến…",
+    "choices": [
+      "从…到",
+      "对…说",
+      "把…给",
+      "让…去"
+    ],
+    "answer": 0,
+    "note": "Study Desk · HSK-style · 从 A 到 B.",
+    "tags": [
+      "structure"
+    ]
+  },
+  {
+    "id": "g-zh-026",
+    "level": "HSK2",
+    "pattern": "因为…所以…",
+    "prompt": "____下雨，____我没去。",
+    "meaning": "vì… nên…",
+    "choices": [
+      "虽然…但是",
+      "因为…所以",
+      "不但…而且",
+      "又…又"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Nguyên nhân → kết quả.",
+    "tags": [
+      "reason"
+    ]
+  },
+  {
+    "id": "g-zh-027",
+    "level": "HSK2",
+    "pattern": "虽然…但是…",
+    "prompt": "____难，____我喜欢。",
+    "meaning": "mặc dù… nhưng…",
+    "choices": [
+      "因为…所以",
+      "虽然…但是",
+      "如果…就",
+      "又…又"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Nhượng bộ.",
+    "tags": [
+      "concession"
+    ]
+  },
+  {
+    "id": "g-zh-028",
+    "level": "HSK2",
+    "pattern": "要…了",
+    "prompt": "火车要开____。",
+    "meaning": "sắp…",
+    "choices": [
+      "着",
+      "过",
+      "了",
+      "的"
+    ],
+    "answer": 2,
+    "note": "Study Desk · HSK-style · 要 + V + 了: sắp xảy ra.",
+    "tags": [
+      "aspect"
+    ]
+  },
+  {
+    "id": "g-zh-029",
+    "level": "HSK2",
+    "pattern": "就",
+    "prompt": "下了课我____回家。",
+    "meaning": "thì / ngay",
+    "choices": [
+      "才",
+      "就",
+      "都",
+      "还"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 就: sớm / liền.",
+    "tags": [
+      "adverb"
+    ]
+  },
+  {
+    "id": "g-zh-030",
+    "level": "HSK2",
+    "pattern": "才",
+    "prompt": "九点他____来。",
+    "meaning": "mới (muộn)",
+    "choices": [
+      "就",
+      "才",
+      "都",
+      "也"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 才: muộn hơn mong đợi.",
+    "tags": [
+      "adverb"
+    ]
+  },
+  {
+    "id": "g-zh-031",
+    "level": "HSK2",
+    "pattern": "每",
+    "prompt": "____天我喝咖啡。",
+    "meaning": "mỗi",
+    "choices": [
+      "这",
+      "那",
+      "每",
+      "某"
+    ],
+    "answer": 2,
+    "note": "Study Desk · HSK-style · 每 + lượng từ / 天.",
+    "tags": [
+      "quantity"
+    ]
+  },
+  {
+    "id": "g-zh-032",
+    "level": "HSK2",
+    "pattern": "真",
+    "prompt": "天气____好！",
+    "meaning": "thật sự",
+    "choices": [
+      "很",
+      "真",
+      "太不",
+      "更"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 真 + adj (cảm thán).",
+    "tags": [
+      "degree"
+    ]
+  },
+  {
+    "id": "g-zh-033",
+    "level": "HSK2",
+    "pattern": "太…了",
+    "prompt": "这件衣服太贵____。",
+    "meaning": "quá…",
+    "choices": [
+      "的",
+      "了",
+      "着",
+      "过"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 太 + adj + 了.",
+    "tags": [
+      "degree"
+    ]
+  },
+  {
+    "id": "g-zh-034",
+    "level": "HSK2",
+    "pattern": "怎么",
+    "prompt": "这个字____写？",
+    "meaning": "như thế nào",
+    "choices": [
+      "什么",
+      "怎么",
+      "哪",
+      "谁"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 怎么 hỏi cách.",
+    "tags": [
+      "question"
+    ]
+  },
+  {
+    "id": "g-zh-035",
+    "level": "HSK2",
+    "pattern": "为什么",
+    "prompt": "你____不来？",
+    "meaning": "tại sao",
+    "choices": [
+      "怎么",
+      "为什么",
+      "什么",
+      "哪"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 为什么 hỏi lý do.",
+    "tags": [
+      "question"
+    ]
+  },
+  {
+    "id": "g-zh-036",
+    "level": "HSK2",
+    "pattern": "给",
+    "prompt": "请____我一杯水。",
+    "meaning": "cho / giúp",
+    "choices": [
+      "对",
+      "给",
+      "跟",
+      "把"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 给 + người nhận.",
+    "tags": [
+      "coverb"
+    ]
+  },
+  {
+    "id": "g-zh-037",
+    "level": "HSK2",
+    "pattern": "让",
+    "prompt": "老师____我们写字。",
+    "meaning": "để / bảo",
+    "choices": [
+      "给",
+      "让",
+      "被",
+      "把"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 让 + người + V.",
+    "tags": [
+      "causative"
+    ]
+  },
+  {
+    "id": "g-zh-038",
+    "level": "HSK2",
+    "pattern": "得 (bổ ngữ)",
+    "prompt": "他说____很好。",
+    "meaning": "…đến mức",
+    "choices": [
+      "的",
+      "地",
+      "得",
+      "了"
+    ],
+    "answer": 2,
+    "note": "Study Desk · HSK-style · V + 得 + bổ ngữ mức độ.",
+    "tags": [
+      "particle"
+    ]
+  },
+  {
+    "id": "g-zh-039",
+    "level": "HSK2",
+    "pattern": "地 (trạng ngữ)",
+    "prompt": "他高兴____说。",
+    "meaning": "một cách…",
+    "choices": [
+      "的",
+      "地",
+      "得",
+      "了"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Adj + 地 + V.",
+    "tags": [
+      "particle"
+    ]
+  },
+  {
+    "id": "g-zh-040",
+    "level": "HSK2",
+    "pattern": "别",
+    "prompt": "____着急！",
+    "meaning": "đừng",
+    "choices": [
+      "不",
+      "没",
+      "别",
+      "未"
+    ],
+    "answer": 2,
+    "note": "Study Desk · HSK-style · 别 + V: mệnh lệnh phủ định.",
+    "tags": [
+      "negation"
+    ]
+  },
+  {
+    "id": "g-zh-041",
+    "level": "HSK3",
+    "pattern": "把",
+    "prompt": "请____书放在桌子上。",
+    "meaning": "đem / đưa đối tượng",
+    "choices": [
+      "被",
+      "把",
+      "让",
+      "给"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 把 + O + V + kết quả.",
+    "tags": [
+      "coverb"
+    ]
+  },
+  {
+    "id": "g-zh-042",
+    "level": "HSK3",
+    "pattern": "被",
+    "prompt": "杯子____打碎了。",
+    "meaning": "bị động",
+    "choices": [
+      "把",
+      "被",
+      "让",
+      "给"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · N + 被 + (agent) + V.",
+    "tags": [
+      "passive"
+    ]
+  },
+  {
+    "id": "g-zh-043",
+    "level": "HSK3",
+    "pattern": "如果…就…",
+    "prompt": "____下雨，我____不出去。",
+    "meaning": "nếu… thì…",
+    "choices": [
+      "虽然…但是",
+      "如果…就",
+      "因为…所以",
+      "不但…而且"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Điều kiện.",
+    "tags": [
+      "condition"
+    ]
+  },
+  {
+    "id": "g-zh-044",
+    "level": "HSK3",
+    "pattern": "不但…而且…",
+    "prompt": "他____会汉语，____会英语。",
+    "meaning": "không chỉ… mà còn…",
+    "choices": [
+      "因为…所以",
+      "不但…而且",
+      "虽然…但是",
+      "又…又"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Bổ sung tích cực.",
+    "tags": [
+      "addition"
+    ]
+  },
+  {
+    "id": "g-zh-045",
+    "level": "HSK3",
+    "pattern": "又…又…",
+    "prompt": "天气____冷____下雨。",
+    "meaning": "vừa… vừa…",
+    "choices": [
+      "又…又",
+      "既…也",
+      "越…越",
+      "一边…一边"
+    ],
+    "answer": 0,
+    "note": "Study Desk · HSK-style · Hai tính chất cùng lúc.",
+    "tags": [
+      "addition"
+    ]
+  },
+  {
+    "id": "g-zh-046",
+    "level": "HSK3",
+    "pattern": "一边…一边…",
+    "prompt": "他____听歌____写作业。",
+    "meaning": "vừa… vừa… (hành động)",
+    "choices": [
+      "又…又",
+      "一边…一边",
+      "越…越",
+      "先…再"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Hai hành động song song.",
+    "tags": [
+      "sequence"
+    ]
+  },
+  {
+    "id": "g-zh-047",
+    "level": "HSK3",
+    "pattern": "先…再…",
+    "prompt": "____洗手，____吃饭。",
+    "meaning": "trước… rồi…",
+    "choices": [
+      "一边…一边",
+      "先…再",
+      "又…又",
+      "越…越"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Thứ tự hành động.",
+    "tags": [
+      "sequence"
+    ]
+  },
+  {
+    "id": "g-zh-048",
+    "level": "HSK3",
+    "pattern": "越…越…",
+    "prompt": "汉语____学____有意思。",
+    "meaning": "càng… càng…",
+    "choices": [
+      "又…又",
+      "越…越",
+      "一边…一边",
+      "先…再"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Xu hướng tăng.",
+    "tags": [
+      "degree"
+    ]
+  },
+  {
+    "id": "g-zh-049",
+    "level": "HSK3",
+    "pattern": "对…来说",
+    "prompt": "____我____，汉语不难。",
+    "meaning": "đối với…",
+    "choices": [
+      "对…来说",
+      "从…到",
+      "把…给",
+      "让…去"
+    ],
+    "answer": 0,
+    "note": "Study Desk · HSK-style · Góc nhìn người nói.",
+    "tags": [
+      "structure"
+    ]
+  },
+  {
+    "id": "g-zh-050",
+    "level": "HSK3",
+    "pattern": "跟…一样",
+    "prompt": "他跟哥哥____高。",
+    "meaning": "giống như…",
+    "choices": [
+      "比",
+      "一样",
+      "更",
+      "最"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 跟 A 一样 + adj.",
+    "tags": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "g-zh-051",
+    "level": "HSK3",
+    "pattern": "还是",
+    "prompt": "你喝茶____喝咖啡？",
+    "meaning": "hay là (hỏi)",
+    "choices": [
+      "或者",
+      "还是",
+      "而且",
+      "但是"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 还是 trong câu hỏi lựa chọn.",
+    "tags": [
+      "choice"
+    ]
+  },
+  {
+    "id": "g-zh-052",
+    "level": "HSK3",
+    "pattern": "或者",
+    "prompt": "周末我看书____看电影。",
+    "meaning": "hoặc (khẳng định)",
+    "choices": [
+      "还是",
+      "或者",
+      "而且",
+      "但是"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 或者 trong câu khẳng định.",
+    "tags": [
+      "choice"
+    ]
+  },
+  {
+    "id": "g-zh-053",
+    "level": "HSK3",
+    "pattern": "已经",
+    "prompt": "我____吃饭了。",
+    "meaning": "đã rồi",
+    "choices": [
+      "正在",
+      "已经",
+      "刚刚",
+      "还"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 已经 + V + 了.",
+    "tags": [
+      "aspect"
+    ]
+  },
+  {
+    "id": "g-zh-054",
+    "level": "HSK3",
+    "pattern": "刚 / 刚刚",
+    "prompt": "他____到家。",
+    "meaning": "vừa mới",
+    "choices": [
+      "已经",
+      "刚刚",
+      "正在",
+      "还"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 刚刚: vừa xảy ra.",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "g-zh-055",
+    "level": "HSK3",
+    "pattern": "还",
+    "prompt": "我____没做完。",
+    "meaning": "còn / vẫn",
+    "choices": [
+      "就",
+      "才",
+      "还",
+      "都"
+    ],
+    "answer": 2,
+    "note": "Study Desk · HSK-style · 还: vẫn chưa / thêm.",
+    "tags": [
+      "adverb"
+    ]
+  },
+  {
+    "id": "g-zh-056",
+    "level": "HSK3",
+    "pattern": "更",
+    "prompt": "今天____冷。",
+    "meaning": "hơn nữa",
+    "choices": [
+      "最",
+      "更",
+      "太",
+      "真"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 更 + adj: so với trước.",
+    "tags": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "g-zh-057",
+    "level": "HSK3",
+    "pattern": "最",
+    "prompt": "这是____好的。",
+    "meaning": "nhất",
+    "choices": [
+      "更",
+      "最",
+      "太",
+      "真"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 最 + adj.",
+    "tags": [
+      "comparison"
+    ]
+  },
+  {
+    "id": "g-zh-058",
+    "level": "HSK3",
+    "pattern": "为了",
+    "prompt": "____学汉语，他每天练习。",
+    "meaning": "để / vì mục đích",
+    "choices": [
+      "因为",
+      "为了",
+      "所以",
+      "虽然"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 为了 + mục đích.",
+    "tags": [
+      "reason"
+    ]
+  },
+  {
+    "id": "g-zh-059",
+    "level": "HSK3",
+    "pattern": "应该",
+    "prompt": "你____多休息。",
+    "meaning": "nên",
+    "choices": [
+      "会",
+      "能",
+      "应该",
+      "想"
+    ],
+    "answer": 2,
+    "note": "Study Desk · HSK-style · 应该 + V.",
+    "tags": [
+      "modal"
+    ]
+  },
+  {
+    "id": "g-zh-060",
+    "level": "HSK3",
+    "pattern": "可能",
+    "prompt": "他____不来了。",
+    "meaning": "có lẽ",
+    "choices": [
+      "一定",
+      "可能",
+      "必须",
+      "应该"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 可能: khả năng.",
+    "tags": [
+      "modal"
+    ]
+  },
+  {
+    "id": "g-zh-061",
+    "level": "HSK4",
+    "pattern": "不但不…反而…",
+    "prompt": "他____生气，____笑了。",
+    "meaning": "không những không… mà còn ngược lại",
+    "choices": [
+      "不但不…反而",
+      "因为…所以",
+      "虽然…但是",
+      "如果…就"
+    ],
+    "answer": 0,
+    "note": "Study Desk · HSK-style · Kết quả trái mong đợi.",
+    "tags": [
+      "concession"
+    ]
+  },
+  {
+    "id": "g-zh-062",
+    "level": "HSK4",
+    "pattern": "无论…都…",
+    "prompt": "____多难，我____要学。",
+    "meaning": "dù… cũng…",
+    "choices": [
+      "如果…就",
+      "无论…都",
+      "因为…所以",
+      "不但…而且"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 无论 / 不管 + đều.",
+    "tags": [
+      "concession"
+    ]
+  },
+  {
+    "id": "g-zh-063",
+    "level": "HSK4",
+    "pattern": "既然…就…",
+    "prompt": "____决定了，____开始吧。",
+    "meaning": "đã… thì…",
+    "choices": [
+      "如果…就",
+      "既然…就",
+      "虽然…但是",
+      "因为…所以"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Thừa nhận tiền đề → hành động.",
+    "tags": [
+      "reason"
+    ]
+  },
+  {
+    "id": "g-zh-064",
+    "level": "HSK4",
+    "pattern": "即使…也…",
+    "prompt": "____下雨，我____去。",
+    "meaning": "ngay cả nếu… cũng…",
+    "choices": [
+      "因为…所以",
+      "即使…也",
+      "不但…而且",
+      "又…又"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Giả định cực đoan.",
+    "tags": [
+      "concession"
+    ]
+  },
+  {
+    "id": "g-zh-065",
+    "level": "HSK4",
+    "pattern": "只要…就…",
+    "prompt": "____努力，____能进步。",
+    "meaning": "chỉ cần… là…",
+    "choices": [
+      "只有…才",
+      "只要…就",
+      "无论…都",
+      "既然…就"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Điều kiện đủ.",
+    "tags": [
+      "condition"
+    ]
+  },
+  {
+    "id": "g-zh-066",
+    "level": "HSK4",
+    "pattern": "只有…才…",
+    "prompt": "____认真，____能学会。",
+    "meaning": "chỉ khi… mới…",
+    "choices": [
+      "只要…就",
+      "只有…才",
+      "无论…都",
+      "如果…就"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Điều kiện cần.",
+    "tags": [
+      "condition"
+    ]
+  },
+  {
+    "id": "g-zh-067",
+    "level": "HSK4",
+    "pattern": "连…都/也…",
+    "prompt": "____孩子____懂。",
+    "meaning": "ngay cả… cũng…",
+    "choices": [
+      "比…更",
+      "连…都",
+      "跟…一样",
+      "越…越"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Nhấn mạnh cực đoan.",
+    "tags": [
+      "emphasis"
+    ]
+  },
+  {
+    "id": "g-zh-068",
+    "level": "HSK4",
+    "pattern": "靠",
+    "prompt": "成功要____努力。",
+    "meaning": "dựa vào",
+    "choices": [
+      "给",
+      "靠",
+      "把",
+      "被"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 靠 + phương tiện / người.",
+    "tags": [
+      "coverb"
+    ]
+  },
+  {
+    "id": "g-zh-069",
+    "level": "HSK4",
+    "pattern": "通过",
+    "prompt": "____练习，他进步了。",
+    "meaning": "thông qua",
+    "choices": [
+      "为了",
+      "通过",
+      "因为",
+      "按照"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 通过 + cách thức.",
+    "tags": [
+      "coverb"
+    ]
+  },
+  {
+    "id": "g-zh-070",
+    "level": "HSK4",
+    "pattern": "按照",
+    "prompt": "请____计划做。",
+    "meaning": "theo / dựa theo",
+    "choices": [
+      "为了",
+      "按照",
+      "通过",
+      "关于"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 按照 + chuẩn mực.",
+    "tags": [
+      "coverb"
+    ]
+  },
+  {
+    "id": "g-zh-071",
+    "level": "HSK4",
+    "pattern": "关于",
+    "prompt": "这是一本____中国的书。",
+    "meaning": "về (chủ đề)",
+    "choices": [
+      "对于",
+      "关于",
+      "为了",
+      "按照"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 关于 + đề tài.",
+    "tags": [
+      "relation"
+    ]
+  },
+  {
+    "id": "g-zh-072",
+    "level": "HSK4",
+    "pattern": "对于",
+    "prompt": "____这个问题，我有看法。",
+    "meaning": "đối với (thái độ)",
+    "choices": [
+      "关于",
+      "对于",
+      "通过",
+      "按照"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 对于 + đối tượng đánh giá.",
+    "tags": [
+      "relation"
+    ]
+  },
+  {
+    "id": "g-zh-073",
+    "level": "HSK4",
+    "pattern": "起来",
+    "prompt": "天气暖____了。",
+    "meaning": "bắt đầu / nhìn chung",
+    "choices": [
+      "下去",
+      "起来",
+      "出来",
+      "过来"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · V + 起来.",
+    "tags": [
+      "result"
+    ]
+  },
+  {
+    "id": "g-zh-074",
+    "level": "HSK4",
+    "pattern": "下去",
+    "prompt": "请说____。",
+    "meaning": "tiếp tục xuống / duy trì",
+    "choices": [
+      "起来",
+      "下去",
+      "出来",
+      "过来"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · V + 下去: tiếp tục.",
+    "tags": [
+      "result"
+    ]
+  },
+  {
+    "id": "g-zh-075",
+    "level": "HSK4",
+    "pattern": "出来",
+    "prompt": "我想____一个办法。",
+    "meaning": "ra (kết quả)",
+    "choices": [
+      "起来",
+      "下去",
+      "出来",
+      "过来"
+    ],
+    "answer": 2,
+    "note": "Study Desk · HSK-style · V + 出来: xuất hiện kết quả.",
+    "tags": [
+      "result"
+    ]
+  },
+  {
+    "id": "g-zh-076",
+    "level": "HSK4",
+    "pattern": "着 (đang đeo/giữ)",
+    "prompt": "他穿____一件红衣服。",
+    "meaning": "đang mang",
+    "choices": [
+      "了",
+      "过",
+      "着",
+      "的"
+    ],
+    "answer": 2,
+    "note": "Study Desk · HSK-style · Trạng thái mặc/đeo.",
+    "tags": [
+      "aspect"
+    ]
+  },
+  {
+    "id": "g-zh-077",
+    "level": "HSK4",
+    "pattern": "到底",
+    "prompt": "你____去不去？",
+    "meaning": "rốt cuộc",
+    "choices": [
+      "终于",
+      "到底",
+      "竟然",
+      "简直"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Câu hỏi thúc giục.",
+    "tags": [
+      "emphasis"
+    ]
+  },
+  {
+    "id": "g-zh-078",
+    "level": "HSK4",
+    "pattern": "竟然",
+    "prompt": "他____忘了。",
+    "meaning": "không ngờ",
+    "choices": [
+      "终于",
+      "竟然",
+      "到底",
+      "几乎"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Bất ngờ.",
+    "tags": [
+      "emotion"
+    ]
+  },
+  {
+    "id": "g-zh-079",
+    "level": "HSK4",
+    "pattern": "几乎",
+    "prompt": "我____忘了。",
+    "meaning": "hầu như",
+    "choices": [
+      "终于",
+      "几乎",
+      "竟然",
+      "到底"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 几乎 + V.",
+    "tags": [
+      "degree"
+    ]
+  },
+  {
+    "id": "g-zh-080",
+    "level": "HSK4",
+    "pattern": "值得",
+    "prompt": "这本书很____看。",
+    "meaning": "đáng",
+    "choices": [
+      "应该",
+      "值得",
+      "可能",
+      "必须"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · 值得 + V.",
+    "tags": [
+      "modal"
+    ]
+  },
+  {
+    "id": "g-zh-081",
+    "level": "HSK5",
+    "pattern": "反而",
+    "prompt": "休息不够，____更累。",
+    "meaning": "ngược lại",
+    "choices": [
+      "所以",
+      "反而",
+      "而且",
+      "于是"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Kết quả trái kỳ vọng.",
+    "tags": [
+      "result"
+    ]
+  },
+  {
+    "id": "g-zh-082",
+    "level": "HSK5",
+    "pattern": "从而",
+    "prompt": "他努力学习，____进步很快。",
+    "meaning": "do đó / nhờ vậy",
+    "choices": [
+      "反而",
+      "从而",
+      "然而",
+      "况且"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Kết quả logic.",
+    "tags": [
+      "result"
+    ]
+  },
+  {
+    "id": "g-zh-083",
+    "level": "HSK5",
+    "pattern": "然而",
+    "prompt": "计划很好，____难以实现。",
+    "meaning": "tuy nhiên (văn)",
+    "choices": [
+      "从而",
+      "然而",
+      "于是",
+      "况且"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Chuyển ý formal.",
+    "tags": [
+      "concession"
+    ]
+  },
+  {
+    "id": "g-zh-084",
+    "level": "HSK5",
+    "pattern": "况且",
+    "prompt": "太晚了，____还下雨。",
+    "meaning": "huống chi",
+    "choices": [
+      "然而",
+      "况且",
+      "从而",
+      "反而"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Thêm lý do.",
+    "tags": [
+      "addition"
+    ]
+  },
+  {
+    "id": "g-zh-085",
+    "level": "HSK5",
+    "pattern": "以免",
+    "prompt": "早出门，____迟到。",
+    "meaning": "để tránh",
+    "choices": [
+      "以免",
+      "以便",
+      "以致",
+      "以至于"
+    ],
+    "answer": 0,
+    "note": "Study Desk · HSK-style · Mục đích tránh xấu.",
+    "tags": [
+      "purpose"
+    ]
+  },
+  {
+    "id": "g-zh-086",
+    "level": "HSK5",
+    "pattern": "以便",
+    "prompt": "写清楚，____大家明白。",
+    "meaning": "để tiện",
+    "choices": [
+      "以免",
+      "以便",
+      "以致",
+      "然而"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Mục đích tích cực.",
+    "tags": [
+      "purpose"
+    ]
+  },
+  {
+    "id": "g-zh-087",
+    "level": "HSK5",
+    "pattern": "以至于",
+    "prompt": "他太累了，____生病。",
+    "meaning": "đến nỗi",
+    "choices": [
+      "以免",
+      "以便",
+      "以至于",
+      "况且"
+    ],
+    "answer": 2,
+    "note": "Study Desk · HSK-style · Hệ quả mạnh.",
+    "tags": [
+      "result"
+    ]
+  },
+  {
+    "id": "g-zh-088",
+    "level": "HSK5",
+    "pattern": "与其…不如…",
+    "prompt": "____抱怨，____行动。",
+    "meaning": "thà… còn hơn…",
+    "choices": [
+      "不但…而且",
+      "与其…不如",
+      "即使…也",
+      "无论…都"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · So sánh lựa chọn.",
+    "tags": [
+      "choice"
+    ]
+  },
+  {
+    "id": "g-zh-089",
+    "level": "HSK5",
+    "pattern": "宁可…也不…",
+    "prompt": "我____走，____坐那辆车。",
+    "meaning": "thà… chứ không…",
+    "choices": [
+      "与其…不如",
+      "宁可…也不",
+      "不但…而且",
+      "虽然…但是"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Ưu tiên cứng.",
+    "tags": [
+      "choice"
+    ]
+  },
+  {
+    "id": "g-zh-090",
+    "level": "HSK5",
+    "pattern": "尽管…还是…",
+    "prompt": "____很难，他____坚持。",
+    "meaning": "dù… vẫn…",
+    "choices": [
+      "如果…就",
+      "尽管…还是",
+      "因为…所以",
+      "不但…而且"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Nhượng bộ + vẫn.",
+    "tags": [
+      "concession"
+    ]
+  },
+  {
+    "id": "g-zh-091",
+    "level": "HSK5",
+    "pattern": "除非…否则…",
+    "prompt": "____下雨，____比赛照常。",
+    "meaning": "trừ khi… nếu không…",
+    "choices": [
+      "如果…就",
+      "除非…否则",
+      "既然…就",
+      "只要…就"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Ngoại lệ duy nhất.",
+    "tags": [
+      "condition"
+    ]
+  },
+  {
+    "id": "g-zh-092",
+    "level": "HSK5",
+    "pattern": "鉴于",
+    "prompt": "____情况变化，计划调整。",
+    "meaning": "xét thấy",
+    "choices": [
+      "为了",
+      "鉴于",
+      "通过",
+      "按照"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Văn viết / formal.",
+    "tags": [
+      "reason"
+    ]
+  },
+  {
+    "id": "g-zh-093",
+    "level": "HSK5",
+    "pattern": "不妨",
+    "prompt": "你____再想想。",
+    "meaning": "không ngại / thử",
+    "choices": [
+      "必须",
+      "不妨",
+      "应该",
+      "可能"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Gợi ý nhẹ.",
+    "tags": [
+      "modal"
+    ]
+  },
+  {
+    "id": "g-zh-094",
+    "level": "HSK5",
+    "pattern": "未必",
+    "prompt": "他____同意。",
+    "meaning": "chưa chắc",
+    "choices": [
+      "一定",
+      "未必",
+      "必须",
+      "应该"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Phủ định chắc chắn.",
+    "tags": [
+      "modal"
+    ]
+  },
+  {
+    "id": "g-zh-095",
+    "level": "HSK5",
+    "pattern": "一向",
+    "prompt": "他____很认真。",
+    "meaning": "vốn dĩ / vẫn luôn",
+    "choices": [
+      "正在",
+      "一向",
+      "刚刚",
+      "已经"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Thói quen lâu dài.",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "g-zh-096",
+    "level": "HSK5",
+    "pattern": "逐渐",
+    "prompt": "天气____变暖。",
+    "meaning": "dần dần",
+    "choices": [
+      "突然",
+      "逐渐",
+      "立刻",
+      "终于"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Quá trình chậm.",
+    "tags": [
+      "manner"
+    ]
+  },
+  {
+    "id": "g-zh-097",
+    "level": "HSK5",
+    "pattern": "往往",
+    "prompt": "晚上他____读书。",
+    "meaning": "thường (quy luật)",
+    "choices": [
+      "正在",
+      "往往",
+      "已经",
+      "刚刚"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Khác hơi với 常常.",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "g-zh-098",
+    "level": "HSK5",
+    "pattern": "至于",
+    "prompt": "计划已定，____细节以后再说。",
+    "meaning": "còn về…",
+    "choices": [
+      "关于",
+      "至于",
+      "对于",
+      "通过"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Chuyển chủ đề phụ.",
+    "tags": [
+      "relation"
+    ]
+  },
+  {
+    "id": "g-zh-099",
+    "level": "HSK5",
+    "pattern": "比如",
+    "prompt": "运动有很多，____跑步。",
+    "meaning": "ví dụ như",
+    "choices": [
+      "比如",
+      "关于",
+      "至于",
+      "对于"
+    ],
+    "answer": 0,
+    "note": "Study Desk · HSK-style · Đưa ví dụ.",
+    "tags": [
+      "addition"
+    ]
+  },
+  {
+    "id": "g-zh-100",
+    "level": "HSK5",
+    "pattern": "否则",
+    "prompt": "快点，____会迟到。",
+    "meaning": "nếu không thì",
+    "choices": [
+      "然而",
+      "否则",
+      "从而",
+      "况且"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Hệ quả nếu không làm.",
+    "tags": [
+      "condition"
+    ]
+  },
+  {
+    "id": "g-zh-101",
+    "level": "HSK6",
+    "pattern": "未免",
+    "prompt": "这样说____太过分。",
+    "meaning": "e rằng hơi…",
+    "choices": [
+      "未必",
+      "未免",
+      "不妨",
+      "一向"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Phê bình nhẹ.",
+    "tags": [
+      "criticism"
+    ]
+  },
+  {
+    "id": "g-zh-102",
+    "level": "HSK6",
+    "pattern": "岂不",
+    "prompt": "这样____更好？",
+    "meaning": "há chẳng…",
+    "choices": [
+      "未必",
+      "岂不",
+      "未免",
+      "不妨"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Câu hỏi tu từ.",
+    "tags": [
+      "emphasis"
+    ]
+  },
+  {
+    "id": "g-zh-103",
+    "level": "HSK6",
+    "pattern": "不妨说",
+    "prompt": "____，这是一次考验。",
+    "meaning": "có thể nói là",
+    "choices": [
+      "未免",
+      "不妨说",
+      "岂不",
+      "未必"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Diễn đạt quan điểm.",
+    "tags": [
+      "modal"
+    ]
+  },
+  {
+    "id": "g-zh-104",
+    "level": "HSK6",
+    "pattern": "与其说…不如说…",
+    "prompt": "____失败，____经验。",
+    "meaning": "nói… chẳng bằng nói…",
+    "choices": [
+      "宁可…也不",
+      "与其说…不如说",
+      "不但…而且",
+      "虽然…但是"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Định nghĩa lại.",
+    "tags": [
+      "choice"
+    ]
+  },
+  {
+    "id": "g-zh-105",
+    "level": "HSK6",
+    "pattern": "之所以…是因为…",
+    "prompt": "他____成功，____坚持。",
+    "meaning": "sở dĩ… là vì…",
+    "choices": [
+      "如果…就",
+      "之所以…是因为",
+      "虽然…但是",
+      "不但…而且"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Nhấn mạnh nguyên nhân.",
+    "tags": [
+      "reason"
+    ]
+  },
+  {
+    "id": "g-zh-106",
+    "level": "HSK6",
+    "pattern": "就…而言",
+    "prompt": "____能力____，他很强。",
+    "meaning": "xét về…",
+    "choices": [
+      "对…来说",
+      "就…而言",
+      "从…到",
+      "把…给"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Khung đánh giá formal.",
+    "tags": [
+      "structure"
+    ]
+  },
+  {
+    "id": "g-zh-107",
+    "level": "HSK6",
+    "pattern": "鉴于…起见",
+    "prompt": "____安全____，请勿入内。",
+    "meaning": "vì lẽ…",
+    "choices": [
+      "为了…而",
+      "鉴于…起见",
+      "通过…来",
+      "按照…办"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Văn hành chính.",
+    "tags": [
+      "reason"
+    ]
+  },
+  {
+    "id": "g-zh-108",
+    "level": "HSK6",
+    "pattern": "无非",
+    "prompt": "他____想帮忙。",
+    "meaning": "chẳng qua chỉ",
+    "choices": [
+      "未必",
+      "无非",
+      "未免",
+      "岂不"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Giảm nhẹ / giải thích.",
+    "tags": [
+      "emphasis"
+    ]
+  },
+  {
+    "id": "g-zh-109",
+    "level": "HSK6",
+    "pattern": "何况",
+    "prompt": "大人都累，____孩子。",
+    "meaning": "huống hồ",
+    "choices": [
+      "况且",
+      "何况",
+      "然而",
+      "从而"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Đẩy mạnh lập luận.",
+    "tags": [
+      "addition"
+    ]
+  },
+  {
+    "id": "g-zh-110",
+    "level": "HSK6",
+    "pattern": "索性",
+    "prompt": "太晚了，____明天再做。",
+    "meaning": "đành / luôn thể",
+    "choices": [
+      "逐渐",
+      "索性",
+      "往往",
+      "一向"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Quyết định dứt khoát.",
+    "tags": [
+      "manner"
+    ]
+  },
+  {
+    "id": "g-zh-111",
+    "level": "HSK6",
+    "pattern": "不免",
+    "prompt": "分别时____难过。",
+    "meaning": "khó tránh",
+    "choices": [
+      "未必",
+      "不免",
+      "不妨",
+      "未免"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Cảm xúc tự nhiên.",
+    "tags": [
+      "emotion"
+    ]
+  },
+  {
+    "id": "g-zh-112",
+    "level": "HSK6",
+    "pattern": "进而",
+    "prompt": "先理解概念，____应用。",
+    "meaning": "tiếp đó / hơn nữa",
+    "choices": [
+      "从而",
+      "进而",
+      "然而",
+      "否则"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Bước tiếp theo.",
+    "tags": [
+      "sequence"
+    ]
+  },
+  {
+    "id": "g-zh-113",
+    "level": "HSK6",
+    "pattern": "加以",
+    "prompt": "问题复杂，____时间紧。",
+    "meaning": "cộng thêm",
+    "choices": [
+      "况且",
+      "加以",
+      "从而",
+      "然而"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Thêm yếu tố.",
+    "tags": [
+      "addition"
+    ]
+  },
+  {
+    "id": "g-zh-114",
+    "level": "HSK6",
+    "pattern": "藉由 / 借由",
+    "prompt": "____这次机会，他成长了。",
+    "meaning": "nhờ vào (văn)",
+    "choices": [
+      "为了",
+      "借由",
+      "关于",
+      "至于"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Phương tiện formal (cũng viết 借由).",
+    "tags": [
+      "coverb"
+    ]
+  },
+  {
+    "id": "g-zh-115",
+    "level": "HSK6",
+    "pattern": "不妨一提",
+    "prompt": "____，截止日期已近。",
+    "meaning": "nên nhắc",
+    "choices": [
+      "未免",
+      "不妨一提",
+      "岂不",
+      "无非"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Chèn lưu ý.",
+    "tags": [
+      "emphasis"
+    ]
+  },
+  {
+    "id": "g-zh-116",
+    "level": "HSK6",
+    "pattern": "从…来看",
+    "prompt": "____结果____，计划成功了。",
+    "meaning": "nhìn từ…",
+    "choices": [
+      "对…来说",
+      "从…来看",
+      "就…而言",
+      "把…给"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Góc nhìn phân tích.",
+    "tags": [
+      "structure"
+    ]
+  },
+  {
+    "id": "g-zh-117",
+    "level": "HSK6",
+    "pattern": "在…基础上",
+    "prompt": "____现有研究____继续。",
+    "meaning": "trên cơ sở…",
+    "choices": [
+      "在…基础上",
+      "对…来说",
+      "从…到",
+      "把…给"
+    ],
+    "answer": 0,
+    "note": "Study Desk · HSK-style · Nối tiếp nghiên cứu / kế hoạch.",
+    "tags": [
+      "structure"
+    ]
+  },
+  {
+    "id": "g-zh-118",
+    "level": "HSK6",
+    "pattern": "无不",
+    "prompt": "听完后大家____感动。",
+    "meaning": "không ai/không gì không",
+    "choices": [
+      "未必",
+      "无不",
+      "未免",
+      "无非"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Khẳng định toàn thể (văn).",
+    "tags": [
+      "emphasis"
+    ]
+  },
+  {
+    "id": "g-zh-119",
+    "level": "HSK6",
+    "pattern": "尚且…何况…",
+    "prompt": "大人____困难，____孩子。",
+    "meaning": "… còn… huống chi…",
+    "choices": [
+      "不但…而且",
+      "尚且…何况",
+      "虽然…但是",
+      "如果…就"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Suy luận tăng cấp.",
+    "tags": [
+      "addition"
+    ]
+  },
+  {
+    "id": "g-zh-120",
+    "level": "HSK6",
+    "pattern": "非…不可",
+    "prompt": "这件事____你做____。",
+    "meaning": "nhất định phải…",
+    "choices": [
+      "不…不",
+      "非…不可",
+      "又…又",
+      "越…越"
+    ],
+    "answer": 1,
+    "note": "Study Desk · HSK-style · Bắt buộc mạnh.",
+    "tags": [
+      "modal"
+    ]
+  }
+]

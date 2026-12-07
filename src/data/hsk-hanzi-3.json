@@ -1,0 +1,5824 @@
+[
+  {
+    "character": "阿",
+    "level": "HSK3",
+    "meanings": [
+      "tiền tố dùng trước tên đơn âm, thuật ngữ quan hệ họ hàng, v.v. để biểu thị sự thân quen",
+      "dùng trong phiên âm",
+      "cũng đọc là à",
+      "prefix used before monosyllabic names, kinship terms etc to indicate familiarity"
+    ],
+    "onyomi": [
+      "ā",
+      "ē"
+    ],
+    "kunyomi": [],
+    "words": [
+      "阿姨"
+    ]
+  },
+  {
+    "character": "矮",
+    "level": "HSK3",
+    "meanings": [
+      "thấp",
+      "ngắn (về chiều dài)",
+      "(of a person) short",
+      "(of a wall etc) low"
+    ],
+    "onyomi": [
+      "ǎi"
+    ],
+    "kunyomi": [],
+    "words": [
+      "矮"
+    ]
+  },
+  {
+    "character": "安",
+    "level": "HSK3",
+    "meanings": [
+      "họ Ān",
+      "surname An",
+      "(hình thức kết hợp) yên lặng",
+      "làm cho yên"
+    ],
+    "onyomi": [
+      "Ān",
+      "ān"
+    ],
+    "kunyomi": [],
+    "words": [
+      "安静",
+      "安全",
+      "安检",
+      "安排",
+      "晚安",
+      "安"
+    ]
+  },
+  {
+    "character": "把",
+    "level": "HSK3",
+    "meanings": [
+      "cầm",
+      "đỡ em bé để đi tiểu hoặc đại tiện",
+      "tay cầm",
+      "to hold"
+    ],
+    "onyomi": [
+      "bǎ",
+      "bà"
+    ],
+    "kunyomi": [],
+    "words": [
+      "把",
+      "把握"
+    ]
+  },
+  {
+    "character": "般",
+    "level": "HSK3",
+    "meanings": [
+      "loại",
+      "kiểu",
+      "hạng",
+      "sort"
+    ],
+    "onyomi": [
+      "bān",
+      "bō",
+      "pán"
+    ],
+    "kunyomi": [],
+    "words": [
+      "一般"
+    ]
+  },
+  {
+    "character": "搬",
+    "level": "HSK3",
+    "meanings": [
+      "di chuyển (tức là tự dời đi)",
+      "di chuyển (thứ gì đó tương đối nặng hoặc cồng kềnh)",
+      "chuyển",
+      "to move (i.e. relocate oneself)"
+    ],
+    "onyomi": [
+      "bān"
+    ],
+    "kunyomi": [],
+    "words": [
+      "搬",
+      "搬家"
+    ]
+  },
+  {
+    "character": "板",
+    "level": "HSK3",
+    "meanings": [
+      "tấm",
+      "ván",
+      "mặt phẳng",
+      "board"
+    ],
+    "onyomi": [
+      "bǎn",
+      "pàn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "黑板",
+      "老板"
+    ]
+  },
+  {
+    "character": "办",
+    "level": "HSK3",
+    "meanings": [
+      "làm",
+      "quản lý",
+      "xử lý",
+      "to take care of (a matter)"
+    ],
+    "onyomi": [
+      "bàn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "办",
+      "办法",
+      "办公室",
+      "怎么办",
+      "办公",
+      "办理"
+    ]
+  },
+  {
+    "character": "饱",
+    "level": "HSK3",
+    "meanings": [
+      "ăn no",
+      "hài lòng",
+      "to eat till full",
+      "satisfied"
+    ],
+    "onyomi": [
+      "bǎo"
+    ],
+    "kunyomi": [],
+    "words": [
+      "饱"
+    ]
+  },
+  {
+    "character": "报",
+    "level": "HSK3",
+    "meanings": [
+      "thông báo",
+      "thông tin",
+      "báo cáo",
+      "to report"
+    ],
+    "onyomi": [
+      "bào"
+    ],
+    "kunyomi": [],
+    "words": [
+      "报纸",
+      "报考",
+      "报名",
+      "报到",
+      "报道",
+      "报告"
+    ]
+  },
+  {
+    "character": "北",
+    "level": "HSK3",
+    "meanings": [
+      "phía bắc",
+      "(văn cổ) bị đánh bại",
+      "north",
+      "(classical) to be defeated"
+    ],
+    "onyomi": [
+      "běi"
+    ],
+    "kunyomi": [],
+    "words": [
+      "北",
+      "北方",
+      "东北",
+      "西北",
+      "北部",
+      "北极"
+    ]
+  },
+  {
+    "character": "被",
+    "level": "HSK3",
+    "meanings": [
+      "chăn",
+      "đắp (bằng)",
+      "(văn học) chịu (một điều không may)",
+      "quilt"
+    ],
+    "onyomi": [
+      "bèi"
+    ],
+    "kunyomi": [],
+    "words": [
+      "被",
+      "被子",
+      "被动",
+      "被迫"
+    ]
+  },
+  {
+    "character": "必",
+    "level": "HSK3",
+    "meanings": [
+      "nhất định",
+      "phải",
+      "sẽ",
+      "must"
+    ],
+    "onyomi": [
+      "bì"
+    ],
+    "kunyomi": [],
+    "words": [
+      "必须",
+      "不必",
+      "必",
+      "必然",
+      "必需",
+      "必要"
+    ]
+  },
+  {
+    "character": "变",
+    "level": "HSK3",
+    "meanings": [
+      "thay đổi",
+      "trở nên khác",
+      "biến đổi",
+      "to change"
+    ],
+    "onyomi": [
+      "biàn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "变",
+      "变成",
+      "变化",
+      "改变",
+      "变动",
+      "转变"
+    ]
+  },
+  {
+    "character": "遍",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể của 遍 (biàn)",
+      "variant of 遍 (biàn)",
+      "khắp mọi nơi",
+      "khắp"
+    ],
+    "onyomi": [
+      "biàn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "遍",
+      "普遍",
+      "遍地"
+    ]
+  },
+  {
+    "character": "宾",
+    "level": "HSK3",
+    "meanings": [
+      "khách mời",
+      "khách",
+      "đối tượng (trong ngữ pháp)",
+      "visitor"
+    ],
+    "onyomi": [
+      "bīn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "宾馆",
+      "嘉宾"
+    ]
+  },
+  {
+    "character": "冰",
+    "level": "HSK3",
+    "meanings": [
+      "băng",
+      "làm lạnh cái gì đó",
+      "(vật thể hoặc chất) cảm thấy lạnh",
+      "ice"
+    ],
+    "onyomi": [
+      "bīng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "冰",
+      "冰激凌",
+      "冰箱",
+      "滑冰"
+    ]
+  },
+  {
+    "character": "才",
+    "level": "HSK3",
+    "meanings": [
+      "khả năng",
+      "người thuộc một kiểu nào đó",
+      "một cá nhân có năng lực",
+      "ability"
+    ],
+    "onyomi": [
+      "cái"
+    ],
+    "kunyomi": [],
+    "words": [
+      "才",
+      "刚才",
+      "人才",
+      "才华",
+      "才能",
+      "多才多艺"
+    ]
+  },
+  {
+    "character": "参",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể của 参 (cān)",
+      "variant of 参 (cān)",
+      "tham gia",
+      "tham dự"
+    ],
+    "onyomi": [
+      "cān",
+      "cēn",
+      "shēn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "参加",
+      "参观",
+      "参赛",
+      "参考",
+      "参与",
+      "参展"
+    ]
+  },
+  {
+    "character": "草",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể của 草 (cǎo)",
+      "variant of 草 (cǎo)",
+      "cỏ",
+      "rơm"
+    ],
+    "onyomi": [
+      "cǎo",
+      "cào"
+    ],
+    "kunyomi": [],
+    "words": [
+      "草",
+      "草地",
+      "草原"
+    ]
+  },
+  {
+    "character": "层",
+    "level": "HSK3",
+    "meanings": [
+      "chồng lên nhau",
+      "tầng",
+      "tầng (của tòa nhà)",
+      "to pile on top of one another"
+    ],
+    "onyomi": [
+      "céng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "层",
+      "层次",
+      "层面",
+      "高层"
+    ]
+  },
+  {
+    "character": "查",
+    "level": "HSK3",
+    "meanings": [
+      "họ Zhā",
+      "surname Zha",
+      "nghiên cứu",
+      "kiểm tra"
+    ],
+    "onyomi": [
+      "Zhā",
+      "chá",
+      "zhā"
+    ],
+    "kunyomi": [],
+    "words": [
+      "查",
+      "检查",
+      "查看",
+      "查找",
+      "调查",
+      "查询"
+    ]
+  },
+  {
+    "character": "差",
+    "level": "HSK3",
+    "meanings": [
+      "sự khác biệt",
+      "(toán) hiệu số (lượng còn lại sau phép trừ)",
+      "(văn học) một chút",
+      "difference"
+    ],
+    "onyomi": [
+      "chā",
+      "chà",
+      "chāi"
+    ],
+    "kunyomi": [],
+    "words": [
+      "差",
+      "差不多",
+      "差点儿",
+      "出差",
+      "差别",
+      "差距"
+    ]
+  },
+  {
+    "character": "尝",
+    "level": "HSK3",
+    "meanings": [
+      "nếm",
+      "trải nghiệm",
+      "(văn học) từng",
+      "to taste"
+    ],
+    "onyomi": [
+      "cháng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "尝",
+      "尝试",
+      "品尝"
+    ]
+  },
+  {
+    "character": "衬",
+    "level": "HSK3",
+    "meanings": [
+      "(của quần áo) sát da",
+      "lót",
+      "lớp lót",
+      "(of garments) against the skin"
+    ],
+    "onyomi": [
+      "chèn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "衬衫"
+    ]
+  },
+  {
+    "character": "成",
+    "level": "HSK3",
+    "meanings": [
+      "họ Chéng",
+      "surname Cheng",
+      "short name for Chengdu 成都 (Chéng dū)",
+      "thành công"
+    ],
+    "onyomi": [
+      "Chéng",
+      "chéng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "变成",
+      "成绩",
+      "完成",
+      "成功",
+      "成为",
+      "养成"
+    ]
+  },
+  {
+    "character": "城",
+    "level": "HSK3",
+    "meanings": [
+      "tường thành",
+      "thành phố",
+      "thị trấn",
+      "city walls"
+    ],
+    "onyomi": [
+      "chéng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "城市",
+      "城",
+      "城区",
+      "城镇"
+    ]
+  },
+  {
+    "character": "迟",
+    "level": "HSK3",
+    "meanings": [
+      "họ Chí",
+      "surname Chi",
+      "muộn",
+      "trễ"
+    ],
+    "onyomi": [
+      "Chí",
+      "chí"
+    ],
+    "kunyomi": [],
+    "words": [
+      "迟到",
+      "迟",
+      "推迟"
+    ]
+  },
+  {
+    "character": "持",
+    "level": "HSK3",
+    "meanings": [
+      "cầm",
+      "nắm",
+      "hỗ trợ",
+      "to hold"
+    ],
+    "onyomi": [
+      "chí"
+    ],
+    "kunyomi": [],
+    "words": [
+      "坚持",
+      "支持",
+      "保持",
+      "持续",
+      "维持",
+      "主持"
+    ]
+  },
+  {
+    "character": "初",
+    "level": "HSK3",
+    "meanings": [
+      "lúc đầu",
+      "(vào) lúc bắt đầu",
+      "đầu tiên",
+      "(bound form) at first"
+    ],
+    "onyomi": [
+      "chū"
+    ],
+    "kunyomi": [],
+    "words": [
+      "初中",
+      "初",
+      "初级",
+      "初期",
+      "年初",
+      "最初"
+    ]
+  },
+  {
+    "character": "除",
+    "level": "HSK3",
+    "meanings": [
+      "loại bỏ",
+      "gỡ bỏ",
+      "loại trừ",
+      "to get rid of"
+    ],
+    "onyomi": [
+      "chú"
+    ],
+    "kunyomi": [],
+    "words": [
+      "除了",
+      "除夕",
+      "删除",
+      "拆除",
+      "除",
+      "除非"
+    ]
+  },
+  {
+    "character": "楚",
+    "level": "HSK3",
+    "meanings": [
+      "họ Chǔ",
+      "viết tắt của hai tỉnh Hồ Bắc 湖北省 (Hu2bei3 Shěng) và Hồ Nam 湖南省 (Hu2nan2 Shěng)",
+      "vương quốc Trung Quốc thời Xuân Thu và Chiến Quốc (722-221 TCN)",
+      "surname Chu"
+    ],
+    "onyomi": [
+      "Chǔ",
+      "chǔ"
+    ],
+    "kunyomi": [],
+    "words": [
+      "清楚"
+    ]
+  },
+  {
+    "character": "处",
+    "level": "HSK3",
+    "meanings": [
+      "cư trú",
+      "sống",
+      "ở",
+      "to reside"
+    ],
+    "onyomi": [
+      "chǔ",
+      "chù"
+    ],
+    "kunyomi": [],
+    "words": [
+      "到处",
+      "好处",
+      "坏处",
+      "长处",
+      "处",
+      "处理"
+    ]
+  },
+  {
+    "character": "船",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể của 船 (chuán)",
+      "variant of 船 (chuán)",
+      "thuyền",
+      "tàu"
+    ],
+    "onyomi": [
+      "chuán"
+    ],
+    "kunyomi": [],
+    "words": [
+      "船",
+      "船只",
+      "轮船"
+    ]
+  },
+  {
+    "character": "春",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể cũ của 春 (chūn)",
+      "old variant of 春 (chūn)",
+      "họ Chūn",
+      "surname Chun"
+    ],
+    "onyomi": [
+      "chūn",
+      "Chūn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "春天",
+      "青春",
+      "青春期"
+    ]
+  },
+  {
+    "character": "聪",
+    "level": "HSK3",
+    "meanings": [
+      "(văn học) thính (nghe)",
+      "(dạng kết hợp) thông minh",
+      "(literary) acute (of hearing)",
+      "(bound form) clever"
+    ],
+    "onyomi": [
+      "cōng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "聪明"
+    ]
+  },
+  {
+    "character": "答",
+    "level": "HSK3",
+    "meanings": [
+      "hình thức gắn liền có nghĩa giống như từ tự do 答 (dá), dùng trong 答应 (dā ying), 答理 (dā li) vv",
+      "bound form having the same meaning as the free word 答 (dá), used in 答应 (dā ying), 答理 (dā li) etc",
+      "trả lời",
+      "phản hồi"
+    ],
+    "onyomi": [
+      "dā",
+      "dá"
+    ],
+    "kunyomi": [],
+    "words": [
+      "回答",
+      "答应",
+      "答",
+      "答案",
+      "答复",
+      "解答"
+    ]
+  },
+  {
+    "character": "带",
+    "level": "HSK3",
+    "meanings": [
+      "dải",
+      "thắt lưng",
+      "ruy băng",
+      "band"
+    ],
+    "onyomi": [
+      "dài"
+    ],
+    "kunyomi": [],
+    "words": [
+      "带",
+      "安全带",
+      "带动",
+      "领带",
+      "带领",
+      "胶带"
+    ]
+  },
+  {
+    "character": "单",
+    "level": "HSK3",
+    "meanings": [
+      "họ Shàn",
+      "surname Shan",
+      "used in 单于 (chán yú)",
+      "hóa đơn"
+    ],
+    "onyomi": [
+      "Shàn",
+      "chán",
+      "dān"
+    ],
+    "kunyomi": [],
+    "words": [
+      "菜单",
+      "简单",
+      "名单",
+      "单位",
+      "床单",
+      "单"
+    ]
+  },
+  {
+    "character": "担",
+    "level": "HSK3",
+    "meanings": [
+      "đảm nhận",
+      "mang",
+      "vác",
+      "to undertake"
+    ],
+    "onyomi": [
+      "dān",
+      "dàn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "担心",
+      "承担",
+      "担任",
+      "负担",
+      "担忧"
+    ]
+  },
+  {
+    "character": "当",
+    "level": "HSK3",
+    "meanings": [
+      "(từ tượng thanh) đong",
+      "đinh đong (chuông)",
+      "(onom.) dong",
+      "ding dong (bell)"
+    ],
+    "onyomi": [
+      "dāng",
+      "dàng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "当然",
+      "当",
+      "当时",
+      "当地",
+      "当年",
+      "当前"
+    ]
+  },
+  {
+    "character": "灯",
+    "level": "HSK3",
+    "meanings": [
+      "đèn",
+      "ánh sáng",
+      "đèn lồng",
+      "lamp"
+    ],
+    "onyomi": [
+      "dēng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "灯",
+      "红绿灯",
+      "灯光",
+      "台灯",
+      "灯笼"
+    ]
+  },
+  {
+    "character": "典",
+    "level": "HSK3",
+    "meanings": [
+      "kinh điển",
+      "pháp luật",
+      "tác phẩm học thuật tiêu chuẩn",
+      "canon"
+    ],
+    "onyomi": [
+      "diǎn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "词典",
+      "字典",
+      "经典",
+      "典礼",
+      "典型",
+      "古典"
+    ]
+  },
+  {
+    "character": "调",
+    "level": "HSK3",
+    "meanings": [
+      "điều chuyển",
+      "di chuyển (quân đội hoặc cán bộ)",
+      "điều tra",
+      "to transfer"
+    ],
+    "onyomi": [
+      "diào",
+      "tiáo"
+    ],
+    "kunyomi": [],
+    "words": [
+      "空调",
+      "调查",
+      "调",
+      "调研",
+      "强调",
+      "调皮"
+    ]
+  },
+  {
+    "character": "定",
+    "level": "HSK3",
+    "meanings": [
+      "cố định",
+      "đặt mua (báo, v.v.)",
+      "đông lại",
+      "to fix"
+    ],
+    "onyomi": [
+      "dìng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "决定",
+      "一定",
+      "定",
+      "规定",
+      "肯定",
+      "定期"
+    ]
+  },
+  {
+    "character": "丢",
+    "level": "HSK3",
+    "meanings": [
+      "mất",
+      "để sang một bên",
+      "ném",
+      "to lose"
+    ],
+    "onyomi": [
+      "diū"
+    ],
+    "kunyomi": [],
+    "words": [
+      "丢",
+      "丢失"
+    ]
+  },
+  {
+    "character": "冬",
+    "level": "HSK3",
+    "meanings": [
+      "họ Dōng",
+      "surname Dong",
+      "mùa đông",
+      "winter"
+    ],
+    "onyomi": [
+      "Dōng",
+      "dōng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "冬天",
+      "寒冬"
+    ]
+  },
+  {
+    "character": "短",
+    "level": "HSK3",
+    "meanings": [
+      "ngắn",
+      "gọn",
+      "thiếu",
+      "short"
+    ],
+    "onyomi": [
+      "duǎn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "短",
+      "短裤",
+      "短信",
+      "短处",
+      "短期",
+      "缩短"
+    ]
+  },
+  {
+    "character": "段",
+    "level": "HSK3",
+    "meanings": [
+      "họ Duàn",
+      "surname Duan",
+      "đoạn",
+      "phần"
+    ],
+    "onyomi": [
+      "Duàn",
+      "duàn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "段",
+      "阶段",
+      "手段"
+    ]
+  },
+  {
+    "character": "锻",
+    "level": "HSK3",
+    "meanings": [
+      "rèn luyện",
+      "rèn dũa",
+      "rèn (kim loại)",
+      "to forge"
+    ],
+    "onyomi": [
+      "duàn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "锻炼"
+    ]
+  },
+  {
+    "character": "朵",
+    "level": "HSK3",
+    "meanings": [
+      "bông hoa",
+      "dái tai",
+      "nghĩa bóng: vật ở hai bên",
+      "flower"
+    ],
+    "onyomi": [
+      "duǒ"
+    ],
+    "kunyomi": [],
+    "words": [
+      "耳朵",
+      "朵",
+      "花朵"
+    ]
+  },
+  {
+    "character": "饿",
+    "level": "HSK3",
+    "meanings": [
+      "đói",
+      "làm cho đói",
+      "hungry",
+      "to starve (sb)"
+    ],
+    "onyomi": [
+      "è"
+    ],
+    "kunyomi": [],
+    "words": [
+      "饿",
+      "饥饿"
+    ]
+  },
+  {
+    "character": "而",
+    "level": "HSK3",
+    "meanings": [
+      "và",
+      "cũng như",
+      "và do đó",
+      "and"
+    ],
+    "onyomi": [
+      "ér"
+    ],
+    "kunyomi": [],
+    "words": [
+      "而且",
+      "而",
+      "然而",
+      "从而",
+      "反而",
+      "因而"
+    ]
+  },
+  {
+    "character": "耳",
+    "level": "HSK3",
+    "meanings": [
+      "tai",
+      "tay cầm (khảo cổ học)",
+      "và đó là tất cả (Văn học cổ điển Trung Quốc)",
+      "ear"
+    ],
+    "onyomi": [
+      "ěr"
+    ],
+    "kunyomi": [],
+    "words": [
+      "耳朵",
+      "耳机",
+      "耳环"
+    ]
+  },
+  {
+    "character": "发",
+    "level": "HSK3",
+    "meanings": [
+      "gửi đi",
+      "bộc lộ (cảm xúc của một người)",
+      "phát hành",
+      "to send out"
+    ],
+    "onyomi": [
+      "fā",
+      "fà"
+    ],
+    "kunyomi": [],
+    "words": [
+      "出发",
+      "发",
+      "发烧",
+      "发生",
+      "发现",
+      "发展"
+    ]
+  },
+  {
+    "character": "法",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể của 法 (fǎ)",
+      "variant of 法 (fǎ)",
+      "Pháp",
+      "tiếng Pháp"
+    ],
+    "onyomi": [
+      "fǎ",
+      "Fǎ"
+    ],
+    "kunyomi": [],
+    "words": [
+      "办法",
+      "方法",
+      "法",
+      "法律",
+      "看法",
+      "说法"
+    ]
+  },
+  {
+    "character": "方",
+    "level": "HSK3",
+    "meanings": [
+      "họ Fāng",
+      "surname Fang",
+      "vuông",
+      "mũ hoặc lũy thừa (toán học)"
+    ],
+    "onyomi": [
+      "Fāng",
+      "fāng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "北方",
+      "地方",
+      "东方",
+      "方便",
+      "方便面",
+      "方法"
+    ]
+  },
+  {
+    "character": "放",
+    "level": "HSK3",
+    "meanings": [
+      "đặt",
+      "để",
+      "phát hành",
+      "to put"
+    ],
+    "onyomi": [
+      "fàng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "放",
+      "放假",
+      "放心",
+      "放学",
+      "播放",
+      "放弃"
+    ]
+  },
+  {
+    "character": "风",
+    "level": "HSK3",
+    "meanings": [
+      "gió",
+      "tin tức",
+      "phong cách",
+      "wind"
+    ],
+    "onyomi": [
+      "fēng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "风",
+      "风景",
+      "风格",
+      "风俗",
+      "风险",
+      "一路顺风"
+    ]
+  },
+  {
+    "character": "封",
+    "level": "HSK3",
+    "meanings": [
+      "họ Fēng",
+      "surname Feng",
+      "phong tước",
+      "ban tặng"
+    ],
+    "onyomi": [
+      "Fēng",
+      "fēng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "封",
+      "信封",
+      "封闭"
+    ]
+  },
+  {
+    "character": "附",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể của 附 (fù)",
+      "variant of 附 (fù)",
+      "thêm",
+      "gần"
+    ],
+    "onyomi": [
+      "fù"
+    ],
+    "kunyomi": [],
+    "words": [
+      "附近",
+      "附件"
+    ]
+  },
+  {
+    "character": "复",
+    "level": "HSK3",
+    "meanings": [
+      "đi rồi quay lại",
+      "quay lại",
+      "tiếp tục",
+      "to go and return"
+    ],
+    "onyomi": [
+      "fù"
+    ],
+    "kunyomi": [],
+    "words": [
+      "复习",
+      "复印",
+      "复杂",
+      "回复",
+      "重复",
+      "反复"
+    ]
+  },
+  {
+    "character": "该",
+    "level": "HSK3",
+    "meanings": [
+      "nên",
+      "phải",
+      "có lẽ",
+      "should"
+    ],
+    "onyomi": [
+      "gāi"
+    ],
+    "kunyomi": [],
+    "words": [
+      "该",
+      "应该"
+    ]
+  },
+  {
+    "character": "概",
+    "level": "HSK3",
+    "meanings": [
+      "chung",
+      "ước chừng",
+      "(bound form) general",
+      "without exception"
+    ],
+    "onyomi": [
+      "gài"
+    ],
+    "kunyomi": [],
+    "words": [
+      "大概",
+      "概括",
+      "概念",
+      "概率"
+    ]
+  },
+  {
+    "character": "感",
+    "level": "HSK3",
+    "meanings": [
+      "cảm thấy",
+      "làm cảm động",
+      "chạm vào",
+      "to feel"
+    ],
+    "onyomi": [
+      "gǎn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "感到",
+      "感冒",
+      "感兴趣",
+      "感",
+      "感动",
+      "感觉"
+    ]
+  },
+  {
+    "character": "干",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể cũ của 干 (gān)",
+      "old variant of 干 (gān)",
+      "họ Gān",
+      "surname Gan"
+    ],
+    "onyomi": [
+      "gān",
+      "Gān",
+      "gàn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "干净",
+      "干",
+      "饼干",
+      "干杯",
+      "干活儿",
+      "能干"
+    ]
+  },
+  {
+    "character": "刚",
+    "level": "HSK3",
+    "meanings": [
+      "cứng",
+      "vững",
+      "mạnh",
+      "(literary) hard"
+    ],
+    "onyomi": [
+      "gāng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "刚",
+      "刚才",
+      "刚刚",
+      "刚好"
+    ]
+  },
+  {
+    "character": "糕",
+    "level": "HSK3",
+    "meanings": [
+      "bánh",
+      "cake",
+      "biến thể của 糕 (gāo)",
+      "variant of 糕 (gāo)"
+    ],
+    "onyomi": [
+      "gāo"
+    ],
+    "kunyomi": [],
+    "words": [
+      "蛋糕",
+      "雪糕",
+      "糟糕"
+    ]
+  },
+  {
+    "character": "根",
+    "level": "HSK3",
+    "meanings": [
+      "rễ",
+      "cơ sở",
+      "lượng từ cho vật thon dài, ví dụ: điếu thuốc, dây đàn guitar",
+      "root"
+    ],
+    "onyomi": [
+      "gēn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "根据",
+      "根",
+      "根本"
+    ]
+  },
+  {
+    "character": "更",
+    "level": "HSK3",
+    "meanings": [
+      "thay đổi hoặc thay thế",
+      "trải qua",
+      "một trong năm khoảng thời gian hai giờ mà đêm từng được chia ra",
+      "to change or replace"
+    ],
+    "onyomi": [
+      "gēng",
+      "gèng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "更",
+      "更加",
+      "更换",
+      "更新"
+    ]
+  },
+  {
+    "character": "共",
+    "level": "HSK3",
+    "meanings": [
+      "chung",
+      "chung nhau",
+      "chia sẻ",
+      "common"
+    ],
+    "onyomi": [
+      "gòng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "一共",
+      "公共",
+      "共",
+      "共同",
+      "共享",
+      "总共"
+    ]
+  },
+  {
+    "character": "故",
+    "level": "HSK3",
+    "meanings": [
+      "sự việc",
+      "trường hợp",
+      "lý do",
+      "happening"
+    ],
+    "onyomi": [
+      "gù"
+    ],
+    "kunyomi": [],
+    "words": [
+      "故事",
+      "故意",
+      "故乡",
+      "事故",
+      "故障"
+    ]
+  },
+  {
+    "character": "顾",
+    "level": "HSK3",
+    "meanings": [
+      "họ Gù",
+      "surname Gu",
+      "chăm sóc",
+      "to look after"
+    ],
+    "onyomi": [
+      "Gù",
+      "gù"
+    ],
+    "kunyomi": [],
+    "words": [
+      "照顾",
+      "顾客",
+      "不顾",
+      "顾",
+      "顾问",
+      "回顾"
+    ]
+  },
+  {
+    "character": "瓜",
+    "level": "HSK3",
+    "meanings": [
+      "dưa",
+      "quả bầu",
+      "bí",
+      "melon"
+    ],
+    "onyomi": [
+      "guā"
+    ],
+    "kunyomi": [],
+    "words": [
+      "西瓜",
+      "黄瓜"
+    ]
+  },
+  {
+    "character": "刮",
+    "level": "HSK3",
+    "meanings": [
+      "cạo",
+      "thổi",
+      "cạo râu",
+      "to scrape"
+    ],
+    "onyomi": [
+      "guā"
+    ],
+    "kunyomi": [],
+    "words": [
+      "刮"
+    ]
+  },
+  {
+    "character": "怪",
+    "level": "HSK3",
+    "meanings": [
+      "kỳ quái",
+      "lạ",
+      "lùng",
+      "odd"
+    ],
+    "onyomi": [
+      "guài"
+    ],
+    "kunyomi": [],
+    "words": [
+      "奇怪",
+      "怪"
+    ]
+  },
+  {
+    "character": "惯",
+    "level": "HSK3",
+    "meanings": [
+      "quen với",
+      "đã từng",
+      "chìu chuộng",
+      "accustomed to"
+    ],
+    "onyomi": [
+      "guàn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "习惯"
+    ]
+  },
+  {
+    "character": "海",
+    "level": "HSK3",
+    "meanings": [
+      "họ Hǎi",
+      "surname Hai",
+      "đại dương",
+      "biển"
+    ],
+    "onyomi": [
+      "Hǎi",
+      "hǎi"
+    ],
+    "kunyomi": [],
+    "words": [
+      "海",
+      "海洋",
+      "海关",
+      "海外",
+      "海鲜",
+      "海岸"
+    ]
+  },
+  {
+    "character": "害",
+    "level": "HSK3",
+    "meanings": [
+      "gây hại cho",
+      "gây rắc rối cho",
+      "tổn hại",
+      "to do harm to"
+    ],
+    "onyomi": [
+      "hài"
+    ],
+    "kunyomi": [],
+    "words": [
+      "害怕",
+      "害羞",
+      "厉害",
+      "伤害",
+      "损害",
+      "危害"
+    ]
+  },
+  {
+    "character": "合",
+    "level": "HSK3",
+    "meanings": [
+      "100 ml",
+      "một phần mười của một đấu",
+      "đơn vị đo ngũ cốc khô bằng một phần mười thăng 升 hoặc lít, hoặc một phần trăm đấu 斗",
+      "one-tenth of a peck"
+    ],
+    "onyomi": [
+      "gě",
+      "hé"
+    ],
+    "kunyomi": [],
+    "words": [
+      "合适",
+      "符合",
+      "合格",
+      "适合",
+      "合",
+      "合法"
+    ]
+  },
+  {
+    "character": "河",
+    "level": "HSK3",
+    "meanings": [
+      "sông",
+      "river (CL:条 (tiáo),道 (dào))",
+      "(bound form) the Yellow River",
+      "(bound form) the Milky Way"
+    ],
+    "onyomi": [
+      "hé"
+    ],
+    "kunyomi": [],
+    "words": [
+      "河",
+      "河流"
+    ]
+  },
+  {
+    "character": "乎",
+    "level": "HSK3",
+    "meanings": [
+      "(trợ từ cổ điển tương tự 于 (yú)) trong",
+      "tại",
+      "từ",
+      "(classical particle similar to 于 (yú)) in"
+    ],
+    "onyomi": [
+      "hū"
+    ],
+    "kunyomi": [],
+    "words": [
+      "几乎",
+      "似乎",
+      "在乎"
+    ]
+  },
+  {
+    "character": "护",
+    "level": "HSK3",
+    "meanings": [
+      "bảo vệ",
+      "(bound form) to protect",
+      "to defend (sb) out of partiality"
+    ],
+    "onyomi": [
+      "hù"
+    ],
+    "kunyomi": [],
+    "words": [
+      "护照",
+      "保护",
+      "护士",
+      "爱护",
+      "救护车",
+      "维护"
+    ]
+  },
+  {
+    "character": "化",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể của 花 (huā)",
+      "variant of 花 (huā)",
+      "làm thành",
+      "thay đổi thành"
+    ],
+    "onyomi": [
+      "huā",
+      "huà"
+    ],
+    "kunyomi": [],
+    "words": [
+      "变化",
+      "文化",
+      "化",
+      "化学",
+      "现代化",
+      "消化"
+    ]
+  },
+  {
+    "character": "环",
+    "level": "HSK3",
+    "meanings": [
+      "họ Huán",
+      "surname Huan",
+      "nhẫn",
+      "vòng"
+    ],
+    "onyomi": [
+      "Huán",
+      "huán"
+    ],
+    "kunyomi": [],
+    "words": [
+      "环境",
+      "环保",
+      "环节",
+      "耳环",
+      "环",
+      "循环"
+    ]
+  },
+  {
+    "character": "换",
+    "level": "HSK3",
+    "meanings": [
+      "trao đổi",
+      "thay đổi (quần áo, v.v.)",
+      "thay thế",
+      "to exchange"
+    ],
+    "onyomi": [
+      "huàn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "换",
+      "换乘",
+      "更换",
+      "交换",
+      "转换"
+    ]
+  },
+  {
+    "character": "黄",
+    "level": "HSK3",
+    "meanings": [
+      "họ Huáng",
+      "surname Huang or Hwang",
+      "màu vàng",
+      "khiêu dâm"
+    ],
+    "onyomi": [
+      "Huáng",
+      "huáng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "黄色",
+      "黄瓜",
+      "黄金",
+      "黄"
+    ]
+  },
+  {
+    "character": "婚",
+    "level": "HSK3",
+    "meanings": [
+      "kết hôn",
+      "hôn nhân",
+      "đám cưới",
+      "(bound form) marriage"
+    ],
+    "onyomi": [
+      "hūn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "结婚",
+      "婚礼",
+      "离婚",
+      "订婚",
+      "婚姻",
+      "求婚"
+    ]
+  },
+  {
+    "character": "活",
+    "level": "HSK3",
+    "meanings": [
+      "sống",
+      "còn sống",
+      "đang sống",
+      "to live"
+    ],
+    "onyomi": [
+      "huó"
+    ],
+    "kunyomi": [],
+    "words": [
+      "生活",
+      "干活儿",
+      "活",
+      "活动",
+      "活泼",
+      "灵活"
+    ]
+  },
+  {
+    "character": "或",
+    "level": "HSK3",
+    "meanings": [
+      "có thể",
+      "có lẽ",
+      "có khả năng",
+      "maybe"
+    ],
+    "onyomi": [
+      "huò"
+    ],
+    "kunyomi": [],
+    "words": [
+      "或",
+      "或者",
+      "或是",
+      "或许"
+    ]
+  },
+  {
+    "character": "激",
+    "level": "HSK3",
+    "meanings": [
+      "khơi dậy",
+      "kích động",
+      "kích thích",
+      "to arouse"
+    ],
+    "onyomi": [
+      "jī"
+    ],
+    "kunyomi": [],
+    "words": [
+      "冰激凌",
+      "激动",
+      "刺激",
+      "激烈",
+      "感激",
+      "激发"
+    ]
+  },
+  {
+    "character": "级",
+    "level": "HSK3",
+    "meanings": [
+      "cấp",
+      "hạng",
+      "bậc",
+      "level"
+    ],
+    "onyomi": [
+      "jí"
+    ],
+    "kunyomi": [],
+    "words": [
+      "班级",
+      "年级",
+      "超级",
+      "初级",
+      "高级",
+      "级"
+    ]
+  },
+  {
+    "character": "极",
+    "level": "HSK3",
+    "meanings": [
+      "cực kỳ",
+      "cực (địa lý, vật lý)",
+      "tột cùng",
+      "extremely"
+    ],
+    "onyomi": [
+      "jí"
+    ],
+    "kunyomi": [],
+    "words": [
+      "极",
+      "积极",
+      "极其",
+      "消极",
+      "北极",
+      "极端"
+    ]
+  },
+  {
+    "character": "急",
+    "level": "HSK3",
+    "meanings": [
+      "khẩn cấp",
+      "cấp bách",
+      "nhanh",
+      "urgent"
+    ],
+    "onyomi": [
+      "jí"
+    ],
+    "kunyomi": [],
+    "words": [
+      "急",
+      "着急",
+      "急忙",
+      "急需",
+      "急诊",
+      "紧急"
+    ]
+  },
+  {
+    "character": "季",
+    "level": "HSK3",
+    "meanings": [
+      "họ Jì",
+      "surname Ji",
+      "mùa",
+      "tháng cuối của một mùa"
+    ],
+    "onyomi": [
+      "Jì",
+      "jì"
+    ],
+    "kunyomi": [],
+    "words": [
+      "季",
+      "季节",
+      "四季",
+      "季度",
+      "季军"
+    ]
+  },
+  {
+    "character": "绩",
+    "level": "HSK3",
+    "meanings": [
+      "xe sợi (gai, v.v.)",
+      "công trạng",
+      "thành tích",
+      "to spin (hemp etc)"
+    ],
+    "onyomi": [
+      "jì"
+    ],
+    "kunyomi": [],
+    "words": [
+      "成绩"
+    ]
+  },
+  {
+    "character": "加",
+    "level": "HSK3",
+    "meanings": [
+      "Canada (viết tắt của 加拿大 (Jia1na2da4))",
+      "họ Jiā",
+      "Canada (abbr. for 加拿大 (Jiā ná dà))",
+      "surname Jia"
+    ],
+    "onyomi": [
+      "Jiā",
+      "jiā"
+    ],
+    "kunyomi": [],
+    "words": [
+      "参加",
+      "加",
+      "更加",
+      "加班",
+      "加快",
+      "加强"
+    ]
+  },
+  {
+    "character": "假",
+    "level": "HSK3",
+    "meanings": [
+      "dùng trong 假掰 (gēi bāi)",
+      "used in 假掰 (gēi bāi)",
+      "giả",
+      "sai"
+    ],
+    "onyomi": [
+      "gēi",
+      "jiǎ",
+      "jià"
+    ],
+    "kunyomi": [],
+    "words": [
+      "放假",
+      "假期",
+      "请假",
+      "休假",
+      "度假",
+      "寒假"
+    ]
+  },
+  {
+    "character": "坚",
+    "level": "HSK3",
+    "meanings": [
+      "mạnh",
+      "mạnh mẽ",
+      "vững chắc",
+      "strong"
+    ],
+    "onyomi": [
+      "jiān"
+    ],
+    "kunyomi": [],
+    "words": [
+      "坚持",
+      "坚强",
+      "坚定",
+      "坚固",
+      "坚决",
+      "坚硬"
+    ]
+  },
+  {
+    "character": "检",
+    "level": "HSK3",
+    "meanings": [
+      "kiểm tra",
+      "khám xét",
+      "kiểm duyệt",
+      "to check"
+    ],
+    "onyomi": [
+      "jiǎn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "检查",
+      "检票",
+      "安检",
+      "体检",
+      "检测",
+      "检验"
+    ]
+  },
+  {
+    "character": "简",
+    "level": "HSK3",
+    "meanings": [
+      "đơn giản",
+      "không phức tạp",
+      "thư",
+      "simple"
+    ],
+    "onyomi": [
+      "jiǎn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "简单",
+      "简历",
+      "简直",
+      "简化",
+      "简介"
+    ]
+  },
+  {
+    "character": "健",
+    "level": "HSK3",
+    "meanings": [
+      "khỏe mạnh",
+      "làm cho cường tráng",
+      "tăng cường",
+      "healthy"
+    ],
+    "onyomi": [
+      "jiàn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "健康",
+      "健身",
+      "健身房",
+      "保健",
+      "健全"
+    ]
+  },
+  {
+    "character": "讲",
+    "level": "HSK3",
+    "meanings": [
+      "nói",
+      "giải thích",
+      "đàm phán",
+      "to speak"
+    ],
+    "onyomi": [
+      "jiǎng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "讲",
+      "讲话",
+      "讲究",
+      "讲述",
+      "讲座",
+      "演讲"
+    ]
+  },
+  {
+    "character": "蕉",
+    "level": "HSK3",
+    "meanings": [
+      "chuối",
+      "banana",
+      "xem 蕉萃 (qiáo cuì)",
+      "see 蕉萃 (qiáo cuì)"
+    ],
+    "onyomi": [
+      "jiāo",
+      "qiáo"
+    ],
+    "kunyomi": [],
+    "words": [
+      "香蕉"
+    ]
+  },
+  {
+    "character": "角",
+    "level": "HSK3",
+    "meanings": [
+      "họ Jué",
+      "surname Jue",
+      "góc",
+      "góc cạnh"
+    ],
+    "onyomi": [
+      "Jué",
+      "jiǎo",
+      "jué"
+    ],
+    "kunyomi": [],
+    "words": [
+      "角",
+      "角度",
+      "角色",
+      "角落",
+      "主角"
+    ]
+  },
+  {
+    "character": "脚",
+    "level": "HSK3",
+    "meanings": [
+      "bàn chân",
+      "chân (của động vật hoặc đồ vật)",
+      "đế, chân (của đồ vật)",
+      "foot"
+    ],
+    "onyomi": [
+      "jiǎo",
+      "jué"
+    ],
+    "kunyomi": [],
+    "words": [
+      "脚",
+      "脚步",
+      "脚印"
+    ]
+  },
+  {
+    "character": "较",
+    "level": "HSK3",
+    "meanings": [
+      "(hình thức ràng buộc) so sánh",
+      "(văn học) tranh luận",
+      "so với",
+      "(bound form) to compare"
+    ],
+    "onyomi": [
+      "jiào"
+    ],
+    "kunyomi": [],
+    "words": [
+      "比较",
+      "较",
+      "较为"
+    ]
+  },
+  {
+    "character": "接",
+    "level": "HSK3",
+    "meanings": [
+      "nhận",
+      "trả lời (điện thoại)",
+      "gặp hoặc chào đón ai",
+      "to receive"
+    ],
+    "onyomi": [
+      "jiē"
+    ],
+    "kunyomi": [],
+    "words": [
+      "接",
+      "接受",
+      "接着",
+      "直接",
+      "接触",
+      "接待"
+    ]
+  },
+  {
+    "character": "街",
+    "level": "HSK3",
+    "meanings": [
+      "đường phố",
+      "street"
+    ],
+    "onyomi": [
+      "jiē"
+    ],
+    "kunyomi": [],
+    "words": [
+      "街",
+      "街道",
+      "街头"
+    ]
+  },
+  {
+    "character": "节",
+    "level": "HSK3",
+    "meanings": [
+      "xem 节骨眼 (jiē gu yǎn)",
+      "see 节骨眼 (jiē gu yǎn)",
+      "khớp",
+      "(dạng kết hợp) phần"
+    ],
+    "onyomi": [
+      "jiē",
+      "jié"
+    ],
+    "kunyomi": [],
+    "words": [
+      "过节",
+      "季节",
+      "节",
+      "节目",
+      "节日",
+      "节假日"
+    ]
+  },
+  {
+    "character": "结",
+    "level": "HSK3",
+    "meanings": [
+      "(cây) ra (quả hoặc hạt)",
+      "cách phát âm Đài Loan jié",
+      "(of a plant) to produce (fruit or seeds)",
+      "Taiwan pr. jié"
+    ],
+    "onyomi": [
+      "jiē",
+      "jié"
+    ],
+    "kunyomi": [],
+    "words": [
+      "结婚",
+      "结束",
+      "结果",
+      "结账",
+      "总结",
+      "结"
+    ]
+  },
+  {
+    "character": "解",
+    "level": "HSK3",
+    "meanings": [
+      "họ Xiè",
+      "surname Xie",
+      "chia",
+      "tách"
+    ],
+    "onyomi": [
+      "Xiè",
+      "jiě",
+      "jiè"
+    ],
+    "kunyomi": [],
+    "words": [
+      "解决",
+      "了解",
+      "解释",
+      "理解",
+      "缓解",
+      "讲解"
+    ]
+  },
+  {
+    "character": "界",
+    "level": "HSK3",
+    "meanings": [
+      "(hình thức kết hợp) ranh giới",
+      "(hình thức kết hợp) lĩnh vực",
+      "(bound form) boundary",
+      "(bound form) realm"
+    ],
+    "onyomi": [
+      "jiè"
+    ],
+    "kunyomi": [],
+    "words": [
+      "世界",
+      "外界"
+    ]
+  },
+  {
+    "character": "借",
+    "level": "HSK3",
+    "meanings": [
+      "mượn",
+      "(dùng kết hợp với 给 (gěi) hoặc 出 (chū),...) cho mượn",
+      "tận dụng",
+      "to borrow"
+    ],
+    "onyomi": [
+      "jiè"
+    ],
+    "kunyomi": [],
+    "words": [
+      "借",
+      "凭借",
+      "借鉴",
+      "借助"
+    ]
+  },
+  {
+    "character": "斤",
+    "level": "HSK3",
+    "meanings": [
+      "cân",
+      "(Trung Quốc) đơn vị đo lường bằng 500 g",
+      "(Đài Loan) đơn vị đo lường bằng 600 g",
+      "catty"
+    ],
+    "onyomi": [
+      "jīn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "公斤",
+      "斤"
+    ]
+  },
+  {
+    "character": "净",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể của 净 (jìng)",
+      "variant of 净 (jìng)",
+      "sạch",
+      "sạch sẽ"
+    ],
+    "onyomi": [
+      "jìng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "干净",
+      "净"
+    ]
+  },
+  {
+    "character": "境",
+    "level": "HSK3",
+    "meanings": [
+      "biên giới",
+      "nơi",
+      "tình trạng",
+      "border"
+    ],
+    "onyomi": [
+      "jìng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "环境",
+      "出境",
+      "入境"
+    ]
+  },
+  {
+    "character": "静",
+    "level": "HSK3",
+    "meanings": [
+      "yên",
+      "tĩnh",
+      "lặng",
+      "still"
+    ],
+    "onyomi": [
+      "jìng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "安静",
+      "冷静",
+      "静",
+      "平静"
+    ]
+  },
+  {
+    "character": "久",
+    "level": "HSK3",
+    "meanings": [
+      "thời gian (dài)",
+      "(khoảng) thời gian dài",
+      "(of a period of time) long"
+    ],
+    "onyomi": [
+      "jiǔ"
+    ],
+    "kunyomi": [],
+    "words": [
+      "不久",
+      "好久",
+      "久",
+      "长久",
+      "久远",
+      "悠久"
+    ]
+  },
+  {
+    "character": "旧",
+    "level": "HSK3",
+    "meanings": [
+      "cũ",
+      "đối lập: mới 新",
+      "trước",
+      "old"
+    ],
+    "onyomi": [
+      "jiù"
+    ],
+    "kunyomi": [],
+    "words": [
+      "旧",
+      "仍旧",
+      "依旧"
+    ]
+  },
+  {
+    "character": "居",
+    "level": "HSK3",
+    "meanings": [
+      "họ Jū",
+      "surname Ju",
+      "(cổ) trợ từ cuối câu biểu thị thái độ nghi ngờ",
+      "(archaic) sentence-final particle expressing a doubting attitude"
+    ],
+    "onyomi": [
+      "Jū",
+      "jī",
+      "jū"
+    ],
+    "kunyomi": [],
+    "words": [
+      "邻居",
+      "居民",
+      "居然",
+      "居住",
+      "家居"
+    ]
+  },
+  {
+    "character": "句",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể của 勾 (gōu)",
+      "variant of 勾 (gōu)",
+      "câu",
+      "mệnh đề"
+    ],
+    "onyomi": [
+      "gōu",
+      "jù"
+    ],
+    "kunyomi": [],
+    "words": [
+      "句",
+      "句子"
+    ]
+  },
+  {
+    "character": "据",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể của 据 (jù)",
+      "variant of 据 (jù)",
+      "dùng trong 拮据 (jié jū)",
+      "used in 拮据 (jié jū)"
+    ],
+    "onyomi": [
+      "jù",
+      "jū"
+    ],
+    "kunyomi": [],
+    "words": [
+      "根据",
+      "据",
+      "据说",
+      "数据",
+      "依据",
+      "证据"
+    ]
+  },
+  {
+    "character": "决",
+    "level": "HSK3",
+    "meanings": [
+      "quyết định",
+      "xác định",
+      "xử tử (ai đó)",
+      "to decide"
+    ],
+    "onyomi": [
+      "jué"
+    ],
+    "kunyomi": [],
+    "words": [
+      "解决",
+      "决定",
+      "决赛",
+      "决心",
+      "坚决",
+      "决策"
+    ]
+  },
+  {
+    "character": "卡",
+    "level": "HSK3",
+    "meanings": [
+      "dừng",
+      "chặn",
+      "(tin học) (khẩu ngữ) chậm",
+      "to stop"
+    ],
+    "onyomi": [
+      "kǎ",
+      "qiǎ"
+    ],
+    "kunyomi": [],
+    "words": [
+      "卡",
+      "信用卡",
+      "银行卡",
+      "打卡",
+      "卡片"
+    ]
+  },
+  {
+    "character": "康",
+    "level": "HSK3",
+    "meanings": [
+      "họ Kāng",
+      "surname Kang",
+      "khỏe mạnh",
+      "bình yên"
+    ],
+    "onyomi": [
+      "Kāng",
+      "kāng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "健康",
+      "康复"
+    ]
+  },
+  {
+    "character": "渴",
+    "level": "HSK3",
+    "meanings": [
+      "khát",
+      "thirsty"
+    ],
+    "onyomi": [
+      "kě"
+    ],
+    "kunyomi": [],
+    "words": [
+      "渴",
+      "渴望"
+    ]
+  },
+  {
+    "character": "刻",
+    "level": "HSK3",
+    "meanings": [
+      "một phần tư (giờ)",
+      "khoảnh khắc",
+      "khắc",
+      "quarter (hour)"
+    ],
+    "onyomi": [
+      "kè"
+    ],
+    "kunyomi": [],
+    "words": [
+      "刻",
+      "立刻",
+      "深刻",
+      "时刻",
+      "此刻",
+      "片刻"
+    ]
+  },
+  {
+    "character": "空",
+    "level": "HSK3",
+    "meanings": [
+      "trống không",
+      "không khí",
+      "bầu trời",
+      "empty"
+    ],
+    "onyomi": [
+      "kōng",
+      "kòng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "空调",
+      "空",
+      "空气",
+      "空间",
+      "空中",
+      "天空"
+    ]
+  },
+  {
+    "character": "哭",
+    "level": "HSK3",
+    "meanings": [
+      "khóc",
+      "to cry"
+    ],
+    "onyomi": [
+      "kū"
+    ],
+    "kunyomi": [],
+    "words": [
+      "哭"
+    ]
+  },
+  {
+    "character": "筷",
+    "level": "HSK3",
+    "meanings": [
+      "đũa",
+      "chopstick"
+    ],
+    "onyomi": [
+      "kuài"
+    ],
+    "kunyomi": [],
+    "words": [
+      "筷子"
+    ]
+  },
+  {
+    "character": "矿",
+    "level": "HSK3",
+    "meanings": [
+      "mỏ khoáng",
+      "quặng",
+      "mỏ",
+      "mineral deposit"
+    ],
+    "onyomi": [
+      "kuàng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "矿泉水"
+    ]
+  },
+  {
+    "character": "蓝",
+    "level": "HSK3",
+    "meanings": [
+      "họ Lán",
+      "surname Lan",
+      "màu xanh",
+      "dị thảo chàm"
+    ],
+    "onyomi": [
+      "Lán",
+      "lán"
+    ],
+    "kunyomi": [],
+    "words": [
+      "蓝"
+    ]
+  },
+  {
+    "character": "礼",
+    "level": "HSK3",
+    "meanings": [
+      "họ Lǐ",
+      "viết tắt của 礼记 (Li3ji4), Kinh Lễ",
+      "surname Li",
+      "abbr. for 礼记 (Lǐ jì), Classic of Rites"
+    ],
+    "onyomi": [
+      "Lǐ",
+      "lǐ"
+    ],
+    "kunyomi": [],
+    "words": [
+      "礼物",
+      "礼貌",
+      "婚礼",
+      "典礼"
+    ]
+  },
+  {
+    "character": "李",
+    "level": "HSK3",
+    "meanings": [
+      "họ Lǐ",
+      "surname Li",
+      "quả mận",
+      "plum"
+    ],
+    "onyomi": [
+      "Lǐ",
+      "lǐ"
+    ],
+    "kunyomi": [],
+    "words": [
+      "行李"
+    ]
+  },
+  {
+    "character": "理",
+    "level": "HSK3",
+    "meanings": [
+      "kết cấu",
+      "vân (gỗ)",
+      "bản chất bên trong",
+      "texture"
+    ],
+    "onyomi": [
+      "lǐ"
+    ],
+    "kunyomi": [],
+    "words": [
+      "经理",
+      "办理",
+      "管理",
+      "理发",
+      "理解",
+      "理想"
+    ]
+  },
+  {
+    "character": "力",
+    "level": "HSK3",
+    "meanings": [
+      "họ Lì",
+      "surname Li",
+      "sức mạnh",
+      "lực"
+    ],
+    "onyomi": [
+      "Lì",
+      "lì"
+    ],
+    "kunyomi": [],
+    "words": [
+      "努力",
+      "力气",
+      "能力",
+      "巧克力",
+      "听力",
+      "压力"
+    ]
+  },
+  {
+    "character": "历",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể cũ của 历 (lì)",
+      "old variant of 历 (lì)",
+      "lịch",
+      "calendar"
+    ],
+    "onyomi": [
+      "lì"
+    ],
+    "kunyomi": [],
+    "words": [
+      "历史",
+      "经历",
+      "简历",
+      "日历",
+      "学历",
+      "历经"
+    ]
+  },
+  {
+    "character": "脸",
+    "level": "HSK3",
+    "meanings": [
+      "khuôn mặt",
+      "face"
+    ],
+    "onyomi": [
+      "liǎn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "脸",
+      "脸色"
+    ]
+  },
+  {
+    "character": "练",
+    "level": "HSK3",
+    "meanings": [
+      "luyện tập",
+      "huấn luyện",
+      "diễn tập",
+      "to practice"
+    ],
+    "onyomi": [
+      "liàn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "练",
+      "练习",
+      "教练",
+      "熟练",
+      "训练",
+      "排练"
+    ]
+  },
+  {
+    "character": "炼",
+    "level": "HSK3",
+    "meanings": [
+      "luyện",
+      "chế luyện",
+      "to refine",
+      "to heat or forge (in fire)"
+    ],
+    "onyomi": [
+      "liàn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "锻炼"
+    ]
+  },
+  {
+    "character": "凉",
+    "level": "HSK3",
+    "meanings": [
+      "năm nước Lương trong Thập lục quốc, cụ thể là: Tiền Lương 前凉 (314-376), Hậu Lương 后凉 (386-403), Bắc Lương 北凉 (398-439), Nam Lương 南凉 (Nán Liáng) (397-414), Tây Lương 西凉 (400-421)",
+      "the five Liang of the Sixteen Kingdoms, namely: Former Liang 前凉 (314-376), Later Liang 后凉 (386-403), Northern Liang 北凉 (398-439), Southern Liang 南凉 (Nán Liáng) (397-414), Western Liang 西凉 (400-421)",
+      "mát",
+      "lạnh"
+    ],
+    "onyomi": [
+      "Liáng",
+      "liáng",
+      "liàng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "凉快",
+      "凉",
+      "着凉"
+    ]
+  },
+  {
+    "character": "辆",
+    "level": "HSK3",
+    "meanings": [
+      "lượng từ cho xe cộ",
+      "classifier for vehicles"
+    ],
+    "onyomi": [
+      "liàng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "辆",
+      "车辆"
+    ]
+  },
+  {
+    "character": "聊",
+    "level": "HSK3",
+    "meanings": [
+      "(khẩu ngữ) trò chuyện",
+      "(văn học) tạm thời",
+      "(văn học) hơi",
+      "(coll.) to chat"
+    ],
+    "onyomi": [
+      "liáo"
+    ],
+    "kunyomi": [],
+    "words": [
+      "聊",
+      "聊天儿",
+      "无聊"
+    ]
+  },
+  {
+    "character": "料",
+    "level": "HSK3",
+    "meanings": [
+      "vật liệu",
+      "đồ đạc",
+      "ngũ cốc",
+      "material"
+    ],
+    "onyomi": [
+      "liào"
+    ],
+    "kunyomi": [],
+    "words": [
+      "饮料",
+      "材料",
+      "塑料",
+      "资料",
+      "不料",
+      "料"
+    ]
+  },
+  {
+    "character": "邻",
+    "level": "HSK3",
+    "meanings": [
+      "hàng xóm",
+      "gần kề",
+      "gần với",
+      "neighbor"
+    ],
+    "onyomi": [
+      "lín"
+    ],
+    "kunyomi": [],
+    "words": [
+      "邻居"
+    ]
+  },
+  {
+    "character": "凌",
+    "level": "HSK3",
+    "meanings": [
+      "họ Líng",
+      "surname Ling",
+      "tiếp cận",
+      "vươn cao"
+    ],
+    "onyomi": [
+      "Líng",
+      "líng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "冰激凌",
+      "凌晨"
+    ]
+  },
+  {
+    "character": "留",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể cũ của 留 (liú)",
+      "old variant of 留 (liú)",
+      "để lại (tin nhắn, v.v.)",
+      "giữ lại"
+    ],
+    "onyomi": [
+      "liú"
+    ],
+    "kunyomi": [],
+    "words": [
+      "留学",
+      "留学生",
+      "留",
+      "留下",
+      "保留",
+      "留言"
+    ]
+  },
+  {
+    "character": "马",
+    "level": "HSK3",
+    "meanings": [
+      "họ Mǎ",
+      "viết tắt của Malaysia 马来西亚 (Mǎ lái xī yà)",
+      "surname Ma",
+      "abbr. for Malaysia 马来西亚 (Mǎ lái xī yà)"
+    ],
+    "onyomi": [
+      "Mǎ",
+      "mǎ"
+    ],
+    "kunyomi": [],
+    "words": [
+      "马",
+      "马路",
+      "马上",
+      "马虎"
+    ]
+  },
+  {
+    "character": "码",
+    "level": "HSK3",
+    "meanings": [
+      "trọng lượng",
+      "số",
+      "mã",
+      "(archaic) agate"
+    ],
+    "onyomi": [
+      "mǎ"
+    ],
+    "kunyomi": [],
+    "words": [
+      "号码",
+      "密码",
+      "扫码",
+      "二维码",
+      "码头"
+    ]
+  },
+  {
+    "character": "满",
+    "level": "HSK3",
+    "meanings": [
+      "dân tộc Mãn Châu",
+      "Manchu ethnic group",
+      "lấp đầy",
+      "đầy"
+    ],
+    "onyomi": [
+      "Mǎn",
+      "mǎn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "满意",
+      "不满",
+      "满",
+      "充满",
+      "满足",
+      "圆满"
+    ]
+  },
+  {
+    "character": "毛",
+    "level": "HSK3",
+    "meanings": [
+      "họ Máo",
+      "surname Mao",
+      "tóc",
+      "lông"
+    ],
+    "onyomi": [
+      "Máo",
+      "máo"
+    ],
+    "kunyomi": [],
+    "words": [
+      "毛",
+      "羽毛球",
+      "毛巾",
+      "毛衣",
+      "毛笔",
+      "毛病"
+    ]
+  },
+  {
+    "character": "冒",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể cũ của 冒 (mào)",
+      "old variant of 冒 (mào)",
+      "họ Mào",
+      "surname Mao"
+    ],
+    "onyomi": [
+      "mào",
+      "Mào"
+    ],
+    "kunyomi": [],
+    "words": [
+      "感冒",
+      "冒",
+      "冒险"
+    ]
+  },
+  {
+    "character": "末",
+    "level": "HSK3",
+    "meanings": [
+      "variant of 么 (me)",
+      "đầu mút",
+      "kết thúc",
+      "giai đoạn cuối"
+    ],
+    "onyomi": [
+      "me",
+      "mò"
+    ],
+    "kunyomi": [],
+    "words": [
+      "周末",
+      "末",
+      "期末"
+    ]
+  },
+  {
+    "character": "目",
+    "level": "HSK3",
+    "meanings": [
+      "mắt",
+      "(văn học) nhìn",
+      "mắt lưới",
+      "eye"
+    ],
+    "onyomi": [
+      "mù"
+    ],
+    "kunyomi": [],
+    "words": [
+      "节目",
+      "目标",
+      "目的",
+      "目的地",
+      "目前",
+      "目光"
+    ]
+  },
+  {
+    "character": "南",
+    "level": "HSK3",
+    "meanings": [
+      "họ Nán",
+      "surname Nan",
+      "used in 南无 (nā mó)",
+      "Taiwan pr. ná"
+    ],
+    "onyomi": [
+      "Nán",
+      "nā",
+      "nán"
+    ],
+    "kunyomi": [],
+    "words": [
+      "东南",
+      "南",
+      "南方",
+      "西南",
+      "南部",
+      "南极洲"
+    ]
+  },
+  {
+    "character": "难",
+    "level": "HSK3",
+    "meanings": [
+      "khó (để...)",
+      "vấn đề",
+      "khó khăn",
+      "difficult (to...)"
+    ],
+    "onyomi": [
+      "nán",
+      "nàn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "难",
+      "难过",
+      "难看",
+      "难题",
+      "难听",
+      "困难"
+    ]
+  },
+  {
+    "character": "努",
+    "level": "HSK3",
+    "meanings": [
+      "nỗ lực",
+      "cố gắng",
+      "to exert",
+      "to strive"
+    ],
+    "onyomi": [
+      "nǔ"
+    ],
+    "kunyomi": [],
+    "words": [
+      "努力"
+    ]
+  },
+  {
+    "character": "爬",
+    "level": "HSK3",
+    "meanings": [
+      "bò",
+      "leo",
+      "ngồi dậy hoặc đứng dậy",
+      "to crawl"
+    ],
+    "onyomi": [
+      "pá"
+    ],
+    "kunyomi": [],
+    "words": [
+      "爬"
+    ]
+  },
+  {
+    "character": "怕",
+    "level": "HSK3",
+    "meanings": [
+      "họ Pà",
+      "surname Pa",
+      "sợ",
+      "e ngại"
+    ],
+    "onyomi": [
+      "Pà",
+      "pà"
+    ],
+    "kunyomi": [],
+    "words": [
+      "害怕",
+      "怕",
+      "恐怕",
+      "可怕",
+      "哪怕"
+    ]
+  },
+  {
+    "character": "拍",
+    "level": "HSK3",
+    "meanings": [
+      "vỗ",
+      "vỗ tay",
+      "tát",
+      "to pat"
+    ],
+    "onyomi": [
+      "pāi"
+    ],
+    "kunyomi": [],
+    "words": [
+      "拍照",
+      "拍",
+      "拍摄"
+    ]
+  },
+  {
+    "character": "盘",
+    "level": "HSK3",
+    "meanings": [
+      "đĩa",
+      "mâm",
+      "khay",
+      "tray"
+    ],
+    "onyomi": [
+      "pán"
+    ],
+    "kunyomi": [],
+    "words": [
+      "盘子",
+      "键盘",
+      "盘"
+    ]
+  },
+  {
+    "character": "胖",
+    "level": "HSK3",
+    "meanings": [
+      "khoẻ mạnh",
+      "thư thái",
+      "healthy",
+      "at ease"
+    ],
+    "onyomi": [
+      "pán",
+      "pàng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "胖",
+      "肥胖"
+    ]
+  },
+  {
+    "character": "啤",
+    "level": "HSK3",
+    "meanings": [
+      "bia",
+      "beer"
+    ],
+    "onyomi": [
+      "pí"
+    ],
+    "kunyomi": [],
+    "words": [
+      "啤酒"
+    ]
+  },
+  {
+    "character": "片",
+    "level": "HSK3",
+    "meanings": [
+      "đĩa",
+      "tấm",
+      "disk",
+      "sheet"
+    ],
+    "onyomi": [
+      "piān",
+      "piàn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "照片",
+      "片",
+      "图片",
+      "纪录片",
+      "名片",
+      "影片"
+    ]
+  },
+  {
+    "character": "平",
+    "level": "HSK3",
+    "meanings": [
+      "họ Píng",
+      "surname Ping",
+      "phẳng",
+      "bằng"
+    ],
+    "onyomi": [
+      "Píng",
+      "píng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "平时",
+      "水平",
+      "平常",
+      "公平",
+      "平",
+      "平安"
+    ]
+  },
+  {
+    "character": "瓶",
+    "level": "HSK3",
+    "meanings": [
+      "chai",
+      "bình",
+      "ấm",
+      "bottle"
+    ],
+    "onyomi": [
+      "píng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "瓶子"
+    ]
+  },
+  {
+    "character": "其",
+    "level": "HSK3",
+    "meanings": [
+      "của anh ấy",
+      "của cô ấy",
+      "của nó",
+      "his"
+    ],
+    "onyomi": [
+      "qí"
+    ],
+    "kunyomi": [],
+    "words": [
+      "其实",
+      "其他",
+      "其次",
+      "其中",
+      "尤其",
+      "极其"
+    ]
+  },
+  {
+    "character": "奇",
+    "level": "HSK3",
+    "meanings": [
+      "số lẻ",
+      "odd (number)",
+      "kỳ lạ",
+      "lạ lùng"
+    ],
+    "onyomi": [
+      "jī",
+      "qí"
+    ],
+    "kunyomi": [],
+    "words": [
+      "奇怪",
+      "好奇",
+      "奇迹",
+      "神奇"
+    ]
+  },
+  {
+    "character": "骑",
+    "level": "HSK3",
+    "meanings": [
+      "(Đài Loan) ngựa cưỡi",
+      "lính kỵ mã",
+      "(Tw) saddle horse",
+      "mounted soldier"
+    ],
+    "onyomi": [
+      "jì",
+      "qí"
+    ],
+    "kunyomi": [],
+    "words": [
+      "骑"
+    ]
+  },
+  {
+    "character": "汽",
+    "level": "HSK3",
+    "meanings": [
+      "hơi nước",
+      "hơi",
+      "steam",
+      "vapor"
+    ],
+    "onyomi": [
+      "qì"
+    ],
+    "kunyomi": [],
+    "words": [
+      "汽车",
+      "汽水",
+      "汽油"
+    ]
+  },
+  {
+    "character": "铅",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể cũ của 铅 (qiān)",
+      "old variant of 铅 (qiān)",
+      "chì (hoá học)",
+      "lead (chemistry)"
+    ],
+    "onyomi": [
+      "qiān",
+      "yán"
+    ],
+    "kunyomi": [],
+    "words": [
+      "铅笔"
+    ]
+  },
+  {
+    "character": "且",
+    "level": "HSK3",
+    "meanings": [
+      "và",
+      "hơn nữa",
+      "tuy nhiên",
+      "and"
+    ],
+    "onyomi": [
+      "qiě"
+    ],
+    "kunyomi": [],
+    "words": [
+      "而且",
+      "并且"
+    ]
+  },
+  {
+    "character": "轻",
+    "level": "HSK3",
+    "meanings": [
+      "nhẹ",
+      "dễ",
+      "dịu dàng",
+      "light"
+    ],
+    "onyomi": [
+      "qīng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "年轻",
+      "减轻",
+      "轻",
+      "轻松",
+      "轻易",
+      "轻重"
+    ]
+  },
+  {
+    "character": "清",
+    "level": "HSK3",
+    "meanings": [
+      "triều đại nhà Thanh của Trung Quốc (1644-1911)",
+      "họ Qīng",
+      "Qing (Wade-Giles: Ch'ing) dynasty of China (1644–1911)",
+      "surname Qing"
+    ],
+    "onyomi": [
+      "Qīng",
+      "qīng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "清楚",
+      "清",
+      "清晨",
+      "清淡",
+      "清洁",
+      "清理"
+    ]
+  },
+  {
+    "character": "秋",
+    "level": "HSK3",
+    "meanings": [
+      "họ Qiū",
+      "surname Qiu",
+      "mùa thu",
+      "thời gian thu hoạch"
+    ],
+    "onyomi": [
+      "Qiū",
+      "qiū"
+    ],
+    "kunyomi": [],
+    "words": [
+      "秋天"
+    ]
+  },
+  {
+    "character": "求",
+    "level": "HSK3",
+    "meanings": [
+      "tìm kiếm",
+      "tìm",
+      "thỉnh cầu",
+      "to seek"
+    ],
+    "onyomi": [
+      "qiú"
+    ],
+    "kunyomi": [],
+    "words": [
+      "要求",
+      "请求",
+      "需求",
+      "追求",
+      "求",
+      "求婚"
+    ]
+  },
+  {
+    "character": "区",
+    "level": "HSK3",
+    "meanings": [
+      "họ Ōu",
+      "surname Ou",
+      "khu vực",
+      "vùng"
+    ],
+    "onyomi": [
+      "Ōu",
+      "qū"
+    ],
+    "kunyomi": [],
+    "words": [
+      "小区",
+      "郊区",
+      "景区",
+      "区",
+      "区别",
+      "市区"
+    ]
+  },
+  {
+    "character": "趣",
+    "level": "HSK3",
+    "meanings": [
+      "thú vị",
+      "làm cho quan tâm",
+      "interesting",
+      "to interest"
+    ],
+    "onyomi": [
+      "qù"
+    ],
+    "kunyomi": [],
+    "words": [
+      "感兴趣",
+      "兴趣",
+      "有趣",
+      "乐趣",
+      "趣味"
+    ]
+  },
+  {
+    "character": "全",
+    "level": "HSK3",
+    "meanings": [
+      "họ Quán",
+      "surname Quan",
+      "tất cả",
+      "toàn bộ"
+    ],
+    "onyomi": [
+      "Quán",
+      "quán"
+    ],
+    "kunyomi": [],
+    "words": [
+      "安全",
+      "全",
+      "全部",
+      "全都",
+      "全球",
+      "全身"
+    ]
+  },
+  {
+    "character": "泉",
+    "level": "HSK3",
+    "meanings": [
+      "suối (dòng nước nhỏ)",
+      "miệng suối",
+      "tiền xu (cổ)",
+      "spring (small stream)"
+    ],
+    "onyomi": [
+      "quán"
+    ],
+    "kunyomi": [],
+    "words": [
+      "矿泉水"
+    ]
+  },
+  {
+    "character": "裙",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể cũ của 裙 (qún)",
+      "old variant of 裙 (qún)",
+      "váy",
+      "(bound form) skirt"
+    ],
+    "onyomi": [
+      "qún"
+    ],
+    "kunyomi": [],
+    "words": [
+      "裙子"
+    ]
+  },
+  {
+    "character": "容",
+    "level": "HSK3",
+    "meanings": [
+      "họ Róng",
+      "surname Rong",
+      "chứa",
+      "chứa đựng"
+    ],
+    "onyomi": [
+      "Róng",
+      "róng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "容易",
+      "内容",
+      "形容",
+      "好容易",
+      "容量",
+      "笑容"
+    ]
+  },
+  {
+    "character": "如",
+    "level": "HSK3",
+    "meanings": [
+      "như",
+      "như thể",
+      "chẳng hạn như",
+      "as"
+    ],
+    "onyomi": [
+      "rú"
+    ],
+    "kunyomi": [],
+    "words": [
+      "比如",
+      "如果",
+      "不如",
+      "例如",
+      "假如",
+      "如"
+    ]
+  },
+  {
+    "character": "赛",
+    "level": "HSK3",
+    "meanings": [
+      "thi đấu",
+      "cuộc thi",
+      "trận đấu",
+      "to compete"
+    ],
+    "onyomi": [
+      "sài"
+    ],
+    "kunyomi": [],
+    "words": [
+      "比赛",
+      "参赛",
+      "大赛",
+      "决赛",
+      "赛场",
+      "竞赛"
+    ]
+  },
+  {
+    "character": "伞",
+    "level": "HSK3",
+    "meanings": [
+      "cái ô",
+      "cái dù",
+      "umbrella",
+      "parasol"
+    ],
+    "onyomi": [
+      "sǎn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "伞"
+    ]
+  },
+  {
+    "character": "扫",
+    "level": "HSK3",
+    "meanings": [
+      "quét (bằng chổi hoặc chổi quét)",
+      "quét sạch",
+      "quét qua (mắt, v.v.)",
+      "to sweep (with a brush or broom)"
+    ],
+    "onyomi": [
+      "sǎo",
+      "sào"
+    ],
+    "kunyomi": [],
+    "words": [
+      "打扫",
+      "扫",
+      "扫码",
+      "清扫",
+      "扫描"
+    ]
+  },
+  {
+    "character": "沙",
+    "level": "HSK3",
+    "meanings": [
+      "họ Shā",
+      "surname Sha",
+      "hạt",
+      "khàn"
+    ],
+    "onyomi": [
+      "Shā",
+      "shā",
+      "shà"
+    ],
+    "kunyomi": [],
+    "words": [
+      "沙发",
+      "沙漠",
+      "沙子"
+    ]
+  },
+  {
+    "character": "山",
+    "level": "HSK3",
+    "meanings": [
+      "họ Shān",
+      "surname Shan",
+      "núi",
+      "(thông tục) bó rơm nhỏ cho tằm làm kén"
+    ],
+    "onyomi": [
+      "Shān",
+      "shān"
+    ],
+    "kunyomi": [],
+    "words": [
+      "山",
+      "山区",
+      "人山人海",
+      "山顶",
+      "山峰",
+      "山坡"
+    ]
+  },
+  {
+    "character": "衫",
+    "level": "HSK3",
+    "meanings": [
+      "áo",
+      "khoác với đường xẻ ở vị trí tay áo",
+      "garment",
+      "jacket with open slits in place of sleeves"
+    ],
+    "onyomi": [
+      "shān"
+    ],
+    "kunyomi": [],
+    "words": [
+      "衬衫"
+    ]
+  },
+  {
+    "character": "烧",
+    "level": "HSK3",
+    "meanings": [
+      "đốt",
+      "nấu",
+      "hầm",
+      "to burn"
+    ],
+    "onyomi": [
+      "shāo"
+    ],
+    "kunyomi": [],
+    "words": [
+      "发烧",
+      "燃烧",
+      "烧",
+      "烧烤"
+    ]
+  },
+  {
+    "character": "勺",
+    "level": "HSK3",
+    "meanings": [
+      "cái thìa",
+      "cái muôi",
+      "viết tắt của 公勺 (gōng sháo), xentilit (đơn vị thể tích)",
+      "spoon"
+    ],
+    "onyomi": [
+      "sháo"
+    ],
+    "kunyomi": [],
+    "words": [
+      "勺子"
+    ]
+  },
+  {
+    "character": "声",
+    "level": "HSK3",
+    "meanings": [
+      "âm thanh",
+      "giọng",
+      "giọng điệu",
+      "sound"
+    ],
+    "onyomi": [
+      "shēng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "声",
+      "声音",
+      "歌声",
+      "响声",
+      "掌声",
+      "声调"
+    ]
+  },
+  {
+    "character": "实",
+    "level": "HSK3",
+    "meanings": [
+      "thật",
+      "thực",
+      "thành thật",
+      "real"
+    ],
+    "onyomi": [
+      "shí"
+    ],
+    "kunyomi": [],
+    "words": [
+      "其实",
+      "诚实",
+      "确实",
+      "实际",
+      "实际上",
+      "实在"
+    ]
+  },
+  {
+    "character": "史",
+    "level": "HSK3",
+    "meanings": [
+      "họ Shǐ",
+      "surname Shi",
+      "lịch sử",
+      "sử sách"
+    ],
+    "onyomi": [
+      "Shǐ",
+      "shǐ"
+    ],
+    "kunyomi": [],
+    "words": [
+      "历史"
+    ]
+  },
+  {
+    "character": "世",
+    "level": "HSK3",
+    "meanings": [
+      "họ Shì",
+      "surname Shi",
+      "cuộc đời",
+      "tuổi"
+    ],
+    "onyomi": [
+      "Shì",
+      "shì"
+    ],
+    "kunyomi": [],
+    "words": [
+      "世界",
+      "世纪",
+      "去世"
+    ]
+  },
+  {
+    "character": "适",
+    "level": "HSK3",
+    "meanings": [
+      "xem 李适 (Lǐ Kuò)",
+      "see 李适 (Lǐ Kuò)",
+      "họ Shì",
+      "surname Shi"
+    ],
+    "onyomi": [
+      "kuò",
+      "Shì",
+      "shì"
+    ],
+    "kunyomi": [],
+    "words": [
+      "合适",
+      "适合",
+      "适应",
+      "适当",
+      "适用",
+      "舒适"
+    ]
+  },
+  {
+    "character": "收",
+    "level": "HSK3",
+    "meanings": [
+      "nhận",
+      "chấp nhận",
+      "sưu tầm",
+      "to receive"
+    ],
+    "onyomi": [
+      "shōu"
+    ],
+    "kunyomi": [],
+    "words": [
+      "收",
+      "收到",
+      "收费",
+      "收入",
+      "收拾",
+      "收听"
+    ]
+  },
+  {
+    "character": "受",
+    "level": "HSK3",
+    "meanings": [
+      "nhận",
+      "chấp nhận",
+      "chịu",
+      "to receive"
+    ],
+    "onyomi": [
+      "shòu"
+    ],
+    "kunyomi": [],
+    "words": [
+      "受",
+      "受到",
+      "感受",
+      "接受",
+      "难受",
+      "受不了"
+    ]
+  },
+  {
+    "character": "瘦",
+    "level": "HSK3",
+    "meanings": [
+      "gầy",
+      "giảm cân",
+      "(quần áo) chật",
+      "thin"
+    ],
+    "onyomi": [
+      "shòu"
+    ],
+    "kunyomi": [],
+    "words": [
+      "瘦"
+    ]
+  },
+  {
+    "character": "叔",
+    "level": "HSK3",
+    "meanings": [
+      "chú",
+      "em trai của cha",
+      "em trai của chồng",
+      "uncle"
+    ],
+    "onyomi": [
+      "shū"
+    ],
+    "kunyomi": [],
+    "words": [
+      "叔叔"
+    ]
+  },
+  {
+    "character": "束",
+    "level": "HSK3",
+    "meanings": [
+      "họ Shù",
+      "surname Shu",
+      "buộc",
+      "bó"
+    ],
+    "onyomi": [
+      "Shù",
+      "shù"
+    ],
+    "kunyomi": [],
+    "words": [
+      "结束",
+      "束",
+      "约束"
+    ]
+  },
+  {
+    "character": "树",
+    "level": "HSK3",
+    "meanings": [
+      "cây",
+      "trồng",
+      "triển khai",
+      "tree"
+    ],
+    "onyomi": [
+      "shù"
+    ],
+    "kunyomi": [],
+    "words": [
+      "树",
+      "树林",
+      "树木",
+      "树立"
+    ]
+  },
+  {
+    "character": "数",
+    "level": "HSK3",
+    "meanings": [
+      "đếm",
+      "coi như",
+      "liệt kê",
+      "to count"
+    ],
+    "onyomi": [
+      "shǔ",
+      "shù",
+      "shuò"
+    ],
+    "kunyomi": [],
+    "words": [
+      "数学",
+      "多数",
+      "分数",
+      "人数",
+      "少数",
+      "数"
+    ]
+  },
+  {
+    "character": "刷",
+    "level": "HSK3",
+    "meanings": [
+      "chải",
+      "sơn",
+      "quét",
+      "a brush"
+    ],
+    "onyomi": [
+      "shuā",
+      "shuà"
+    ],
+    "kunyomi": [],
+    "words": [
+      "刷",
+      "牙刷",
+      "印刷"
+    ]
+  },
+  {
+    "character": "双",
+    "level": "HSK3",
+    "meanings": [
+      "variant of 双 (shuāng)",
+      "họ Shuāng",
+      "surname Shuang",
+      "hai"
+    ],
+    "onyomi": [
+      "shuāng",
+      "Shuāng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "双",
+      "双方"
+    ]
+  },
+  {
+    "character": "算",
+    "level": "HSK3",
+    "meanings": [
+      "coi như",
+      "tính toán",
+      "tính",
+      "to calculate"
+    ],
+    "onyomi": [
+      "suàn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "打算",
+      "算",
+      "计算",
+      "计算机",
+      "就算",
+      "算了"
+    ]
+  },
+  {
+    "character": "糖",
+    "level": "HSK3",
+    "meanings": [
+      "đường",
+      "kẹo",
+      "ngọt",
+      "sugar"
+    ],
+    "onyomi": [
+      "táng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "糖",
+      "糖果"
+    ]
+  },
+  {
+    "character": "特",
+    "level": "HSK3",
+    "meanings": [
+      "đặc biệt",
+      "độc đáo",
+      "xuất sắc",
+      "special"
+    ],
+    "onyomi": [
+      "tè"
+    ],
+    "kunyomi": [],
+    "words": [
+      "特别",
+      "特点",
+      "独特",
+      "特产",
+      "特色",
+      "特殊"
+    ]
+  },
+  {
+    "character": "梯",
+    "level": "HSK3",
+    "meanings": [
+      "thang",
+      "bậc thang",
+      "(bound form) ladder"
+    ],
+    "onyomi": [
+      "tī"
+    ],
+    "kunyomi": [],
+    "words": [
+      "电梯",
+      "楼梯"
+    ]
+  },
+  {
+    "character": "提",
+    "level": "HSK3",
+    "meanings": [
+      "dùng trong 提防 (dī fang) và 提溜 (dī liu)",
+      "used in 提防 (dī fang) and 提溜 (dī liu)",
+      "xách (thòng xuống từ tay)",
+      "nâng"
+    ],
+    "onyomi": [
+      "dī",
+      "tí"
+    ],
+    "kunyomi": [],
+    "words": [
+      "提高",
+      "提",
+      "提出",
+      "提到",
+      "提供",
+      "提前"
+    ]
+  },
+  {
+    "character": "甜",
+    "level": "HSK3",
+    "meanings": [
+      "ngọt",
+      "sweet",
+      "(fig.) pleasant"
+    ],
+    "onyomi": [
+      "tián"
+    ],
+    "kunyomi": [],
+    "words": [
+      "甜",
+      "酸甜苦辣",
+      "甜品"
+    ]
+  },
+  {
+    "character": "挺",
+    "level": "HSK3",
+    "meanings": [
+      "thẳng",
+      "đứng thẳng",
+      "chìa ra (một phần cơ thể)",
+      "straight"
+    ],
+    "onyomi": [
+      "tǐng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "挺"
+    ]
+  },
+  {
+    "character": "突",
+    "level": "HSK3",
+    "meanings": [
+      "lao ra",
+      "di chuyển nhanh",
+      "phồng",
+      "to dash"
+    ],
+    "onyomi": [
+      "tū"
+    ],
+    "kunyomi": [],
+    "words": [
+      "突然",
+      "突出",
+      "冲突",
+      "突发",
+      "突破"
+    ]
+  },
+  {
+    "character": "图",
+    "level": "HSK3",
+    "meanings": [
+      "sơ đồ",
+      "hình ảnh",
+      "bức vẽ",
+      "diagram"
+    ],
+    "onyomi": [
+      "tú"
+    ],
+    "kunyomi": [],
+    "words": [
+      "地图",
+      "图书馆",
+      "图",
+      "图片",
+      "图画",
+      "图书"
+    ]
+  },
+  {
+    "character": "腿",
+    "level": "HSK3",
+    "meanings": [
+      "chân",
+      "leg",
+      "xương hông",
+      "biến thể cũ của 腿 (tuǐ)"
+    ],
+    "onyomi": [
+      "tuǐ"
+    ],
+    "kunyomi": [],
+    "words": [
+      "腿"
+    ]
+  },
+  {
+    "character": "碗",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể của 碗 (wǎn)",
+      "variant of 碗 (wǎn)",
+      "bát",
+      "chén"
+    ],
+    "onyomi": [
+      "wǎn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "碗"
+    ]
+  },
+  {
+    "character": "卫",
+    "level": "HSK3",
+    "meanings": [
+      "họ Wèi",
+      "nước chư hầu thời nhà Chu (1066-221 TCN), nằm ở tỉnh Hà Nam và Hà Bắc ngày nay",
+      "surname Wei",
+      "vassal state during the Zhou Dynasty (1066–221 BC), located in present-day Henan and Hebei Provinces"
+    ],
+    "onyomi": [
+      "Wèi",
+      "wèi"
+    ],
+    "kunyomi": [],
+    "words": [
+      "卫生间",
+      "卫生"
+    ]
+  },
+  {
+    "character": "闻",
+    "level": "HSK3",
+    "meanings": [
+      "họ Wén",
+      "surname Wen",
+      "nghe",
+      "tin tức"
+    ],
+    "onyomi": [
+      "Wén",
+      "wén"
+    ],
+    "kunyomi": [],
+    "words": [
+      "新闻",
+      "闻",
+      "闻名"
+    ]
+  },
+  {
+    "character": "屋",
+    "level": "HSK3",
+    "meanings": [
+      "(hình thức kết hợp) nhà",
+      "(hình thức kết hợp) phòng",
+      "(bound form) house",
+      "(bound form) room"
+    ],
+    "onyomi": [
+      "wū"
+    ],
+    "kunyomi": [],
+    "words": [
+      "屋子",
+      "房屋"
+    ]
+  },
+  {
+    "character": "务",
+    "level": "HSK3",
+    "meanings": [
+      "công việc",
+      "kinh doanh",
+      "vấn đề",
+      "affair"
+    ],
+    "onyomi": [
+      "wù"
+    ],
+    "kunyomi": [],
+    "words": [
+      "服务",
+      "任务",
+      "乘务员",
+      "公务员",
+      "家务",
+      "商务"
+    ]
+  },
+  {
+    "character": "物",
+    "level": "HSK3",
+    "meanings": [
+      "(hình thức kết hợp) vật",
+      "(văn học) thế giới bên ngoài khác biệt với bản thân",
+      "(bound form) thing",
+      "(literary) the outside world as distinct from oneself"
+    ],
+    "onyomi": [
+      "wù"
+    ],
+    "kunyomi": [],
+    "words": [
+      "动物",
+      "动物园",
+      "礼物",
+      "购物",
+      "食物",
+      "植物"
+    ]
+  },
+  {
+    "character": "戏",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể của 戏 (xì)",
+      "variant of 戏 (xì)",
+      "mánh khoé",
+      "kịch"
+    ],
+    "onyomi": [
+      "xì"
+    ],
+    "kunyomi": [],
+    "words": [
+      "游戏",
+      "戏",
+      "戏剧",
+      "戏曲"
+    ]
+  },
+  {
+    "character": "夏",
+    "level": "HSK3",
+    "meanings": [
+      "nhà Hạ khoảng 2000 TCN",
+      "Hạ của Thập Lục Quốc (407-432)",
+      "họ Xià",
+      "the Xia or Hsia dynasty c. 2000 BC"
+    ],
+    "onyomi": [
+      "Xià",
+      "xià"
+    ],
+    "kunyomi": [],
+    "words": [
+      "夏天",
+      "夏令营"
+    ]
+  },
+  {
+    "character": "鲜",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể của 鲜 (xiǎn)",
+      "variant of 鲜 (xiǎn)",
+      "tươi",
+      "sáng (màu sắc)"
+    ],
+    "onyomi": [
+      "xiǎn",
+      "xiān"
+    ],
+    "kunyomi": [],
+    "words": [
+      "新鲜",
+      "鲜",
+      "鲜花",
+      "海鲜",
+      "鲜明",
+      "鲜艳"
+    ]
+  },
+  {
+    "character": "相",
+    "level": "HSK3",
+    "meanings": [
+      "họ Xiāng",
+      "surname Xiang",
+      "lẫn nhau",
+      "nhau"
+    ],
+    "onyomi": [
+      "Xiāng",
+      "xiāng",
+      "xiàng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "相信",
+      "相机",
+      "照相",
+      "互相",
+      "相比",
+      "相反"
+    ]
+  },
+  {
+    "character": "香",
+    "level": "HSK3",
+    "meanings": [
+      "thơm",
+      "ngửi thơm",
+      "hương thơm",
+      "fragrant"
+    ],
+    "onyomi": [
+      "xiāng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "香蕉",
+      "香",
+      "香肠",
+      "香水"
+    ]
+  },
+  {
+    "character": "箱",
+    "level": "HSK3",
+    "meanings": [
+      "hộp",
+      "rương",
+      "rương lớn",
+      "box"
+    ],
+    "onyomi": [
+      "xiāng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "冰箱",
+      "箱子",
+      "邮箱"
+    ]
+  },
+  {
+    "character": "响",
+    "level": "HSK3",
+    "meanings": [
+      "tiếng",
+      "vang",
+      "âm thanh",
+      "echo"
+    ],
+    "onyomi": [
+      "xiǎng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "影响",
+      "响",
+      "响声"
+    ]
+  },
+  {
+    "character": "向",
+    "level": "HSK3",
+    "meanings": [
+      "họ Xiàng",
+      "surname Xiang",
+      "hướng",
+      "về phía"
+    ],
+    "onyomi": [
+      "Xiàng",
+      "xiàng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "方向",
+      "向",
+      "面向",
+      "向上",
+      "倾向",
+      "向往"
+    ]
+  },
+  {
+    "character": "像",
+    "level": "HSK3",
+    "meanings": [
+      "giống",
+      "như",
+      "nhìn như",
+      "to resemble"
+    ],
+    "onyomi": [
+      "xiàng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "好像",
+      "像",
+      "录像",
+      "偶像",
+      "摄像",
+      "摄像头"
+    ]
+  },
+  {
+    "character": "鞋",
+    "level": "HSK3",
+    "meanings": [
+      "giày",
+      "shoe",
+      "biến thể của 鞋 (xié)",
+      "variant of 鞋 (xié)"
+    ],
+    "onyomi": [
+      "xié"
+    ],
+    "kunyomi": [],
+    "words": [
+      "鞋",
+      "皮鞋",
+      "拖鞋"
+    ]
+  },
+  {
+    "character": "心",
+    "level": "HSK3",
+    "meanings": [
+      "tim",
+      "tâm",
+      "trái tim",
+      "heart"
+    ],
+    "onyomi": [
+      "xīn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "担心",
+      "放心",
+      "关心",
+      "开心",
+      "小心",
+      "心里"
+    ]
+  },
+  {
+    "character": "信",
+    "level": "HSK3",
+    "meanings": [
+      "thư",
+      "tín",
+      "tin tưởng",
+      "letter"
+    ],
+    "onyomi": [
+      "xìn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "相信",
+      "信",
+      "信用卡",
+      "短信",
+      "回信",
+      "信号"
+    ]
+  },
+  {
+    "character": "行",
+    "level": "HSK3",
+    "meanings": [
+      "hàng",
+      "dòng",
+      "công ty thương mại",
+      "(bound form) row"
+    ],
+    "onyomi": [
+      "háng",
+      "héng",
+      "xíng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "不行",
+      "行",
+      "行李",
+      "银行",
+      "银行卡",
+      "自行车"
+    ]
+  },
+  {
+    "character": "熊",
+    "level": "HSK3",
+    "meanings": [
+      "họ Xióng",
+      "surname Xiong",
+      "gấu",
+      "(khẩu ngữ) mắng"
+    ],
+    "onyomi": [
+      "Xióng",
+      "xióng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "大熊猫",
+      "熊"
+    ]
+  },
+  {
+    "character": "须",
+    "level": "HSK3",
+    "meanings": [
+      "phải",
+      "cần phải",
+      "đợi",
+      "must"
+    ],
+    "onyomi": [
+      "xū"
+    ],
+    "kunyomi": [],
+    "words": [
+      "必须"
+    ]
+  },
+  {
+    "character": "需",
+    "level": "HSK3",
+    "meanings": [
+      "yêu cầu",
+      "cần",
+      "muốn",
+      "to require"
+    ],
+    "onyomi": [
+      "xū"
+    ],
+    "kunyomi": [],
+    "words": [
+      "需要",
+      "必需",
+      "急需",
+      "需",
+      "需求"
+    ]
+  },
+  {
+    "character": "选",
+    "level": "HSK3",
+    "meanings": [
+      "chọn",
+      "lựa",
+      "chọn lựa",
+      "to choose"
+    ],
+    "onyomi": [
+      "xuǎn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "选",
+      "选择",
+      "挑选",
+      "选手",
+      "当选",
+      "评选"
+    ]
+  },
+  {
+    "character": "牙",
+    "level": "HSK3",
+    "meanings": [
+      "răng",
+      "ngà",
+      "tooth",
+      "ivory"
+    ],
+    "onyomi": [
+      "yá"
+    ],
+    "kunyomi": [],
+    "words": [
+      "牙",
+      "牙刷",
+      "牙膏",
+      "牙齿"
+    ]
+  },
+  {
+    "character": "言",
+    "level": "HSK3",
+    "meanings": [
+      "từ",
+      "ngôn từ",
+      "nói",
+      "words"
+    ],
+    "onyomi": [
+      "yán"
+    ],
+    "kunyomi": [],
+    "words": [
+      "语言",
+      "发言",
+      "留言",
+      "方言",
+      "言语",
+      "自言自语"
+    ]
+  },
+  {
+    "character": "演",
+    "level": "HSK3",
+    "meanings": [
+      "biểu diễn (vở kịch, v.v.)",
+      "(hình thức kết hợp) phát triển",
+      "to perform (a play etc)",
+      "(bound form) to develop"
+    ],
+    "onyomi": [
+      "yǎn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "表演",
+      "演",
+      "演唱",
+      "演出",
+      "演员",
+      "导演"
+    ]
+  },
+  {
+    "character": "羊",
+    "level": "HSK3",
+    "meanings": [
+      "họ Yáng",
+      "surname Yang",
+      "cừu",
+      "sheep"
+    ],
+    "onyomi": [
+      "Yáng",
+      "yáng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "羊"
+    ]
+  },
+  {
+    "character": "阳",
+    "level": "HSK3",
+    "meanings": [
+      "dương (điện)",
+      "mặt trời",
+      "nguyên lý nam (Đạo giáo)",
+      "positive (electric.)"
+    ],
+    "onyomi": [
+      "yáng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "太阳",
+      "阳光",
+      "阳台",
+      "太阳能"
+    ]
+  },
+  {
+    "character": "养",
+    "level": "HSK3",
+    "meanings": [
+      "nuôi (động vật)",
+      "nuôi dưỡng (trẻ em)",
+      "nuôi (thú cưng)",
+      "to raise (animals)"
+    ],
+    "onyomi": [
+      "yǎng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "养",
+      "养成",
+      "培养",
+      "营养",
+      "养老",
+      "养老院"
+    ]
+  },
+  {
+    "character": "业",
+    "level": "HSK3",
+    "meanings": [
+      "họ Yè",
+      "surname Ye",
+      "ngành kinh doanh",
+      "công nghiệp"
+    ],
+    "onyomi": [
+      "Yè",
+      "yè"
+    ],
+    "kunyomi": [],
+    "words": [
+      "作业",
+      "毕业",
+      "毕业生",
+      "职业",
+      "专业",
+      "产业"
+    ]
+  },
+  {
+    "character": "页",
+    "level": "HSK3",
+    "meanings": [
+      "đầu",
+      "head",
+      "trang",
+      "lá"
+    ],
+    "onyomi": [
+      "xié",
+      "yè"
+    ],
+    "kunyomi": [],
+    "words": [
+      "页",
+      "网页"
+    ]
+  },
+  {
+    "character": "姨",
+    "level": "HSK3",
+    "meanings": [
+      "chị em của mẹ",
+      "dì",
+      "mother's sister",
+      "aunt"
+    ],
+    "onyomi": [
+      "yí"
+    ],
+    "kunyomi": [],
+    "words": [
+      "阿姨",
+      "姨"
+    ]
+  },
+  {
+    "character": "议",
+    "level": "HSK3",
+    "meanings": [
+      "bình luận",
+      "thảo luận",
+      "đề xuất",
+      "to comment on"
+    ],
+    "onyomi": [
+      "yì"
+    ],
+    "kunyomi": [],
+    "words": [
+      "会议",
+      "建议",
+      "协议",
+      "热议",
+      "议论",
+      "争议"
+    ]
+  },
+  {
+    "character": "易",
+    "level": "HSK3",
+    "meanings": [
+      "họ Yì",
+      "viết tắt của 易经 (Yi4jing1), Kinh Dịch",
+      "surname Yi",
+      "I Ching"
+    ],
+    "onyomi": [
+      "Yì",
+      "yì"
+    ],
+    "kunyomi": [],
+    "words": [
+      "容易",
+      "交易",
+      "轻易",
+      "好容易",
+      "贸易",
+      "易于"
+    ]
+  },
+  {
+    "character": "音",
+    "level": "HSK3",
+    "meanings": [
+      "âm thanh",
+      "tiếng",
+      "nốt (trong âm nhạc)",
+      "sound"
+    ],
+    "onyomi": [
+      "yīn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "声音",
+      "音乐",
+      "读音",
+      "发音",
+      "录音",
+      "拼音"
+    ]
+  },
+  {
+    "character": "银",
+    "level": "HSK3",
+    "meanings": [
+      "bạc",
+      "màu bạc",
+      "liên quan đến tiền bạc hoặc tiền tệ",
+      "silver"
+    ],
+    "onyomi": [
+      "yín"
+    ],
+    "kunyomi": [],
+    "words": [
+      "银行",
+      "银行卡",
+      "银",
+      "银牌"
+    ]
+  },
+  {
+    "character": "饮",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể cũ của 饮 (yǐn)",
+      "old variant of 饮 (yǐn)",
+      "uống",
+      "to drink"
+    ],
+    "onyomi": [
+      "yǐn",
+      "yìn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "饮料",
+      "餐饮",
+      "饮食",
+      "饮用水"
+    ]
+  },
+  {
+    "character": "应",
+    "level": "HSK3",
+    "meanings": [
+      "họ Ưng",
+      "Đài Loan phát âm Yìng",
+      "surname Ying",
+      "Taiwan pr. Yìng"
+    ],
+    "onyomi": [
+      "Yīng",
+      "yīng",
+      "yìng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "应该",
+      "答应",
+      "适应",
+      "应聘",
+      "反应",
+      "应当"
+    ]
+  },
+  {
+    "character": "迎",
+    "level": "HSK3",
+    "meanings": [
+      "chào đón",
+      "gặp khó khăn mà tiến lên",
+      "to welcome",
+      "to forge ahead (esp. in the face of difficulties)"
+    ],
+    "onyomi": [
+      "yíng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "欢迎",
+      "迎",
+      "迎接"
+    ]
+  },
+  {
+    "character": "用",
+    "level": "HSK3",
+    "meanings": [
+      "sử dụng",
+      "tận dụng",
+      "phải",
+      "to use"
+    ],
+    "onyomi": [
+      "yòng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "不用",
+      "常用",
+      "信用卡",
+      "用",
+      "有用",
+      "费用"
+    ]
+  },
+  {
+    "character": "邮",
+    "level": "HSK3",
+    "meanings": [
+      "bưu điện",
+      "bưu phẩm",
+      "post (office)",
+      "mail"
+    ],
+    "onyomi": [
+      "yóu"
+    ],
+    "kunyomi": [],
+    "words": [
+      "邮件",
+      "邮箱",
+      "邮寄",
+      "邮局",
+      "邮票"
+    ]
+  },
+  {
+    "character": "又",
+    "level": "HSK3",
+    "meanings": [
+      "(một lần) nữa",
+      "cũng",
+      "vừa... vừa...",
+      "(once) again"
+    ],
+    "onyomi": [
+      "yòu"
+    ],
+    "kunyomi": [],
+    "words": [
+      "又"
+    ]
+  },
+  {
+    "character": "于",
+    "level": "HSK3",
+    "meanings": [
+      "họ Yú",
+      "surname Yu",
+      "đi",
+      "lấy"
+    ],
+    "onyomi": [
+      "Yú",
+      "yú"
+    ],
+    "kunyomi": [],
+    "words": [
+      "关于",
+      "终于",
+      "便于",
+      "低于",
+      "对于",
+      "高于"
+    ]
+  },
+  {
+    "character": "羽",
+    "level": "HSK3",
+    "meanings": [
+      "lông vũ",
+      "nốt thứ năm trong ngũ âm",
+      "feather",
+      "5th note in pentatonic scale"
+    ],
+    "onyomi": [
+      "yǔ"
+    ],
+    "kunyomi": [],
+    "words": [
+      "羽毛球",
+      "羽绒服"
+    ]
+  },
+  {
+    "character": "育",
+    "level": "HSK3",
+    "meanings": [
+      "sinh con",
+      "nuôi dưỡng",
+      "giáo dục",
+      "to have children"
+    ],
+    "onyomi": [
+      "yù"
+    ],
+    "kunyomi": [],
+    "words": [
+      "体育",
+      "体育馆",
+      "教育",
+      "发育",
+      "培育"
+    ]
+  },
+  {
+    "character": "遇",
+    "level": "HSK3",
+    "meanings": [
+      "họ Yù",
+      "surname Yu",
+      "(dạng kết hợp) gặp gỡ",
+      "(dạng kết hợp) đối xử"
+    ],
+    "onyomi": [
+      "Yù",
+      "yù"
+    ],
+    "kunyomi": [],
+    "words": [
+      "遇到",
+      "遇见",
+      "待遇",
+      "机遇",
+      "遭遇"
+    ]
+  },
+  {
+    "character": "员",
+    "level": "HSK3",
+    "meanings": [
+      "(hình thức kết hợp) người tham gia một lĩnh vực hoạt động nhất định",
+      "(hình thức kết hợp) thành viên",
+      "(bound form) person engaged in a certain field of activity",
+      "(bound form) member"
+    ],
+    "onyomi": [
+      "yuán"
+    ],
+    "kunyomi": [],
+    "words": [
+      "员",
+      "运动员",
+      "队员",
+      "会员",
+      "人员",
+      "售票员"
+    ]
+  },
+  {
+    "character": "园",
+    "level": "HSK3",
+    "meanings": [
+      "họ Yuán",
+      "surname Yuan",
+      "đất dùng để trồng cây",
+      "nơi công cộng để giải trí"
+    ],
+    "onyomi": [
+      "Yuán",
+      "yuán"
+    ],
+    "kunyomi": [],
+    "words": [
+      "动物园",
+      "公园",
+      "花园",
+      "校园",
+      "园",
+      "幼儿园"
+    ]
+  },
+  {
+    "character": "愿",
+    "level": "HSK3",
+    "meanings": [
+      "thành thật và thận trọng",
+      "biến thể của 愿 (yuàn)",
+      "honest and prudent",
+      "variant of 愿 (yuàn)"
+    ],
+    "onyomi": [
+      "yuàn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "愿意",
+      "愿",
+      "愿望",
+      "志愿者",
+      "心愿",
+      "祝愿"
+    ]
+  },
+  {
+    "character": "越",
+    "level": "HSK3",
+    "meanings": [
+      "từ chung chỉ các dân tộc hoặc quốc gia ở nam Trung Quốc hoặc nam Châu Á trong các thời kỳ lịch sử khác nhau",
+      "viết tắt của Việt Nam 越南",
+      "generic word for peoples or states of south China or south Asia at different historical periods",
+      "abbr. for Vietnam 越南"
+    ],
+    "onyomi": [
+      "Yuè",
+      "yuè"
+    ],
+    "kunyomi": [],
+    "words": [
+      "越",
+      "超越"
+    ]
+  },
+  {
+    "character": "咱",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể của 咱 (zán)",
+      "variant of 咱 (zán)",
+      "xem 咱 (zán)",
+      "see 咱 (zán)"
+    ],
+    "onyomi": [
+      "zán",
+      "zá"
+    ],
+    "kunyomi": [],
+    "words": [
+      "咱们"
+    ]
+  },
+  {
+    "character": "脏",
+    "level": "HSK3",
+    "meanings": [
+      "nội tạng",
+      "(giải phẫu) cơ quan",
+      "viscera",
+      "(anatomy) organ"
+    ],
+    "onyomi": [
+      "zàng",
+      "zāng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "脏",
+      "心脏"
+    ]
+  },
+  {
+    "character": "澡",
+    "level": "HSK3",
+    "meanings": [
+      "tắm",
+      "bath"
+    ],
+    "onyomi": [
+      "zǎo"
+    ],
+    "kunyomi": [],
+    "words": [
+      "洗澡"
+    ]
+  },
+  {
+    "character": "择",
+    "level": "HSK3",
+    "meanings": [
+      "lựa chọn",
+      "chọn",
+      "lọc ra",
+      "to select"
+    ],
+    "onyomi": [
+      "zé"
+    ],
+    "kunyomi": [],
+    "words": [
+      "选择"
+    ]
+  },
+  {
+    "character": "展",
+    "level": "HSK3",
+    "meanings": [
+      "họ Zhǎn",
+      "surname Zhan",
+      "mở ra",
+      "mở rộng"
+    ],
+    "onyomi": [
+      "Zhǎn",
+      "zhǎn"
+    ],
+    "kunyomi": [],
+    "words": [
+      "发展",
+      "开展",
+      "展出",
+      "展开",
+      "展览",
+      "展示"
+    ]
+  },
+  {
+    "character": "张",
+    "level": "HSK3",
+    "meanings": [
+      "họ Zhāng",
+      "surname Zhang",
+      "mở ra",
+      "trải ra"
+    ],
+    "onyomi": [
+      "Zhāng",
+      "zhāng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "张",
+      "紧张",
+      "夸张",
+      "主张"
+    ]
+  },
+  {
+    "character": "照",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể của 照 (zhào)",
+      "chiếu",
+      "soi sáng",
+      "variant of 照 (zhào)"
+    ],
+    "onyomi": [
+      "zhào"
+    ],
+    "kunyomi": [],
+    "words": [
+      "护照",
+      "拍照",
+      "照",
+      "照顾",
+      "照片",
+      "照相"
+    ]
+  },
+  {
+    "character": "者",
+    "level": "HSK3",
+    "meanings": [
+      "(sau động từ hoặc tính từ) người mà ...",
+      "(sau danh từ) người liên quan đến ...",
+      "(dùng sau một số hoặc 后 (hòu) hoặc 前 (qián) để chỉ điều đã được nhắc đến trước đó)",
+      "(after a verb or adjective) one who (is) ..."
+    ],
+    "onyomi": [
+      "zhě"
+    ],
+    "kunyomi": [],
+    "words": [
+      "或者",
+      "读者",
+      "记者",
+      "者",
+      "作者",
+      "消费者"
+    ]
+  },
+  {
+    "character": "直",
+    "level": "HSK3",
+    "meanings": [
+      "họ Zhí",
+      "Zhi (khoảng năm 2000 TCN), người thứ năm trong truyền thuyết Viêm Đế 炎帝 (Yan2di4), hậu duệ của Thần Nông 神农 (Shen2nong2) Thần Nông",
+      "surname Zhi",
+      "Zhi (c. 2000 BC), fifth of the legendary Flame Emperors 炎帝 (Yán dì) descended from Shennong 神农 (Shén nóng) Farmer God"
+    ],
+    "onyomi": [
+      "Zhí",
+      "zhí"
+    ],
+    "kunyomi": [],
+    "words": [
+      "一直",
+      "直到",
+      "直接",
+      "简直",
+      "直",
+      "直播"
+    ]
+  },
+  {
+    "character": "纸",
+    "level": "HSK3",
+    "meanings": [
+      "biến thể của 纸 (zhǐ)",
+      "variant of 纸 (zhǐ)",
+      "giấy",
+      "lượng từ cho tài liệu, thư từ, v.v."
+    ],
+    "onyomi": [
+      "zhǐ"
+    ],
+    "kunyomi": [],
+    "words": [
+      "报纸",
+      "纸",
+      "纸巾"
+    ]
+  },
+  {
+    "character": "终",
+    "level": "HSK3",
+    "meanings": [
+      "kết thúc",
+      "chấm dứt",
+      "end",
+      "finish"
+    ],
+    "onyomi": [
+      "zhōng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "终于",
+      "最终",
+      "始终",
+      "年终",
+      "终点",
+      "终身"
+    ]
+  },
+  {
+    "character": "种",
+    "level": "HSK3",
+    "meanings": [
+      "hạt",
+      "loài",
+      "loại",
+      "seed"
+    ],
+    "onyomi": [
+      "zhǒng",
+      "zhòng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "种",
+      "各种",
+      "品种",
+      "种类",
+      "种子",
+      "种植"
+    ]
+  },
+  {
+    "character": "重",
+    "level": "HSK3",
+    "meanings": [
+      "lặp lại",
+      "sự lặp lại",
+      "lần nữa",
+      "to repeat"
+    ],
+    "onyomi": [
+      "chóng",
+      "zhòng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "重要",
+      "重",
+      "重新",
+      "体重",
+      "严重",
+      "重点"
+    ]
+  },
+  {
+    "character": "主",
+    "level": "HSK3",
+    "meanings": [
+      "chủ",
+      "người chủ",
+      "chủ nhà",
+      "owner"
+    ],
+    "onyomi": [
+      "zhǔ"
+    ],
+    "kunyomi": [],
+    "words": [
+      "主要",
+      "主意",
+      "车主",
+      "主持",
+      "主动",
+      "主观"
+    ]
+  },
+  {
+    "character": "助",
+    "level": "HSK3",
+    "meanings": [
+      "giúp",
+      "hỗ trợ",
+      "to help",
+      "to assist"
+    ],
+    "onyomi": [
+      "zhù"
+    ],
+    "kunyomi": [],
+    "words": [
+      "帮助",
+      "有助于",
+      "辅助",
+      "互助",
+      "借助",
+      "救助"
+    ]
+  },
+  {
+    "character": "注",
+    "level": "HSK3",
+    "meanings": [
+      "tiêm",
+      "chú ý",
+      "rót vào",
+      "(bound form) to pour into"
+    ],
+    "onyomi": [
+      "zhù"
+    ],
+    "kunyomi": [],
+    "words": [
+      "关注",
+      "注意",
+      "注册",
+      "注重",
+      "专注"
+    ]
+  },
+  {
+    "character": "总",
+    "level": "HSK3",
+    "meanings": [
+      "tổng thể",
+      "tóm lại",
+      "trong mọi trường hợp",
+      "(bound form) general"
+    ],
+    "onyomi": [
+      "zǒng"
+    ],
+    "kunyomi": [],
+    "words": [
+      "总",
+      "总是",
+      "总结",
+      "总部",
+      "总共",
+      "总数"
+    ]
+  },
+  {
+    "character": "嘴",
+    "level": "HSK3",
+    "meanings": [
+      "miệng",
+      "mỏ",
+      "vòi",
+      "mouth"
+    ],
+    "onyomi": [
+      "zuǐ"
+    ],
+    "kunyomi": [],
+    "words": [
+      "嘴",
+      "嘴巴"
+    ]
+  }
+]

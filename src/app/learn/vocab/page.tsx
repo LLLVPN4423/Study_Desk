@@ -6,7 +6,7 @@ import { Suspense, useEffect, useMemo, useState } from "react";
 import { AppShell } from "@/components/AppShell";
 import { RequireAuth } from "@/components/RequireAuth";
 import { displayMeanings, getVocabGlossVi } from "@/lib/gloss-vi";
-import { getEnSeed, getJpSeed, type TrackId, type VocabSeed } from "@/lib/learn-store";
+import { getEnSeed, getJpSeed, getZhSeed, parseTrackParam, type TrackId, type VocabSeed } from "@/lib/learn-store";
 import {
   POS_BUCKETS,
   bucketFromPos,
@@ -18,6 +18,7 @@ import { ensureVocabBand } from "@/lib/vocab-seeds";
 
 const JP_LEVELS = ["N5", "N4", "N3", "N2", "N1"] as const;
 const EN_LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
+const ZH_LEVELS = ["HSK1", "HSK2", "HSK3", "HSK4", "HSK5", "HSK6"] as const;
 
 type SortKey = "az" | "za" | "level";
 
@@ -43,8 +44,8 @@ export default function VocabListPage() {
 
 function VocabListContent() {
   const params = useSearchParams();
-  const track = (params.get("track") === "en" ? "en" : "jp") as TrackId;
-  const levels = track === "jp" ? JP_LEVELS : EN_LEVELS;
+  const track = parseTrackParam(params.get("track"));
+  const levels = track === "jp" ? JP_LEVELS : track === "zh" ? ZH_LEVELS : EN_LEVELS;
   const initial = params.get("level") || levels[0];
   const [level, setLevel] = useState(initial);
   const [q, setQ] = useState("");
@@ -65,7 +66,8 @@ function VocabListContent() {
   }, [track, level]);
 
   const all = useMemo(
-    () => (track === "jp" ? getJpSeed() : getEnSeed()) as VocabSeed[],
+    () =>
+      (track === "jp" ? getJpSeed() : track === "zh" ? getZhSeed() : getEnSeed()) as VocabSeed[],
     // bandReady: refresh after lazy band load
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [track, bandReady],

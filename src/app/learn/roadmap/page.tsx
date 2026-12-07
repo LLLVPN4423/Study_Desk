@@ -22,6 +22,7 @@ import {
   weekProgress,
   type LearnState,
   type RoadmapPlan,
+  parseTrackParam,
   type TrackId,
 } from "@/lib/learn-store";
 import { goalsLabel } from "@/lib/path-goals";
@@ -49,7 +50,7 @@ export default function RoadmapPage() {
 
 function RoadmapContent() {
   const params = useSearchParams();
-  const track = (params.get("track") === "en" ? "en" : "jp") as TrackId;
+  const track = parseTrackParam(params.get("track"));
   const [state, setState] = useState<LearnState | null>(null);
   const [plan, setPlan] = useState<RoadmapPlan | null>(null);
   const [markMsg, setMarkMsg] = useState<string | null>(null);

@@ -1,4 +1,4 @@
-export type PathGoalFocus = "jlpt" | "exam_en" | "daily" | "business";
+export type PathGoalFocus = "jlpt" | "exam_en" | "hsk" | "daily" | "business";
 export type PathIntensity = "light" | "standard" | "intense";
 export type PathSkill = "vocab" | "grammar" | "listening";
 
@@ -19,6 +19,7 @@ export function normalizePathGoals(raw: Partial<PathGoals> | null | undefined): 
   const focus =
     raw?.focus === "jlpt" ||
     raw?.focus === "exam_en" ||
+    raw?.focus === "hsk" ||
     raw?.focus === "daily" ||
     raw?.focus === "business"
       ? raw.focus
@@ -42,15 +43,17 @@ export function normalizePathGoals(raw: Partial<PathGoals> | null | undefined): 
   };
 }
 
-export function goalsLabel(goals: PathGoals, track: "jp" | "en"): string {
+export function goalsLabel(goals: PathGoals, track: "jp" | "en" | "zh"): string {
   const focus =
     goals.focus === "jlpt"
       ? "JLPT"
       : goals.focus === "exam_en"
         ? "Exam EN"
-        : goals.focus === "business"
-          ? "Business"
-          : "Daily";
+        : goals.focus === "hsk"
+          ? "HSK"
+          : goals.focus === "business"
+            ? "Business"
+            : "Daily";
   const inten =
     goals.intensity === "light"
       ? "nhẹ"

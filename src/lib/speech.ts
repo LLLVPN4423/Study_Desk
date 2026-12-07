@@ -38,7 +38,7 @@ type Recog = {
 };
 
 export function listenOnce(
-  lang: "ja-JP" | "en-US",
+  lang: "ja-JP" | "en-US" | "zh-CN",
   onText: (text: string) => void,
   onError?: (msg: string) => void,
 ) {

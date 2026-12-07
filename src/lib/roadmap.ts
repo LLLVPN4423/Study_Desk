@@ -1,5 +1,12 @@
 import grammarEn from "@/data/grammar-en.json";
 import grammarJp from "@/data/grammar-jp.json";
+import grammarZh from "@/data/grammar-zh.json";
+import hanzi1 from "@/data/hsk-hanzi-1.json";
+import hanzi2 from "@/data/hsk-hanzi-2.json";
+import hanzi3 from "@/data/hsk-hanzi-3.json";
+import hanzi4 from "@/data/hsk-hanzi-4.json";
+import hanzi5 from "@/data/hsk-hanzi-5.json";
+import hanzi6 from "@/data/hsk-hanzi-6.json";
 import kanjiN1 from "@/data/openjlpt-kanji-n1.json";
 import kanjiN2 from "@/data/openjlpt-kanji-n2.json";
 import kanjiN3 from "@/data/openjlpt-kanji-n3.json";
@@ -9,6 +16,8 @@ import mocksEn from "@/data/mocks-en.json";
 import mocksListeningEn from "@/data/mocks-listening-en.json";
 import mocksListeningJp from "@/data/mocks-listening-jp.json";
 import mocksJp from "@/data/mocks-jp.json";
+import mocksZh from "@/data/mocks-zh.json";
+import mocksListeningZh from "@/data/mocks-listening-zh.json";
 import {
   DEFAULT_PATH_GOALS,
   estimatePathSchedule,
@@ -22,12 +31,14 @@ import {
   getEnSeedRaw,
   getJpSeed,
   getVocabBand,
+  getZhSeed,
+  normalizeZhBand,
 } from "./vocab-seeds";
 
 export type { PathGoals, PathIntensity, PathScheduleEstimate };
 export { estimatePathSchedule, newCardsPerDay };
 
-export type TrackId = "jp" | "en";
+export type TrackId = "jp" | "en" | "zh";
 
 export type VocabSeed = {
   id: string;
@@ -156,12 +167,25 @@ const KANJI: Record<string, KanjiItem[]> = {
   N1: kanjiN1 as KanjiItem[],
 };
 
+const HANZI: Record<string, KanjiItem[]> = {
+  HSK1: hanzi1 as KanjiItem[],
+  HSK2: hanzi2 as KanjiItem[],
+  HSK3: hanzi3 as KanjiItem[],
+  HSK4: hanzi4 as KanjiItem[],
+  HSK5: hanzi5 as KanjiItem[],
+  HSK6: hanzi6 as KanjiItem[],
+};
+
 function allJp(): VocabSeed[] {
   return getJpSeed() as VocabSeed[];
 }
 
 function allEn(): VocabSeed[] {
   return getEnSeedRaw() as VocabSeed[];
+}
+
+function allZh(): VocabSeed[] {
+  return getZhSeed() as VocabSeed[];
 }
 
 export function jpVocabLevels(band: string): { primary: string; bridge?: string } {
@@ -180,6 +204,11 @@ export function enPrimaryLevel(band: string): string {
   return "A2";
 }
 
+/** Primary HSK level for a ZH band. */
+export function zhPrimaryLevel(band: string): string {
+  return normalizeZhBand(band);
+}
+
 /** Full vocab pool for the primary level of a band (band must be ensureVocabBand'd). */
 export function primaryLevelPool(track: TrackId, band: string): VocabSeed[] {
   if (track === "jp") {
@@ -187,6 +216,12 @@ export function primaryLevelPool(track: TrackId, band: string): VocabSeed[] {
     const bandRows = getVocabBand("jp", primary) as VocabSeed[];
     if (bandRows.length) return bandRows;
     return allJp().filter((w) => w.level === primary);
+  }
+  if (track === "zh") {
+    const primary = zhPrimaryLevel(band);
+    const bandRows = getVocabBand("zh", primary) as VocabSeed[];
+    if (bandRows.length) return bandRows;
+    return allZh().filter((w) => w.level === primary);
   }
   const primary = enPrimaryLevel(band);
   const bandRows = getVocabBand("en", primary) as VocabSeed[];
@@ -213,7 +248,12 @@ export function levelCoverStats(
   const total = pool.length;
   const pct = total ? Math.round((have / total) * 100) : 0;
   return {
-    primary: track === "jp" ? jpVocabLevels(band).primary : enPrimaryLevel(band),
+    primary:
+      track === "jp"
+        ? jpVocabLevels(band).primary
+        : track === "zh"
+          ? zhPrimaryLevel(band)
+          : enPrimaryLevel(band),
     have,
     total,
     pct,
@@ -310,6 +350,20 @@ export function curriculumVocab(
       ...pickVocab(primaryPool, Math.min(primaryN, primaryTake)),
     ];
   }
+  if (track === "zh") {
+    const primary = zhPrimaryLevel(band);
+    const pool = allZh().filter((w) => w.level === primary);
+    const base =
+      primary === "HSK1"
+        ? 80
+        : primary === "HSK2"
+          ? 90
+          : primary === "HSK3"
+            ? 110
+            : 120;
+    const n = clampDeckSize(base * scale, intensity);
+    return pickVocab(pool.length ? pool : allZh(), n);
+  }
   const levels = new Set(enVocabLevels(band));
   const pool = allEn().filter((w) => levels.has(w.level));
   const base =
@@ -344,10 +398,16 @@ export function moreCurriculumVocab(
       .filter((w) => levels.has(w.level) && !excludeIds.has(w.id))
       .slice(0, want);
   }
+  if (track === "zh") {
+    const primary = zhPrimaryLevel(band);
+    return allZh()
+      .filter((w) => w.level === primary && !excludeIds.has(w.id))
+      .slice(0, want);
+  }
   const levels = new Set(enVocabLevels(band));
   return allEn()
-    .filter((w) => levels.has(w.level) && !excludeIds.has(w.id))
-    .slice(0, want);
+      .filter((w) => levels.has(w.level) && !excludeIds.has(w.id))
+      .slice(0, want);
 }
 
 function renumberWeeks(weeks: RoadmapWeek[]): RoadmapWeek[] {
@@ -396,7 +456,7 @@ export function dayFocusLabel(
 ): string {
   const f = focus === "kanji" && track === "en" ? "vocab" : focus;
   if (f === "grammar") return "Ngữ pháp + từ";
-  if (f === "kanji") return "Kanji + từ";
+  if (f === "kanji") return track === "zh" ? "Chữ Hán + từ" : "Kanji + từ";
   if (f === "dictionary") return "Tra cứu + từ";
   if (f === "review") return "Củng cố";
   if (f === "mixed") return "Tổng hợp";
@@ -414,6 +474,11 @@ export function displayDayTitle(day: RoadmapDay, track: TrackId): string {
       .replace(/\bkanji\b/gi, "từ vựng")
       .replace(/Kanji\s*\+\s*từ/gi, "Từ vựng")
       .replace(/Bổ trợ · kanji/gi, "Bổ trợ · từ");
+  } else if (track === "zh") {
+    title = title
+      .replace(/\bkanji\b/gi, "chữ Hán")
+      .replace(/Kanji\s*\+\s*từ/gi, "Chữ Hán + từ")
+      .replace(/Bổ trợ · kanji/gi, "Bổ trợ · chữ Hán");
   }
   return title;
 }
@@ -422,7 +487,10 @@ function fociForTrack(track: TrackId): RoadmapDayFocus[] {
   if (track === "jp") {
     return ["vocab", "dictionary", "kanji", "grammar", "review", "vocab", "mixed"];
   }
-  // EN: no kanji — use grammar / listening / review instead
+  if (track === "zh") {
+    return ["vocab", "dictionary", "kanji", "grammar", "review", "vocab", "listening"];
+  }
+  // EN: no JP kanji lane — vocab + listening + review
   return ["vocab", "dictionary", "grammar", "review", "vocab", "listening", "mixed"];
 }
 
@@ -465,11 +533,11 @@ function buildVocabWeekDays(
         detail: ctx.dictDetail,
         href: ctx.dictHref,
       });
-    } else if (focus === "kanji" && ctx.track === "jp" && ctx.kanjiHref) {
+    } else if (focus === "kanji" && (ctx.track === "jp" || ctx.track === "zh") && ctx.kanjiHref) {
       actions.push({
         id: `w${week}-d${day}-kanji`,
         kind: "kanji",
-        title: "Bổ trợ · kanji",
+        title: ctx.track === "zh" ? "Bổ trợ · chữ Hán" : "Bổ trợ · kanji",
         detail: ctx.kanjiDetail || "",
         href: ctx.kanjiHref,
       });
@@ -514,7 +582,12 @@ function dayBuildCtxFor(
   absStart: number,
   newPerDay: number,
 ): DayBuildCtx {
-  const primary = track === "jp" ? jpVocabLevels(band).primary : enPrimaryLevel(band);
+  const primary =
+    track === "jp"
+      ? jpVocabLevels(band).primary
+      : track === "zh"
+        ? zhPrimaryLevel(band)
+        : enPrimaryLevel(band);
   if (track === "jp") {
     const kLevel = jpKanjiLevel(band);
     const gLevels = jpGrammarLevels(band);
@@ -534,6 +607,25 @@ function dayBuildCtxFor(
       kanjiCount: kanjiBank.length,
       dictHref: "/learn/dictionary?track=jp",
       dictDetail: `OpenJLPT · ${primary}`,
+    };
+  }
+  if (track === "zh") {
+    const hanziBank = HANZI[primary] || [];
+    const grammar = (grammarZh as GrammarItem[]).filter((g) => g.level === primary);
+    return {
+      track,
+      band,
+      primary,
+      newPerDay,
+      absStart,
+      grammarHref: `/learn/grammar?track=zh&level=${primary}`,
+      grammarDetail: grammar.map((g) => g.pattern).slice(0, 4).join(" · ") || "Ngữ pháp HSK",
+      grammarCount: grammar.length,
+      kanjiHref: `/learn/hanzi?level=${primary}`,
+      kanjiDetail: `${hanziBank.length} chữ ${primary}`,
+      kanjiCount: hanziBank.length,
+      dictHref: "/learn/dictionary?track=zh",
+      dictDetail: `HSK · ${primary}`,
     };
   }
   const gLevels = enGrammarLevels(band);
@@ -865,11 +957,13 @@ export function buildRoadmap(
   const base =
     track === "jp"
       ? buildJpRoadmap(band, pool, vocabSourceIds, generatedAt, schedule)
-      : buildEnRoadmap(band, pool, vocabSourceIds, generatedAt, schedule);
+      : buildEnRoadmap(band, pool, vocabSourceIds, generatedAt, schedule, track);
   const weeks = applyPathGoals(track, base.weeks, g);
   const focusNote =
     g.focus === "jlpt"
       ? "hướng JLPT"
+      : g.focus === "hsk"
+        ? "hướng HSK"
       : g.focus === "exam_en"
         ? "hướng thi EN"
         : g.focus === "business"
@@ -1043,18 +1137,30 @@ function buildEnRoadmap(
   vocabSourceIds: string[],
   generatedAt: string,
   schedule: PathScheduleEstimate,
+  track: TrackId = "en",
 ): RoadmapPlan {
-  const primary = enPrimaryLevel(band);
-  const gLevels = enGrammarLevels(band);
-  const grammar = (grammarEn as GrammarItem[]).filter((g) => gLevels.includes(g.level));
-  const mockQ = (mocksEn as { questions?: unknown[] }).questions?.length || 0;
-  const listenQ =
-    (mocksListeningEn as { questions?: unknown[] }).questions?.length || 0;
+  const isZh = track === "zh";
+  const primary = isZh ? zhPrimaryLevel(band) : enPrimaryLevel(band);
+  const gLevels = isZh ? [primary] : enGrammarLevels(band);
+  const grammar = isZh
+    ? (grammarZh as GrammarItem[]).filter((g) => g.level === primary)
+    : (grammarEn as GrammarItem[]).filter((g) => gLevels.includes(g.level));
+  const hanziBank = isZh ? HANZI[primary] || [] : [];
+  const mockQ = isZh
+    ? (mocksZh as { questions?: unknown[] }).questions?.length || 0
+    : (mocksEn as { questions?: unknown[] }).questions?.length || 0;
+  const listenQ = isZh
+    ? (mocksListeningZh as { questions?: unknown[] }).questions?.length || 0
+    : (mocksListeningEn as { questions?: unknown[] }).questions?.length || 0;
   const grammarDetail = grammar
     .map((g) => g.pattern)
     .slice(0, 4)
     .join(" · ");
-  const grammarHref = `/learn/grammar?track=en&level=${gLevels[gLevels.length - 1]}`;
+  const grammarHref = isZh
+    ? `/learn/grammar?track=zh&level=${primary}`
+    : `/learn/grammar?track=en&level=${gLevels[gLevels.length - 1]}`;
+  const kanjiHref = isZh ? `/learn/hanzi?level=${primary}` : undefined;
+  const kanjiDetail = isZh ? `${hanziBank.length} chữ ${primary}` : undefined;
 
   const studyWeeks = Math.max(2, schedule.etaWeeks - 1);
   const chunks = chunkPool(vocab, studyWeeks);
@@ -1062,7 +1168,7 @@ function buildEnRoadmap(
   const weeks: RoadmapWeek[] = chunks.map((chunk, i) => {
     const week = i + 1;
     const days = buildVocabWeekDays(week, chunk, {
-      track: "en",
+      track,
       band,
       primary,
       newPerDay: schedule.newPerDay,
@@ -1070,10 +1176,15 @@ function buildEnRoadmap(
       grammarHref,
       grammarDetail,
       grammarCount: grammar.length,
-      dictHref: "/learn/dictionary?track=en",
-      dictDetail: `CEFR ${primary}`,
+      kanjiHref,
+      kanjiDetail,
+      kanjiCount: hanziBank.length,
+      dictHref: `/learn/dictionary?track=${track}`,
+      dictDetail: isZh ? `HSK · ${primary}` : `CEFR ${primary}`,
     });
     absDay += days.length;
+    const skillIsGrammar = week % 2 === 0;
+    const skillIsHanzi = isZh && week % 3 === 0;
     return {
       week,
       title: `Chương ${week} · ${primary} · 7 bài`,
@@ -1085,16 +1196,34 @@ function buildEnRoadmap(
           kind: "review",
           title: `Học bài trong chương ${week}`,
           detail: `${chunk.length} từ chia 7 bài · không khóa theo ngày lịch`,
-          href: "/learn/review?track=en",
+          href: `/learn/review?track=${track}`,
           count: chunk.length,
         },
         {
           id: `w${week}-skill`,
-          kind: week % 2 === 0 ? "grammar" : "dictionary",
-          title: week % 2 === 0 ? "Bổ trợ grammar" : "Bổ trợ dictionary",
-          detail: week % 2 === 0 ? grammarDetail : `CEFR ${primary}`,
-          href: week % 2 === 0 ? grammarHref : "/learn/dictionary?track=en",
-          count: week % 2 === 0 ? grammar.length : undefined,
+          kind: skillIsHanzi ? "kanji" : skillIsGrammar ? "grammar" : "dictionary",
+          title: skillIsHanzi
+            ? "Bổ trợ chữ Hán"
+            : skillIsGrammar
+              ? "Bổ trợ grammar"
+              : "Bổ trợ dictionary",
+          detail: skillIsHanzi
+            ? kanjiDetail || ""
+            : skillIsGrammar
+              ? grammarDetail
+              : isZh
+                ? `HSK ${primary}`
+                : `CEFR ${primary}`,
+          href: skillIsHanzi
+            ? kanjiHref || `/learn/hanzi?level=${primary}`
+            : skillIsGrammar
+              ? grammarHref
+              : `/learn/dictionary?track=${track}`,
+          count: skillIsHanzi
+            ? hanziBank.length
+            : skillIsGrammar
+              ? grammar.length
+              : undefined,
         },
       ],
       days,
@@ -1105,7 +1234,7 @@ function buildEnRoadmap(
   const finalDays = buildCheckpointDays(
     wFinal,
     absDay,
-    "en",
+    track,
     band,
     schedule.newPerDay,
     "both",
@@ -1122,14 +1251,14 @@ function buildEnRoadmap(
   });
 
   return {
-    track: "en",
+    track,
     band,
     generatedAt,
     startedAt: generatedAt,
     summary: `Lộ trình ${band} full primary: ${vocab.length} từ · ~${schedule.newPerDay}/ngày · ETA ~${schedule.etaWeeks} tuần.`,
     inventory: {
       vocab: vocab.length,
-      kanji: 0,
+      kanji: isZh ? hanziBank.length : 0,
       grammar: grammar.length,
       mocks: 2,
     },

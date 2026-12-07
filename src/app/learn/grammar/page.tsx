@@ -17,6 +17,7 @@ import {
   pathOverallProgress,
   recordGrammarEvidence,
   recordStudyMinutes,
+  parseTrackParam,
   type TrackId,
 } from "@/lib/learn-store";
 
@@ -24,6 +25,7 @@ type G = GrammarItem;
 
 const JP_LEVELS = ["N5", "N4", "N3", "N2", "N1"] as const;
 const EN_LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
+const ZH_LEVELS = ["HSK1", "HSK2", "HSK3", "HSK4", "HSK5", "HSK6"] as const;
 
 const TAG_VI: Record<string, string> = {
   particle: "Trợ từ",
@@ -71,8 +73,8 @@ export default function GrammarPage() {
 
 function GrammarContent() {
   const params = useSearchParams();
-  const track = (params.get("track") === "en" ? "en" : "jp") as TrackId;
-  const levels = track === "jp" ? JP_LEVELS : EN_LEVELS;
+  const track = parseTrackParam(params.get("track"));
+  const levels = track === "jp" ? JP_LEVELS : track === "zh" ? ZH_LEVELS : EN_LEVELS;
   const viewList = params.get("view") === "list";
   const levelParam = params.get("level");
   const [level, setLevel] = useState<string | "all">(

@@ -23,12 +23,16 @@ export type KanjiItem = {
 };
 
 export type KanjiLevel = "N5" | "N4" | "N3" | "N2" | "N1";
+export type HanziLevel = "HSK1" | "HSK2" | "HSK3" | "HSK4" | "HSK5" | "HSK6";
 
-const grammarCache = new Map<"jp" | "en", GrammarItem[]>();
-const grammarPending = new Map<"jp" | "en", Promise<GrammarItem[]>>();
+const grammarCache = new Map<"jp" | "en" | "zh", GrammarItem[]>();
+const grammarPending = new Map<"jp" | "en" | "zh", Promise<GrammarItem[]>>();
 
 const kanjiCache = new Map<KanjiLevel, KanjiItem[]>();
 const kanjiPending = new Map<KanjiLevel, Promise<KanjiItem[]>>();
+
+const hanziCache = new Map<HanziLevel, KanjiItem[]>();
+const hanziPending = new Map<HanziLevel, Promise<KanjiItem[]>>();
 
 const kanjiLoaders: Record<KanjiLevel, () => Promise<{ default: KanjiItem[] }>> = {
   N5: () => import("@/data/openjlpt-kanji-n5.json"),
@@ -38,7 +42,16 @@ const kanjiLoaders: Record<KanjiLevel, () => Promise<{ default: KanjiItem[] }>> 
   N1: () => import("@/data/openjlpt-kanji-n1.json"),
 };
 
-export async function ensureGrammarTrack(track: "jp" | "en"): Promise<GrammarItem[]> {
+const hanziLoaders: Record<HanziLevel, () => Promise<{ default: KanjiItem[] }>> = {
+  HSK1: () => import("@/data/hsk-hanzi-1.json"),
+  HSK2: () => import("@/data/hsk-hanzi-2.json"),
+  HSK3: () => import("@/data/hsk-hanzi-3.json"),
+  HSK4: () => import("@/data/hsk-hanzi-4.json"),
+  HSK5: () => import("@/data/hsk-hanzi-5.json"),
+  HSK6: () => import("@/data/hsk-hanzi-6.json"),
+};
+
+export async function ensureGrammarTrack(track: "jp" | "en" | "zh"): Promise<GrammarItem[]> {
   const hit = grammarCache.get(track);
   if (hit) return hit;
   let p = grammarPending.get(track);
@@ -47,7 +60,9 @@ export async function ensureGrammarTrack(track: "jp" | "en"): Promise<GrammarIte
       const mod =
         track === "jp"
           ? await import("@/data/grammar-jp.json")
-          : await import("@/data/grammar-en.json");
+          : track === "zh"
+            ? await import("@/data/grammar-zh.json")
+            : await import("@/data/grammar-en.json");
       const rows = mod.default as GrammarItem[];
       grammarCache.set(track, rows);
       grammarPending.delete(track);
@@ -58,7 +73,7 @@ export async function ensureGrammarTrack(track: "jp" | "en"): Promise<GrammarIte
   return p;
 }
 
-export function getGrammarTrack(track: "jp" | "en"): GrammarItem[] {
+export function getGrammarTrack(track: "jp" | "en" | "zh"): GrammarItem[] {
   return grammarCache.get(track) || [];
 }
 
@@ -89,4 +104,44 @@ export async function ensureKanjiCounts(): Promise<Record<KanjiLevel, number>> {
   return Object.fromEntries(
     levels.map((lv) => [lv, getKanjiLevel(lv).length]),
   ) as Record<KanjiLevel, number>;
+}
+
+export function normalizeHanziLevel(level: string): HanziLevel {
+  const u = level.toUpperCase().replace(/\s+/g, "");
+  if ((["HSK1", "HSK2", "HSK3", "HSK4", "HSK5", "HSK6"] as const).includes(u as HanziLevel)) {
+    return u as HanziLevel;
+  }
+  const m = u.match(/^HSK([1-6])/);
+  if (m) return `HSK${m[1]}` as HanziLevel;
+  return "HSK1";
+}
+
+export async function ensureHanziLevel(level: HanziLevel | string): Promise<KanjiItem[]> {
+  const key = normalizeHanziLevel(String(level));
+  const hit = hanziCache.get(key);
+  if (hit) return hit;
+  let p = hanziPending.get(key);
+  if (!p) {
+    p = (async () => {
+      const mod = await hanziLoaders[key]();
+      const rows = mod.default as KanjiItem[];
+      hanziCache.set(key, rows);
+      hanziPending.delete(key);
+      return rows;
+    })();
+    hanziPending.set(key, p);
+  }
+  return p;
+}
+
+export function getHanziLevel(level: HanziLevel | string): KanjiItem[] {
+  return hanziCache.get(normalizeHanziLevel(String(level))) || [];
+}
+
+export async function ensureHanziCounts(): Promise<Record<HanziLevel, number>> {
+  const levels: HanziLevel[] = ["HSK1", "HSK2", "HSK3", "HSK4", "HSK5", "HSK6"];
+  await Promise.all(levels.map((lv) => ensureHanziLevel(lv)));
+  return Object.fromEntries(
+    levels.map((lv) => [lv, getHanziLevel(lv).length]),
+  ) as Record<HanziLevel, number>;
 }

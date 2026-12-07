@@ -27,9 +27,9 @@ export type BgGradient = {
 
 /** Solid desk backgrounds — night is a true dark cozy workspace. */
 export const THEME_SOLID: Record<ThemeId, string> = {
-  paper: "#F8F7F3",
-  moss: "#DDE8DC",
-  night: "#202923",
-};
+  paper: "#F5F2EA",
+  moss: "#F0F4EE",
+  night: "#121714",
+}
 
 export const WALLPAP_CUSTOM_KEY = "wallpaper:custom";

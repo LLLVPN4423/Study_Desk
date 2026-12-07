@@ -12,9 +12,9 @@ type Props = {
 };
 
 const PRESETS: { label: string; hex: string }[] = [
-  { label: "Cozy", hex: THEME_SOLID.paper },
+  { label: "Ivory", hex: THEME_SOLID.paper },
   { label: "Sage", hex: THEME_SOLID.moss },
-  { label: "Night", hex: THEME_SOLID.night },
+  { label: "Archive", hex: THEME_SOLID.night },
   { label: "Mist", hex: "#d5e3e8" },
   { label: "Ink", hex: "#15262c" },
 ];

@@ -33,6 +33,7 @@ export type PlacementResult = {
 
 const JP_BANDS = ["N5", "N4", "N3", "N2", "N1"] as const;
 const EN_BANDS = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
+const ZH_BANDS = ["HSK1", "HSK2", "HSK3", "HSK4", "HSK5", "HSK6"] as const;
 
 function skillOf(q: PlacementQuestion): keyof SkillScores {
   const l = (q.label || "").toLowerCase();
@@ -43,18 +44,20 @@ function skillOf(q: PlacementQuestion): keyof SkillScores {
 }
 
 function bandIndex(track: TrackId, band: string): number {
-  const list = track === "jp" ? JP_BANDS : EN_BANDS;
+  const list = bandsFor(track);
   const i = (list as readonly string[]).indexOf(band);
   return i >= 0 ? i : 0;
 }
 
 function bandAt(track: TrackId, index: number): string {
-  const list = track === "jp" ? JP_BANDS : EN_BANDS;
+  const list = bandsFor(track);
   return list[Math.min(list.length - 1, Math.max(0, index))];
 }
 
 function bandsFor(track: TrackId): readonly string[] {
-  return track === "jp" ? JP_BANDS : EN_BANDS;
+  if (track === "jp") return JP_BANDS;
+  if (track === "zh") return ZH_BANDS;
+  return EN_BANDS;
 }
 
 function groupByBand(bank: PlacementQuestion[]): Map<string, PlacementQuestion[]> {

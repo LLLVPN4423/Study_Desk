@@ -57,6 +57,7 @@ import {
 import { shiftBand } from "./placement";
 import { displayMeanings, getVocabGlossVi } from "./gloss-vi";
 import {
+  deactivateOtherPaths,
   defaultLearn,
   emptyTrack,
   getTrack,
@@ -74,14 +75,16 @@ import {
   getEnSeedRaw,
   getJpSeed as getJpSeedLoaded,
   getSeedGeneration,
+  getZhSeed as getZhSeedLoaded,
   type EnBand,
   type JpBand,
+  type ZhBand,
 } from "./vocab-seeds";
 import { assembleStudyQueue, DESK_NEW_SOFT_CAP } from "./study-queue";
 
 export { DESK_NEW_SOFT_CAP, isManualDeskCardId, assembleStudyQueue } from "./study-queue";
 
-export type { TrackId, JpBand, EnBand };
+export type { TrackId, JpBand, EnBand, ZhBand };
 export type { VocabSeed, RoadmapPlan, PathGoals, PathEvidence, PathAdvice };
 export type {
   DayActivity,
@@ -92,7 +95,9 @@ export type {
 export {
   addManualCard,
   getTrack,
+  isTrackId,
   LEARN_PATHS_EPOCH,
+  parseTrackParam,
   saveLearn,
 } from "./learn-store-core";
 export { EVIDENCE } from "./path-evidence";
@@ -114,6 +119,11 @@ export const BEGINNER_JP_GOALS: PathGoals = {
 };
 export const BEGINNER_EN_GOALS: PathGoals = {
   focus: "exam_en",
+  skills: ["vocab", "grammar", "listening"],
+  intensity: "standard",
+};
+export const BEGINNER_ZH_GOALS: PathGoals = {
+  focus: "hsk",
   skills: ["vocab", "grammar", "listening"],
   intensity: "standard",
 };
@@ -191,7 +201,10 @@ export function loadLearn(): LearnState {
 export function seedBeginnerZeroPaths(opts?: {
   preferredTrack?: TrackId;
 }): LearnState {
-  const preferred = opts?.preferredTrack === "en" ? "en" : "jp";
+  const preferred =
+    opts?.preferredTrack === "en" || opts?.preferredTrack === "zh"
+      ? opts.preferredTrack
+      : "jp";
   const base = defaultLearn();
   base.preferredTrack = preferred;
   base.pathsEpoch = LEARN_PATHS_EPOCH;
@@ -210,28 +223,39 @@ export function seedBeginnerZeroPaths(opts?: {
 
   savePlacement("en", "A1", BEGINNER_EN_GOALS);
   addAllBandLessons("en");
-  const afterEn = loadLearn();
-  if (afterEn.en.roadmap) {
-    afterEn.en.roadmap = {
-      ...afterEn.en.roadmap,
-      summary: `Lộ trình zero → A1 · ${afterEn.en.roadmap.weeks.reduce((n, w) => n + (w.days?.length || 0), 0)} bài · chưa học gì.`,
+  savePlacement("zh", "HSK1", BEGINNER_ZH_GOALS);
+  addAllBandLessons("zh");
+  const after = loadLearn();
+  if (after.en.roadmap) {
+    after.en.roadmap = {
+      ...after.en.roadmap,
+      summary: `Lộ trình zero → A1 · ${after.en.roadmap.weeks.reduce((n, w) => n + (w.days?.length || 0), 0)} bài · chưa học gì.`,
     };
   }
-  afterEn.preferredTrack = preferred;
-  afterEn.pathsEpoch = LEARN_PATHS_EPOCH;
+  if (after.zh.roadmap) {
+    after.zh.roadmap = {
+      ...after.zh.roadmap,
+      summary: `Lộ trình zero → HSK1 · ${after.zh.roadmap.weeks.reduce((n, w) => n + (w.days?.length || 0), 0)} bài · chưa học gì.`,
+    };
+  }
+  after.preferredTrack = preferred;
+  after.pathsEpoch = LEARN_PATHS_EPOCH;
   // Clear any accidental study counters from seed
-  afterEn.reviewsToday = 0;
-  afterEn.newCardsToday = 0;
-  afterEn.lookupsToday = 0;
-  afterEn.activityLog = [];
-  afterEn.jp.evidence = emptyEvidence();
-  afterEn.en.evidence = emptyEvidence();
-  afterEn.jp.actionProgress = {};
-  afterEn.en.actionProgress = {};
-  afterEn.jp.lessonProgress = {};
-  afterEn.en.lessonProgress = {};
-  saveLearn(afterEn);
-  return afterEn;
+  after.reviewsToday = 0;
+  after.newCardsToday = 0;
+  after.lookupsToday = 0;
+  after.activityLog = [];
+  after.jp.evidence = emptyEvidence();
+  after.en.evidence = emptyEvidence();
+  after.zh.evidence = emptyEvidence();
+  after.jp.actionProgress = {};
+  after.en.actionProgress = {};
+  after.zh.actionProgress = {};
+  after.jp.lessonProgress = {};
+  after.en.lessonProgress = {};
+  after.zh.lessonProgress = {};
+  saveLearn(after);
+  return after;
 }
 
 /** Clear JP + EN then re-seed beginner N5 + A1. Desk untouched. */
@@ -246,7 +270,9 @@ export function resetLanguagePaths(): LearnState {
     }
   })();
   const preferred =
-    prev?.preferredTrack === "en" || prev?.preferredTrack === "jp"
+    prev?.preferredTrack === "en" ||
+    prev?.preferredTrack === "jp" ||
+    prev?.preferredTrack === "zh"
       ? prev.preferredTrack
       : "jp";
   return seedBeginnerZeroPaths({ preferredTrack: preferred });
@@ -288,10 +314,15 @@ export function getEnSeed(): VocabSeed[] {
   }) as VocabSeed[];
 }
 
+export function getZhSeed(): VocabSeed[] {
+  return getZhSeedLoaded() as VocabSeed[];
+}
+
 export function searchVocab(query: string, track: TrackId = "jp", limit = 8): VocabSeed[] {
   const q = query.trim().toLowerCase();
   if (!q) return [];
-  const list = track === "jp" ? getJpSeed() : getEnSeed();
+  const list =
+    track === "jp" ? getJpSeed() : track === "zh" ? getZhSeed() : getEnSeed();
   return list
     .filter((w) => {
       const vi = getVocabGlossVi(track, w.id)?.vi?.toLowerCase() || "";
@@ -308,6 +339,7 @@ export function searchVocab(query: string, track: TrackId = "jp", limit = 8): Vo
 
 let seedIndexJp: Map<string, VocabSeed> | null = null;
 let seedIndexEn: Map<string, VocabSeed> | null = null;
+let seedIndexZh: Map<string, VocabSeed> | null = null;
 let seedIndexGen = -1;
 
 function seedIndex(track: TrackId): Map<string, VocabSeed> {
@@ -315,6 +347,7 @@ function seedIndex(track: TrackId): Map<string, VocabSeed> {
   if (gen !== seedIndexGen) {
     seedIndexJp = null;
     seedIndexEn = null;
+    seedIndexZh = null;
     seedIndexGen = gen;
   }
   if (track === "jp") {
@@ -322,6 +355,12 @@ function seedIndex(track: TrackId): Map<string, VocabSeed> {
       seedIndexJp = new Map(getJpSeed().map((w) => [w.id, w]));
     }
     return seedIndexJp;
+  }
+  if (track === "zh") {
+    if (!seedIndexZh) {
+      seedIndexZh = new Map(getZhSeed().map((w) => [w.id, w]));
+    }
+    return seedIndexZh;
   }
   if (!seedIndexEn) {
     seedIndexEn = new Map(getEnSeed().map((w) => [w.id, w]));
@@ -762,7 +801,7 @@ export function savePlacement(
   goalsInput?: PathGoals | null,
 ) {
   const state = normalize(loadLearn());
-  const t = track === "jp" ? state.jp : state.en;
+  const t = getTrack(state, track);
   const goals = normalizePathGoals(goalsInput || t.pathGoals || DEFAULT_PATH_GOALS);
   const bandChanged = t.band !== band;
   t.band = band;
@@ -855,8 +894,7 @@ export type AddLessonsResult = {
 export function addLessonsToPath(track: TrackId, lessonIds: string[]): AddLessonsResult {
   const state = normalize(loadLearn());
   if (!freemiumUnlocked() && !isProUser()) {
-    if (track === "jp") state.en.pathActive = false;
-    else state.jp.pathActive = false;
+    deactivateOtherPaths(state, track);
   }
   const t = getTrack(state, track);
   if (!t.placementDone || !t.band) {
@@ -1058,10 +1096,9 @@ export function activatePath(
 ) {
   const state = normalize(loadLearn());
   if (!freemiumUnlocked() && !isProUser()) {
-    state.jp.pathActive = false;
-    state.en.pathActive = false;
+    deactivateOtherPaths(state, track);
   }
-  const t = track === "jp" ? state.jp : state.en;
+  const t = getTrack(state, track);
   const sameBand = t.band === band && t.pathActive;
   const goals = normalizePathGoals(goalsInput || t.pathGoals || DEFAULT_PATH_GOALS);
   const bandChanged = t.band !== band;
@@ -1754,7 +1791,9 @@ export function dueCards(track?: TrackId, state = loadLearn()): QueuedCard[] {
   const now = Date.now();
   const scoped = track
     ? getTrack(state, track).cards
-    : [...state.jp.cards, ...state.en.cards].filter((c) => getTrack(state, c.track).pathActive);
+    : [...state.jp.cards, ...state.en.cards, ...(state.zh?.cards || [])].filter(
+        (c) => getTrack(state, c.track).pathActive,
+      );
   return scoped
     .map((c) => {
       const h = hydrateCard(c);

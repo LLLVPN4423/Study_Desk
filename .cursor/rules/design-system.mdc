@@ -1,28 +1,26 @@
----
-description: Cozy Modern Workspace design system for Study Desk UI
-alwaysApply: true
----
+# Study Desk — Premium Digital Library
 
-# Study Desk — Cozy Modern Workspace
-
-Identity: calm personal learning space — warm, clear, modern, focused. Not SaaS-purple, not childish game UI, not cold enterprise.
+Identity: premium digital library + editorial magazine — intellectual, warm, calm, distinctive. Not SaaS-purple, not terracotta-cream cliché, not glassmorphism kit, not cold enterprise.
 
 ## Tokens (use CSS variables, do not hardcode)
 
-Light (`paper` / default): `--bg #F8F7F3`, `--paper #FFF`, `--surface #F1F0EA`, `--accent #788B70`, `--warm #8A7563`, `--ink #292D2A`, `--muted #747A72`.
+Light Ivory Library (`paper` / default): `--bg #F5F2EA`, `--paper #FFFcf7`, `--surface #EDE9DF`, `--accent #3D5646`, `--warm #8B7355`, `--gilt #A08A5C`, `--ink #1E2420`, `--muted #6A726B`, `--folio #2A3B32`.
 
-Dark (`night`): `--bg #202923`, `--paper #29332C`, `--surface #344038`, `--accent #A6B99D`, `--warm #D5C6AE`, `--ink #E9EAE3`.
+Sage reading tint (`moss`): soft green-shifted ivory; same identity, not a third brand.
+
+Dark Midnight Archive (`night`): `--bg #121714`, `--paper #1A221D`, `--surface #243028`, `--accent #A3B99E`, `--warm/#gilt` antique parchment accents, `--ink #E9E7E0`, `--folio #0E1310`.
 
 Theme via `html[data-theme=paper|moss|night]` and `data-bg-tone`. Toggle persists in desk state + `studydesk.theme`. Respect `prefers-color-scheme` when unset (boot script).
 
 ## UI rules
 
-- Moderate radius (`--radius` ~14px), soft shadows, restrained borders.
-- Prefer semantic tokens (`var(--paper)`, `var(--ink)`, …).
+- Moderate radius (`--radius` ~12px), soft shadows, hairline borders.
+- Prefer semantic tokens (`var(--paper)`, `var(--ink)`, `var(--gilt)`, `var(--folio)`, …).
 - No glassmorphism everywhere, no heavy gradients, no card-in-card clutter.
-- Typography: Figtree UI + Fraunces for selected learning titles only.
+- Typography: Figtree UI + Fraunces for brand / major display titles (`.display-title`, wordmark, page h1/h2). Body and h3 stay UI stack.
 - Mobile: bottom primary nav (Desk/Learn/Culture/Settings); secondary links via Settings/Help; theme toggle stays reachable.
 - Learning library: stepped lessons, age levels, discovery structure — preserve byLevel content and progress ids.
+- Area voices: Landing/Auth = folio cover; Desk = quiet atelier; Learn = curriculum magazine; Culture = atlas folio.
 
 ## Do not
 

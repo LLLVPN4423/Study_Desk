@@ -128,13 +128,13 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
 
   useEffect(() => {
     const qTrack = params.get("track");
-    if (qTrack === "jp" || qTrack === "en") setPreferredTrack(qTrack);
+    if (qTrack === "jp" || qTrack === "en" || qTrack === "zh") setPreferredTrack(qTrack);
 
     function reload() {
-      // loadLearn() hard-wipes JP/EN when LEARN_PATHS_EPOCH bumps
+      // loadLearn() hard-wipes tracks when LEARN_PATHS_EPOCH bumps
       const s = loadLearn();
       setState(
-        s.jp.placementDone || s.en.placementDone
+        s.jp.placementDone || s.en.placementDone || s.zh?.placementDone
           ? ensureRoadmap(s.preferredTrack)
           : s,
       );
@@ -152,10 +152,19 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
   }, [params]);
 
   const track = state?.preferredTrack || "jp";
-  const active = state ? (track === "jp" ? state.jp : state.en) : null;
+  const active = state
+    ? track === "zh"
+      ? state.zh
+      : track === "en"
+        ? state.en
+        : state.jp
+    : null;
   const due = state ? studyQueue(track, state).length : 0;
   const weakCount = state
-    ? listWeakCards(track === "jp" ? state.jp.cards : state.en.cards, track).length
+    ? listWeakCards(
+        track === "zh" ? state.zh.cards : track === "en" ? state.en.cards : state.jp.cards,
+        track,
+      ).length
     : 0;
   const progress = state ? pathOverallProgress(track, state) : 0;
   const weekIdx = state ? pathWeekIndex(track, state) : 0;
@@ -168,8 +177,10 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
   const todayPlan = state ? getTodayPlan(track, state) : null;
   const daily = state ? getDailyStudyProgress(track, state) : null;
   const promote = state ? canPromoteBand(track, state) : { ok: false, next: null, reason: "" };
-  const trackLabel = track === "jp" ? t("trackJp") : t("trackEn");
-  const otherLabel = track === "jp" ? t("trackEn") : t("trackJp");
+  const trackLabel =
+    track === "zh" ? t("trackZh") : track === "en" ? t("trackEn") : t("trackJp");
+  const otherLabel =
+    track === "jp" ? t("trackEn") : track === "en" ? t("trackZh") : t("trackJp");
 
   const weekPercents = useMemo(() => {
     if (!state || !active?.roadmap) return [];
@@ -277,9 +288,13 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
           ? lang === "en"
             ? "Full OpenJLPT · ~7.8k words N5–N1"
             : "OpenJLPT đầy đủ · ~7.8k từ N5–N1"
-          : lang === "en"
-            ? "CEFR-J + Octanove · ~9.9k entries A1–C2"
-            : "CEFR-J + Octanove · ~9.9k mục A1–C2",
+          : track === "zh"
+            ? lang === "en"
+              ? "HSK 3.0 · ~5.4k words HSK1–6"
+              : "HSK 3.0 · ~5.4k từ HSK1–6"
+            : lang === "en"
+              ? "CEFR-J + Octanove · ~9.9k entries A1–C2"
+              : "CEFR-J + Octanove · ~9.9k mục A1–C2",
       icon: "book",
       href: `/learn/vocab?track=${track}${active.band ? `&level=${active.band}` : ""}`,
     },
@@ -290,10 +305,14 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
           ? lang === "en"
             ? "OpenJLPT ~526 patterns + drills N5–N1"
             : "OpenJLPT ~526 mẫu + drills N5–N1"
-          : lang === "en"
-            ? "CEFR-style drills A1–C2"
-            : "CEFR-style drills A1–C2",
-      icon: "layers",
+          : track === "zh"
+            ? lang === "en"
+              ? "HSK-style drills · 120 patterns HSK1–6"
+              : "Drills HSK-style · 120 mẫu HSK1–6"
+            : lang === "en"
+              ? "CEFR-style drills A1–C2"
+              : "CEFR-style drills A1–C2",
+      icon: "layers" as IconName,
       href: `/learn/grammar?track=${track}&view=list${active.band ? `&level=${active.band}` : ""}`,
     },
     ...(track === "jp"
@@ -305,7 +324,16 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
             href: `/learn/kanji?view=list&level=${active.band || "N5"}`,
           },
         ]
-      : []),
+      : track === "zh"
+        ? [
+            {
+              name: lang === "en" ? "Hanzi" : "Chữ Hán",
+              desc: lang === "en" ? "List + flash HSK1–6 · ~1.9k chars" : "Danh sách + flash HSK1–6 · ~1.9k chữ",
+              icon: "book" as IconName,
+              href: `/learn/hanzi?view=list&level=${active.band || "HSK1"}`,
+            },
+          ]
+        : []),
     {
       name: t("catalogDict"),
       desc:
@@ -313,9 +341,13 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
           ? lang === "en"
             ? "Look up OpenJLPT N5–N1"
             : "Tra cứu OpenJLPT N5–N1"
-          : lang === "en"
-            ? "Look up CEFR A1–C2"
-            : "Tra cứu CEFR A1–C2",
+          : track === "zh"
+            ? lang === "en"
+              ? "Look up HSK words + pinyin"
+              : "Tra cứu HSK + pinyin"
+            : lang === "en"
+              ? "Look up CEFR A1–C2"
+              : "Tra cứu CEFR A1–C2",
       icon: "search",
       href: `/learn/dictionary?track=${track}`,
     },
@@ -351,6 +383,13 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
         onClick={() => switchTrack("en")}
       >
         {t("trackEn")}
+      </button>
+      <button
+        type="button"
+        className={track === "zh" ? "active" : ""}
+        onClick={() => switchTrack("zh")}
+      >
+        {t("trackZh")}
       </button>
     </div>
   );

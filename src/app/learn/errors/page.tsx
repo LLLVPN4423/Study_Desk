@@ -37,7 +37,7 @@ function ErrorsContent() {
 
   useEffect(() => {
     const q = params.get("track");
-    if (q === "jp" || q === "en") setPreferredTrack(q);
+    if (q === "jp" || q === "en" || q === "zh") setPreferredTrack(q);
     function reload() {
       setState(loadLearn());
     }
@@ -47,7 +47,13 @@ function ErrorsContent() {
   }, [params]);
 
   const track: TrackId = state?.preferredTrack || "jp";
-  const cards = state ? (track === "jp" ? state.jp.cards : state.en.cards) : [];
+  const cards = state
+    ? track === "zh"
+      ? state.zh.cards
+      : track === "en"
+        ? state.en.cards
+        : state.jp.cards
+    : [];
   const weak = useMemo(() => listWeakCards(cards, track), [cards, track]);
 
   function switchTrack(next: TrackId) {
@@ -91,6 +97,13 @@ function ErrorsContent() {
           onClick={() => switchTrack("en")}
         >
           EN
+        </button>
+        <button
+          type="button"
+          className={track === "zh" ? "active" : ""}
+          onClick={() => switchTrack("zh")}
+        >
+          ZH
         </button>
       </div>
 

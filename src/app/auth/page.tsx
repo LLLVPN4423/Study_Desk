@@ -39,12 +39,12 @@ function AuthForm() {
         Study Desk<span>.</span>
       </Link>
       <form className="auth-panel" onSubmit={onSubmit}>
-        <p className="eyebrow">Welcome to your desk</p>
+        <p className="eyebrow">Study Desk library</p>
         <h1>{signup ? "Create your account" : "Sign in"}</h1>
         <p>
           {signup
-            ? "Start with one desk and one language path."
-            : "Continue where you left off."}
+            ? "Open your personal library — one desk, one language path."
+            : "Return to your desk and continue reading."}
         </p>
         {error && (
           <div className="error-box">

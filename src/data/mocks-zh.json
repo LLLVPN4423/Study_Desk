@@ -1,0 +1,41 @@
+{
+  "id": "zh-vocab-hsk1",
+  "title": "HSK1 · Vocab nhanh",
+  "track": "zh",
+  "band": "HSK1",
+  "minutes": 8,
+  "disclaimer": "Không phải đề HSK chính thức — luyện nhanh trên Study Desk.",
+  "mode": "vocab",
+  "questions": [
+    {
+      "id": "zh-m1",
+      "prompt": "“水” nghĩa là?",
+      "choices": ["Nước", "Lửa", "Cơm", "Trà"],
+      "answer": 0
+    },
+    {
+      "id": "zh-m2",
+      "prompt": "“书” nghĩa là?",
+      "choices": ["Sách", "Bút", "Bàn", "Cửa"],
+      "answer": 0
+    },
+    {
+      "id": "zh-m3",
+      "prompt": "“大” nghĩa là?",
+      "choices": ["To / lớn", "Nhỏ", "Cao", "Thấp"],
+      "answer": 0
+    },
+    {
+      "id": "zh-m4",
+      "prompt": "“吃” nghĩa là?",
+      "choices": ["Ăn", "Uống", "Ngủ", "Đi"],
+      "answer": 0
+    },
+    {
+      "id": "zh-m5",
+      "prompt": "“今天” nghĩa là?",
+      "choices": ["Hôm nay", "Hôm qua", "Ngày mai", "Tuần này"],
+      "answer": 0
+    }
+  ]
+}
