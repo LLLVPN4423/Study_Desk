@@ -2,8 +2,8 @@
 
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
-**Last updated:** 2026-12-07 (Culture desk layer + geo map)
-**HEAD at last note:** `532cce3`
+**Last updated:** 2026-12-08 (Studio chrome + Learn intent hub)
+**HEAD at last note:** `36a4550`
 
 ---
 
