@@ -33,8 +33,8 @@ function HelpContent() {
           <h1>{en ? "How to use Study Desk" : "Cách dùng Study Desk"}</h1>
           <p>
             {en
-              ? "Full walkthrough of Desk, Learn, Culture, Rooms, and Settings. Progress tracking runs automatically while you study."
-              : "Hướng dẫn đầy đủ Bàn học, Học, Văn hóa, Phòng học và Cài đặt. Theo dõi tiến độ chạy tự động khi bạn học thật."}
+              ? "Latest walkthrough: Desk, Learn, Study Companion (Offline / Auto / Cloud), Culture, Rooms, and Settings. Progress tracking runs while you study for real."
+              : "Hướng dẫn mới nhất: Bàn học, Học, Study Companion (Offline / Auto / Cloud), Văn hóa, Phòng học và Cài đặt. Tiến độ chỉ tăng khi bạn học thật."}
           </p>
         </div>
         <Button

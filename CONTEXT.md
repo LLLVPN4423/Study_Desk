@@ -2,7 +2,7 @@
 
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
-**Last updated:** 2026-12-13 (Companion server free AI)
+**Last updated:** 2026-12-13 (Help / Companion usage guide)
 **HEAD at last note:** `3855ebd`
 
 ---
@@ -94,6 +94,12 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 ---
 
 ## Changelog
+
+### 2026-12-13 — Refresh in-app usage guide (Companion latest)
+- **Why:** User asked for latest how-to after WebLLM removal and Companion UX changes.
+- **Change:** `/help` + tour + README — Desk Companion placement, modes Offline/Auto/Cloud, chat examples, Settings/BYOK; no Private/WebGPU.
+- **Files:** `help-content.ts`, `help/page.tsx`, `README.md`, `CONTEXT.md`
+- **Gates:** (docs)
 
 ### 2026-12-13 — Drop WebLLM/WebGPU; harden Companion chat
 - **Why:** On-device WebLLM trả lời lệch (vd. «học tiếng Nhật» → lan man tiếng Việt); user muốn Companion hiệu quả, khớp web hiện tại.

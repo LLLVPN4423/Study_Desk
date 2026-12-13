@@ -37,10 +37,23 @@ npm run dev
 Open [http://localhost:3000](http://localhost:3000).
 
 1. **Start free** → local session (browser)  
-2. **Desk** → open files, Studio, tasks, focus  
+2. **Desk** → open files, Studio, tasks, focus · Companion invite / floating **C**  
 3. **Learn** → pick JP / EN / ZH → placement → path → review  
-4. **Culture** → Nhật or Trung → tap a region → browse cards → **Thêm thẻ học**  
-5. **Guide** (`/help`) → full walkthrough + short tour  
+4. **Companion** → drawer **Gợi ý** (coach) + **Chat** · modes **Offline** (default-safe) · **Auto** · **Cloud**  
+5. **Culture** → Nhật or Trung → region → **Thêm thẻ học**  
+6. **Guide** (`/help`) → full VI/EN walkthrough + short tour  
+
+### Companion (latest)
+
+| Mode | What it does |
+|------|----------------|
+| **Offline** | FSRS + Desk keywords, track-aware (JP/ZH/EN). No API key. |
+| **Auto** | Site free server AI (if env keys) → your BYOK keys → Offline |
+| **Cloud** | Server / BYOK only |
+
+WebLLM / WebGPU on-device chat was **removed** (unreliable). Deployers may set `GEMINI_API_KEY` / `GROQ_API_KEY` / `OPENROUTER_API_KEY` (see `.env.example`). Users can paste BYOK keys in **Settings**.
+
+Try: «Ôn gì hôm nay?» · «Học tiếng Nhật» · select text in Studio → «Giải thích đoạn chọn».  
 
 ## Stack
 

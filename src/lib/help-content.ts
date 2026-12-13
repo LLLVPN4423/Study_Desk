@@ -29,11 +29,12 @@ export function helpSections(lang: Lang): HelpSection[] {
         href: "/desk",
         paragraphs: [
           "Your working surface: folders, files, tasks, focus timer, schedule, and desk look (color / wallpaper).",
+          "Study Companion sits on the Desk overview and above Studio tabs (Out / Focus / Learn) — same drawer everywhere, not a separate app per file type.",
         ],
         bullets: [
           "Open from disk (recommended): keeps a write handle so Ctrl+S can overwrite the real file",
           "Studio: edit notes/DOC, annotate PDF, listen to audio in the background",
-          "Learn tab Companion: offline next-steps from due/weak cards + selection → flashcard/cloze",
+          "Select text in a note → open Companion Chat → ask to explain / split cards",
           "Leave with unsaved edits → save prompt for text/PDF/DOC",
           "Tasks: add on the overview or inside Studio → Focus tab",
           "Sources panel: search by name + type filter dropdown",
@@ -46,7 +47,7 @@ export function helpSections(lang: Lang): HelpSection[] {
         href: "/learn",
         paragraphs: [
           "Placement → personalized roadmap → weekly actions. Progress rises only when you really study (rate cards, successful dictionary hits, kanji marked known, grammar correct answers, mock ≥40%). Just opening a page does not count.",
-          "Study Companion on the Learn hub reads your track, due queue, and weak cards — free offline suggestions, not a cloud chatbot.",
+          "Pick track JP / EN / ZH first — Companion coaches that track (e.g. “học tiếng Nhật” plans Japanese, not Vietnamese fluff).",
         ],
         bullets: [
           "JP N5–N1 · EN A1–C2 · ZH HSK1–6 — placement includes listening TTS where available",
@@ -60,17 +61,19 @@ export function helpSections(lang: Lang): HelpSection[] {
       },
       {
         id: "companion",
-        title: "Study Companion (AI layer)",
+        title: "Study Companion (how to use)",
         href: "/settings",
         paragraphs: [
-          "A real study companion across Desk, Learn, and Culture — coach suggestions plus optional chat. Offline is track-aware (JP/ZH/EN); Auto uses site free AI then BYOK. On-device WebLLM/WebGPU was removed (unreliable).",
+          "One study partner on Desk, Learn, and Culture — not a per-format tool. Open the invite card or the floating “C” button → drawer with two tabs: Suggestions (coach) and Chat.",
+          "Chat modes: Offline (always works, FSRS + Desk keywords, track-aware JP/ZH/EN) · Auto (site free server AI → your BYOK keys → Offline) · Cloud (server/BYOK only). On-device WebLLM/WebGPU was removed — it gave poor answers.",
         ],
         bullets: [
-          "Coach: greeting + “do this now” + session plan from FSRS / path / selection",
-          "Open Companion from the invite card or floating button — separate drawer with tabs Gợi ý / Chat (Auto · Private · Cloud)",
-          "No key required — deterministic + Desk keyword retrieve always answer",
-          "Settings: see if site free AI is on, chat mode, paste BYOK keys (local only), Lite density for weak PCs",
-          "Vercel demo stays usable without GPU or cloud keys",
+          "Coach tab: greeting + “do this now” + short session plan from due/weak cards and selection",
+          "Chat examples: “Ôn gì hôm nay?”, “Học tiếng Nhật”, “Giải thích đoạn chọn” (select text in Studio first)",
+          "Follow buttons under a reply: open Review / Error notebook / add flashcard or cloze",
+          "No API key required for Offline. Settings → see if “Site free AI” is on; paste Gemini/Groq/OpenRouter keys for BYOK (browser only)",
+          "Lite density in Settings reduces UI load on weak PCs",
+          "Ask concrete study questions — Companion is a coach, not a generic chatbot essay writer",
         ],
       },
       {
@@ -117,11 +120,12 @@ export function helpSections(lang: Lang): HelpSection[] {
         title: "Settings",
         href: "/settings",
         paragraphs: [
-          "Account/session, plan hint, Companion preference, backup & restore of local data.",
+          "Account/session, Companion chat mode & keys, display density, backup & restore of local data.",
         ],
         bullets: [
-          "Study Companion: Auto / Offline / Cloud — no WebGPU model",
-          "Export backup JSON regularly",
+          "Companion: Auto / Offline / Cloud · check Site free AI status · BYOK keys optional",
+          "No WebLLM/WebGPU — removed for quality",
+          "Export backup JSON regularly (v2 includes IndexedDB blobs)",
           "Import only from files you trust",
           "Sign out clears the local session (desk data may remain until you clear site data)",
         ],
@@ -147,11 +151,12 @@ export function helpSections(lang: Lang): HelpSection[] {
       href: "/desk",
       paragraphs: [
         "Mặt bàn làm việc: thư mục, file, việc cần làm, đồng hồ focus, lịch, và giao diện (màu / hình nền).",
+        "Study Companion có trên tổng quan Desk và phía trên các tab Studio (Out / Focus / Học) — cùng một cửa sổ, không phải tool riêng theo từng định dạng file.",
       ],
       bullets: [
         "Mở từ máy (nên dùng): giữ quyền ghi để Ctrl+S ghi đè file gốc",
         "Studio: sửa ghi chú/DOC, annotate PDF, nghe audio nền",
-        "Tab Learn · Companion: gợi ý offline từ thẻ đến hạn/yếu + đoạn chọn → thẻ/cloze",
+        "Bôi đen đoạn trong ghi chú → mở Companion · Chat → hỏi giải thích / tách thẻ",
         "Rời trang khi chưa lưu → hộp thoại lưu (text/PDF/DOC)",
         "Tasks: thêm ở tổng quan hoặc trong Studio → tab Focus",
         "Nguồn: tìm theo tên + lọc loại file",
@@ -164,7 +169,7 @@ export function helpSections(lang: Lang): HelpSection[] {
       href: "/learn",
       paragraphs: [
         "Placement → lộ trình cá nhân → việc từng tuần. % chỉ tăng khi học thật (chấm thẻ SRS, tra dictionary có kết quả, đánh dấu kanji biết, trả lời đúng grammar, mock ≥40%). Chỉ mở trang không tính.",
-        "Study Companion trên hub Learn đọc track, hàng ôn và thẻ yếu — gợi ý offline miễn phí, không phải chatbot cloud.",
+        "Chọn track JP / EN / ZH trước — Companion coach đúng track đó (vd. «học tiếng Nhật» = kế hoạch tiếng Nhật, không viết văn mẫu lệch ngôn ngữ).",
       ],
       bullets: [
         "JP N5–N1 · EN A1–C2 · ZH HSK1–6 — placement có nghe TTS (khi có)",
@@ -178,17 +183,19 @@ export function helpSections(lang: Lang): HelpSection[] {
     },
     {
       id: "companion",
-      title: "Study Companion (lớp AI)",
+      title: "Study Companion (cách dùng)",
       href: "/settings",
       paragraphs: [
-        "Companion thật xuyên Desk, Learn và Culture — coach gợi ý kèm chat. Offline đúng track JP/ZH/EN; Auto dùng AI free site rồi BYOK. Đã bỏ WebLLM/WebGPU trên máy (chất lượng kém).",
+        "Một bạn học xuyên Desk, Learn và Culture — không phải tool riêng theo từng loại file. Mở thẻ mời hoặc nút nổi “C” → cửa sổ với hai tab: Gợi ý (coach) và Chat.",
+        "Chế độ chat: Offline (luôn chạy, FSRS + từ khóa Desk, đúng track JP/ZH/EN) · Auto (AI free server của site → key BYOK của bạn → Offline) · Cloud (chỉ server/BYOK). Đã bỏ WebLLM/WebGPU trên máy vì trả lời kém.",
       ],
       bullets: [
-        "Coach: lời chào + việc nên làm ngay + kế hoạch từ FSRS / lộ trình / đoạn chọn",
-        "Mở Companion từ thẻ mời hoặc nút nổi — cửa sổ riêng tab Gợi ý / Chat (Auto · Private · Cloud)",
-        "Không cần key — offline + tìm keyword Desk luôn trả lời được",
-        "Cài đặt: xem AI free site có bật, chế độ chat, dán key BYOK (chỉ local), Lite cho máy yếu",
-        "Demo Vercel dùng được khi không có GPU hay key cloud",
+        "Tab Gợi ý: lời chào + việc nên làm ngay + kế hoạch ngắn từ thẻ đến hạn/yếu và đoạn chọn",
+        "Chat gợi ý: «Ôn gì hôm nay?», «Học tiếng Nhật», «Giải thích đoạn chọn» (bôi đen trong Studio trước)",
+        "Nút dưới câu trả lời: mở Review / Sổ lỗi / thêm thẻ hoặc cloze",
+        "Offline không cần API key. Cài đặt → xem «AI free của site»; dán key Gemini/Groq/OpenRouter (BYOK, chỉ trình duyệt) nếu muốn Cloud",
+        "Lite ở Cài đặt giúp máy yếu nhẹ hơn",
+        "Hỏi cụ thể về học tập — Companion là coach, không phải chatbot viết văn dài",
       ],
     },
     {
@@ -233,11 +240,12 @@ export function helpSections(lang: Lang): HelpSection[] {
       title: "Cài đặt",
       href: "/settings",
       paragraphs: [
-        "Phiên đăng nhập, gợi ý gói, tùy chọn Companion, sao lưu & khôi phục dữ liệu local.",
+        "Phiên đăng nhập, chế độ chat Companion & key, mật độ hiển thị, sao lưu & khôi phục dữ liệu local.",
       ],
       bullets: [
-        "Study Companion: Auto / Offline / Cloud — không còn model WebGPU",
-        "Xuất backup JSON thường xuyên",
+        "Companion: Auto / Offline / Cloud · xem trạng thái AI free site · BYOK tùy chọn",
+        "Không còn WebLLM/WebGPU",
+        "Xuất backup JSON thường xuyên (v2 gồm blob IndexedDB)",
         "Chỉ import file bạn tin cậy",
         "Đăng xuất xóa phiên (dữ liệu desk có thể còn đến khi xóa dữ liệu site)",
       ],
@@ -265,7 +273,7 @@ export function tourSteps(lang: Lang): TourStep[] {
       {
         id: "desk",
         title: "Desk",
-        body: "Files, tasks, focus timer, and studio editing live here.",
+        body: "Files, tasks, focus timer, and studio editing. Companion is on the overview and above Studio tabs.",
         target: "desk",
         href: "/desk",
       },
@@ -275,6 +283,12 @@ export function tourSteps(lang: Lang): TourStep[] {
         body: "Placement, roadmap, SRS reviews, grammar, kanji/hanzi, and mocks — JP, EN, or ZH.",
         target: "learn",
         href: "/learn",
+      },
+      {
+        id: "companion",
+        title: "Companion",
+        body: "Floating “C” or invite card → Suggestions + Chat. Prefer Offline or Auto; WebGPU models are gone.",
+        href: "/settings",
       },
       {
         id: "culture",
@@ -308,7 +322,7 @@ export function tourSteps(lang: Lang): TourStep[] {
     {
       id: "desk",
       title: "Bàn học",
-      body: "File, việc cần làm, đồng hồ focus và studio chỉnh sửa.",
+      body: "File, việc cần làm, đồng hồ focus và studio. Companion nằm trên tổng quan và phía trên tab Studio.",
       target: "desk",
       href: "/desk",
     },
@@ -318,6 +332,12 @@ export function tourSteps(lang: Lang): TourStep[] {
       body: "Placement, lộ trình, ôn SRS, ngữ pháp, kanji/chữ Hán và mock — JP, EN hoặc ZH.",
       target: "learn",
       href: "/learn",
+    },
+    {
+      id: "companion",
+      title: "Companion",
+      body: "Nút nổi “C” hoặc thẻ mời → Gợi ý + Chat. Nên dùng Offline hoặc Auto; đã bỏ model WebGPU.",
+      href: "/settings",
     },
     {
       id: "culture",
