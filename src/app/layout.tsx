@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     "Bàn học song ngữ JP/EN — desk, SRS, culture. Unofficial practice. Chạy local miễn phí.",
 };
 
-const themeBoot = `(function(){try{var k="studydesk.theme";var t=localStorage.getItem(k);if(!t){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"night":"paper";}if(t!=="paper"&&t!=="moss"&&t!=="night")t="paper";var d=document.documentElement;d.dataset.theme=t;if(t==="night"){d.dataset.bgTone="dark";d.dataset.colorMode="dark";}else{d.dataset.colorMode="light";}}catch(e){}})();`;
+const themeBoot = `(function(){try{var k="studydesk.theme";var t=localStorage.getItem(k);if(!t){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"night":"paper";}if(t!=="paper"&&t!=="moss"&&t!=="night")t="paper";var d=document.documentElement;d.dataset.theme=t;if(t==="night"){d.dataset.bgTone="dark";d.dataset.colorMode="dark";}else{d.dataset.colorMode="light";}var dens=localStorage.getItem("studydesk.companionDensity")||"auto";var mem=navigator.deviceMemory;var cores=navigator.hardwareConcurrency||0;var save=!!(navigator.connection&&navigator.connection.saveData);var narrow=false;try{narrow=window.matchMedia("(max-width:720px)").matches||window.matchMedia("(max-height:520px)").matches;}catch(e){}var low=save||(mem!=null&&mem<=2)||(cores>0&&cores<=2)||narrow;var lite=dens==="lite"||(dens!=="full"&&low);d.dataset.companionLite=lite?"1":"0";d.dataset.deviceTier=save||(mem!=null&&mem<=2)||(cores>0&&cores<=2)?"low":(mem!=null&&mem<=4)||(cores>0&&cores<=4)?"mid":"high";}catch(e){}})();`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

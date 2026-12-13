@@ -59,6 +59,7 @@ import { freemiumUnlocked } from "@/lib/freemium";
 import { listWeakCards } from "@/lib/error-notebook";
 import { goalsLabel } from "@/lib/path-goals";
 import { useI18n } from "@/lib/i18n";
+import { CompanionHost } from "@/components/CompanionHost";
 
 /** Progressive Learn hub — choose intent before loading the dense desk. */
 type LearnFocus = "home" | "review" | "path" | "browse" | "all";
@@ -413,12 +414,14 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
             {freemiumUnlocked() ? "Dev" : plan === "pro" ? "Pro" : "Free"}
             <br />
             <strong>
-              {freemiumUnlocked() || plan === "pro" ? "JP + EN" : t("onePath")}
+              {freemiumUnlocked() || plan === "pro" ? "JP · EN · ZH" : t("onePath")}
             </strong>
           </div>
         </div>
 
         {trackSwitch}
+
+        <CompanionHost track={track} surface="learn" className="learn-companion" />
 
         <div className="learn-intent-grid">
           <button
@@ -593,6 +596,10 @@ function LearnContent({ plan }: { plan: "free" | "pro" }) {
           </Link>
         </div>
       </section>
+      ) : null}
+
+      {showReview || showPath || showBrowse ? (
+        <CompanionHost track={track} surface="learn" className="learn-companion" />
       ) : null}
 
       {showPath ? (

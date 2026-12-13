@@ -26,6 +26,7 @@ import {
   type CultureStory,
 } from "@/lib/culture-desk";
 import { listCultureCnStories, type CultureCnStory } from "@/lib/culture-cn-desk";
+import { CompanionHost } from "@/components/CompanionHost";
 import { useI18n } from "@/lib/i18n";
 import { addManualCard, loadLearn } from "@/lib/learn-store";
 
@@ -524,6 +525,17 @@ function CultureContent() {
           </Link>
         </p>
       ) : null}
+
+      <CompanionHost
+        track={locale === "cn" ? "zh" : "jp"}
+        surface="culture"
+        className="learn-companion"
+        selection={
+          featured
+            ? `${featured.titleVi || featured.name}. ${featured.angleVi || ""} ${featured.tipVi || ""}`.trim()
+            : ""
+        }
+      />
 
       {!focused && featured ? (
         <section className="culture-featured panel" aria-label="Gợi ý hôm nay">

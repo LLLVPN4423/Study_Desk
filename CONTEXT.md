@@ -2,8 +2,8 @@
 
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
-**Last updated:** 2026-12-08 (GitHub README / attribution refresh)
-**HEAD at last note:** `5183130`
+**Last updated:** 2026-12-13 (Companion server free AI)
+**HEAD at last note:** `528818c`
 
 ---
 
@@ -22,8 +22,9 @@
 Personal study **web app** (Premium Digital Library UI — Ivory Library / Midnight Archive): Desk (files/PDF/notes/audio) + Learn (JP OpenJLPT / EN CEFR-J / **ZH HSK 3.0**) with placement → lessons → FSRS review → mocks; Culture Japan + **China** heritage → flashcards; Settings backup v2; Rooms = Meet/Zoom URL (LiveKit stub only).
 
 - **Local-first:** `localStorage` + IndexedDB blobs; optional Vercel deploy.
-- **Not:** official JLPT/IELTS; not full AI tutor; not multi-subject PKM yet.
-- **Vision (aspirational, not shipped):** Personal Adaptive Learning Workspace — knowledge + adaptive path + AI tutor; Study Desk is the language+desk MVP slice.
+- **Not:** official JLPT/IELTS; not paid cloud AI tutor; not multi-subject PKM yet.
+- **AI (Companion hybrid chat):** Offline coach + chat (FTS grounded); optional server free env (`/api/companion/*`, Gemini→Groq→OpenRouter); BYOK; Private WebLLM; Lite density; no paid mandatory API.
+- **Vision (aspirational):** Personal Adaptive Learning Workspace — knowledge + adaptive path + local AI companions; Study Desk is the language+desk MVP slice.
 
 **Live:** https://study-desk-livid.vercel.app · **Repo:** https://github.com/LLLVPN4423/Study_Desk
 
@@ -38,6 +39,7 @@ Personal study **web app** (Premium Digital Library UI — Ivory Library / Midni
 | Desk + blobs | `src/lib/desk-store.ts`, `desk-blobs.ts`, `desk-integrity.ts` |
 | Backup / restore | `src/lib/backup.ts`, `backup-format.ts`, `restore-v2-core.ts` |
 | Learn / FSRS / queue | `src/lib/learn-store*.ts`, `fsrs.ts`, `study-queue.ts`, `card-provenance.ts` |
+| Study Companion (AI) | `src/lib/ai/*`, `StudyAssistPanel.tsx`, `CompanionChatPanel.tsx` — coach + hybrid chat |
 | Seeds | `src/data/*` (lazy via `vocab-seeds.ts`) |
 | i18n | `src/lib/i18n.tsx` |
 | E2E | `e2e/*`, `playwright.config.ts` |
@@ -59,9 +61,9 @@ Personal study **web app** (Premium Digital Library UI — Ivory Library / Midni
 | 5 | Culture → card `origin: culture` + `cultureItemId` | Shipped |
 | 6 | Playwright smoke + axe serious/critical; Rooms LiveKit dead control; clock contrast | Shipped (`ce89a18`) |
 
-**Deferred / backlog:** EN gloss/license matrix, Rooms LiveKit realtime, Neon/Better Auth, AI tutor bridge, full ESLint cleanup (~42 errors / many warnings baseline).
+**Deferred / backlog:** EN gloss/license matrix, Rooms LiveKit realtime, Neon/Better Auth, WebLLM/Ollama adapters (Phase B/C), full ESLint cleanup (~42 errors / many warnings baseline).
 
-**Shipped local UX (no backend):** Desk search (name/notes/content), Learn “Today” panel, Error notebook (`/learn/errors`), Skills libraries (`/learn/library`, 6 packs).
+**Shipped local UX (no backend):** Desk search (name/notes/content), Learn “Today” panel, Error notebook (`/learn/errors`), Skills libraries (`/learn/library`, 6 packs), Study Companion (deterministic Assist).
 
 ---
 
@@ -92,6 +94,55 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 ---
 
 ## Changelog
+
+### 2026-12-13 — Attach free server AI (Gemini / Groq / OpenRouter)
+- **Why:** User muốn gắn AI free dùng được trên web deploy — key không lộ trình duyệt.
+- **Change:** Env-backed proxy `/api/companion/status|chat`; failover Gemini→Groq→OpenRouter; IP daily cap; Auto/Cloud ưu tiên server → BYOK → WebLLM → offline; Settings hiện trạng server; `.env.example`. Fixed Next 16 `cacheComponents` (no `runtime` export; `connection()` on status).
+- **Files:** `server-providers.ts`, `server-rate-limit.ts`, `adapters/server.ts`, `api/companion/**`, `gateway.ts`, `settings/page.tsx`, `CompanionChatPanel.tsx`, `.env.example`, `help-content.ts`, `AI_ZERO_COST_ARCHITECTURE.md`, `README.md`, `CONTEXT.md` (+ full Companion hybrid surface set)
+- **Gates:** `npx tsc --noEmit` ✅ · `npm run smoke:precommit` ✅ · `smoke:study-queue` ✅ · `smoke:local-ux` ✅ · `npm run build` ✅ (ƒ `/api/companion/*`)
+- **Integration note:** Coach (`runStudyAssist`) vẫn offline-only; chat giữ citations/follow-actions từ deterministic khi model trả lời; Learn/Desk/Culture queue & backup không đụng AI.
+
+### 2026-12-13 — Companion on Desk overview + Studio always
+- **Why:** User chỉ thấy Companion ở Learn — Desk bị giấu trong tab Học của Studio.
+- **Change:** Invite + FAB trên tổng quan Desk; trong Studio đưa Companion lên trên side tabs (mọi tab Out/Focus/Học đều thấy).
+- **Files:** `desk/page.tsx`, `DeskStudio.tsx`, `CompanionHost.tsx`, `globals.css`, `CONTEXT.md`
+- **Gates:** `npx tsc --noEmit` ✅
+
+### 2026-12-13 — Companion as distinct drawer surface
+- **Why:** User felt Companion was too merged into page UI — want a clear separate feature.
+- **Change:** `CompanionHost` invite card + FAB + slide-over drawer (tabs Gợi ý / Chat); Learn/Culture/Desk use host instead of inline assist dump.
+- **Files:** `CompanionHost.tsx`, `StudyAssistPanel.tsx`, `CompanionChatPanel.tsx`, `learn/page.tsx`, `culture/page.tsx`, `DeskStudio.tsx`, `globals.css`, `CONTEXT.md`
+- **Gates:** `npx tsc --noEmit` ✅
+
+### 2026-12-13 — Companion hybrid chat (offline + WebLLM + BYOK)
+- **Why:** User wants built-in chat for language + desk docs, plus BYOK when needed; must stay free and usable without keys.
+- **Change:** `runCompanionChat` routing (WebLLM → BYOK → deterministic); Desk retrieve; `CompanionChatPanel` UI; Settings chat mode + keys; lazy `@mlc-ai/web-llm`.
+- **Files:** `src/lib/ai/**`, `CompanionChatPanel.tsx`, `StudyAssistPanel.tsx`, `settings/page.tsx`, `globals.css`, `help-content.ts`, `storage-keys.ts`, `package.json`, `docs/AI_ZERO_COST_ARCHITECTURE.md`, `CONTEXT.md`
+- **Gates:** `npx tsc --noEmit` ✅
+
+### 2026-12-13 — Companion coach v2 (real partner UX)
+- **Why:** User muốn Companion hiệu quả như người bạn học thật — không chỉ list gợi ý phẳng.
+- **Change:** Context giàu hơn (streak, daily, weak samples, surface); brain xếp ưu tiên + greeting/coach note/session plan; memory local khi bấm focus; UI “việc nên làm ngay” + lý do; wire Desk/Learn/Culture `surface`.
+- **Files:** `src/lib/ai/{types,context,deterministic,memory,gateway,index}.ts`, `StudyAssistPanel.tsx`, `DeskStudio.tsx`, `learn/page.tsx`, `culture/page.tsx`, `globals.css`, `help-content.ts`, `storage-keys.ts`, `CONTEXT.md`
+- **Gates:** `npx tsc --noEmit` ✅
+
+### 2026-12-13 — Companion lite / multi-device display
+- **Why:** Không phải máy nào cũng mạnh; màn hẹp/thấp và Save-Data cần Companion nhẹ hơn.
+- **Change:** `device-tier` (RAM/cores/Save-Data/viewport) → density `auto|lite|full`; debounce + idle Assist; cap gợi ý & cắt selection; panel thu gọn mặc định khi lite/hẹp; CSS flat + breakpoints; Settings “Hiển thị & tải máy”; boot `data-companion-lite`.
+- **Files:** `src/lib/device-tier.ts`, `src/lib/ai/gateway.ts`, `StudyAssistPanel.tsx`, `settings/page.tsx`, `layout.tsx`, `globals.css`, `help-content.ts`, `storage-keys.ts`, `docs/AI_ZERO_COST_ARCHITECTURE.md`, `CONTEXT.md`
+- **Gates:** `npx tsc --noEmit` ✅
+
+### 2026-12-13 — Phase A Study Companion (deterministic AI layer)
+- **Why:** Evolve Study Desk into an AI-native learning ecosystem without paid APIs — Companion must work offline on Vercel and low-RAM PCs.
+- **Change:** Gateway + context pack + deterministic Assist (terms/cloze/next-actions); UI on Desk Studio Learn tab, Learn hub, Culture; Settings provider pref (`auto|none|webllm|ollama`); help + architecture docs updated. WebLLM/Ollama adapters not installed yet (prefs fall back offline).
+- **Files:** `src/lib/ai/*`, `StudyAssistPanel.tsx`, `DeskStudio.tsx`, `learn/page.tsx`, `culture/page.tsx`, `settings/page.tsx`, `globals.css`, `help-content.ts`, `docs/AI_ZERO_COST_ARCHITECTURE.md`, `CONTEXT.md`, `README.md`, `storage-keys.ts`
+- **Gates:** `npx tsc --noEmit` ✅
+
+### 2026-12-13 — AI zero-cost architecture brief (research only)
+- **Why:** Strict FREE-FIRST / no mandatory AI cost; map Study Desk reality before any tutor rewrite.
+- **Change:** Audit confirms Next.js + localStorage/IDB (not FastAPI/SQLite). Shortlist WebLLM + optional Transformers.js/Ollama; reject paid APIs & Vercel-hosted LLM as required. Hardware gate for 8GB/GTX. Roadmap Phase A deterministic → B browser → C Ollama.
+- **Files:** `docs/AI_ZERO_COST_ARCHITECTURE.md`, `CONTEXT.md`
+- **Gates:** research only — superseded by Phase A ship entry above
 
 ### 2026-12-08 — GitHub README + attribution up to date
 - **Why:** Trang GitHub còn README cũ (chỉ JP/EN, chưa ZH/Culture atlas/UI mới).

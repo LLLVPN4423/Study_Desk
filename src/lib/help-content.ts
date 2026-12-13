@@ -33,6 +33,7 @@ export function helpSections(lang: Lang): HelpSection[] {
         bullets: [
           "Open from disk (recommended): keeps a write handle so Ctrl+S can overwrite the real file",
           "Studio: edit notes/DOC, annotate PDF, listen to audio in the background",
+          "Learn tab Companion: offline next-steps from due/weak cards + selection → flashcard/cloze",
           "Leave with unsaved edits → save prompt for text/PDF/DOC",
           "Tasks: add on the overview or inside Studio → Focus tab",
           "Sources panel: search by name + type filter dropdown",
@@ -45,6 +46,7 @@ export function helpSections(lang: Lang): HelpSection[] {
         href: "/learn",
         paragraphs: [
           "Placement → personalized roadmap → weekly actions. Progress rises only when you really study (rate cards, successful dictionary hits, kanji marked known, grammar correct answers, mock ≥40%). Just opening a page does not count.",
+          "Study Companion on the Learn hub reads your track, due queue, and weak cards — free offline suggestions, not a cloud chatbot.",
         ],
         bullets: [
           "JP N5–N1 · EN A1–C2 · ZH HSK1–6 — placement includes listening TTS where available",
@@ -54,6 +56,21 @@ export function helpSections(lang: Lang): HelpSection[] {
           "Promote when mastery ≥85%, stable ≥50%, and mock ≥60%",
           "Free/Pro gates paused — daily caps unlocked (will return later)",
           "Mocks by band (vocab + listening) — unofficial practice",
+        ],
+      },
+      {
+        id: "companion",
+        title: "Study Companion (AI layer)",
+        href: "/settings",
+        paragraphs: [
+          "A real study companion across Desk, Learn, and Culture — coach suggestions plus optional chat. Offline core always works; Auto can use site free AI (server Gemini/Groq/OpenRouter env), your BYOK keys, or Private WebLLM.",
+        ],
+        bullets: [
+          "Coach: greeting + “do this now” + session plan from FSRS / path / selection",
+          "Open Companion from the invite card or floating button — separate drawer with tabs Gợi ý / Chat (Auto · Private · Cloud)",
+          "No key required — deterministic + Desk keyword retrieve always answer",
+          "Settings: see if site free AI is on, chat mode, paste BYOK keys (local only), Lite density for weak PCs",
+          "Vercel demo stays usable without GPU or cloud keys",
         ],
       },
       {
@@ -99,8 +116,11 @@ export function helpSections(lang: Lang): HelpSection[] {
         id: "settings",
         title: "Settings",
         href: "/settings",
-        paragraphs: ["Account/session, plan hint, backup & restore of local data."],
+        paragraphs: [
+          "Account/session, plan hint, Companion preference, backup & restore of local data.",
+        ],
         bullets: [
+          "Study Companion: choose Auto / Offline only (WebLLM & Ollama prefs are reserved)",
           "Export backup JSON regularly",
           "Import only from files you trust",
           "Sign out clears the local session (desk data may remain until you clear site data)",
@@ -131,6 +151,7 @@ export function helpSections(lang: Lang): HelpSection[] {
       bullets: [
         "Mở từ máy (nên dùng): giữ quyền ghi để Ctrl+S ghi đè file gốc",
         "Studio: sửa ghi chú/DOC, annotate PDF, nghe audio nền",
+        "Tab Learn · Companion: gợi ý offline từ thẻ đến hạn/yếu + đoạn chọn → thẻ/cloze",
         "Rời trang khi chưa lưu → hộp thoại lưu (text/PDF/DOC)",
         "Tasks: thêm ở tổng quan hoặc trong Studio → tab Focus",
         "Nguồn: tìm theo tên + lọc loại file",
@@ -143,6 +164,7 @@ export function helpSections(lang: Lang): HelpSection[] {
       href: "/learn",
       paragraphs: [
         "Placement → lộ trình cá nhân → việc từng tuần. % chỉ tăng khi học thật (chấm thẻ SRS, tra dictionary có kết quả, đánh dấu kanji biết, trả lời đúng grammar, mock ≥40%). Chỉ mở trang không tính.",
+        "Study Companion trên hub Learn đọc track, hàng ôn và thẻ yếu — gợi ý offline miễn phí, không phải chatbot cloud.",
       ],
       bullets: [
         "JP N5–N1 · EN A1–C2 · ZH HSK1–6 — placement có nghe TTS (khi có)",
@@ -152,6 +174,21 @@ export function helpSections(lang: Lang): HelpSection[] {
         "Nâng band khi mastery ≥85%, stable ≥50%, mock ≥60%",
         "Free/Pro tạm tắt — hạn mức ngày đã mở (sẽ bật lại sau)",
         "Mock theo cấp (vocab + nghe) — không phải đề thi chính thức",
+      ],
+    },
+    {
+      id: "companion",
+      title: "Study Companion (lớp AI)",
+      href: "/settings",
+      paragraphs: [
+        "Companion thật xuyên Desk, Learn và Culture — coach gợi ý kèm chat tùy chọn. Phần lõi offline luôn chạy; Auto có thể dùng AI free của site (env Gemini/Groq/OpenRouter), key BYOK của bạn, hoặc Private WebLLM.",
+      ],
+      bullets: [
+        "Coach: lời chào + việc nên làm ngay + kế hoạch từ FSRS / lộ trình / đoạn chọn",
+        "Mở Companion từ thẻ mời hoặc nút nổi — cửa sổ riêng tab Gợi ý / Chat (Auto · Private · Cloud)",
+        "Không cần key — offline + tìm keyword Desk luôn trả lời được",
+        "Cài đặt: xem AI free site có bật, chế độ chat, dán key BYOK (chỉ local), Lite cho máy yếu",
+        "Demo Vercel dùng được khi không có GPU hay key cloud",
       ],
     },
     {
@@ -195,8 +232,11 @@ export function helpSections(lang: Lang): HelpSection[] {
       id: "settings",
       title: "Cài đặt",
       href: "/settings",
-      paragraphs: ["Phiên đăng nhập, gợi ý gói, sao lưu & khôi phục dữ liệu local."],
+      paragraphs: [
+        "Phiên đăng nhập, gợi ý gói, tùy chọn Companion, sao lưu & khôi phục dữ liệu local.",
+      ],
       bullets: [
+        "Study Companion: chọn Tự động / Chỉ offline (WebLLM & Ollama dành chỗ sau)",
         "Xuất backup JSON thường xuyên",
         "Chỉ import file bạn tin cậy",
         "Đăng xuất xóa phiên (dữ liệu desk có thể còn đến khi xóa dữ liệu site)",

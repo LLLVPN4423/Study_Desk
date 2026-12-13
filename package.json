@@ -33,6 +33,7 @@
     "@inkbar/core": "^0.8.0",
     "@inkbar/react": "^0.8.0",
     "@inkbar/theme": "^0.8.0",
+    "@mlc-ai/web-llm": "^0.2.89",
     "@tiptap/extension-image": "^3.32.0",
     "@tiptap/extension-link": "^3.32.0",
     "@tiptap/extension-placeholder": "^3.32.0",

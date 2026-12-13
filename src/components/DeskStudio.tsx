@@ -49,6 +49,7 @@ import {
   type SourceAnchor,
 } from "@/lib/card-provenance";
 import { canListen, listenOnce } from "@/lib/speech";
+import { CompanionHost } from "@/components/CompanionHost";
 
 const StudioRichEditor = dynamic(
   () => import("@/components/StudioRichEditor").then((m) => m.StudioRichEditor),
@@ -910,7 +911,21 @@ export function DeskStudio({
     setDraftAnchor({ ...anchor, quote: q });
     setSideTab("learn");
     setSrsOpen(true);
-    setMsg("Đã điền từ vùng chọn — chỉnh nghĩa rồi Thêm thẻ.");
+    setMsg("Đã điền từ vùng chọn — Companion đã cập nhật gợi ý.");
+  }
+
+  function useAssistCard(word: string, meaningHint?: string) {
+    setSnippet(word);
+    if (meaningHint) setMeaning(meaningHint.slice(0, 160));
+    setDraftAnchor((prev) =>
+      prev || {
+        kind: "selection",
+        quote: word,
+      },
+    );
+    setSideTab("learn");
+    setSrsOpen(true);
+    setMsg(`Companion điền «${word}» — thêm nghĩa rồi Thêm thẻ.`);
   }
 
   function fillFromEditorSelection() {
@@ -1511,6 +1526,20 @@ export function DeskStudio({
         </section>
 
         <aside className="studio-pane studio-out">
+          <CompanionHost
+            compact
+            surface="desk"
+            track={track}
+            className="desk-studio-companion"
+            selection={
+              snippet.trim() ||
+              richRef.current?.getSelectedText?.() ||
+              ""
+            }
+            openFileId={file?.id}
+            openFileName={file?.name}
+            onUseCard={useAssistCard}
+          />
           <div className="studio-side-tabs" role="tablist">
             {(
               [

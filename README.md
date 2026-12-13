@@ -7,6 +7,7 @@ Calm personal study workspace — **Desk** (files / PDF / notes / audio) + **Lea
 **Unofficial practice — not affiliated with JLPT / IELTS / HSK.**
 
 - **Agent brief:** [`CONTEXT.md`](CONTEXT.md) (read first for Cursor agents)
+- **Zero-cost AI plan:** [`docs/AI_ZERO_COST_ARCHITECTURE.md`](docs/AI_ZERO_COST_ARCHITECTURE.md)
 - **Licenses / sources:** [`ATTRIBUTION.md`](ATTRIBUTION.md) · [`docs/DATA_SOURCE_LICENSE.md`](docs/DATA_SOURCE_LICENSE.md)
 - **In-app guide:** `/help` (VI/EN)
 
@@ -22,7 +23,8 @@ Calm personal study workspace — **Desk** (files / PDF / notes / audio) + **Lea
 | **Culture JP** | ~115 stories (Japan Heritage + Study Desk notes) · 8 regions |
 | **Culture CN** | ~116 stories (UNESCO Atlas + Study Desk notes) · 7 regions |
 | **Skills** | Vietnamese beginner libraries (`/learn/library`) |
-| **Settings** | Backup / restore v2 (localStorage + IndexedDB blobs) |
+| **Companion** | Offline coach + chat (Desk FTS); optional site free AI (server env Gemini·Groq·OpenRouter), BYOK, or Private WebLLM — no paid APIs required |
+| **Settings** | Companion preference · backup / restore v2 (localStorage + IndexedDB blobs) |
 | **Rooms** | Meet/Zoom URL (LiveKit stub only) |
 
 ## Quick start

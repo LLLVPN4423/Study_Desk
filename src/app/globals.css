@@ -4957,6 +4957,734 @@ input[type="checkbox"]:checked::after {
   min-height: 0;
   align-content: start;
 }
+
+/* Study Companion — editorial assist, not chatbot chrome */
+.study-assist-panel {
+  margin: 0 0 14px;
+  padding: 14px 16px;
+  border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+  border-left: 3px solid color-mix(in srgb, var(--gilt) 65%, var(--accent));
+  border-radius: var(--radius);
+  background:
+    linear-gradient(
+      135deg,
+      color-mix(in srgb, var(--accent-soft) 28%, var(--paper)),
+      var(--paper) 72%
+    );
+  min-width: 0;
+  contain: content;
+}
+.study-assist-panel.is-compact {
+  margin: 0;
+  padding: 12px;
+}
+/* Weak devices / Save-Data / user lite: flat paint, less chrome */
+.study-assist-panel.is-lite,
+html[data-companion-lite="1"] .study-assist-panel {
+  background: var(--paper);
+  border-left-width: 2px;
+  padding: 10px 12px;
+}
+.study-assist-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+.study-assist-toggle {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+}
+.study-assist-chevron {
+  flex-shrink: 0;
+  width: 1.4rem;
+  text-align: center;
+  color: var(--muted);
+  font-weight: 600;
+  line-height: 1.4;
+}
+.study-assist-refresh {
+  flex-shrink: 0;
+  align-self: center;
+}
+.study-assist-head .eyebrow {
+  margin: 0;
+  color: var(--accent);
+}
+.study-assist-head h3 {
+  margin: 2px 0 0;
+  font-family: var(--font-display-stack);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.study-assist-summary {
+  margin: 8px 0 4px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: color-mix(in srgb, var(--ink) 82%, var(--muted));
+}
+.study-assist-plan {
+  margin: 0 0 12px;
+  padding: 8px 10px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--ink);
+  background: color-mix(in srgb, var(--accent-soft) 45%, transparent);
+  border-radius: 8px;
+}
+.study-assist-plan-label {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 2px;
+}
+.study-assist-focus-wrap {
+  margin: 0 0 12px;
+}
+.study-assist-focus-label,
+.study-assist-more-label {
+  margin: 0 0 6px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.study-assist-focus-reason {
+  margin: 6px 0 0;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+.study-assist-runtime {
+  margin: 12px 0 0;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.35;
+}
+.study-assist-collapsed-hint {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.35;
+}
+.study-assist-list {
+  display: grid;
+  gap: 6px;
+}
+.study-assist-item.is-focus {
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--line));
+  background: color-mix(in srgb, var(--accent-soft) 55%, var(--paper));
+  padding: 11px 12px;
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--gilt) 25%, transparent);
+}
+.study-assist-item.is-focus strong {
+  font-size: 14px;
+}
+.study-assist-why {
+  font-size: 11px !important;
+  font-style: italic;
+  color: color-mix(in srgb, var(--muted) 90%, var(--accent)) !important;
+}
+.study-assist-panel.is-lite .study-assist-plan {
+  background: color-mix(in srgb, var(--line) 35%, transparent);
+}
+.study-assist-panel.is-lite .study-assist-item.is-focus {
+  box-shadow: none;
+}
+.study-assist-item {
+  display: grid;
+  gap: 2px;
+  text-align: left;
+  padding: 9px 11px;
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--line) 75%, transparent);
+  background: color-mix(in srgb, var(--paper) 92%, var(--surface));
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  font: inherit;
+  min-width: 0;
+}
+a.study-assist-item {
+  cursor: pointer;
+}
+.study-assist-item:hover {
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--line));
+  background: color-mix(in srgb, var(--accent-soft) 40%, var(--paper));
+}
+.study-assist-panel.is-lite .study-assist-item:hover,
+html[data-companion-lite="1"] .study-assist-item:hover {
+  background: var(--paper);
+}
+.study-assist-item strong {
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--ink);
+}
+.study-assist-item > span {
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.study-assist-cloze {
+  font-family: var(--font-jp-stack), var(--font-ui-stack);
+  color: var(--ink) !important;
+}
+.learn-companion {
+  margin-top: 8px;
+  margin-bottom: 22px;
+}
+
+/* Companion as a distinct product surface */
+.companion-host {
+  margin: 0 0 8px;
+  min-width: 0;
+}
+.companion-mark {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 12px;
+  font-family: var(--font-display-stack);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--paper);
+  background:
+    linear-gradient(
+      145deg,
+      color-mix(in srgb, var(--gilt) 75%, var(--accent)),
+      var(--accent)
+    );
+  border: 1px solid color-mix(in srgb, var(--gilt) 40%, transparent);
+}
+.companion-mark.is-fab {
+  width: 1.65rem;
+  height: 1.65rem;
+  font-size: 0.85rem;
+  border-radius: 8px;
+}
+.companion-invite {
+  display: grid;
+  gap: 14px;
+  padding: 16px 18px;
+  border-radius: calc(var(--radius) + 2px);
+  border: 1px solid color-mix(in srgb, var(--gilt) 45%, var(--line));
+  border-left: 4px solid color-mix(in srgb, var(--gilt) 70%, var(--accent));
+  background:
+    linear-gradient(
+      160deg,
+      color-mix(in srgb, var(--accent-soft) 40%, var(--paper)),
+      var(--paper) 55%
+    );
+  box-shadow: 0 10px 28px color-mix(in srgb, var(--ink) 6%, transparent);
+}
+html[data-companion-lite="1"] .companion-invite,
+.companion-host.is-compact .companion-invite {
+  box-shadow: none;
+  background: var(--paper);
+}
+.companion-invite-main {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  min-width: 0;
+}
+.companion-invite-copy {
+  min-width: 0;
+}
+.companion-invite-copy .eyebrow {
+  margin: 0;
+  color: var(--gilt);
+}
+.companion-invite-copy h2 {
+  margin: 2px 0 6px;
+  font-family: var(--font-display-stack);
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.companion-invite-copy p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+.companion-invite-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.companion-fab {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(72px, calc(16px + env(safe-area-inset-bottom)));
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px 10px 10px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--gilt) 50%, var(--line));
+  background: color-mix(in srgb, var(--paper) 92%, var(--accent-soft));
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+  box-shadow: 0 8px 24px color-mix(in srgb, var(--ink) 14%, transparent);
+}
+.companion-fab.is-hidden {
+  display: none;
+}
+.companion-fab:hover {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--gilt));
+}
+@media (min-width: 980px) {
+  .companion-fab {
+    bottom: max(24px, env(safe-area-inset-bottom));
+  }
+}
+
+.companion-drawer-root {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  justify-content: flex-end;
+}
+.companion-drawer-backdrop {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  background: color-mix(in srgb, var(--ink) 35%, transparent);
+  cursor: pointer;
+}
+.companion-drawer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  width: min(420px, 100%);
+  height: 100%;
+  background: var(--paper);
+  border-left: 1px solid color-mix(in srgb, var(--gilt) 40%, var(--line));
+  box-shadow: -16px 0 40px color-mix(in srgb, var(--ink) 12%, transparent);
+  min-width: 0;
+}
+.companion-drawer-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 16px 12px;
+  border-bottom: 1px solid var(--line);
+  background:
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--accent-soft) 35%, var(--paper)),
+      var(--paper)
+    );
+}
+.companion-drawer-brand {
+  display: flex;
+  gap: 12px;
+  min-width: 0;
+}
+.companion-drawer-brand h2 {
+  margin: 2px 0 4px;
+  font-family: var(--font-display-stack);
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.companion-drawer-brand .eyebrow {
+  margin: 0;
+  color: var(--gilt);
+}
+.companion-drawer-sub {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.35;
+}
+.companion-drawer-close {
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+.companion-drawer-tabs {
+  margin: 12px 16px 0;
+  width: auto;
+}
+.companion-drawer-body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 12px 16px 16px;
+}
+.companion-drawer-assist.study-assist-panel,
+.companion-drawer-assist.study-assist-panel.is-plain {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  border-radius: 0;
+}
+.study-assist-plain-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.study-assist-plain-head .study-assist-summary {
+  margin: 4px 0 0;
+}
+.companion-drawer-foot {
+  margin: 0;
+  padding: 10px 16px 14px;
+  border-top: 1px solid var(--line);
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+.companion-drawer-foot a {
+  color: var(--accent);
+}
+.companion-chat.is-embedded {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.companion-chat.is-embedded .companion-chat-body {
+  max-height: none;
+  margin-top: 0;
+}
+
+@media (max-width: 640px) {
+  .companion-drawer-root {
+    align-items: flex-end;
+  }
+  .companion-drawer {
+    width: 100%;
+    height: min(92vh, 100%);
+    border-left: 0;
+    border-top: 1px solid color-mix(in srgb, var(--gilt) 40%, var(--line));
+    border-radius: 16px 16px 0 0;
+    box-shadow: 0 -12px 36px color-mix(in srgb, var(--ink) 14%, transparent);
+  }
+  .companion-invite-actions {
+    width: 100%;
+  }
+  .companion-invite-actions .button {
+    flex: 1;
+  }
+}
+
+/* Companion chat — editorial, not generic chatbot */
+.companion-chat {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+  min-width: 0;
+}
+.companion-chat-toggle {
+  display: flex;
+  width: 100%;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+}
+.companion-chat-toggle .eyebrow {
+  margin: 0;
+  color: var(--accent);
+}
+.companion-chat-toggle strong {
+  display: block;
+  margin-top: 2px;
+  font-family: var(--font-display-stack);
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+.companion-chat-body {
+  margin-top: 10px;
+  display: grid;
+  gap: 8px;
+  max-height: min(420px, 55vh);
+  overflow: auto;
+}
+.companion-chat.is-compact .companion-chat-body {
+  max-height: min(320px, 45vh);
+}
+.companion-chat-modes {
+  width: 100%;
+}
+.companion-chat-mode-hint {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.35;
+  color: var(--muted);
+}
+.companion-chat-prompts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.companion-chat-prompt {
+  margin: 0;
+  padding: 5px 9px;
+  border-radius: 8px;
+  border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+.companion-chat-prompt:hover:not(:disabled) {
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--line));
+}
+.companion-chat-prompt:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.companion-chat-thread {
+  display: grid;
+  gap: 8px;
+  min-height: 48px;
+}
+.companion-chat-empty {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+.companion-chat-bubble {
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.companion-chat-bubble.is-user {
+  background: color-mix(in srgb, var(--accent-soft) 50%, var(--paper));
+  color: var(--ink);
+  justify-self: stretch;
+}
+.companion-chat-bubble.is-assistant {
+  background: color-mix(in srgb, var(--paper) 88%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--line) 75%, transparent);
+  color: var(--ink);
+}
+.companion-chat-loading {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+.companion-chat-warn {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.4;
+  color: color-mix(in srgb, var(--accent) 70%, #a65);
+}
+.companion-chat-cites {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.companion-chat-cite {
+  font-size: 11px;
+  padding: 3px 7px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.companion-chat-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.companion-chat-action {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 9px;
+  border-radius: 8px;
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line));
+  background: color-mix(in srgb, var(--accent-soft) 35%, var(--paper));
+  color: var(--ink);
+  font: inherit;
+  font-size: 12px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.companion-chat-engine {
+  margin: 0;
+  font-size: 10px;
+  color: var(--muted);
+}
+.companion-chat-composer {
+  display: flex;
+  gap: 8px;
+  position: sticky;
+  bottom: 0;
+  padding-top: 4px;
+  background: linear-gradient(transparent, var(--paper) 30%);
+}
+.companion-chat-composer input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+}
+.companion-chat-composer .button {
+  flex-shrink: 0;
+}
+.companion-chat.is-lite .companion-chat-bubble.is-user {
+  background: color-mix(in srgb, var(--line) 28%, var(--paper));
+}
+.companion-chat.is-lite .companion-chat-composer {
+  background: var(--paper);
+}
+
+.settings-companion-block {
+  margin-top: 22px;
+}
+.settings-companion-block h3 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  font-weight: 650;
+}
+.settings-key-grid {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+}
+.settings-key-row label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: var(--ink);
+}
+.settings-key-row input {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+}
+.settings-key-row .settings-key-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+
+/* Narrow phones + short landscape / split view */
+@media (max-width: 720px), (max-height: 520px) {
+  .study-assist-panel {
+    padding: 10px 12px;
+    margin-bottom: 10px;
+  }
+  .study-assist-head h3 {
+    font-size: 0.98rem;
+  }
+  .study-assist-item {
+    padding: 8px 10px;
+  }
+  .learn-companion {
+    margin-bottom: 12px;
+  }
+  .study-assist-runtime {
+    display: none;
+  }
+  .companion-chat-body {
+    max-height: min(280px, 40vh);
+  }
+  .companion-chat-mode-hint {
+    display: none;
+  }
+}
+
+/* Desk Studio: Companion above side tabs — always visible */
+.studio-out .desk-studio-companion {
+  margin: 0 0 10px;
+  padding: 0 10px;
+  padding-top: 10px;
+}
+.studio-out .desk-studio-companion .companion-invite {
+  padding: 12px;
+}
+.studio-out .desk-studio-companion .companion-invite-copy h2 {
+  font-size: 1.05rem;
+}
+.desk-overview-companion {
+  margin-bottom: 18px;
+}
+
+/* Very small / foldable width */
+@media (max-width: 380px) {
+  .study-assist-panel {
+    border-radius: 10px;
+    padding: 8px 10px;
+  }
+  .study-assist-list {
+    gap: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .study-assist-panel {
+    background: var(--paper);
+  }
+}
 .studio-tool-disclose {
   border: 1px solid var(--line);
   border-radius: 12px;

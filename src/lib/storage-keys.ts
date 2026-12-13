@@ -9,6 +9,16 @@ export const STORAGE_KEYS = {
   skillsProgress: "studydesk.skillsProgress",
   /** Last Learn hub intent (review/path/browse) — soft remember only. */
   learnFocus: "studydesk.learnFocus",
+  /** AI companion provider preference: auto | none | webllm | ollama */
+  aiProvider: "studydesk.aiProvider",
+  /** Companion density: auto (device-aware) | full | lite */
+  companionDensity: "studydesk.companionDensity",
+  /** Soft Companion memory (last focus / acted ids) — local only */
+  companionMemory: "studydesk.companionMemory",
+  /** Chat mode: auto | private | cloud */
+  companionChatMode: "studydesk.companionChatMode",
+  /** BYOK keys JSON { gemini, groq, openrouter } — local only, never sync */
+  companionAiKeys: "studydesk.companionAiKeys",
 } as const;
 
 /** Legacy theme ids — still accepted on load and mapped to bgSolid. */

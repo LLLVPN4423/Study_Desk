@@ -5,12 +5,15 @@ import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import { AppShell } from "@/components/AppShell";
 import { Button } from "@/components/Button";
+import { CompanionHost } from "@/components/CompanionHost";
 import { DeskMusicDock } from "@/components/DeskMusicDock";
 import { DeskSchedule } from "@/components/DeskSchedule";
 import { Icon } from "@/components/Icon";
 import { RequireAuth } from "@/components/RequireAuth";
 import { DigitalFocusClock } from "@/components/DigitalFocusClock";
 import { useDeskMusic } from "@/hooks/useDeskMusic";
+import { loadLearn } from "@/lib/learn-store";
+import type { TrackId } from "@/lib/learn-store-core";
 
 const DeskStudio = dynamic(
   () => import("@/components/DeskStudio").then((m) => m.DeskStudio),
@@ -107,6 +110,7 @@ function DeskContent({ userName }: { userName: string }) {
   const [folderFilter, setFolderFilter] = useState<string | "all">("all");
   const [fileQuery, setFileQuery] = useState("");
   const [activeFileId, setActiveFileId] = useState<string | null>(null);
+  const [learnTrack, setLearnTrack] = useState<TrackId>("jp");
   const musicInputRef = useRef<HTMLInputElement>(null);
   const deskRef = useRef<DeskState | null>(null);
   const music = useDeskMusic(desk);
@@ -114,6 +118,13 @@ function DeskContent({ userName }: { userName: string }) {
   // Load desk once — KHÔNG phụ thuộc ?open= (đổi file trong Studio từng reload LS không có dataUrl → cắt nhạc).
   useEffect(() => {
     let cancelled = false;
+    try {
+      const learn = loadLearn();
+      const pref = learn.preferredTrack;
+      if (pref === "en" || pref === "zh" || pref === "jp") setLearnTrack(pref);
+    } catch {
+      /* keep jp */
+    }
     const state = loadDesk();
     setDesk(state);
     deskRef.current = state;
@@ -624,6 +635,13 @@ function DeskContent({ userName }: { userName: string }) {
           </span>
         </div>
       </div>
+
+      <CompanionHost
+        track={learnTrack}
+        surface="desk"
+        className="learn-companion desk-overview-companion"
+      />
+
       <div className="desk-grid">
         <section className="files-section panel">
           <div className="section-head">
