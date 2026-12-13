@@ -1,10 +1,10 @@
 {
   "id": "critical",
   "title": "Đọc thế giới khôn ngoan",
-  "blurb": "Hỏi ai nói, cần bằng chứng gì, phân biệt cảm xúc–tin đồn — bình tĩnh, không tin mù.",
+  "blurb": "Khám phá hỏi ai nói, cần bằng chứng gì, bình tĩnh trước tin đồn — đọc tin như thám tử nhỏ, từng bước.",
   "goals": [
-    "Tìm nguồn và hỏi bằng chứng trước khi tin.",
-    "Tách cảm xúc, quảng cáo và sự thật kiểm được.",
+    "Hỏi ai nói và vì sao trước khi tin.",
+    "Tách cảm xúc, quảng cáo và điều kiểm được.",
     "Đổi ý khi có chứng mới — không xấu hổ."
   ],
   "readingAge": "7–16",
@@ -13,26 +13,27 @@
     {
       "id": "ai-noi",
       "title": "Ai nói",
-      "goal": "Biết ai nói giúp em đặt mức tin phù hợp.",
+      "goal": "Biết hỏi ai đăng tin và họ có thể được lợi gì.",
       "difficulty": 1,
       "durationMin": 8,
       "byLevel": {
         "1": {
-          "hook": "Cùng một chuyện, người bán và người mua kể khác nhau — hỏi ai đang nói.",
-          "story": "Trên mạng có clip: 'Ăn kẹo này thông minh hơn'. Mai đọc mô tả: do shop kẹo đăng, có link mua. Mẹ hỏi: người nói có lợi gì nếu em tin — Mai nghĩ về quảng cáo. Bài báo trường: phụ huynh kể, thầy cô bổ sung số liệu — Mai so hai giọng. Cô dạy: nguồn là ai, họ là chuyên gia, người liên quan, hay troll? Mai lập thẻ: Tên | Vai trò | Có thể thiên vị không. Bạn chuyện phiếm: 'Nghe nói thầy sẽ đổi giờ học' — Mai hỏi bạn nghe từ ai.",
+          "hook": "Cùng một chuyện, người bán và người mua kể khác nhau — em hỏi ai đang nói.",
+          "story": "Mai lướt clip: ăn kẹo này học giỏi hơn. Mô tả có link shop kẹo — Mai nhớ đó là người bán.\n\nMẹ hỏi: họ được gì nếu em tin và mua? Mai lập thẻ: Tên | Vai trò | Có thiên vị không.\n\nBạn kể 'nghe nói đổi giờ học' — Mai hỏi nghe từ ai. Hóa ra tin cũ trong group chat.\n\nChiều Mai thấy clip tương tự group phụ huynh. Mẹ bảo so với thông báo trường, không tin một chiều.",
           "explain": [
-            "Nguồn là người hoặc tổ chức tạo và đăng thông tin lên mạng, báo hoặc truyền miệng.",
-            "Lợi ích: hỏi người nói được gì khi em tin và làm theo — mua hàng, share, hoặc sợ hãi.",
-            "Vai trò: chuyên gia, người trong cuộc, khán giả, người bán — mỗi vai kể khác nhau.",
-            "Lời đồn và clip ẩn danh thường thiếu tên người chịu trách nhiệm khi sai."
+            "Trong chuyện của Mai, nguồn: ai tạo/đăng thông tin.",
+            "Vì vậy thiên vị: lợi ích làm lệch cách kể.",
+            "Vai trò: bán hàng, thầy, bạn… kể khác nhau.",
+            "Ẩn danh thường thiếu người chịu trách nhiệm. Em mang đi: Biết ai nói giúp đặt mức tin phù hợp."
           ],
           "examples": [
-            "Shop đánh giá 5 sao sản phẩm của chính mình.",
-            "Bạn kể chuyện trường không nhớ ai là nguồn."
+            "Shop tự đánh giá 5 sao.",
+            "Bạn kể chuyện không nhớ nguồn.",
+            "Bác sĩ vs blogger không chuyên."
           ],
           "watchOut": [
-            "Ẩn danh mạng không có nghĩa đáng tin hơn.",
-            "Nhiều người chia sẻ không chứng minh đúng."
+            "Ẩn danh ≠ đáng tin hơn.",
+            "Nhiều người share không chứng minh đúng."
           ],
           "practice": [
             {
@@ -58,31 +59,31 @@
               "feedbackWrong": "Hãy giữ ý mang đi và thử hôm nay."
             }
           ],
-          "idea": "Biết ai nói giúp em đặt mức tin phù hợp.",
-          "tryToday": "Một clip hoặc tin em thấy: ghi ai đăng và họ có thể thiên vị không.",
+          "idea": "Biết ai nói giúp đặt mức tin phù hợp.",
+          "tryToday": "Ở bàn học, mở một clip em thấy hôm nay — ghi tên người đăng và một lý do họ có thể thiên vị; xong khi đủ hai dòng.",
           "cards": [
             {
               "id": "c1",
               "front": "Nguồn",
-              "back": "Ai tạo hoặc đăng thông tin.",
+              "back": "Ai tạo/đăng. Dùng khi em đọc tin, xem clip hoặc nghe bạn kể.",
               "hint": "Shop kẹo"
             },
             {
               "id": "c2",
               "front": "Thiên vị",
-              "back": "Lợi ích làm lệch cách kể.",
+              "back": "Lợi ích lệch kể. Dùng khi em hỏi người nói được lợi gì.",
               "hint": "Muốn em mua"
             },
             {
               "id": "c3",
               "front": "Vai trò",
-              "back": "Quan hệ với chủ đề.",
+              "back": "Quan hệ chủ đề. Dùng khi em so hai người kể cùng chuyện.",
               "hint": "Thầy, shop, bạn"
             },
             {
               "id": "c4",
               "front": "Ẩn danh",
-              "back": "Không rõ ai chịu trách nhiệm.",
+              "back": "Không rõ ai chịu trách nhiệm. Dùng khi không thấy tên người đăng.",
               "hint": "Group chat"
             }
           ],
@@ -146,22 +147,22 @@
           ]
         },
         "2": {
-          "hook": "Cùng một chuyện, người bán và người mua kể khác nhau — hỏi ai đang nói.",
-          "story": "Trên mạng có clip: 'Ăn kẹo này thông minh hơn'. Mai đọc mô tả: do shop kẹo đăng, có link mua. Mẹ hỏi: người nói có lợi gì nếu em tin — Mai nghĩ về quảng cáo. Bài báo trường: phụ huynh kể, thầy cô bổ sung số liệu — Mai so hai giọng. Cô dạy: nguồn là ai, họ là chuyên gia, người liên quan, hay troll? Mai lập thẻ: Tên | Vai trò | Có thể thiên vị không. Bạn chuyện phiếm: 'Nghe nói thầy sẽ đổi giờ học' — Mai hỏi bạn nghe từ ai. Hóa ra thầy chưa hề nói — bạn nhầm group chat cũ. Mai học: xác nhận nguồn gốc trước khi lan truyền. Chiều Mai thấy clip tương tự ở group phụ huynh — mẹ bảo so với thông báo trường, không tin một chiều. Lớp tổng kết: trước khi share, viết một dòng ai đăng và họ có thể được lợi gì. Tối Mai viết: ai nói và vì sao họ nói là hai câu hỏi đầu tiên mỗi khi đọc tin.",
+          "hook": "Mai so hai giọng kể: phụ huynh đăng facebook vs thông cáo sở. — thêm tình huống lớp hoặc nhà.",
+          "story": "Bài phụ huynh: lo ngại an ninh cổng trường. Thông cáo sở có số, ngày, người ký. Mai lập bảng: nguồn | bằng chứng kèm | mục đích.\n\nCô dạy chuyên gia có đào tạo liên quan đến chủ đề. Clip ẩn danh đe dọa — không rõ ai chịu trách nhiệm. Mai không share; hỏi thầy chủ nhiệm.\n\nNhóm luyện phân loại: người trong cuộc vs khán giả. Bạn người chê bai trên mạng đổi tên trang giả trường — Mai đối URL chính thức. Kết: hai câu hỏi 'ai nói, vì sao' tiết kiệm hoảng vô ích.",
           "explain": [
-            "Nguồn là người hoặc tổ chức tạo và đăng thông tin lên mạng, báo hoặc truyền miệng.",
-            "Lợi ích: hỏi người nói được gì khi em tin và làm theo — mua hàng, share, hoặc sợ hãi.",
-            "Vai trò: chuyên gia, người trong cuộc, khán giả, người bán — mỗi vai kể khác nhau.",
-            "Lời đồn và clip ẩn danh thường thiếu tên người chịu trách nhiệm khi sai."
+            "Trong chuyện của Mai, nguồn chính thống có người ký, ngày.",
+            "Vì vậy chuyên gia ≠ người nổi tiếng ngoài ngành.",
+            "URL/domain kiểm trang giả.",
+            "Người trong cuộc có thể thiên vị nhưng có thông tin đầu tiên. Em mang đi: Tin quan trọng cần nguồn có thể kiểm và chịu trách nhiệm."
           ],
           "examples": [
-            "Shop đánh giá 5 sao sản phẩm của chính mình.",
-            "Bạn kể chuyện trường không nhớ ai là nguồn.",
-            "Bác sĩ nói về vắc-xin vs blogger không chuyên."
+            "Trang .edu.vn trường.",
+            "Bác sĩ nhiệm vụ y tế.",
+            "Fanpage không tick xanh giả."
           ],
           "watchOut": [
-            "Ẩn danh mạng không có nghĩa đáng tin hơn.",
-            "Nhiều người chia sẻ không chứng minh đúng."
+            "Hay tin vì giọng hùng biện.",
+            "Hay bỏ qua domain."
           ],
           "practice": [
             {
@@ -169,10 +170,10 @@
               "id": "p-2-or",
               "prompt": "Xếp các ý giải thích theo thứ tự giúp hiểu bài hơn (từ nền → áp dụng):",
               "items": [
-                "Nguồn là người hoặc tổ chức tạo và đăng thông tin lên mạng, báo hoặc truyền miệng.",
-                "Lợi ích: hỏi người nói được gì khi em tin và làm theo — mua hàng, share, hoặc sợ hãi.",
-                "Vai trò: chuyên gia, người trong cuộc, khán giả, người bán — mỗi vai kể khác nhau.",
-                "Lời đồn và clip ẩn danh thường thiếu tên người chịu trách nhiệm khi sai."
+                "Trong chuyện của Mai, nguồn chính thống có người ký, ngày.",
+                "Vì vậy chuyên gia ≠ người nổi tiếng ngoài ngành.",
+                "URL/domain kiểm trang giả.",
+                "Người trong cuộc có thể thiên vị nhưng có thông tin đầu tiên. Em mang đi: Tin quan trọng cần nguồn có thể kiểm và chịu trách nhiệm."
               ],
               "correctOrder": [
                 0,
@@ -198,37 +199,37 @@
               "feedbackWrong": "Thu hẹp phạm vi rồi làm."
             }
           ],
-          "idea": "Biết ai nói giúp em đặt mức tin phù hợp.",
-          "tryToday": "Một clip hoặc tin em thấy: ghi ai đăng và họ có thể thiên vị không.",
+          "idea": "Tin quan trọng cần nguồn có thể kiểm và chịu trách nhiệm.",
+          "tryToday": "So một tin mạng với thông báo trường (hoặc báo địa phương).",
           "cards": [
             {
               "id": "c1",
               "front": "Nguồn",
-              "back": "Ai tạo hoặc đăng thông tin.",
+              "back": "Ai tạo hoặc đăng thông tin. Dùng khi em đọc tin, xem clip hoặc nghe bạn kể.",
               "hint": "Shop kẹo"
             },
             {
               "id": "c2",
               "front": "Thiên vị",
-              "back": "Lợi ích làm lệch cách kể.",
+              "back": "Lợi ích làm lệch cách kể. Dùng khi em hỏi người nói được lợi gì.",
               "hint": "Muốn em mua"
             },
             {
               "id": "c3",
               "front": "Vai trò",
-              "back": "Quan hệ với chủ đề.",
+              "back": "Quan hệ với chủ đề. Dùng khi em so hai người kể cùng chuyện.",
               "hint": "Thầy, shop, bạn"
             },
             {
               "id": "c4",
               "front": "Ẩn danh",
-              "back": "Không rõ ai chịu trách nhiệm.",
+              "back": "Không rõ ai chịu trách nhiệm. Dùng khi không thấy tên người đăng.",
               "hint": "Group chat"
             },
             {
               "id": "c5",
               "front": "Chuyên gia",
-              "back": "Có đào tạo hoặc kinh nghiệm liên quan.",
+              "back": "Có đào tạo hoặc kinh nghiệm liên quan. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Bác sĩ"
             }
           ],
@@ -292,24 +293,22 @@
           ]
         },
         "3": {
-          "hook": "Cùng một chuyện, người bán và người mua kể khác nhau — hỏi ai đang nói. — còn góc nhìn nào khác?",
-          "story": "Trên mạng có clip: 'Ăn kẹo này thông minh hơn'. Mai đọc mô tả: do shop kẹo đăng, có link mua. Mẹ hỏi: người nói có lợi gì nếu em tin — Mai nghĩ về quảng cáo. Bài báo trường: phụ huynh kể, thầy cô bổ sung số liệu — Mai so hai giọng. Cô dạy: nguồn là ai, họ là chuyên gia, người liên quan, hay troll? Mai lập thẻ: Tên | Vai trò | Có thể thiên vị không. Bạn chuyện phiếm: 'Nghe nói thầy sẽ đổi giờ học' — Mai hỏi bạn nghe từ ai. Hóa ra thầy chưa hề nói — bạn nhầm group chat cũ. Mai học: xác nhận nguồn gốc trước khi lan truyền. Chiều Mai thấy clip tương tự ở group phụ huynh — mẹ bảo so với thông báo trường, không tin một chiều. Lớp tổng kết: trước khi share, viết một dòng ai đăng và họ có thể được lợi gì. Tối Mai viết: ai nói và vì sao họ nói là hai câu hỏi đầu tiên mỗi khi đọc tin. Sau đó cả nhóm ghi lại giới hạn của kết luận: “Biết ai nói giúp em đặt mức tin phù hợp.”. Họ so hai cách giải thích khác nhau trước khi chốt. Cuối cùng họ hỏi: còn dữ kiện nào làm lung lay kết luận này không?",
+          "hook": "Debate lớp: trách nhiệm người đăng vs người share trong pháp lý và đạo đức. Em còn thắc mắc gì sau khi nghe nhiều phía?",
+          "story": "Xem case giả: tin sai gây hoảng trường học (hư cấu). Nhóm A bảo người share vô tội; nhóm B nói share có trách nhiệm một phần. Cô dẫn: luật phức tạp — đạo đức: không forward thiếu nguồn.\n\nMai phân tích chuỗi: đăng → share → share — nguồn gốc mờ. Giải pháp cộng đồng: quy tắc nhóm 'ghi nguồn hoặc không post'. So sánh báo chí: tên phóng viên, ban biên tập.\n\nWorkshop viết email hỏi trường thay vì post giận. Kết: quyền nói đi kèm ghi nguồn. Mai làm moderator tranh luận — hỏi 'ai chịu trách nhiệm nếu sai'.\n\nLớp cam kết một quy tắc group lớp.",
           "explain": [
-            "Nguồn là người hoặc tổ chức tạo và đăng thông tin lên mạng, báo hoặc truyền miệng.",
-            "Lợi ích: hỏi người nói được gì khi em tin và làm theo — mua hàng, share, hoặc sợ hãi.",
-            "Vai trò: chuyên gia, người trong cuộc, khán giả, người bán — mỗi vai kể khác nhau.",
-            "Lời đồn và clip ẩn danh thường thiếu tên người chịu trách nhiệm khi sai.",
-            "Phân biệt sự thật kiểm được, ví dụ minh họa và ý kiến cá nhân.",
-            "Nói rõ mức chắc của kết luận khi bằng chứng còn hẹp."
+            "Trong chuyện của Mai, share lan truyền trách nhiệm đạo đức.",
+            "Vì vậy chuỗi tin làm mờ nguồn gốc.",
+            "Quy tắc nhóm giảm đồn. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "Báo chí chuyên nghiệp có byline. Em mang đi: Hỏi ai nói gồm cả ai share và ai chịu trách nhiệm khi sai."
           ],
           "examples": [
-            "Shop đánh giá 5 sao sản phẩm của chính mình.",
-            "Bạn kể chuyện trường không nhớ ai là nguồn.",
-            "Bác sĩ nói về vắc-xin vs blogger không chuyên."
+            "Rule Discord ghi nguồn.",
+            "Email thầy thay post.",
+            "Community note (khái niệm)."
           ],
           "watchOut": [
-            "Ẩn danh mạng không có nghĩa đáng tin hơn.",
-            "Nhiều người chia sẻ không chứng minh đúng."
+            "Hay đổ lỗi hoàn toàn cho người đầu.",
+            "Hay nghĩ share nhỏ vô hại."
           ],
           "practice": [
             {
@@ -323,10 +322,11 @@
                 "Ẩn danh"
               ],
               "right": [
-                "Lợi ích làm lệch cách kể.",
-                "Quan hệ với chủ đề.",
-                "Không rõ ai chịu trách nhiệm.",
-                "Ai tạo hoặc đăng thông tin."
+                "Ai tạo hoặc đăng thông tin",
+                "Lợi ích làm lệch cách kể",
+                "Quan hệ với chủ đề",
+                "Không rõ ai chịu trách nhiệm",
+                "Có đào tạo hoặc kinh nghiệm liên quan"
               ],
               "pairs": [
                 3,
@@ -352,37 +352,37 @@
               "feedbackWrong": "Đừng phóng đại."
             }
           ],
-          "idea": "Biết ai nói giúp em đặt mức tin phù hợp.",
-          "tryToday": "Một clip hoặc tin em thấy: ghi ai đăng và họ có thể thiên vị không.",
+          "idea": "Hỏi ai nói gồm cả ai share và ai chịu trách nhiệm khi sai.",
+          "tryToday": "Đề xuất một quy tắc nguồn cho group lớp (3 dòng).",
           "cards": [
             {
               "id": "c1",
               "front": "Nguồn",
-              "back": "Ai tạo hoặc đăng thông tin.",
+              "back": "Ai tạo hoặc đăng thông tin. Dùng khi em đọc tin, xem clip hoặc nghe bạn kể.",
               "hint": "Shop kẹo"
             },
             {
               "id": "c2",
               "front": "Thiên vị",
-              "back": "Lợi ích làm lệch cách kể.",
+              "back": "Lợi ích làm lệch cách kể. Dùng khi em hỏi người nói được lợi gì.",
               "hint": "Muốn em mua"
             },
             {
               "id": "c3",
               "front": "Vai trò",
-              "back": "Quan hệ với chủ đề.",
+              "back": "Quan hệ với chủ đề. Dùng khi em so hai người kể cùng chuyện.",
               "hint": "Thầy, shop, bạn"
             },
             {
               "id": "c4",
               "front": "Ẩn danh",
-              "back": "Không rõ ai chịu trách nhiệm.",
+              "back": "Không rõ ai chịu trách nhiệm. Dùng khi không thấy tên người đăng.",
               "hint": "Group chat"
             },
             {
               "id": "c5",
               "front": "Chuyên gia",
-              "back": "Có đào tạo hoặc kinh nghiệm liên quan.",
+              "back": "Có đào tạo hoặc kinh nghiệm liên quan. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Bác sĩ"
             }
           ],
@@ -469,21 +469,22 @@
       "durationMin": 9,
       "byLevel": {
         "1": {
-          "hook": "Kết luận cần chứng cứ — không chỉ vì 'chị nói thế' hoặc 'em cảm thấy vậy'.",
-          "story": "Nhóm tranh: trường mình to nhất quận — không ai mang số đo. Cô đưa bảng diện tích từ sở — có nguồn, ngày cập nhật. Minh học loại chứng cứ: số liệu, ảnh có ngữ cảnh, trích dẫn rõ trang. Một post: ảnh sư tử ở phố — comment bảo Photoshop; cần tìm nguồn ảnh. Minh luyện câu: 'Em tin vì…' phải có ít nhất một chứng cứ kiểm được. Bài khoa học: giả thuyết + thí nghiệm lặp — không phải một lần may mắn. Ở nhà tranh TV ai được cầm: bố đề nghị mỗi người đưa một lý do có ví dụ.",
+          "hook": "Tranh 'trường to nhất quận' — cô đưa bảng diện tích có nguồn.",
+          "story": "Nhóm tranh miệng không ai mang số. Cô chiếu bảng diện tích từ sở, có ngày.\n\nMinh học: số liệu, ảnh có ngữ cảnh, trích trang sách. Ảnh sư tử ở phố — cần tìm nguồn ảnh.\n\nMinh luyện: 'Em tin vì… ' phải có chứng cứ kiểm được.\n\nNhà tranh TV — mỗi người một lý do có ví dụ cụ thể. Cô kết: chứng yếu thì nói 'chưa chắc'.\n\nMinh sticker vở: Chứng cứ? Nguồn?\n\nNgày?",
           "explain": [
-            "Bằng chứng là thông tin cụ thể giúp em tin hoặc nghi ngờ một ý kiến một cách có lý do.",
-            "Chứng cứ mạnh có nguồn rõ, ngày tháng và người khác có thể kiểm lại được.",
-            "Ảnh và clip trên mạng cần ngữ cảnh đầy đủ — dễ bị cắt ghép để gây hiểu nhầm.",
-            "Cảm giác, đồn đại hay 'chị nói thế' không thay được bằng chứng có thể kiểm."
+            "Trong chuyện của Minh, bằng chứng: dữ kiện hỗ trợ ý.",
+            "Vì vậy mạnh khi nguồn rõ, kiểm lại được.",
+            "Ảnh/clip cần ngữ cảnh. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "Cảm giác không thay chứng cứ. Em mang đi: Hỏi bằng chứng trước khi tin mạnh."
           ],
           "examples": [
-            "Số học sinh từ website trường.",
-            "Ảnh hóa đơn khi tranh ai trả tiền."
+            "Số HS từ web trường.",
+            "Hóa đơn tranh ai trả.",
+            "Trích sách kèm trang."
           ],
           "watchOut": [
-            "Ảnh đẹp không chứng minh chuyện đúng.",
-            "Số '99%' không rõ khảo sát ai — yếu."
+            "Ảnh đẹp không = đúng.",
+            "99% không rõ khảo sát — yếu."
           ],
           "practice": [
             {
@@ -509,31 +510,31 @@
               "feedbackWrong": "Hãy giữ ý mang đi và thử hôm nay."
             }
           ],
-          "idea": "Hỏi 'bằng chứng là gì' trước khi tin mạnh.",
-          "tryToday": "Một ý em tin hôm nay — viết một chứng cứ có thể kiểm.",
+          "idea": "Hỏi bằng chứng trước khi tin mạnh.",
+          "tryToday": "Nhà hoặc lớp: một ý em tin — viết một chứng cứ kiểm được trong 10 phút.",
           "cards": [
             {
               "id": "c1",
               "front": "Bằng chứng",
-              "back": "Dữ kiện hỗ trợ ý.",
+              "back": "Dữ kiện hỗ trợ ý. Dùng khi em muốn tin mạnh một ý.",
               "hint": "Bảng diện tích"
             },
             {
               "id": "c2",
               "front": "Nguồn",
-              "back": "Nơi lấy chứng cứ.",
+              "back": "Nơi lấy chứng cứ. Dùng khi em đọc tin, xem clip hoặc nghe bạn kể.",
               "hint": "Website sở"
             },
             {
               "id": "c3",
               "front": "Ngữ cảnh",
-              "back": "Hoàn cảnh quanh ảnh/số liệu.",
+              "back": "Hoàn cảnh ảnh/số. Dùng khi em thấy ảnh hoặc clip lạ.",
               "hint": "Ảnh ghép"
             },
             {
               "id": "c4",
               "front": "Kiểm được",
-              "back": "Người khác có thể xác minh.",
+              "back": "Người khác có thể xác minh. Dùng khi em cần chứng người khác xem lại được.",
               "hint": "Hóa đơn, trang sách"
             }
           ],
@@ -597,22 +598,22 @@
           ]
         },
         "2": {
-          "hook": "Kết luận cần chứng cứ — không chỉ vì 'chị nói thế' hoặc 'em cảm thấy vậy'.",
-          "story": "Nhóm tranh: trường mình to nhất quận — không ai mang số đo. Cô đưa bảng diện tích từ sở — có nguồn, ngày cập nhật. Minh học loại chứng cứ: số liệu, ảnh có ngữ cảnh, trích dẫn rõ trang. Một post: ảnh sư tử ở phố — comment bảo Photoshop; cần tìm nguồn ảnh. Minh luyện câu: 'Em tin vì…' phải có ít nhất một chứng cứ kiểm được. Bài khoa học: giả thuyết + thí nghiệm lặp — không phải một lần may mắn. Ở nhà tranh TV ai được cầm: bố đề nghị mỗi người đưa một lý do có ví dụ. Minh đưa: tuần trước em quên tắt nên mất episode — có sự kiện cụ thể. Cô kết: chứng cứ yếu thì nói 'chưa chắc', không khẳng định to. Minh sticker vào vở: Chứng cứ? Nguồn? Ngày? Ở nhà Minh giúp em kiểm bài quiz online — đối chiếu đáp án với sách, không tin màn hình một mình.",
+          "hook": "Minh phân loại chứng cứ: sơ cấp, thứ cấp, phản biện. — thêm tình huống lớp hoặc nhà.",
+          "story": "Bài đọc: nhật ký sơ cấp vs bài tổng hợp thứ cấp. Minh so tin mưa lịch sử: đo mưa trạm vs post copy không ngày. Thí nghiệm khoa học: lặp lại được mạnh hơn một lần may.\n\nDebate: một khảo sát 50 người đủ không cho cả thành phố? Minh vẽ thang tin: chắc / có vẻ / chưa chắc / không tin. So hai bài báo cùng sự kiện — ngày giờ có khớp?\n\nCô nhắc hai việc cùng tăng ≠ một việc làm việc kia qua ví dụ kem và cướp biển (hài hước). Nhóm sửa poster '100% học sinh thích' thành '50 bạn lớp 5A'. Minh hiểu phạm vi chứng cứ quan trọng như chất.\n\nCuối giờ tự kiểm quiz online bằng sách.",
           "explain": [
-            "Bằng chứng là thông tin cụ thể giúp em tin hoặc nghi ngờ một ý kiến một cách có lý do.",
-            "Chứng cứ mạnh có nguồn rõ, ngày tháng và người khác có thể kiểm lại được.",
-            "Ảnh và clip trên mạng cần ngữ cảnh đầy đủ — dễ bị cắt ghép để gây hiểu nhầm.",
-            "Cảm giác, đồn đại hay 'chị nói thế' không thay được bằng chứng có thể kiểm."
+            "Trong chuyện của Minh, sơ cấp: gần sự kiện; thứ cấp: tổng hợp.",
+            "Vì vậy mẫu nhỏ không suy ra cả nước.",
+            "Lặp thí nghiệm tăng tin. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "Thang mức chắc giúp nói chính xác. Em mang đi: Chứng cứ có phạm vi — đừng phóng to quá mức."
           ],
           "examples": [
-            "Số học sinh từ website trường.",
-            "Ảnh hóa đơn khi tranh ai trả tiền.",
-            "Trích dẫn sách kèm trang."
+            "Đo nhiệt sân trường vs nhóm bạn.",
+            "Meta-analysis (khái niệm lớp trên).",
+            "Đối chiếu ngày hai báo."
           ],
           "watchOut": [
-            "Ảnh đẹp không chứng minh chuyện đúng.",
-            "Số '99%' không rõ khảo sát ai — yếu."
+            "Hay khái quát từ một story.",
+            "Hay nhầm tương quan = nhân quả."
           ],
           "practice": [
             {
@@ -620,10 +621,10 @@
               "id": "p-2-or",
               "prompt": "Xếp các ý giải thích theo thứ tự giúp hiểu bài hơn (từ nền → áp dụng):",
               "items": [
-                "Bằng chứng là thông tin cụ thể giúp em tin hoặc nghi ngờ một ý kiến một cách có lý do.",
-                "Chứng cứ mạnh có nguồn rõ, ngày tháng và người khác có thể kiểm lại được.",
-                "Ảnh và clip trên mạng cần ngữ cảnh đầy đủ — dễ bị cắt ghép để gây hiểu nhầm.",
-                "Cảm giác, đồn đại hay 'chị nói thế' không thay được bằng chứng có thể kiểm."
+                "Trong chuyện của Minh, sơ cấp: gần sự kiện; thứ cấp: tổng hợp.",
+                "Vì vậy mẫu nhỏ không suy ra cả nước.",
+                "Lặp thí nghiệm tăng tin. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+                "Thang mức chắc giúp nói chính xác. Em mang đi: Chứng cứ có phạm vi — đừng phóng to quá mức."
               ],
               "correctOrder": [
                 0,
@@ -649,37 +650,37 @@
               "feedbackWrong": "Thu hẹp phạm vi rồi làm."
             }
           ],
-          "idea": "Hỏi 'bằng chứng là gì' trước khi tin mạnh.",
-          "tryToday": "Một ý em tin hôm nay — viết một chứng cứ có thể kiểm.",
+          "idea": "Chứng cứ có phạm vi — đừng phóng to quá mức.",
+          "tryToday": "Gắn nhãn chắc/chưa chắc cho một headline tuần này.",
           "cards": [
             {
               "id": "c1",
               "front": "Bằng chứng",
-              "back": "Dữ kiện hỗ trợ ý.",
+              "back": "Dữ kiện hỗ trợ ý. Dùng khi em muốn tin mạnh một ý.",
               "hint": "Bảng diện tích"
             },
             {
               "id": "c2",
               "front": "Nguồn",
-              "back": "Nơi lấy chứng cứ.",
+              "back": "Nơi lấy chứng cứ. Dùng khi em đọc tin, xem clip hoặc nghe bạn kể.",
               "hint": "Website sở"
             },
             {
               "id": "c3",
               "front": "Ngữ cảnh",
-              "back": "Hoàn cảnh quanh ảnh/số liệu.",
+              "back": "Hoàn cảnh quanh ảnh/số liệu. Dùng khi em thấy ảnh hoặc clip lạ.",
               "hint": "Ảnh ghép"
             },
             {
               "id": "c4",
               "front": "Kiểm được",
-              "back": "Người khác có thể xác minh.",
+              "back": "Người khác có thể xác minh. Dùng khi em cần chứng người khác xem lại được.",
               "hint": "Hóa đơn, trang sách"
             },
             {
               "id": "c5",
               "front": "Chứng cứ yếu",
-              "back": "Nghe nói, cảm giác.",
+              "back": "Nghe nói, cảm giác. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "'Chị nói'"
             }
           ],
@@ -743,24 +744,22 @@
           ]
         },
         "3": {
-          "hook": "Kết luận cần chứng cứ — không chỉ vì 'chị nói thế' hoặc 'em cảm thấy vậy'. — còn góc nhìn nào khác?",
-          "story": "Nhóm tranh: trường mình to nhất quận — không ai mang số đo. Cô đưa bảng diện tích từ sở — có nguồn, ngày cập nhật. Minh học loại chứng cứ: số liệu, ảnh có ngữ cảnh, trích dẫn rõ trang. Một post: ảnh sư tử ở phố — comment bảo Photoshop; cần tìm nguồn ảnh. Minh luyện câu: 'Em tin vì…' phải có ít nhất một chứng cứ kiểm được. Bài khoa học: giả thuyết + thí nghiệm lặp — không phải một lần may mắn. Ở nhà tranh TV ai được cầm: bố đề nghị mỗi người đưa một lý do có ví dụ. Minh đưa: tuần trước em quên tắt nên mất episode — có sự kiện cụ thể. Cô kết: chứng cứ yếu thì nói 'chưa chắc', không khẳng định to. Minh sticker vào vở: Chứng cứ? Nguồn? Ngày? Ở nhà Minh giúp em kiểm bài quiz online — đối chiếu đáp án với sách, không tin màn hình một mình. Sau đó cả nhóm ghi lại giới hạn của kết luận: “Hỏi 'bằng chứng là gì' trước khi tin mạnh.”. Họ so hai cách giải thích khác nhau trước khi chốt. Cuối cùng họ hỏi: còn dữ kiện nào làm lung lay kết luận này không?",
+          "hook": "Mock trial nhỏ: bên A/B đưa chứng cứ — trọng tài chấm mức tin. Em còn thắc mắc gì sau khi nghe nhiều phía?",
+          "story": "Case giả: 'ăn sáng bỏ ngọt giúp điểm cao hơn'. A đưa story 3 bạn; B đưa nghiên cứu lớp với mẫu, phương pháp. Trọng tài (cô) hỏi bias, cỡ mẫu, biến nhiễu.\n\nMinh làm luật sư B: chỉ ra thiếu đối chứng. Học thuật ngữ: bạn trong nghề đọc và góp ý (khái niệm) — bài được bạn duyệt. Kết: không phủ nhận story, nhưng không policy từ story.\n\nLiên hệ policy trường cần số liệu, không chỉ vui. Reflection: khi nào chuyện riêng một vài người đủ cho quyết định cá nhân? Minh viết paragraph phân biệt chuyện riêng một vài người vs study.\n\nLớp hiểu evidence-based không lạnh — chỉ cẩn thận.",
           "explain": [
-            "Bằng chứng là thông tin cụ thể giúp em tin hoặc nghi ngờ một ý kiến một cách có lý do.",
-            "Chứng cứ mạnh có nguồn rõ, ngày tháng và người khác có thể kiểm lại được.",
-            "Ảnh và clip trên mạng cần ngữ cảnh đầy đủ — dễ bị cắt ghép để gây hiểu nhầm.",
-            "Cảm giác, đồn đại hay 'chị nói thế' không thay được bằng chứng có thể kiểm.",
-            "Phân biệt sự thật kiểm được, ví dụ minh họa và ý kiến cá nhân.",
-            "Nói rõ mức chắc của kết luận khi bằng chứng còn hẹp."
+            "Trong chuyện của Minh, chuyện riêng một vài người ≠ nghiên cứu có mẫu.",
+            "Vì vậy bạn trong nghề đọc và góp ý tăng tin (không tuyệt đối).",
+            "Đối chứng/nhóm kiểm trong thiết kế.",
+            "Chính sách cần chứng mạnh hơn đời sống cá nhân. Em mang đi: Mức chứng cần xứng tầm quyết định."
           ],
           "examples": [
-            "Số học sinh từ website trường.",
-            "Ảnh hóa đơn khi tranh ai trả tiền.",
-            "Trích dẫn sách kèm trang."
+            "Một bạn khỏe ≠ mọi người.",
+            "Thử nghiệm có nhóm đối chứng.",
+            "Báo cáo có phương pháp."
           ],
           "watchOut": [
-            "Ảnh đẹp không chứng minh chuyện đúng.",
-            "Số '99%' không rõ khảo sát ai — yếu."
+            "Hay policy từ một story viral.",
+            "Hay bác bỏ story hoàn toàn."
           ],
           "practice": [
             {
@@ -774,10 +773,11 @@
                 "Kiểm được"
               ],
               "right": [
-                "Nơi lấy chứng cứ.",
-                "Hoàn cảnh quanh ảnh/số liệu.",
-                "Người khác có thể xác minh.",
-                "Dữ kiện hỗ trợ ý."
+                "Dữ kiện hỗ trợ ý",
+                "Nơi lấy chứng cứ",
+                "Hoàn cảnh quanh ảnh/số liệu",
+                "Người khác có thể xác minh",
+                "Nghe nói, cảm giác"
               ],
               "pairs": [
                 3,
@@ -803,37 +803,37 @@
               "feedbackWrong": "Đừng phóng đại."
             }
           ],
-          "idea": "Hỏi 'bằng chứng là gì' trước khi tin mạnh.",
-          "tryToday": "Một ý em tin hôm nay — viết một chứng cứ có thể kiểm.",
+          "idea": "Mức chứng cần xứng tầm quyết định.",
+          "tryToday": "Phân biệt chuyện riêng một vài người vs study trong một tin sức khỏe em thấy.",
           "cards": [
             {
               "id": "c1",
               "front": "Bằng chứng",
-              "back": "Dữ kiện hỗ trợ ý.",
+              "back": "Dữ kiện hỗ trợ ý. Dùng khi em muốn tin mạnh một ý.",
               "hint": "Bảng diện tích"
             },
             {
               "id": "c2",
               "front": "Nguồn",
-              "back": "Nơi lấy chứng cứ.",
+              "back": "Nơi lấy chứng cứ. Dùng khi em đọc tin, xem clip hoặc nghe bạn kể.",
               "hint": "Website sở"
             },
             {
               "id": "c3",
               "front": "Ngữ cảnh",
-              "back": "Hoàn cảnh quanh ảnh/số liệu.",
+              "back": "Hoàn cảnh quanh ảnh/số liệu. Dùng khi em thấy ảnh hoặc clip lạ.",
               "hint": "Ảnh ghép"
             },
             {
               "id": "c4",
               "front": "Kiểm được",
-              "back": "Người khác có thể xác minh.",
+              "back": "Người khác có thể xác minh. Dùng khi em cần chứng người khác xem lại được.",
               "hint": "Hóa đơn, trang sách"
             },
             {
               "id": "c5",
               "front": "Chứng cứ yếu",
-              "back": "Nghe nói, cảm giác.",
+              "back": "Nghe nói, cảm giác. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "'Chị nói'"
             }
           ],
@@ -915,26 +915,27 @@
     {
       "id": "tin-don",
       "title": "Tin đồn",
-      "goal": "Chậm một nhịp trước khi share — đó là vaccine tin đồn.",
+      "goal": "Chậm một nhịp trước khi share — vaccine tin đồn.",
       "difficulty": 1,
       "durationMin": 10,
       "byLevel": {
         "1": {
-          "hook": "Tin 'nghe nói' chạy nhanh hơn đi bộ — thường vì thiếu kiểm, không vì hay hơn sự thật.",
-          "story": "Group lớp: 'Nghe nói mai nghỉ vì bão' — chưa có thông báo chính thức. Ly hỏi thầy chủ nhiệm — thầy nói chưa có quyết định, đừng loan tin. Một bạn đăng story — Ly nhắn nhờ ghi 'chưa xác nhận'. Cô kể: tin đồn là thông tin lan truyền khi chưa chắc đúng. Ly nhận ra tin đồn hay gây hoảng: nghỉ học, đổi giá, 'ai đó bị phạt'. Kỹ năng: dừng một nhịp, tìm thông báo trường/phụ huynh/thời tiết chính thống. Ly sửa quy tắc nhóm: không forward tin thiếu nguồn.",
+          "hook": "Group 'mai nghỉ vì bão' chưa có thông báo — Ly hỏi thầy.",
+          "story": "Tin trong group lớp: nghe nói nghỉ bão. Ly hỏi thầy chủ nhiệm — chưa quyết, đừng loan.\n\nBạn định đăng story — Ly nhắn ghi 'chưa xác nhận'. Cô: tin đồn lan khi chưa chắc đúng.\n\nTin đồn hay gây hoảng: nghỉ học, phạt, giá. Kỹ năng: dừng, tìm trường/phụ huynh/thời tiết chính thống.\n\nLy xin lỗi vì đã react panic trước. Cuối tuần kể nhà: đợi email tránh xếp hàng vô ích.",
           "explain": [
-            "Tin đồn là thông tin lan nhanh khắp group khi chưa ai kiểm xem có đúng hay không.",
-            "Cảm giác vội vàng 'share kẻo muộn' thường nuôi tin đồn hơn là giúp mọi người biết sự thật.",
-            "Kênh chính thống: website trường, thầy cô, phụ huynh được mời, báo địa phương uy tín.",
-            "Phá đồn: hỏi rõ nguồn, nhắn 'chưa xác nhận', hoặc đính chính thông tin đúng khi đã kiểm."
+            "Trong chuyện của Ly, tin đồn: lan nhanh khi chưa kiểm.",
+            "Vì vậy panic share nuôi đồn. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "Kênh chính thống: trường, cơ quan.",
+            "Phá đồn: hỏi, 'chưa xác nhận', đính chính. Em mang đi: Chậm một nhịp trước share."
           ],
           "examples": [
-            "Đồn hết slot game miễn phí.",
-            "Đồn thầy đổi giờ không có email."
+            "Đồn hết slot game.",
+            "Đồn đổi giờ không email.",
+            "Chain forward 10 người."
           ],
           "watchOut": [
-            "Panic share làm người khác lo không cần thiết.",
-            "Emoji hoảng không thay bằng chứng."
+            "Panic share.",
+            "Emoji hoảng thay chứng cứ."
           ],
           "practice": [
             {
@@ -960,31 +961,31 @@
               "feedbackWrong": "Hãy giữ ý mang đi và thử hôm nay."
             }
           ],
-          "idea": "Chậm một nhịp trước khi share — đó là vaccine tin đồn.",
-          "tryToday": "Một tin group hôm nay: đã có nguồn chính thức chưa?",
+          "idea": "Chậm một nhịp trước share.",
+          "tryToday": "Xem group lớp: một tin chưa có thông báo trường — ghi “chưa xác nhận” hoặc hỏi thầy; xong khi biết nguồn chính thức.",
           "cards": [
             {
               "id": "c1",
               "front": "Tin đồn",
-              "back": "Thông tin lan khi chưa chắc.",
+              "back": "Lan khi chưa chắc. Dùng khi tin lan nhanh mà chưa có trường xác nhận.",
               "hint": "Nghe nói nghỉ bão"
             },
             {
               "id": "c2",
               "front": "Chính thống",
-              "back": "Từ trường/cơ quan có trách nhiệm.",
+              "back": "Trường/cơ quan. Dùng khi cần tin từ trường hoặc cơ quan.",
               "hint": "Thầy chủ nhiệm"
             },
             {
               "id": "c3",
               "front": "Chuyển tiếp",
-              "back": "Gửi tin sang group khác không kiểm.",
+              "back": "Gửi tin sang group khác không kiểm. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Group chat"
             },
             {
               "id": "c4",
               "front": "Hoảng loạn",
-              "back": "Sợ vội làm share tin chưa rõ.",
+              "back": "Sợ vội làm share tin chưa rõ. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "React story"
             }
           ],
@@ -1048,22 +1049,22 @@
           ]
         },
         "2": {
-          "hook": "Tin 'nghe nói' chạy nhanh hơn đi bộ — thường vì thiếu kiểm, không vì hay hơn sự thật.",
-          "story": "Group lớp: 'Nghe nói mai nghỉ vì bão' — chưa có thông báo chính thức. Ly hỏi thầy chủ nhiệm — thầy nói chưa có quyết định, đừng loan tin. Một bạn đăng story — Ly nhắn nhờ ghi 'chưa xác nhận'. Cô kể: tin đồn là thông tin lan truyền khi chưa chắc đúng. Ly nhận ra tin đồn hay gây hoảng: nghỉ học, đổi giá, 'ai đó bị phạt'. Kỹ năng: dừng một nhịp, tìm thông báo trường/phụ huynh/thời tiết chính thống. Ly sửa quy tắc nhóm: không forward tin thiếu nguồn. Một đồn sai về bạn bị cô phạt — bạn buồn vì tin lan nhanh. Ly xin lỗi vì đã react panic trước khi kiểm. Ly viết: tin đồn = nhanh + mù nguồn; cách chữa = hỏi và chờ xác nhận. Cuối tuần Ly kể nhà: lần group báo sai lịch học, nhờ đợi email trường mà cả lớp không xếp hàng vô ích sáng sớm.",
+          "hook": "Ly làm 'officer' group — tag #chuaxacnhan và link trường.",
+          "story": "Sau incident bão, lớp bầu người nhắc nguồn. Ly gắn tag khi forward không chắc. So sánh tin đồn vs tin sai (có thể cố ý) cố ý (khái niệm nhẹ).\n\nWorkshop phân biệt chưa kịp kiểm vs cố tình sai. Liên hệ ảnh hoặc giọng giả audio giả thầy (cảnh báo không hoảng). Quy trình: pause → official → correct.\n\nMột đồn sai bạn bị phạt — xin lỗi công khai trong group. Cô mời phụ huynh vào buổi digital literacy. Ly viết SOP 5 bước cho group lớp.\n\nÍt tin vô ích sáng sớm hơn.",
           "explain": [
-            "Tin đồn là thông tin lan nhanh khắp group khi chưa ai kiểm xem có đúng hay không.",
-            "Cảm giác vội vàng 'share kẻo muộn' thường nuôi tin đồn hơn là giúp mọi người biết sự thật.",
-            "Kênh chính thống: website trường, thầy cô, phụ huynh được mời, báo địa phương uy tín.",
-            "Phá đồn: hỏi rõ nguồn, nhắn 'chưa xác nhận', hoặc đính chính thông tin đúng khi đã kiểm."
+            "Trong chuyện của Ly, sOP giảm panic. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "Vì vậy tin sai (có thể cố ý) có thể cố ý — vẫn kiểm giống nhau trước.",
+            "ảnh hoặc giọng giả: hỏi kênh phụ.",
+            "Sửa sai công khai phục hồi tin cậy. Em mang đi: Cộng đồng có quy trình — đồn ít chỗ sống."
           ],
           "examples": [
-            "Đồn hết slot game miễn phí.",
-            "Đồn thầy đổi giờ không có email.",
-            "Tin nhắn chain 'forward 10 người'."
+            "Tag #chuaxacnhan.",
+            "Pin link website trường.",
+            "SOP 5 bước."
           ],
           "watchOut": [
-            "Panic share làm người khác lo không cần thiết.",
-            "Emoji hoảng không thay bằng chứng."
+            "Hay officer quyền lực bắt nạt.",
+            "Hay không sửa khi mình share sai."
           ],
           "practice": [
             {
@@ -1071,10 +1072,10 @@
               "id": "p-2-or",
               "prompt": "Xếp các ý giải thích theo thứ tự giúp hiểu bài hơn (từ nền → áp dụng):",
               "items": [
-                "Tin đồn là thông tin lan nhanh khắp group khi chưa ai kiểm xem có đúng hay không.",
-                "Cảm giác vội vàng 'share kẻo muộn' thường nuôi tin đồn hơn là giúp mọi người biết sự thật.",
-                "Kênh chính thống: website trường, thầy cô, phụ huynh được mời, báo địa phương uy tín.",
-                "Phá đồn: hỏi rõ nguồn, nhắn 'chưa xác nhận', hoặc đính chính thông tin đúng khi đã kiểm."
+                "Trong chuyện của Ly, sOP giảm panic. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+                "Vì vậy tin sai (có thể cố ý) có thể cố ý — vẫn kiểm giống nhau trước.",
+                "ảnh hoặc giọng giả: hỏi kênh phụ.",
+                "Sửa sai công khai phục hồi tin cậy. Em mang đi: Cộng đồng có quy trình — đồn ít chỗ sống."
               ],
               "correctOrder": [
                 0,
@@ -1100,37 +1101,37 @@
               "feedbackWrong": "Thu hẹp phạm vi rồi làm."
             }
           ],
-          "idea": "Chậm một nhịp trước khi share — đó là vaccine tin đồn.",
-          "tryToday": "Một tin group hôm nay: đã có nguồn chính thức chưa?",
+          "idea": "Cộng đồng có quy trình — đồn ít chỗ sống.",
+          "tryToday": "Viết 5 bước SOP tin cho group lớp hoặc nhóm bạn.",
           "cards": [
             {
               "id": "c1",
               "front": "Tin đồn",
-              "back": "Thông tin lan khi chưa chắc.",
+              "back": "Thông tin lan khi chưa chắc. Dùng khi tin lan nhanh mà chưa có trường xác nhận.",
               "hint": "Nghe nói nghỉ bão"
             },
             {
               "id": "c2",
               "front": "Chính thống",
-              "back": "Từ trường/cơ quan có trách nhiệm.",
+              "back": "Từ trường/cơ quan có trách nhiệm. Dùng khi cần tin từ trường hoặc cơ quan.",
               "hint": "Thầy chủ nhiệm"
             },
             {
               "id": "c3",
               "front": "Chuyển tiếp",
-              "back": "Gửi tin sang group khác không kiểm.",
+              "back": "Gửi tin sang group khác không kiểm. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Group chat"
             },
             {
               "id": "c4",
               "front": "Hoảng loạn",
-              "back": "Sợ vội làm share tin chưa rõ.",
+              "back": "Sợ vội làm share tin chưa rõ. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "React story"
             },
             {
               "id": "c5",
               "front": "Xác nhận",
-              "back": "Có bước kiểm trước khi tin.",
+              "back": "Có bước kiểm trước khi tin. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Hỏi thầy"
             }
           ],
@@ -1194,24 +1195,22 @@
           ]
         },
         "3": {
-          "hook": "Tin 'nghe nói' chạy nhanh hơn đi bộ — thường vì thiếu kiểm, không vì hay hơn sự thật. — còn góc nhìn nào khác?",
-          "story": "Group lớp: 'Nghe nói mai nghỉ vì bão' — chưa có thông báo chính thức. Ly hỏi thầy chủ nhiệm — thầy nói chưa có quyết định, đừng loan tin. Một bạn đăng story — Ly nhắn nhờ ghi 'chưa xác nhận'. Cô kể: tin đồn là thông tin lan truyền khi chưa chắc đúng. Ly nhận ra tin đồn hay gây hoảng: nghỉ học, đổi giá, 'ai đó bị phạt'. Kỹ năng: dừng một nhịp, tìm thông báo trường/phụ huynh/thời tiết chính thống. Ly sửa quy tắc nhóm: không forward tin thiếu nguồn. Một đồn sai về bạn bị cô phạt — bạn buồn vì tin lan nhanh. Ly xin lỗi vì đã react panic trước khi kiểm. Ly viết: tin đồn = nhanh + mù nguồn; cách chữa = hỏi và chờ xác nhận. Cuối tuần Ly kể nhà: lần group báo sai lịch học, nhờ đợi email trường mà cả lớp không xếp hàng vô ích sáng sớm. Sau đó cả nhóm ghi lại giới hạn của kết luận: “Chậm một nhịp trước khi share — đó là vaccine tin đồn.”. Họ so hai cách giải thích khác nhau trước khi chốt. Cuối cùng họ hỏi: còn dữ kiện nào làm lung lay kết luận này không?",
+          "hook": "Phân tích case study: tin sai lan trong khủng hoảng thật (lịch sử đơn giản). Em còn thắc mắc gì sau khi nghe nhiều phía?",
+          "story": "Cô chiếu timeline bão thật + tin sai lệch lịch sơ tán giả (hư cấu minh họa). Học sinh thấy tin sai làm tắc đường cứu hộ trong story giáo dục. Thảo luận trách nhiệm công dân khi có thảm họa.\n\nKhông đưa tin giả về hướng sơ tán — chỉ chia sẻ từ cơ quan. So cách đối chiếu nguồn mở đơn giản: bản đồ chính thức vs screenshot lạ. Ly viết pledge: khủng hoảng = chỉ forward nguồn chính phủ/địa phương.\n\nMời đại diện phụ huynh kể kinh nghiệm COVID tin đồn (nhẹ). Kết: tốc độ share không bằng độ đúng khi mạng người. Lớp dán pledge lên cửa.\n\nTôn trọng người làm nhiệm vụ cứu hộ.",
           "explain": [
-            "Tin đồn là thông tin lan nhanh khắp group khi chưa ai kiểm xem có đúng hay không.",
-            "Cảm giác vội vàng 'share kẻo muộn' thường nuôi tin đồn hơn là giúp mọi người biết sự thật.",
-            "Kênh chính thống: website trường, thầy cô, phụ huynh được mời, báo địa phương uy tín.",
-            "Phá đồn: hỏi rõ nguồn, nhắn 'chưa xác nhận', hoặc đính chính thông tin đúng khi đã kiểm.",
-            "Phân biệt sự thật kiểm được, ví dụ minh họa và ý kiến cá nhân.",
-            "Nói rõ mức chắc của kết luận khi bằng chứng còn hẹp."
+            "Trong chuyện của Ly, khủng hoảng: tin sai gây hại thật.",
+            "Vì vậy chỉ forward nguồn có thẩm quyền.",
+            "Screenshot không thay bản đồ chính thức.",
+            "Tốc độ ≠ chính xác. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà. Em mang đi: Lúc khủng hoảng, đúng quan trọng hơn nhanh."
           ],
           "examples": [
-            "Đồn hết slot game miễn phí.",
-            "Đồn thầy đổi giờ không có email.",
-            "Tin nhắn chain 'forward 10 người'."
+            "Bản đồ sơ tán chính thức.",
+            "Hotline địa phương.",
+            "Pledge lớp."
           ],
           "watchOut": [
-            "Panic share làm người khác lo không cần thiết.",
-            "Emoji hoảng không thay bằng chứng."
+            "Hay forward vì 'có thể đúng'.",
+            "Hay chế giễu người sợ trong bão."
           ],
           "practice": [
             {
@@ -1225,10 +1224,11 @@
                 "Hoảng loạn"
               ],
               "right": [
-                "Từ trường/cơ quan có trách nhiệm.",
-                "Gửi tin sang group khác không kiểm.",
-                "Sợ vội làm share tin chưa rõ.",
-                "Thông tin lan khi chưa chắc."
+                "Thông tin lan khi chưa chắc",
+                "Từ trường/cơ quan có trách nhiệm",
+                "Gửi tin sang group khác không kiểm",
+                "Sợ vội làm share tin chưa rõ",
+                "Có bước kiểm trước khi tin"
               ],
               "pairs": [
                 3,
@@ -1254,37 +1254,37 @@
               "feedbackWrong": "Đừng phóng đại."
             }
           ],
-          "idea": "Chậm một nhịp trước khi share — đó là vaccine tin đồn.",
-          "tryToday": "Một tin group hôm nay: đã có nguồn chính thức chưa?",
+          "idea": "Lúc khủng hoảng, đúng quan trọng hơn nhanh.",
+          "tryToday": "Viết pledge 3 dòng chỉ share nguồn chính thức khi có cảnh báo.",
           "cards": [
             {
               "id": "c1",
               "front": "Tin đồn",
-              "back": "Thông tin lan khi chưa chắc.",
+              "back": "Thông tin lan khi chưa chắc. Dùng khi tin lan nhanh mà chưa có trường xác nhận.",
               "hint": "Nghe nói nghỉ bão"
             },
             {
               "id": "c2",
               "front": "Chính thống",
-              "back": "Từ trường/cơ quan có trách nhiệm.",
+              "back": "Từ trường/cơ quan có trách nhiệm. Dùng khi cần tin từ trường hoặc cơ quan.",
               "hint": "Thầy chủ nhiệm"
             },
             {
               "id": "c3",
               "front": "Chuyển tiếp",
-              "back": "Gửi tin sang group khác không kiểm.",
+              "back": "Gửi tin sang group khác không kiểm. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Group chat"
             },
             {
               "id": "c4",
               "front": "Hoảng loạn",
-              "back": "Sợ vội làm share tin chưa rõ.",
+              "back": "Sợ vội làm share tin chưa rõ. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "React story"
             },
             {
               "id": "c5",
               "front": "Xác nhận",
-              "back": "Có bước kiểm trước khi tin.",
+              "back": "Có bước kiểm trước khi tin. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Hỏi thầy"
             }
           ],
@@ -1366,26 +1366,27 @@
     {
       "id": "quang-cao-hua-qua",
       "title": "Quảng cáo hứa quá",
-      "goal": "Lời hứa to mà chứng cứ nhỏ — coi là đèn đỏ, không đèn xanh.",
+      "goal": "Nhận hứa to chứng nhỏ — bảng kiểm quảng cáo.",
       "difficulty": 2,
       "durationMin": 11,
       "byLevel": {
         "1": {
-          "hook": "'Học là giỏi ngay' — nếu nghe quá đẹp, hỏi thử bằng chứng và điều kiện.",
-          "story": "App quảng cáo: 'Mười phút mỗi ngày thành thạo tiếng Anh'. Phúc hỏi: mười phút với ai, đo 'thành thạo' thế nào — không thấy trả lời. Cô đưa checklist quảng cáo: hứa gì, bằng chứng, ai kiểm, giá ẩn. Poster khóa học 'đảm bảo vào trường tốt' — không ghi tỷ lệ, không ghi điều kiện học viên. Phúc tìm review độc lập (phụ huynh khóa) thay vì chỉ testimonial trên web. Mẹ dạy: so sánh ít nhất hai nguồn trước khi đăng ký thử. Phúc thử bản free — thấy quảng cáo trong app nhiều hơn học.",
+          "hook": "App '10 phút thành thạo tiếng Anh' — Phúc hỏi đo thế nào.",
+          "story": "Quảng cáo app hứa giỏi nhanh. Phúc không thấy định nghĩa 'thành thạo'.\n\nCô đưa bảng kiểm: hứa gì, bằng chứng, ai kiểm, giá ẩn. Poster khóa 'đảm bảo vào trường' không ghi tỷ lệ.\n\nPhúc tìm review độc lập, không chỉ web nhà. Thử free — trong app quảng cáo nhiều hơn học.\n\nQuyết dùng sách + lớp trước — không trả phí năm. Phúc lưu: hứa lớn cần bằng chứng lớn.",
           "explain": [
-            "Hứa quá là lời quảng cáo hứa kết quả phi thực hoặc không giải thích cách đo được.",
-            "Quảng cáo dùng ảnh đẹp và câu hay — khác với cam kết có số liệu trong hợp đồng thật.",
-            "Tìm review độc lập và điều khoản hoàn tiền.",
-            "Dùng bản thử miễn phí trước — xem trong app có quảng cáo ép nạp hay không."
+            "Trong chuyện của Phúc, hứa quá: kết quả phi thực hoặc không đo.",
+            "Vì vậy lời khen một chiều một chiều trên web bán.",
+            "Thử free + đọc điều khoản.",
+            "So ít nhất hai nguồn. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà. Em mang đi: Hứa to mà chứng nhỏ. đèn đỏ."
           ],
           "examples": [
-            "'Giảm 10 kg tuần đầu' không nói chế độ.",
-            "Game 'free' nhưng cần nạp để qua màn."
+            "Giảm 10kg tuần đầu không nói chế độ.",
+            "Game free cần nạp.",
+            "AI slogan không giải thích."
           ],
           "watchOut": [
-            "Testimonial một chiều trên web nhà bán.",
-            "Chữ nhỏ phí đăng ký lặp."
+            "lời khen một chiều web nhà.",
+            "Chữ nhỏ phí lặp."
           ],
           "practice": [
             {
@@ -1411,31 +1412,31 @@
               "feedbackWrong": "Hãy giữ ý mang đi và thử hôm nay."
             }
           ],
-          "idea": "Lời hứa to mà chứng cứ nhỏ — coi là đèn đỏ, không đèn xanh.",
-          "tryToday": "Đọc một quảng cáo app/game — ghi hứa gì và có bằng chứng không.",
+          "idea": "Hứa to mà chứng nhỏ — đèn đỏ.",
+          "tryToday": "Đọc một quảng cáo app hoặc đồ chơi — ghi lời hứa và có bằng chứng không (5–10 phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Hứa quá",
-              "back": "Kết quả phi thực hoặc mơ hồ.",
+              "back": "Kết quả phi thực. Dùng khi quảng cáo hứa quá đẹp.",
               "hint": "Giỏi ngay 10 phút"
             },
             {
               "id": "c2",
               "front": "Đo lường",
-              "back": "Cách biết đạt hay chưa.",
+              "back": "Biết đạt chưa. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Thành thạo nghĩa là gì"
             },
             {
               "id": "c3",
-              "front": "Testimonial",
-              "back": "Lời khen trên web bán.",
+              "front": "lời khen một chiều",
+              "back": "Lời khen trên web bán. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Một chiều"
             },
             {
               "id": "c4",
               "front": "Review độc lập",
-              "back": "Từ người không bán.",
+              "back": "Từ người không bán. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Phụ huynh khóa"
             }
           ],
@@ -1499,22 +1500,22 @@
           ]
         },
         "2": {
-          "hook": "'Học là giỏi ngay' — nếu nghe quá đẹp, hỏi thử bằng chứng và điều kiện.",
-          "story": "App quảng cáo: 'Mười phút mỗi ngày thành thạo tiếng Anh'. Phúc hỏi: mười phút với ai, đo 'thành thạo' thế nào — không thấy trả lời. Cô đưa checklist quảng cáo: hứa gì, bằng chứng, ai kiểm, giá ẩn. Poster khóa học 'đảm bảo vào trường tốt' — không ghi tỷ lệ, không ghi điều kiện học viên. Phúc tìm review độc lập (phụ huynh khóa) thay vì chỉ testimonial trên web. Mẹ dạy: so sánh ít nhất hai nguồn trước khi đăng ký thử. Phúc thử bản free — thấy quảng cáo trong app nhiều hơn học. Quyết đợi, dùng sách và lớp trường trước — không vội trả phí năm. Cô khen vì Phúc phân biệt marketing và cam kết có đo lường. Phúc lưu câu: hứa lớn cần bằng chứng lớn. Cuối tuần Phúc kể anh: app hứa 'giỏi ngay' không thay được việc ôn đều mỗi tối ở bàn học.",
+          "hook": "Phúc lập bảng đỏ/vàng/xanh cho lời hứa quảng cáo tuần. — thêm tình huống lớp hoặc nhà.",
+          "story": "Mỗi em mang 2 QC: học, game, sức khỏe. Đỏ: hứa không đo; vàng: thiếu nguồn; xanh: có số + nguồn. Thảo luận trước và sau ảnh chỉnh sửa.\n\nPhúc phát hiện 'kết quả không điển hình' chữ nhỏ. Liên hệ người nổi tiếng mạng nhận tiền không ghi — ẩn danh (cảnh báo). Role-play hỏi sale: cách đo và kiểm?\n\nCô đưa FTC/consumer protection khái niệm VN (gợi ý). Phúc so 3 app học tiếng — bảng so sánh. Quyết định dùng combo trường + app xanh một mục.\n\nÍt hối tiền hơn.",
           "explain": [
-            "Hứa quá là lời quảng cáo hứa kết quả phi thực hoặc không giải thích cách đo được.",
-            "Quảng cáo dùng ảnh đẹp và câu hay — khác với cam kết có số liệu trong hợp đồng thật.",
-            "Tìm review độc lập và điều khoản hoàn tiền.",
-            "Dùng bản thử miễn phí trước — xem trong app có quảng cáo ép nạp hay không."
+            "Trong chuyện của Phúc, đèn đỏ–vàng–xanh giảm nhớ nhanh.",
+            "Vì vậy ảnh trước và sau dễ lừa. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "Không điển hình ≠ bạn. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "So sánh có bảng. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà. Em mang đi: Bảng đỏ/vàng/xanh giúp não không bị slogan đánh lừa."
           ],
           "examples": [
-            "'Giảm 10 kg tuần đầu' không nói chế độ.",
-            "Game 'free' nhưng cần nạp để qua màn.",
-            "'Công nghệ AI' không giải thích làm gì."
+            "Kết quả không điển hình.",
+            "cách đo và kiểm (hỏi).",
+            "Bảng 3 app."
           ],
           "watchOut": [
-            "Testimonial một chiều trên web nhà bán.",
-            "Chữ nhỏ phí đăng ký lặp."
+            "Hay tin ảnh một chiều.",
+            "Hay bỏ chữ nhỏ."
           ],
           "practice": [
             {
@@ -1522,10 +1523,10 @@
               "id": "p-2-or",
               "prompt": "Xếp các ý giải thích theo thứ tự giúp hiểu bài hơn (từ nền → áp dụng):",
               "items": [
-                "Hứa quá là lời quảng cáo hứa kết quả phi thực hoặc không giải thích cách đo được.",
-                "Quảng cáo dùng ảnh đẹp và câu hay — khác với cam kết có số liệu trong hợp đồng thật.",
-                "Tìm review độc lập và điều khoản hoàn tiền.",
-                "Dùng bản thử miễn phí trước — xem trong app có quảng cáo ép nạp hay không."
+                "Trong chuyện của Phúc, đèn đỏ–vàng–xanh giảm nhớ nhanh.",
+                "Vì vậy ảnh trước và sau dễ lừa. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+                "Không điển hình ≠ bạn. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+                "So sánh có bảng. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà. Em mang đi: Bảng đỏ/vàng/xanh giúp não không bị slogan đánh lừa."
               ],
               "correctOrder": [
                 0,
@@ -1551,37 +1552,37 @@
               "feedbackWrong": "Thu hẹp phạm vi rồi làm."
             }
           ],
-          "idea": "Lời hứa to mà chứng cứ nhỏ — coi là đèn đỏ, không đèn xanh.",
-          "tryToday": "Đọc một quảng cáo app/game — ghi hứa gì và có bằng chứng không.",
+          "idea": "Bảng đỏ/vàng/xanh giúp não không bị slogan đánh lừa.",
+          "tryToday": "Xếp một QC em thấy vào đỏ/vàng/xanh + một câu lý do.",
           "cards": [
             {
               "id": "c1",
               "front": "Hứa quá",
-              "back": "Kết quả phi thực hoặc mơ hồ.",
+              "back": "Kết quả phi thực hoặc mơ hồ. Dùng khi quảng cáo hứa quá đẹp.",
               "hint": "Giỏi ngay 10 phút"
             },
             {
               "id": "c2",
               "front": "Đo lường",
-              "back": "Cách biết đạt hay chưa.",
+              "back": "Cách biết đạt hay chưa. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Thành thạo nghĩa là gì"
             },
             {
               "id": "c3",
-              "front": "Testimonial",
-              "back": "Lời khen trên web bán.",
+              "front": "lời khen một chiều",
+              "back": "Lời khen trên web bán. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Một chiều"
             },
             {
               "id": "c4",
               "front": "Review độc lập",
-              "back": "Từ người không bán.",
+              "back": "Từ người không bán. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Phụ huynh khóa"
             },
             {
               "id": "c5",
               "front": "Chữ nhỏ",
-              "back": "Điều khoản phí ẩn.",
+              "back": "Điều khoản phí ẩn. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Đăng ký lặp"
             }
           ],
@@ -1645,24 +1646,22 @@
           ]
         },
         "3": {
-          "hook": "'Học là giỏi ngay' — nếu nghe quá đẹp, hỏi thử bằng chứng và điều kiện. — còn góc nhìn nào khác?",
-          "story": "App quảng cáo: 'Mười phút mỗi ngày thành thạo tiếng Anh'. Phúc hỏi: mười phút với ai, đo 'thành thạo' thế nào — không thấy trả lời. Cô đưa checklist quảng cáo: hứa gì, bằng chứng, ai kiểm, giá ẩn. Poster khóa học 'đảm bảo vào trường tốt' — không ghi tỷ lệ, không ghi điều kiện học viên. Phúc tìm review độc lập (phụ huynh khóa) thay vì chỉ testimonial trên web. Mẹ dạy: so sánh ít nhất hai nguồn trước khi đăng ký thử. Phúc thử bản free — thấy quảng cáo trong app nhiều hơn học. Quyết đợi, dùng sách và lớp trường trước — không vội trả phí năm. Cô khen vì Phúc phân biệt marketing và cam kết có đo lường. Phúc lưu câu: hứa lớn cần bằng chứng lớn. Cuối tuần Phúc kể anh: app hứa 'giỏi ngay' không thay được việc ôn đều mỗi tối ở bàn học. Sau đó cả nhóm ghi lại giới hạn của kết luận: “Lời hứa to mà chứng cứ nhỏ — coi là đèn đỏ, không đèn xanh.”. Họ so hai cách giải thích khác nhau trước khi chốt. Cuối cùng họ hỏi: còn dữ kiện nào làm lung lay kết luận này không?",
+          "hook": "Seminar consumer: quyền lợi khiếu nại và đọc hợp đồng app (đơn giản). Em còn thắc mắc gì sau khi nghe nhiều phía?",
+          "story": "Mời phụ huynh luật sư giảng 20 phút (hư cấu friendly). Học điều khoản huỷ, hoàn tiền, gia hạn tự động. Case app trừ tiền không báo — cách giữ email biên lai.\n\nPhúc nhóm viết letter khiếu nại mẫu (giả). Liên hệ quảng cáo hứa quá với fraud (ranh giới). Kết: critical + quyền consumer = tự bảo vệ.\n\nKhông litigious attitude — bình tĩnh có bằng chứng. bảng kiểm trước ký: huỷ, phí, dữ liệu. Lớp đăng bảng kiểm lên wall.\n\nPhúc tự tin hơn khi thấy QC học.\n\nEm thử một việc nhỏ trong khoảng mười phút ở nhà hoặc lớp — xong khi em nói được « em hiểu gì ».",
           "explain": [
-            "Hứa quá là lời quảng cáo hứa kết quả phi thực hoặc không giải thích cách đo được.",
-            "Quảng cáo dùng ảnh đẹp và câu hay — khác với cam kết có số liệu trong hợp đồng thật.",
-            "Tìm review độc lập và điều khoản hoàn tiền.",
-            "Dùng bản thử miễn phí trước — xem trong app có quảng cáo ép nạp hay không.",
-            "Phân biệt sự thật kiểm được, ví dụ minh họa và ý kiến cá nhân.",
-            "Nói rõ mức chắc của kết luận khi bằng chứng còn hẹp."
+            "Trong chuyện của Phúc, điều khoản huỷ/hoàn. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "Vì vậy biên lai email. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "Letter khiếu nại có cấu trúc.",
+            "Hứa quá gần lừa đảo. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà. Em mang đi: Đọc hợp đồng như đọc lời hứa — hỏi bằng chứng."
           ],
           "examples": [
-            "'Giảm 10 kg tuần đầu' không nói chế độ.",
-            "Game 'free' nhưng cần nạp để qua màn.",
-            "'Công nghệ AI' không giải thích làm gì."
+            "Gia hạn tự động.",
+            "Trial chuyển trả phí.",
+            "Giữ screenshot giá."
           ],
           "watchOut": [
-            "Testimonial một chiều trên web nhà bán.",
-            "Chữ nhỏ phí đăng ký lặp."
+            "Hay ký không đọc.",
+            "Hay bỏ biên lai."
           ],
           "practice": [
             {
@@ -1676,10 +1675,11 @@
                 "Review độc lập"
               ],
               "right": [
-                "Cách biết đạt hay chưa.",
-                "Lời khen trên web bán.",
-                "Từ người không bán.",
-                "Kết quả phi thực hoặc mơ hồ."
+                "Kết quả phi thực hoặc mơ hồ",
+                "Cách biết đạt hay chưa",
+                "Lời khen trên web bán",
+                "Từ người không bán",
+                "Điều khoản phí ẩn"
               ],
               "pairs": [
                 3,
@@ -1705,37 +1705,37 @@
               "feedbackWrong": "Đừng phóng đại."
             }
           ],
-          "idea": "Lời hứa to mà chứng cứ nhỏ — coi là đèn đỏ, không đèn xanh.",
-          "tryToday": "Đọc một quảng cáo app/game — ghi hứa gì và có bằng chứng không.",
+          "idea": "Đọc hợp đồng như đọc lời hứa — hỏi bằng chứng.",
+          "tryToday": "Với phụ huynh, đọc một điều khoản huỷ app em dùng.",
           "cards": [
             {
               "id": "c1",
               "front": "Hứa quá",
-              "back": "Kết quả phi thực hoặc mơ hồ.",
+              "back": "Kết quả phi thực hoặc mơ hồ. Dùng khi quảng cáo hứa quá đẹp.",
               "hint": "Giỏi ngay 10 phút"
             },
             {
               "id": "c2",
               "front": "Đo lường",
-              "back": "Cách biết đạt hay chưa.",
+              "back": "Cách biết đạt hay chưa. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Thành thạo nghĩa là gì"
             },
             {
               "id": "c3",
-              "front": "Testimonial",
-              "back": "Lời khen trên web bán.",
+              "front": "lời khen một chiều",
+              "back": "Lời khen trên web bán. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Một chiều"
             },
             {
               "id": "c4",
               "front": "Review độc lập",
-              "back": "Từ người không bán.",
+              "back": "Từ người không bán. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Phụ huynh khóa"
             },
             {
               "id": "c5",
               "front": "Chữ nhỏ",
-              "back": "Điều khoản phí ẩn.",
+              "back": "Điều khoản phí ẩn. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Đăng ký lặp"
             }
           ],
@@ -1817,26 +1817,27 @@
     {
       "id": "cam-xuc-vs-su-that",
       "title": "Cảm xúc vs sự thật",
-      "goal": "Cảm xúc báo hiệu — sự thật cần kiểm thêm.",
+      "goal": "Tách cảm xúc và sự kiện có thể kiểm.",
       "difficulty": 2,
       "durationMin": 12,
       "byLevel": {
         "1": {
-          "hook": "Giận vì tưởng bạn phớt lờ — có thể bạn đeo tai nghe, chưa phải sự thật.",
-          "story": "Hà giận vì nghĩ Lan cố tình không chào sáng. Lan thực ra đeo tai nghe nghe podcast, không thấy Hà. Cô tách: cảm xúc (giận) vs sự kiện (có chào hay không). Hà học hỏi nhẹ: 'Hôm nay em không nghe em chào, có chuyện gì không?' Lan xin lỗi vì tai nghe — hai bạn hiểu nhầm tan. Video drama cố tình kích động — Hà đếm nhịp tim tăng nhưng đó là dàn dựng. Bài đọc: nhân vật sợ ma — cảm xúc mạnh không chứng minh ma có. Hà luyện viết: Sự kiện | Cảm xúc | Cần thêm chứng cứ?",
+          "hook": "Hà giận vì tưởng Lan cố tình không chào — Lan đeo tai nghe.",
+          "story": "Sáng Hà nghĩ Lan phớt lờ. Lan thực ra đeo tai nghe nghe podcast.\n\nCô tách: cảm xúc (giận) vs sự kiện (có chào không). Hà hỏi nhẹ — hiểu nhầm tan.\n\nVideo drama kích động làm tim tăng nhưng dàn dựng. Sợ ma trong phim không chứng minh ma có.\n\nHà viết: Sự kiện | Cảm xúc | Cần thêm chứng? Tối tưởng em trộm kẹo — hóa ra em giấu quà sinh nhật.",
           "explain": [
-            "Cảm xúc là cách em cảm nhận và phản ứng — giận, sợ, vui — với một tình huống.",
-            "Sự thật là việc đã xảy ra có thể kiểm bằng hỏi lại, nhìn thấy, hoặc nghe nguồn tin cậy.",
-            "Cảm thấy mạnh mẽ hay chắc chắn không tự động chứng minh ý đó đúng với sự thật.",
-            "Dừng vài phút trước khi phản ứng giúp em tách cảm xúc ra khỏi sự kiện thật."
+            "Trong chuyện của Hà, cảm xúc: cách em phản ứng.",
+            "Vì vậy sự thật: việc kiểm được. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "Mạnh cảm không = đúng. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "Dừng vài phút trước phản ứng. Em mang đi: Cảm xúc báo hiệu. sự thật cần kiểm."
           ],
           "examples": [
-            "Sợ thi không có nghĩa trượt chắc.",
-            "Thích sản phẩm không có nghĩa chất lượng nhất."
+            "Sợ thi ≠ trượt chắc.",
+            "Thích sản phẩm ≠ chất lượng nhất.",
+            "Buồn meme — kiểm nguồn."
           ],
           "watchOut": [
-            "Nội dung cố chọc giận để em comment và share vội.",
-            "Giả định ý đồ xấu khi chưa hỏi."
+            "Nội dung chọc giận để comment.",
+            "Giả định ý xấu chưa hỏi."
           ],
           "practice": [
             {
@@ -1862,31 +1863,31 @@
               "feedbackWrong": "Hãy giữ ý mang đi và thử hôm nay."
             }
           ],
-          "idea": "Cảm xúc báo hiệu — sự thật cần kiểm thêm.",
-          "tryToday": "Một việc làm em buồn/giận: ghi sự kiện khách quan một dòng.",
+          "idea": "Cảm xúc báo hiệu — sự thật cần kiểm.",
+          "tryToday": "Khi buồn hoặc giận, ghi một dòng sự kiện và một dòng cảm xúc — trước khi nhắn hoặc share.",
           "cards": [
             {
               "id": "c1",
               "front": "Cảm xúc",
-              "back": "Phản ứng cảm nhận.",
+              "back": "Phản ứng cảm nhận. Dùng khi em giận hoặc sợ trước khi trả lời.",
               "hint": "Giận, sợ"
             },
             {
               "id": "c2",
               "front": "Sự thật",
-              "back": "Điều có thể xác minh.",
+              "back": "Điều xác minh được. Dùng khi em tách việc xảy ra và cảm nhận.",
               "hint": "Có chào không"
             },
             {
               "id": "c3",
               "front": "Hiểu nhầm",
-              "back": "Cảm xúc từ giả định sai.",
+              "back": "Cảm xúc từ giả định sai. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Tai nghe"
             },
             {
               "id": "c4",
               "front": "Hỏi nhẹ",
-              "back": "Xác nhận trước khi kết luận.",
+              "back": "Xác nhận trước khi kết luận. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Hỏi Lan"
             }
           ],
@@ -1950,22 +1951,22 @@
           ]
         },
         "2": {
-          "hook": "Giận vì tưởng bạn phớt lờ — có thể bạn đeo tai nghe, chưa phải sự thật.",
-          "story": "Hà giận vì nghĩ Lan cố tình không chào sáng. Lan thực ra đeo tai nghe nghe podcast, không thấy Hà. Cô tách: cảm xúc (giận) vs sự kiện (có chào hay không). Hà học hỏi nhẹ: 'Hôm nay em không nghe em chào, có chuyện gì không?' Lan xin lỗi vì tai nghe — hai bạn hiểu nhầm tan. Video drama cố tình kích động — Hà đếm nhịp tim tăng nhưng đó là dàn dựng. Bài đọc: nhân vật sợ ma — cảm xúc mạnh không chứng minh ma có. Hà luyện viết: Sự kiện | Cảm xúc | Cần thêm chứng cứ? Khi tức trên mạng, Hà đợi mười phút uống nước trước khi trả lời comment. Ở nhà Hà tưởng em trộm kẹo — hóa ra em đang giấu quà sinh nhật; hỏi trước đã cứu buổi tối. Hà dán vào vở: cảm xúc là tín hiệu báo cần xem lại, không phải bằng chứng cuối cùng.",
+          "hook": "Hà học vì thấy mạnh nên tin là đúng trap qua bài đọc và log cảm xúc. — thêm tình huống lớp hoặc nhà.",
+          "story": "Giờ sinh hoạt: vẽ trục cảm xúc–bằng chứng. Case group học: 'cả lớp ghét em' vì hai bạn không rep. Kiểm: 28/30 bạn không liên quan — sự kiện hẹp hơn cảm xúc.\n\nThực hành cognitive cue: 'Em đang cảm thấy… sự kiện là… '.\n\nSo content cố tình outrage — nhận diện nội dung cố kéo bình luận. Hà đặt rule 10 phút trước reply message tức. Role-play xin lỗi khi hiểu nhầm — giảm drama.\n\nCô liên hệ bias xác nhận nhẹ. Nhật ký một tuần — ít blow-up hơn. Hà dán template lên màn hình.",
           "explain": [
-            "Cảm xúc là cách em cảm nhận và phản ứng — giận, sợ, vui — với một tình huống.",
-            "Sự thật là việc đã xảy ra có thể kiểm bằng hỏi lại, nhìn thấy, hoặc nghe nguồn tin cậy.",
-            "Cảm thấy mạnh mẽ hay chắc chắn không tự động chứng minh ý đó đúng với sự thật.",
-            "Dừng vài phút trước khi phản ứng giúp em tách cảm xúc ra khỏi sự kiện thật."
+            "Trong chuyện của Hà, vì thấy mạnh nên tin là đúng: vì thấy X nên tin X.",
+            "Vì vậy phạm vi sự kiện thường hẹp hơn cảm giác.",
+            "nội dung cố kéo bình luận chọc cảm xúc.",
+            "Template câu giảm leo thang. Em mang đi: Đặt tên cảm xúc và sự kiện riêng — não bớt nhảy kết luận."
           ],
           "examples": [
-            "Sợ thi không có nghĩa trượt chắc.",
-            "Thích sản phẩm không có nghĩa chất lượng nhất.",
-            "Buồn vì meme đụng — kiểm nguồn có đùa quá không."
+            "Hai bạn không rep ≠ cả lớp.",
+            "Outrage headline.",
+            "10 phút rule."
           ],
           "watchOut": [
-            "Nội dung cố chọc giận để em comment và share vội.",
-            "Giả định ý đồ xấu khi chưa hỏi."
+            "Hay lấy ít chuyện kết luận cả lớp.",
+            "Hay reply all-caps."
           ],
           "practice": [
             {
@@ -1973,10 +1974,10 @@
               "id": "p-2-or",
               "prompt": "Xếp các ý giải thích theo thứ tự giúp hiểu bài hơn (từ nền → áp dụng):",
               "items": [
-                "Cảm xúc là cách em cảm nhận và phản ứng — giận, sợ, vui — với một tình huống.",
-                "Sự thật là việc đã xảy ra có thể kiểm bằng hỏi lại, nhìn thấy, hoặc nghe nguồn tin cậy.",
-                "Cảm thấy mạnh mẽ hay chắc chắn không tự động chứng minh ý đó đúng với sự thật.",
-                "Dừng vài phút trước khi phản ứng giúp em tách cảm xúc ra khỏi sự kiện thật."
+                "Trong chuyện của Hà, vì thấy mạnh nên tin là đúng: vì thấy X nên tin X.",
+                "Vì vậy phạm vi sự kiện thường hẹp hơn cảm giác.",
+                "nội dung cố kéo bình luận chọc cảm xúc.",
+                "Template câu giảm leo thang. Em mang đi: Đặt tên cảm xúc và sự kiện riêng — não bớt nhảy kết luận."
               ],
               "correctOrder": [
                 0,
@@ -2002,37 +2003,37 @@
               "feedbackWrong": "Thu hẹp phạm vi rồi làm."
             }
           ],
-          "idea": "Cảm xúc báo hiệu — sự thật cần kiểm thêm.",
-          "tryToday": "Một việc làm em buồn/giận: ghi sự kiện khách quan một dòng.",
+          "idea": "Đặt tên cảm xúc và sự kiện riêng — não bớt nhảy kết luận.",
+          "tryToday": "Dùng template 'Em cảm… sự kiện…' cho một chuyện tuần này.",
           "cards": [
             {
               "id": "c1",
               "front": "Cảm xúc",
-              "back": "Phản ứng cảm nhận.",
+              "back": "Phản ứng cảm nhận. Dùng khi em giận hoặc sợ trước khi trả lời.",
               "hint": "Giận, sợ"
             },
             {
               "id": "c2",
               "front": "Sự thật",
-              "back": "Điều có thể xác minh.",
+              "back": "Điều có thể xác minh. Dùng khi em tách việc xảy ra và cảm nhận.",
               "hint": "Có chào không"
             },
             {
               "id": "c3",
               "front": "Hiểu nhầm",
-              "back": "Cảm xúc từ giả định sai.",
+              "back": "Cảm xúc từ giả định sai. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Tai nghe"
             },
             {
               "id": "c4",
               "front": "Hỏi nhẹ",
-              "back": "Xác nhận trước khi kết luận.",
+              "back": "Xác nhận trước khi kết luận. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Hỏi Lan"
             },
             {
               "id": "c5",
               "front": "Dừng lại",
-              "back": "Nghỉ vài phút trước khi trả lời.",
+              "back": "Nghỉ vài phút trước khi trả lời. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Mười phút"
             }
           ],
@@ -2096,24 +2097,22 @@
           ]
         },
         "3": {
-          "hook": "Giận vì tưởng bạn phớt lờ — có thể bạn đeo tai nghe, chưa phải sự thật. — còn góc nhìn nào khác?",
-          "story": "Hà giận vì nghĩ Lan cố tình không chào sáng. Lan thực ra đeo tai nghe nghe podcast, không thấy Hà. Cô tách: cảm xúc (giận) vs sự kiện (có chào hay không). Hà học hỏi nhẹ: 'Hôm nay em không nghe em chào, có chuyện gì không?' Lan xin lỗi vì tai nghe — hai bạn hiểu nhầm tan. Video drama cố tình kích động — Hà đếm nhịp tim tăng nhưng đó là dàn dựng. Bài đọc: nhân vật sợ ma — cảm xúc mạnh không chứng minh ma có. Hà luyện viết: Sự kiện | Cảm xúc | Cần thêm chứng cứ? Khi tức trên mạng, Hà đợi mười phút uống nước trước khi trả lời comment. Ở nhà Hà tưởng em trộm kẹo — hóa ra em đang giấu quà sinh nhật; hỏi trước đã cứu buổi tối. Hà dán vào vở: cảm xúc là tín hiệu báo cần xem lại, không phải bằng chứng cuối cùng. Sau đó cả nhóm ghi lại giới hạn của kết luận: “Cảm xúc báo hiệu — sự thật cần kiểm thêm.”. Họ so hai cách giải thích khác nhau trước khi chốt. Cuối cùng họ hỏi: còn dữ kiện nào làm lung lay kết luận này không?",
+          "hook": "Ethics discussion: cảm xúc công chúng vs fact trong khủng hoảng xã hội (lớp trên). Em còn thắc mắc gì sau khi nghe nhiều phía?",
+          "story": "Case đọc: biểu tình/minh họa giáo dục — không phe. Cảm xúc đám đông mạnh — vẫn cần fact-check từng lời hứa. Không dismiss cảm xúc — lắng nghe rồi hỏi chứng cứ.\n\nMedia coverage có thể nhấn drama hơn số liệu. Hà nhóm: phỏng vấn giả ba 'nguồn' — phân loại. Kết: empathy + về việc biết cái gì là đúng humility.\n\nTrách nhiệm share khi cảm xúc cao tăng. Viết guideline lớp cho tranh cãi mạng. Tôn trọng người khác biệt nhưng không lan tin chưa kiểm.\n\nCô kết giờ với câu Hà sticker.",
           "explain": [
-            "Cảm xúc là cách em cảm nhận và phản ứng — giận, sợ, vui — với một tình huống.",
-            "Sự thật là việc đã xảy ra có thể kiểm bằng hỏi lại, nhìn thấy, hoặc nghe nguồn tin cậy.",
-            "Cảm thấy mạnh mẽ hay chắc chắn không tự động chứng minh ý đó đúng với sự thật.",
-            "Dừng vài phút trước khi phản ứng giúp em tách cảm xúc ra khỏi sự kiện thật.",
-            "Phân biệt sự thật kiểm được, ví dụ minh họa và ý kiến cá nhân.",
-            "Nói rõ mức chắc của kết luận khi bằng chứng còn hẹp."
+            "Trong chuyện của Hà, đám đông cảm xúc ≠ fact đúng.",
+            "Vì vậy empathy không thay verify.",
+            "Media ưu tiên drama. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "về việc biết cái gì là đúng humility: biết mình có thể sai. Em mang đi: Critical mạnh nhất: mềm tai + cứng chứng cứ."
           ],
           "examples": [
-            "Sợ thi không có nghĩa trượt chắc.",
-            "Thích sản phẩm không có nghĩa chất lượng nhất.",
-            "Buồn vì meme đụng — kiểm nguồn có đùa quá không."
+            "lời hứa số người cần nguồn.",
+            "Ảnh cũ gắn sự kiện mới (cảnh báo).",
+            "Guideline tranh luận."
           ],
           "watchOut": [
-            "Nội dung cố chọc giận để em comment và share vội.",
-            "Giả định ý đồ xấu khi chưa hỏi."
+            "Hay mock cảm xúc người khác.",
+            "Hay share vì 'đúng đạo' chưa kiểm."
           ],
           "practice": [
             {
@@ -2127,10 +2126,11 @@
                 "Hỏi nhẹ"
               ],
               "right": [
-                "Điều có thể xác minh.",
-                "Cảm xúc từ giả định sai.",
-                "Xác nhận trước khi kết luận.",
-                "Phản ứng cảm nhận."
+                "Phản ứng cảm nhận",
+                "Điều có thể xác minh",
+                "Cảm xúc từ giả định sai",
+                "Xác nhận trước khi kết luận",
+                "Nghỉ vài phút trước khi trả lời"
               ],
               "pairs": [
                 3,
@@ -2156,37 +2156,37 @@
               "feedbackWrong": "Đừng phóng đại."
             }
           ],
-          "idea": "Cảm xúc báo hiệu — sự thật cần kiểm thêm.",
-          "tryToday": "Một việc làm em buồn/giận: ghi sự kiện khách quan một dòng.",
+          "idea": "Critical mạnh nhất: mềm tai + cứng chứng cứ.",
+          "tryToday": "Thêm một dòng vào guideline tranh luận lớp về cảm xúc vs fact.",
           "cards": [
             {
               "id": "c1",
               "front": "Cảm xúc",
-              "back": "Phản ứng cảm nhận.",
+              "back": "Phản ứng cảm nhận. Dùng khi em giận hoặc sợ trước khi trả lời.",
               "hint": "Giận, sợ"
             },
             {
               "id": "c2",
               "front": "Sự thật",
-              "back": "Điều có thể xác minh.",
+              "back": "Điều có thể xác minh. Dùng khi em tách việc xảy ra và cảm nhận.",
               "hint": "Có chào không"
             },
             {
               "id": "c3",
               "front": "Hiểu nhầm",
-              "back": "Cảm xúc từ giả định sai.",
+              "back": "Cảm xúc từ giả định sai. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Tai nghe"
             },
             {
               "id": "c4",
               "front": "Hỏi nhẹ",
-              "back": "Xác nhận trước khi kết luận.",
+              "back": "Xác nhận trước khi kết luận. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Hỏi Lan"
             },
             {
               "id": "c5",
               "front": "Dừng lại",
-              "back": "Nghỉ vài phút trước khi trả lời.",
+              "back": "Nghỉ vài phút trước khi trả lời. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Mười phút"
             }
           ],
@@ -2268,26 +2268,27 @@
     {
       "id": "mot-phia",
       "title": "Một phía",
-      "goal": "Thêm một nguồn hoặc một phía trước khi chốt.",
+      "goal": "Nghe đủ phía trước khi chốt.",
       "difficulty": 2,
       "durationMin": 12,
       "byLevel": {
         "1": {
-          "hook": "Chỉ nghe một người kể — giống xem một nửa trận bóng rồi đoán thắng thua.",
-          "story": "Hai bạn cãi: Nam bảo Tuấn cướp bút; Tuấn bảo Nam đánh trước. Cô không phạt ngay — mời thêm hai bạn ngồi cạnh kể việc họ thấy. Lời kể khác nhau: có va chạm nhẹ, không ai 'cướp' có chủ đích. Lớp học thuật ngữ: một phía = chỉ một góc nhìn. Bài đọc tranh chấp sân chơi: nghe cả tổ trực nhật và nhóm chơi. Tin mạng chỉ phỏng vấn một bên — Mai tìm bài báo có hai ý kiến. Mai lập thói quen: đọc đến cuối xem có ý kiến phản biện không.",
+          "hook": "Nam bảo Tuấn cướp bút — cô mời thêm hai bạn kể.",
+          "story": "Hai bạn cãi nhau. Cô không phạt ngay — hỏi bạn ngồi cạnh.\n\nLời kể khác: va chạm nhẹ, không ai cướp chủ đích. Lớp học: một phía = một góc kể.\n\nClip mạng chỉ phỏng vấn một bên — Mai tìm bài hai ý kiến. Gia đình tranh game — nghe cả anh và mẹ.\n\nSticker vở: Đã nghe phía kia chưa? Mai nhớ hiểu nhầm cô giáo tan sau khi hỏi cô.",
           "explain": [
-            "Một phía là khi em chỉ nghe góc kể của một người, thiếu tiếng của bên còn lại.",
-            "Người trong cuộc có thể kể thiên vị dù không cố ý, vì nhớ và cảm xúc khác nhau.",
-            "Người thứ ba trung lập — bạn ngồi gần, camera an ninh — có thể bổ sung điều em chưa nghe.",
-            "Bài báo hoặc bài đọc tốt thường trình bày ít nhất hai ý kiến khác nhau về cùng việc."
+            "Trong chuyện của Mai, một phía: chỉ một góc. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "Vì vậy người thứ ba trung lập bổ sung.",
+            "Bài tốt có phản biện. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "Clip cắt thiếu ngữ cảnh. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà. Em mang đi: Thêm một phía trước chốt."
           ],
           "examples": [
-            "Review chỉ khen không chê.",
-            "Clip cắt đúng lúc một người la."
+            "Review chỉ khen.",
+            "Clip cắt lúc la.",
+            "Chuyện trường một tổ."
           ],
           "watchOut": [
-            "Chọn tin khớp sẵn ý mình.",
-            "Bạn thân kể = vẫn cần kiểm thêm."
+            "Chọn tin khớp ý mình.",
+            "Bạn thân kể vẫn cần kiểm."
           ],
           "practice": [
             {
@@ -2313,31 +2314,31 @@
               "feedbackWrong": "Hãy giữ ý mang đi và thử hôm nay."
             }
           ],
-          "idea": "Thêm một nguồn hoặc một phía trước khi chốt.",
-          "tryToday": "Một tranh cãi em thấy — có nghe phía kia chưa?",
+          "idea": "Thêm một phía trước chốt.",
+          "tryToday": "Một cãi vặt em thấy: hỏi thêm một người chưa kể — xong khi nghe được phía kia.",
           "cards": [
             {
               "id": "c1",
               "front": "Một phía",
-              "back": "Chỉ một góc kể.",
+              "back": "Chỉ một góc. Dùng khi mới nghe một người kể.",
               "hint": "Nam vs Tuấn"
             },
             {
               "id": "c2",
               "front": "Trung lập",
-              "back": "Người không trực tiếp lợi ích.",
+              "back": "Người ngồi cạnh. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Bạn ngồi cạnh"
             },
             {
               "id": "c3",
               "front": "Thiên vị",
-              "back": "Lệch vì quan hệ/cảm xúc.",
+              "back": "Lệch vì quan hệ/cảm xúc. Dùng khi em hỏi người nói được lợi gì.",
               "hint": "Bạn thân kể"
             },
             {
               "id": "c4",
               "front": "Phản biện",
-              "back": "Ý kiến trái chiều.",
+              "back": "Ý kiến trái chiều. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Cuối bài báo"
             }
           ],
@@ -2401,22 +2402,22 @@
           ]
         },
         "2": {
-          "hook": "Chỉ nghe một người kể — giống xem một nửa trận bóng rồi đoán thắng thua.",
-          "story": "Hai bạn cãi: Nam bảo Tuấn cướp bút; Tuấn bảo Nam đánh trước. Cô không phạt ngay — mời thêm hai bạn ngồi cạnh kể việc họ thấy. Lời kể khác nhau: có va chạm nhẹ, không ai 'cướp' có chủ đích. Lớp học thuật ngữ: một phía = chỉ một góc nhìn. Bài đọc tranh chấp sân chơi: nghe cả tổ trực nhật và nhóm chơi. Tin mạng chỉ phỏng vấn một bên — Mai tìm bài báo có hai ý kiến. Mai lập thói quen: đọc đến cuối xem có ý kiến phản biện không. Gia đình tranh giờ chơi game — Mai nghe cả anh và mẹ trước khi chọn. Mai hiểu không phải lúc nào cũng công bằng tuyệt đối, nhưng ít nhất nghe đủ phía. Sticker vở: Đã nghe phía kia chưa? Mai nhớ lần chỉ nghe một bạn kể về cô giáo — sau khi hỏi cô, hiểu nhầm tan vì thiếu phía kia.",
+          "hook": "Mai phân tích media bias và omission trong hai bài cùng sự kiện. — thêm tình huống lớp hoặc nhà.",
+          "story": "Đọc bài A nhấn lỗi học sinh; bài B nhấn thiếu giám sát. Mai lập bảng: điểm chung, chỉ A nói, chỉ B nói. Cô dạy selection bias trong kể chuyện.\n\nPodcast phỏng vấn dài vs headline rút gọn. Thực hành đọc đến cuối bài có box phản biện. Mai không pick side ngay — ghi câu hỏi mở.\n\nLiên hệ court chỉ nghe một luật sư (khái niệm). Nhóm vẽ iceberg: trên media / dưới phức tạp. Presentation tuần sau ít cực đoan hơn.\n\nHiểu phức tạp không giảm khi thêm phía.\n\nEm thử một việc nhỏ trong khoảng mười phút ở nhà hoặc lớp — xong khi em nói được « em hiểu gì ».",
           "explain": [
-            "Một phía là khi em chỉ nghe góc kể của một người, thiếu tiếng của bên còn lại.",
-            "Người trong cuộc có thể kể thiên vị dù không cố ý, vì nhớ và cảm xúc khác nhau.",
-            "Người thứ ba trung lập — bạn ngồi gần, camera an ninh — có thể bổ sung điều em chưa nghe.",
-            "Bài báo hoặc bài đọc tốt thường trình bày ít nhất hai ý kiến khác nhau về cùng việc."
+            "Trong chuyện của Mai, omission: bỏ phần không hợp narrative.",
+            "Vì vậy hai báo cùng fact khác frame.",
+            "Headline ≠ toàn bài. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "Iceberg: bề nổi vs đầy đủ. Em mang đi: Đủ phía có thể phức tạp hơn — vẫn đáng."
           ],
           "examples": [
-            "Review chỉ khen không chê.",
-            "Clip cắt đúng lúc một người la.",
-            "Chuyện trường chỉ nghe một tổ."
+            "Box phản biện cuối bài.",
+            "Podcast dài.",
+            "Bảng A/B."
           ],
           "watchOut": [
-            "Chọn tin khớp sẵn ý mình.",
-            "Bạn thân kể = vẫn cần kiểm thêm."
+            "Hay chỉ đọc headline.",
+            "Hay pick side trước khi đọc hết."
           ],
           "practice": [
             {
@@ -2424,10 +2425,10 @@
               "id": "p-2-or",
               "prompt": "Xếp các ý giải thích theo thứ tự giúp hiểu bài hơn (từ nền → áp dụng):",
               "items": [
-                "Một phía là khi em chỉ nghe góc kể của một người, thiếu tiếng của bên còn lại.",
-                "Người trong cuộc có thể kể thiên vị dù không cố ý, vì nhớ và cảm xúc khác nhau.",
-                "Người thứ ba trung lập — bạn ngồi gần, camera an ninh — có thể bổ sung điều em chưa nghe.",
-                "Bài báo hoặc bài đọc tốt thường trình bày ít nhất hai ý kiến khác nhau về cùng việc."
+                "Trong chuyện của Mai, omission: bỏ phần không hợp narrative.",
+                "Vì vậy hai báo cùng fact khác frame.",
+                "Headline ≠ toàn bài. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+                "Iceberg: bề nổi vs đầy đủ. Em mang đi: Đủ phía có thể phức tạp hơn — vẫn đáng."
               ],
               "correctOrder": [
                 0,
@@ -2453,37 +2454,37 @@
               "feedbackWrong": "Thu hẹp phạm vi rồi làm."
             }
           ],
-          "idea": "Thêm một nguồn hoặc một phía trước khi chốt.",
-          "tryToday": "Một tranh cãi em thấy — có nghe phía kia chưa?",
+          "idea": "Đủ phía có thể phức tạp hơn — vẫn đáng.",
+          "tryToday": "So hai bài/bài + podcast cùng chủ đề — ghi khác nhau.",
           "cards": [
             {
               "id": "c1",
               "front": "Một phía",
-              "back": "Chỉ một góc kể.",
+              "back": "Chỉ một góc kể. Dùng khi mới nghe một người kể.",
               "hint": "Nam vs Tuấn"
             },
             {
               "id": "c2",
               "front": "Trung lập",
-              "back": "Người không trực tiếp lợi ích.",
+              "back": "Người không trực tiếp lợi ích. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Bạn ngồi cạnh"
             },
             {
               "id": "c3",
               "front": "Thiên vị",
-              "back": "Lệch vì quan hệ/cảm xúc.",
+              "back": "Lệch vì quan hệ/cảm xúc. Dùng khi em hỏi người nói được lợi gì.",
               "hint": "Bạn thân kể"
             },
             {
               "id": "c4",
               "front": "Phản biện",
-              "back": "Ý kiến trái chiều.",
+              "back": "Ý kiến trái chiều. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Cuối bài báo"
             },
             {
               "id": "c5",
               "front": "Cắt clip",
-              "back": "Chỉ đoạn gây tranh.",
+              "back": "Chỉ đoạn gây tranh. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Thiếu ngữ cảnh"
             }
           ],
@@ -2547,24 +2548,22 @@
           ]
         },
         "3": {
-          "hook": "Chỉ nghe một người kể — giống xem một nửa trận bóng rồi đoán thắng thua. — còn góc nhìn nào khác?",
-          "story": "Hai bạn cãi: Nam bảo Tuấn cướp bút; Tuấn bảo Nam đánh trước. Cô không phạt ngay — mời thêm hai bạn ngồi cạnh kể việc họ thấy. Lời kể khác nhau: có va chạm nhẹ, không ai 'cướp' có chủ đích. Lớp học thuật ngữ: một phía = chỉ một góc nhìn. Bài đọc tranh chấp sân chơi: nghe cả tổ trực nhật và nhóm chơi. Tin mạng chỉ phỏng vấn một bên — Mai tìm bài báo có hai ý kiến. Mai lập thói quen: đọc đến cuối xem có ý kiến phản biện không. Gia đình tranh giờ chơi game — Mai nghe cả anh và mẹ trước khi chọn. Mai hiểu không phải lúc nào cũng công bằng tuyệt đối, nhưng ít nhất nghe đủ phía. Sticker vở: Đã nghe phía kia chưa? Mai nhớ lần chỉ nghe một bạn kể về cô giáo — sau khi hỏi cô, hiểu nhầm tan vì thiếu phía kia. Sau đó cả nhóm ghi lại giới hạn của kết luận: “Thêm một nguồn hoặc một phía trước khi chốt.”. Họ so hai cách giải thích khác nhau trước khi chốt. Cuối cùng họ hỏi: còn dữ kiện nào làm lung lay kết luận này không?",
+          "hook": "Moot court: mỗi bên 5 phút — jury học sinh không vote theo bạn thân. Em còn thắc mắc gì sau khi nghe nhiều phía?",
+          "story": "Case giả kỷ luật trường — hai phiên bản. Luật sư đưa chứng, cross-examine nhẹ. Jury instruction: chỉ fact đã nghe, không bias bạn bè.\n\nMột juror muốn vote theo thân — cô nhắc independence. Kết không phải đúng/sai tuyệt đối — hiểu hai phía. Liên hệ real court hai bên tranh luận system (giới thiệu).\n\nReflection essay: lần em chỉ nghe một phía và hậu quả. Mai moderates — ép nói 'theo phía kia thì… '.\n\nLớp applause effort, không applause 'thắng'. Culture: kể lại ý bên kia cho đúng nhất opposite view.",
           "explain": [
-            "Một phía là khi em chỉ nghe góc kể của một người, thiếu tiếng của bên còn lại.",
-            "Người trong cuộc có thể kể thiên vị dù không cố ý, vì nhớ và cảm xúc khác nhau.",
-            "Người thứ ba trung lập — bạn ngồi gần, camera an ninh — có thể bổ sung điều em chưa nghe.",
-            "Bài báo hoặc bài đọc tốt thường trình bày ít nhất hai ý kiến khác nhau về cùng việc.",
-            "Phân biệt sự thật kiểm được, ví dụ minh họa và ý kiến cá nhân.",
-            "Nói rõ mức chắc của kết luận khi bằng chứng còn hẹp."
+            "Trong chuyện của Mai, hai bên tranh luận giúp lộ chứng hai bên.",
+            "Vì vậy jury independence. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "kể lại ý bên kia cho đúng nhất: nói ý đối phương tốt nhất.",
+            "Không vote thân thiết. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà. Em mang đi: Steel-man phía kia mạnh hơn đả kích yếu."
           ],
           "examples": [
-            "Review chỉ khen không chê.",
-            "Clip cắt đúng lúc một người la.",
-            "Chuyện trường chỉ nghe một tổ."
+            "Cross-examine.",
+            "Jury instruction.",
+            "kể lại ý bên kia cho đúng nhất exercise."
           ],
           "watchOut": [
-            "Chọn tin khớp sẵn ý mình.",
-            "Bạn thân kể = vẫn cần kiểm thêm."
+            "Hay vote theo bạn.",
+            "Hay bóp méo ý người khác đối thủ."
           ],
           "practice": [
             {
@@ -2578,10 +2577,11 @@
                 "Phản biện"
               ],
               "right": [
-                "Người không trực tiếp lợi ích.",
-                "Lệch vì quan hệ/cảm xúc.",
-                "Ý kiến trái chiều.",
-                "Chỉ một góc kể."
+                "Chỉ một góc kể",
+                "Người không trực tiếp lợi ích",
+                "Lệch vì quan hệ/cảm xúc",
+                "Ý kiến trái chiều",
+                "Chỉ đoạn gây tranh"
               ],
               "pairs": [
                 3,
@@ -2607,37 +2607,37 @@
               "feedbackWrong": "Đừng phóng đại."
             }
           ],
-          "idea": "Thêm một nguồn hoặc một phía trước khi chốt.",
-          "tryToday": "Một tranh cãi em thấy — có nghe phía kia chưa?",
+          "idea": "Steel-man phía kia mạnh hơn đả kích yếu.",
+          "tryToday": "Viết 3 câu kể lại ý bên kia cho đúng nhất quan điểm em không thích (tranh học).",
           "cards": [
             {
               "id": "c1",
               "front": "Một phía",
-              "back": "Chỉ một góc kể.",
+              "back": "Chỉ một góc kể. Dùng khi mới nghe một người kể.",
               "hint": "Nam vs Tuấn"
             },
             {
               "id": "c2",
               "front": "Trung lập",
-              "back": "Người không trực tiếp lợi ích.",
+              "back": "Người không trực tiếp lợi ích. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Bạn ngồi cạnh"
             },
             {
               "id": "c3",
               "front": "Thiên vị",
-              "back": "Lệch vì quan hệ/cảm xúc.",
+              "back": "Lệch vì quan hệ/cảm xúc. Dùng khi em hỏi người nói được lợi gì.",
               "hint": "Bạn thân kể"
             },
             {
               "id": "c4",
               "front": "Phản biện",
-              "back": "Ý kiến trái chiều.",
+              "back": "Ý kiến trái chiều. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Cuối bài báo"
             },
             {
               "id": "c5",
               "front": "Cắt clip",
-              "back": "Chỉ đoạn gây tranh.",
+              "back": "Chỉ đoạn gây tranh. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Thiếu ngữ cảnh"
             }
           ],
@@ -2719,26 +2719,27 @@
     {
       "id": "hoi-tot",
       "title": "Hỏi tốt",
-      "goal": "Hỏi tốt là mở cửa sự thật, không khóa bằng giả định.",
+      "goal": "Câu hỏi cụ thể mở cửa sự thật.",
       "difficulty": 3,
       "durationMin": 12,
       "byLevel": {
         "1": {
-          "hook": "Câu hỏi rõ giúp đỡ hiểu nhầm — 'Bạn có ghét mình không' khác 'Hôm qua bạn bận không reply?'.",
-          "story": "Tuấn hỏi thẳng nhóm: 'Sao các bạn ghét tôi?' — cả nhóm sững vì quá rộng. Cô dạy hỏi cụ thể: sự kiện nào, khi nào, em cảm thấy thế nào. Tuấn sửa: 'Hôm qua tin nhắn nhóm không ai react, em lo bị bỏ rơi — có chuyện gì không?' Bạn giải thích đang ôn thi, lỡ không rep — hiểu nhầm tan. Khi đọc tin, Tuấn hỏi: ai, khi nào, bằng chứng, còn cách giải thích khác? Phỏng vấn mini: Tuấn hỏi thầy về quy tắc mặc đồng phục — có ví dụ cụ thể. Cô khen câu hỏi mở ('em có thể làm gì để cải thiện?') hơn câu có/không đúng/sai lúc chưa đủ tin. Tuấn tránh câu hỏi bẫy ('sao em luôn…') khi tranh với em.",
+          "hook": "'Sao các bạn ghét tôi?' — Tuấn học hỏi cụ thể hơn.",
+          "story": "Tuấn hỏi nhóm quá rộng — cả nhóm sững. Cô dạy: sự kiện nào, khi nào, cảm thấy sao.\n\nTuấn sửa: hôm qua tin không ai react — có chuyện gì? Bạn giải thích ôn thi — hiểu nhầm tan.\n\nĐọc tin cũng hỏi: ai, khi, việc gì, nguồn. Tránh câu bẫy 'sao em luôn…\n\n'. Dán bốn câu hỏi vào vở.\n\nHỏi tốt là học, không tấn công.",
           "explain": [
-            "Câu hỏi cụ thể gắn một sự kiện và thời gian — hôm qua, tiết nào, tin nhắn nào.",
-            "Câu hỏi mở mời người kia giải thích thay vì bắt trả lời có hoặc không đúng/sai.",
-            "Tránh hỏi bẫy đã khẳng định sẵn ý xấu hoặc tội lỗi cho người khác.",
-            "Bốn câu hỏi khi đọc tin: Ai nói, khi nào, việc gì xảy ra, và nguồn tin ở đâu."
+            "Trong chuyện của Tuấn, cụ thể: gắn sự kiện, thời gian.",
+            "Vì vậy câu mở mời giải thích. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "Tránh bẫy gán ý xấu. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "Bốn câu với tin: ai, khi, việc, nguồn. Em mang đi: Hỏi tốt mở cửa. không khóa bằng giả định."
           ],
           "examples": [
-            "'Em giúp em hiểu bước 3 được không?' vs 'Sao em dốt?'",
-            "'Tin này từ đâu?' khi group forward."
+            "'Giúp bước 3' vs 'sao dốt'.",
+            "'Tin từ đâu?'",
+            "'Ngoại lệ khi nào?'"
           ],
           "watchOut": [
-            "Hỏi khi đang giận dễ thành công kích.",
-            "Câu yes/no khi chưa đủ dữ kiện."
+            "Hỏi khi giận dễ công kích.",
+            "Yes/no khi chưa đủ dữ kiện."
           ],
           "practice": [
             {
@@ -2764,31 +2765,31 @@
               "feedbackWrong": "Hãy giữ ý mang đi và thử hôm nay."
             }
           ],
-          "idea": "Hỏi tốt là mở cửa sự thật, không khóa bằng giả định.",
-          "tryToday": "Viết lại một câu hỏi em định hỏi cho cụ thể và lịch sự hơn.",
+          "idea": "Hỏi tốt mở cửa — không khóa bằng giả định.",
+          "tryToday": "Viết lại một câu hỏi em định hỏi cho cụ thể (ai, khi nào, việc gì) — 5 phút ở vở.",
           "cards": [
             {
               "id": "c1",
               "front": "Cụ thể",
-              "back": "Gắn sự kiện, thời gian.",
+              "back": "Sự kiện + thời gian. Dùng khi em hỏi bạn hoặc đọc tin.",
               "hint": "Hôm qua tin nhắn"
             },
             {
               "id": "c2",
               "front": "Câu mở",
-              "back": "Mời giải thích.",
+              "back": "Mời giải thích. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Có chuyện gì không?"
             },
             {
               "id": "c3",
               "front": "Câu bẫy",
-              "back": "Đã gán ý xấu.",
+              "back": "Gán ý xấu. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "'Sao ghét tôi'"
             },
             {
               "id": "c4",
               "front": "Bốn câu hỏi",
-              "back": "Ai, khi, việc gì, nguồn tin.",
+              "back": "Ai, khi, việc gì, nguồn tin. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Đọc tin"
             }
           ],
@@ -2852,22 +2853,22 @@
           ]
         },
         "2": {
-          "hook": "Câu hỏi rõ giúp đỡ hiểu nhầm — 'Bạn có ghét mình không' khác 'Hôm qua bạn bận không reply?'.",
-          "story": "Tuấn hỏi thẳng nhóm: 'Sao các bạn ghét tôi?' — cả nhóm sững vì quá rộng. Cô dạy hỏi cụ thể: sự kiện nào, khi nào, em cảm thấy thế nào. Tuấn sửa: 'Hôm qua tin nhắn nhóm không ai react, em lo bị bỏ rơi — có chuyện gì không?' Bạn giải thích đang ôn thi, lỡ không rep — hiểu nhầm tan. Khi đọc tin, Tuấn hỏi: ai, khi nào, bằng chứng, còn cách giải thích khác? Phỏng vấn mini: Tuấn hỏi thầy về quy tắc mặc đồng phục — có ví dụ cụ thể. Cô khen câu hỏi mở ('em có thể làm gì để cải thiện?') hơn câu có/không đúng/sai lúc chưa đủ tin. Tuấn tránh câu hỏi bẫy ('sao em luôn…') khi tranh với em. Hỏi tốt giúp học, không phải tấn công. Tuấn dán nhãn bốn câu hỏi vào vở: Ai, Khi nào, Việc gì, Nguồn?",
+          "hook": "Tuấn luyện hỏi để hiểu lite cho tranh luận lớp học. — thêm tình huống lớp hoặc nhà.",
+          "story": "Không hỏi để bẽ mặt — hỏi để làm rõ. Kỹ thuật: 'Em hiểu ý bạn là…\n\nđúng không? ' Clarifying vs probing — phân biệt.\n\nThực hành với chủ đề uniform trường. Tuấn hỏi thầy ví dụ cụ thể ngoại lệ.\n\nNhóm buddy review câu hỏi trước khi post. Cô khen câu 'em có thể làm gì cải thiện?\n\n'. Avoid câu hỏi nhét sẵn ý xấus trong survey lớp.\n\nTạo card màu xanh (mở) đỏ (bẫy). Tuần sau ít drama group hơn.\n\nVì vậy lớp nhắc nhau: đọc xong phải nói được em hiểu gì và thử một việc nhỏ trong ngày.",
           "explain": [
-            "Câu hỏi cụ thể gắn một sự kiện và thời gian — hôm qua, tiết nào, tin nhắn nào.",
-            "Câu hỏi mở mời người kia giải thích thay vì bắt trả lời có hoặc không đúng/sai.",
-            "Tránh hỏi bẫy đã khẳng định sẵn ý xấu hoặc tội lỗi cho người khác.",
-            "Bốn câu hỏi khi đọc tin: Ai nói, khi nào, việc gì xảy ra, và nguồn tin ở đâu."
+            "Trong chuyện của Tuấn, nhắc lại ý người khác cho rõ xác nhận hiểu.",
+            "Vì vậy clarifying trước probing.",
+            "câu hỏi nhét sẵn ý xấu đưa giả định.",
+            "Buddy review giảm hỏi xấu. Em mang đi: Hỏi để hiểu — nhắc lại ý người khác cho rõ trước phản biện."
           ],
           "examples": [
-            "'Em giúp em hiểu bước 3 được không?' vs 'Sao em dốt?'",
-            "'Tin này từ đâu?' khi group forward.",
-            "'Ngoại lệ áp khi nào?' khi học quy định."
+            "nhắc lại ý người khác cho rõ.",
+            "Ngoại lệ uniform.",
+            "Card xanh/đỏ."
           ],
           "watchOut": [
-            "Hỏi khi đang giận dễ thành công kích.",
-            "Câu yes/no khi chưa đủ dữ kiện."
+            "Hay hỏi để thắng.",
+            "Hay loaded survey."
           ],
           "practice": [
             {
@@ -2875,10 +2876,10 @@
               "id": "p-2-or",
               "prompt": "Xếp các ý giải thích theo thứ tự giúp hiểu bài hơn (từ nền → áp dụng):",
               "items": [
-                "Câu hỏi cụ thể gắn một sự kiện và thời gian — hôm qua, tiết nào, tin nhắn nào.",
-                "Câu hỏi mở mời người kia giải thích thay vì bắt trả lời có hoặc không đúng/sai.",
-                "Tránh hỏi bẫy đã khẳng định sẵn ý xấu hoặc tội lỗi cho người khác.",
-                "Bốn câu hỏi khi đọc tin: Ai nói, khi nào, việc gì xảy ra, và nguồn tin ở đâu."
+                "Trong chuyện của Tuấn, nhắc lại ý người khác cho rõ xác nhận hiểu.",
+                "Vì vậy clarifying trước probing.",
+                "câu hỏi nhét sẵn ý xấu đưa giả định.",
+                "Buddy review giảm hỏi xấu. Em mang đi: Hỏi để hiểu — nhắc lại ý người khác cho rõ trước phản biện."
               ],
               "correctOrder": [
                 0,
@@ -2904,37 +2905,37 @@
               "feedbackWrong": "Thu hẹp phạm vi rồi làm."
             }
           ],
-          "idea": "Hỏi tốt là mở cửa sự thật, không khóa bằng giả định.",
-          "tryToday": "Viết lại một câu hỏi em định hỏi cho cụ thể và lịch sự hơn.",
+          "idea": "Hỏi để hiểu — nhắc lại ý người khác cho rõ trước phản biện.",
+          "tryToday": "Nhờ bạn đánh dấu xanh/đỏ một câu em sẽ hỏi thầy.",
           "cards": [
             {
               "id": "c1",
               "front": "Cụ thể",
-              "back": "Gắn sự kiện, thời gian.",
+              "back": "Gắn sự kiện, thời gian. Dùng khi em hỏi bạn hoặc đọc tin.",
               "hint": "Hôm qua tin nhắn"
             },
             {
               "id": "c2",
               "front": "Câu mở",
-              "back": "Mời giải thích.",
+              "back": "Mời giải thích. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Có chuyện gì không?"
             },
             {
               "id": "c3",
               "front": "Câu bẫy",
-              "back": "Đã gán ý xấu.",
+              "back": "Đã gán ý xấu. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "'Sao ghét tôi'"
             },
             {
               "id": "c4",
               "front": "Bốn câu hỏi",
-              "back": "Ai, khi, việc gì, nguồn tin.",
+              "back": "Ai, khi, việc gì, nguồn tin. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Đọc tin"
             },
             {
               "id": "c5",
               "front": "Lịch sự",
-              "back": "Không công kích nhân thân.",
+              "back": "Không công kích nhân thân. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Hỏi thầy"
             }
           ],
@@ -2998,24 +2999,22 @@
           ]
         },
         "3": {
-          "hook": "Câu hỏi rõ giúp đỡ hiểu nhầm — 'Bạn có ghét mình không' khác 'Hôm qua bạn bận không reply?'. — còn góc nhìn nào khác?",
-          "story": "Tuấn hỏi thẳng nhóm: 'Sao các bạn ghét tôi?' — cả nhóm sững vì quá rộng. Cô dạy hỏi cụ thể: sự kiện nào, khi nào, em cảm thấy thế nào. Tuấn sửa: 'Hôm qua tin nhắn nhóm không ai react, em lo bị bỏ rơi — có chuyện gì không?' Bạn giải thích đang ôn thi, lỡ không rep — hiểu nhầm tan. Khi đọc tin, Tuấn hỏi: ai, khi nào, bằng chứng, còn cách giải thích khác? Phỏng vấn mini: Tuấn hỏi thầy về quy tắc mặc đồng phục — có ví dụ cụ thể. Cô khen câu hỏi mở ('em có thể làm gì để cải thiện?') hơn câu có/không đúng/sai lúc chưa đủ tin. Tuấn tránh câu hỏi bẫy ('sao em luôn…') khi tranh với em. Hỏi tốt giúp học, không phải tấn công. Tuấn dán nhãn bốn câu hỏi vào vở: Ai, Khi nào, Việc gì, Nguồn? Sau đó cả nhóm ghi lại giới hạn của kết luận: “Hỏi tốt là mở cửa sự thật, không khóa bằng giả định.”. Họ so hai cách giải thích khác nhau trước khi chốt. Cuối cùng họ hỏi: còn dữ kiện nào làm lung lay kết luận này không?",
+          "hook": "Facilitation workshop: Tuấn điều phối circle tranh quy định điện thoại lớp. Em còn thắc mắc gì sau khi nghe nhiều phía?",
+          "story": "Không phải judge — người điều phối hỏi cân. Ground rules: không ngắt, kể lại ý bên kia cho đúng nhất, I-statement.\n\nTuấn dùng câu 'Còn quan điểm nào chưa nghe? '.\n\nGhi bảng pro/con không pick side. Vote sau khi đủ phát biểu — informed vote.\n\nReflection: hỏi tốt giữ không khí học. Cô đánh giá kỹ năng, không nội dung vote.\n\nMột bạn aggressive — Tuấn redirect câu mở. Kết quả: quy định pilot một tháng.\n\nLớp respect process.\n\nVì vậy lớp nhắc nhau: đọc xong phải nói được em hiểu gì và thử một việc nhỏ trong ngày.",
           "explain": [
-            "Câu hỏi cụ thể gắn một sự kiện và thời gian — hôm qua, tiết nào, tin nhắn nào.",
-            "Câu hỏi mở mời người kia giải thích thay vì bắt trả lời có hoặc không đúng/sai.",
-            "Tránh hỏi bẫy đã khẳng định sẵn ý xấu hoặc tội lỗi cho người khác.",
-            "Bốn câu hỏi khi đọc tin: Ai nói, khi nào, việc gì xảy ra, và nguồn tin ở đâu.",
-            "Phân biệt sự thật kiểm được, ví dụ minh họa và ý kiến cá nhân.",
-            "Nói rõ mức chắc của kết luận khi bằng chứng còn hẹp."
+            "Trong chuyện của Tuấn, người điều phối trung lập.",
+            "Vì vậy i-statement giảm tấn công.",
+            "Informed vote sau nghe. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "Redirect aggression bằng câu hỏi. Em mang đi: Hỏi tốt ở quy mô lớp là điều phối, không thắng cãi."
           ],
           "examples": [
-            "'Em giúp em hiểu bước 3 được không?' vs 'Sao em dốt?'",
-            "'Tin này từ đâu?' khi group forward.",
-            "'Ngoại lệ áp khi nào?' khi học quy định."
+            "Ground rules circle.",
+            "Pro/con board.",
+            "Pilot một tháng."
           ],
           "watchOut": [
-            "Hỏi khi đang giận dễ thành công kích.",
-            "Câu yes/no khi chưa đủ dữ kiện."
+            "Hay người điều phối im lấy phe.",
+            "Hay vote trước nghe."
           ],
           "practice": [
             {
@@ -3029,10 +3028,11 @@
                 "Bốn câu hỏi"
               ],
               "right": [
-                "Mời giải thích.",
-                "Đã gán ý xấu.",
-                "Ai, khi, việc gì, nguồn tin.",
-                "Gắn sự kiện, thời gian."
+                "Gắn sự kiện, thời gian",
+                "Mời giải thích",
+                "Đã gán ý xấu",
+                "Ai, khi, việc gì, nguồn tin",
+                "Không công kích nhân thân"
               ],
               "pairs": [
                 3,
@@ -3058,37 +3058,37 @@
               "feedbackWrong": "Đừng phóng đại."
             }
           ],
-          "idea": "Hỏi tốt là mở cửa sự thật, không khóa bằng giả định.",
-          "tryToday": "Viết lại một câu hỏi em định hỏi cho cụ thể và lịch sự hơn.",
+          "idea": "Hỏi tốt ở quy mô lớp là điều phối, không thắng cãi.",
+          "tryToday": "Thử facilitate 10 phút tranh nhỏ nhóm với một ground rule.",
           "cards": [
             {
               "id": "c1",
               "front": "Cụ thể",
-              "back": "Gắn sự kiện, thời gian.",
+              "back": "Gắn sự kiện, thời gian. Dùng khi em hỏi bạn hoặc đọc tin.",
               "hint": "Hôm qua tin nhắn"
             },
             {
               "id": "c2",
               "front": "Câu mở",
-              "back": "Mời giải thích.",
+              "back": "Mời giải thích. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Có chuyện gì không?"
             },
             {
               "id": "c3",
               "front": "Câu bẫy",
-              "back": "Đã gán ý xấu.",
+              "back": "Đã gán ý xấu. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "'Sao ghét tôi'"
             },
             {
               "id": "c4",
               "front": "Bốn câu hỏi",
-              "back": "Ai, khi, việc gì, nguồn tin.",
+              "back": "Ai, khi, việc gì, nguồn tin. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Đọc tin"
             },
             {
               "id": "c5",
               "front": "Lịch sự",
-              "back": "Không công kích nhân thân.",
+              "back": "Không công kích nhân thân. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Hỏi thầy"
             }
           ],
@@ -3170,26 +3170,27 @@
     {
       "id": "doi-y-khi-co-chung-moi",
       "title": "Đổi ý khi có chứng mới",
-      "goal": "Chứng cứ mới là lý do đổi ý đáng tự hào.",
+      "goal": "Sửa niềm tin khi có chứng cứ — không xấu hổ.",
       "difficulty": 3,
       "durationMin": 12,
       "byLevel": {
         "1": {
-          "hook": "Đổi ý không phải yếu — đổi vì thấy bằng chứng mới là khoa học và mạnh.",
-          "story": "Tâm khẳng định cây trong sân không cần tưới vì mưa vừa — lá vẫn úa. Ông nội chỉ đất khô một mét sâu — Tâm đo, đúng là thiếu nước gốc. Tâm đổi ý tưới sâu — nói với bạn: trước em sai vì chỉ nhìn mặt đất. Lớp tranh: Trái Đất phẳng meme — cô đưa ảnh vệ tinh, vài bạn đổi hiểu biết đùa. Tâm học cách giữ ý kiên định nhưng sẵn sàng sửa khi có chứng cứ mới — không bám ý sai vì ngại. Một lần Tâm ghét món ăn canteen — thử lại món mới đầu bếp, đổi ý vì khẩu vị khác. Bạn cãi điểm bài — Tâm đối chiếu đáp án, nhận mình nhầm bước 2.",
+          "hook": "Tâm tưới cây vì đất sâu khô — trước đó tưởng mưa đủ.",
+          "story": "Tâm khẳng định cây không cần tưới vì mưa. Lá úa — ông chỉ đất khô một mét sâu.\n\nTâm đo, đổi ý tưới sâu. Nói bạn: trước sai vì chỉ nhìn mặt đất.\n\nMeme Trái Đất phẳng — cô đưa ảnh vệ tinh, vài bạn đổi đùa. Thử lại món canteen — đổi ý vì đầu bếp mới.\n\nĐối chiếu điểm toán — nhận nhầm bước 2. Cô khen 'em đổi ý vì…\n\n'. Nhật ký: đổi ý + lý do chứng mới.",
           "explain": [
-            "Đổi ý có căn khi có chứng cứ mới hoặc khi em nhận ra mình hiểu sai trước đó.",
-            "Bám ý sai chỉ vì ngại mất mặt thường yếu hơn là dám sửa khi đã có bằng chứng.",
-            "Nói rõ lý do đổi giúp người khác tin em học được.",
-            "Khác với đổi ý liên tục không lý do — lung tung vì nghe lời bạn đông hơn là chứng cứ."
+            "Trong chuyện của Tâm, đổi ý có căn khi chứng mới.",
+            "Vì vậy bám ý vì ngại mặt yếu hơn sửa.",
+            "Nói lý do đổi giúp người khác tin.",
+            "Khác lung tung đổi theo đám đông. Em mang đi: Chứng mới là lý do đổi ý đáng tự hào."
           ],
           "examples": [
-            "Nhận sai điểm, đối chiếu, sửa.",
-            "Tin đồn sai, thầy xác nhận, rút tin."
+            "Nhận sai điểm sửa.",
+            "Tin đồn sai rút.",
+            "Review app mới."
           ],
           "watchOut": [
-            "Đổi ý theo bạn đông không phải theo chứng cứ.",
-            "Không chịu đổi vì sợ mất mặt."
+            "Đổi theo bạn đông.",
+            "Không chịu đổi vì mặt."
           ],
           "practice": [
             {
@@ -3215,31 +3216,31 @@
               "feedbackWrong": "Hãy giữ ý mang đi và thử hôm nay."
             }
           ],
-          "idea": "Chứng cứ mới là lý do đổi ý đáng tự hào.",
-          "tryToday": "Ghi một ý em đã sửa gần đây và vì sao (chứng cứ gì).",
+          "idea": "Chứng mới là lý do đổi ý đáng tự hào.",
+          "tryToday": "Ghi một ý em đã sửa và vì sao (chứng mới) — một dòng trong vở tối nay.",
           "cards": [
             {
               "id": "c1",
               "front": "Đổi ý",
-              "back": "Sửa niềm tin khi có lý do.",
+              "back": "Sửa niềm tin có lý do. Dùng khi có dữ kiện mới.",
               "hint": "Tưới sâu"
             },
             {
               "id": "c2",
               "front": "Chứng cứ mới",
-              "back": "Dữ kiện chưa có trước đó.",
+              "back": "Dữ kiện chưa có trước đó. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Đất khô sâu"
             },
             {
               "id": "c3",
               "front": "Bám ý",
-              "back": "Giữ quan điểm dù đã sai.",
+              "back": "Giữ dù sai. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Ngại mất mặt"
             },
             {
               "id": "c4",
               "front": "Sửa sai",
-              "back": "Thừa nhận nhầm trước đó.",
+              "back": "Thừa nhận nhầm trước đó. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Bước 2 toán"
             }
           ],
@@ -3303,22 +3304,22 @@
           ]
         },
         "2": {
-          "hook": "Đổi ý không phải yếu — đổi vì thấy bằng chứng mới là khoa học và mạnh.",
-          "story": "Tâm khẳng định cây trong sân không cần tưới vì mưa vừa — lá vẫn úa. Ông nội chỉ đất khô một mét sâu — Tâm đo, đúng là thiếu nước gốc. Tâm đổi ý tưới sâu — nói với bạn: trước em sai vì chỉ nhìn mặt đất. Lớp tranh: Trái Đất phẳng meme — cô đưa ảnh vệ tinh, vài bạn đổi hiểu biết đùa. Tâm học cách giữ ý kiên định nhưng sẵn sàng sửa khi có chứng cứ mới — không bám ý sai vì ngại. Một lần Tâm ghét món ăn canteen — thử lại món mới đầu bếp, đổi ý vì khẩu vị khác. Bạn cãi điểm bài — Tâm đối chiếu đáp án, nhận mình nhầm bước 2. Cô khen công khai khi học sinh nói 'em đã đổi ý vì…'. Tâm không sợ đổi ý trước lớp — sợ bám ý sai vì ngại. Nhật ký: Đổi ý + lý do chứng cứ mới.",
+          "hook": "Tâm chạy 'belief update log' cho tin tức và bài tập. — thêm tình huống lớp hoặc nhà.",
+          "story": "Mỗi entry: tin cũ → chứng mới → tin mới. Case group tin thầy nghỉ — update sau email trường. Science: giả thuyết bị bác vẫn tốt nếu log rõ.\n\nTâm chia sẻ log với bạn — normalize đổi ý. Debate điểm — đổi sau đối chiếu đáp án. Avoid cố giữ ý dù đã có chứng mới khi đã có email chính thức.\n\nCô treo 'hero của tuần' cho người đổi ý đẹp. Liên hệ cập nhật niềm tin update (tên gọi, không công thức). Ít shame hơn trong lớp.\n\nCulture trung thực khi học.\n\nEm thử một việc nhỏ trong khoảng mười phút ở nhà hoặc lớp — xong khi em nói được « em hiểu gì ».",
           "explain": [
-            "Đổi ý có căn khi có chứng cứ mới hoặc khi em nhận ra mình hiểu sai trước đó.",
-            "Bám ý sai chỉ vì ngại mất mặt thường yếu hơn là dám sửa khi đã có bằng chứng.",
-            "Nói rõ lý do đổi giúp người khác tin em học được.",
-            "Khác với đổi ý liên tục không lý do — lung tung vì nghe lời bạn đông hơn là chứng cứ."
+            "Trong chuyện của Tâm, nhật ký đổi ý minh bạch. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "Vì vậy email trường = chứng mạnh update.",
+            "cố giữ ý dù đã có chứng mới sau chứng mới — tránh.",
+            "Normalize đổi ý trong nhóm. Em mang đi: Ghi log đổi ý — não coi sửa là bình thường."
           ],
           "examples": [
-            "Nhận sai điểm, đối chiếu, sửa.",
-            "Tin đồn sai, thầy xác nhận, rút tin.",
-            "Thử lại game/app, review mới."
+            "Entry tin thầy.",
+            "Điểm toán.",
+            "Hero tuần."
           ],
           "watchOut": [
-            "Đổi ý theo bạn đông không phải theo chứng cứ.",
-            "Không chịu đổi vì sợ mất mặt."
+            "Hay xóa log sai.",
+            "Hay cố giữ ý dù đã có chứng mới vì ego debate."
           ],
           "practice": [
             {
@@ -3326,10 +3327,10 @@
               "id": "p-2-or",
               "prompt": "Xếp các ý giải thích theo thứ tự giúp hiểu bài hơn (từ nền → áp dụng):",
               "items": [
-                "Đổi ý có căn khi có chứng cứ mới hoặc khi em nhận ra mình hiểu sai trước đó.",
-                "Bám ý sai chỉ vì ngại mất mặt thường yếu hơn là dám sửa khi đã có bằng chứng.",
-                "Nói rõ lý do đổi giúp người khác tin em học được.",
-                "Khác với đổi ý liên tục không lý do — lung tung vì nghe lời bạn đông hơn là chứng cứ."
+                "Trong chuyện của Tâm, nhật ký đổi ý minh bạch. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+                "Vì vậy email trường = chứng mạnh update.",
+                "cố giữ ý dù đã có chứng mới sau chứng mới — tránh.",
+                "Normalize đổi ý trong nhóm. Em mang đi: Ghi log đổi ý — não coi sửa là bình thường."
               ],
               "correctOrder": [
                 0,
@@ -3355,37 +3356,37 @@
               "feedbackWrong": "Thu hẹp phạm vi rồi làm."
             }
           ],
-          "idea": "Chứng cứ mới là lý do đổi ý đáng tự hào.",
-          "tryToday": "Ghi một ý em đã sửa gần đây và vì sao (chứng cứ gì).",
+          "idea": "Ghi log đổi ý — não coi sửa là bình thường.",
+          "tryToday": "Một dòng belief update hôm nay (tin hoặc bài).",
           "cards": [
             {
               "id": "c1",
               "front": "Đổi ý",
-              "back": "Sửa niềm tin khi có lý do.",
+              "back": "Sửa niềm tin khi có lý do. Dùng khi có dữ kiện mới.",
               "hint": "Tưới sâu"
             },
             {
               "id": "c2",
               "front": "Chứng cứ mới",
-              "back": "Dữ kiện chưa có trước đó.",
+              "back": "Dữ kiện chưa có trước đó. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Đất khô sâu"
             },
             {
               "id": "c3",
               "front": "Bám ý",
-              "back": "Giữ quan điểm dù đã sai.",
+              "back": "Giữ quan điểm dù đã sai. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Ngại mất mặt"
             },
             {
               "id": "c4",
               "front": "Sửa sai",
-              "back": "Thừa nhận nhầm trước đó.",
+              "back": "Thừa nhận nhầm trước đó. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Bước 2 toán"
             },
             {
               "id": "c5",
               "front": "Sửa khi có chứng",
-              "back": "Giữ ý nhưng đổi ngay nếu chứng cứ mới đủ mạnh.",
+              "back": "Giữ ý nhưng đổi ngay nếu chứng cứ mới đủ mạnh. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Tưới cây"
             }
           ],
@@ -3449,24 +3450,22 @@
           ]
         },
         "3": {
-          "hook": "Đổi ý không phải yếu — đổi vì thấy bằng chứng mới là khoa học và mạnh. — còn góc nhìn nào khác?",
-          "story": "Tâm khẳng định cây trong sân không cần tưới vì mưa vừa — lá vẫn úa. Ông nội chỉ đất khô một mét sâu — Tâm đo, đúng là thiếu nước gốc. Tâm đổi ý tưới sâu — nói với bạn: trước em sai vì chỉ nhìn mặt đất. Lớp tranh: Trái Đất phẳng meme — cô đưa ảnh vệ tinh, vài bạn đổi hiểu biết đùa. Tâm học cách giữ ý kiên định nhưng sẵn sàng sửa khi có chứng cứ mới — không bám ý sai vì ngại. Một lần Tâm ghét món ăn canteen — thử lại món mới đầu bếp, đổi ý vì khẩu vị khác. Bạn cãi điểm bài — Tâm đối chiếu đáp án, nhận mình nhầm bước 2. Cô khen công khai khi học sinh nói 'em đã đổi ý vì…'. Tâm không sợ đổi ý trước lớp — sợ bám ý sai vì ngại. Nhật ký: Đổi ý + lý do chứng cứ mới. Sau đó cả nhóm ghi lại giới hạn của kết luận: “Chứng cứ mới là lý do đổi ý đáng tự hào.”. Họ so hai cách giải thích khác nhau trước khi chốt. Cuối cùng họ hỏi: còn dữ kiện nào làm lung lay kết luận này không?",
+          "hook": "Capstone: Tâm moderate 'policy revision' khi data lớp thay đổi. Em còn thắc mắc gì sau khi nghe nhiều phía?",
+          "story": "Ban đầu vote cấm điện thoại giờ ăn. Sau survey 200 HS + data discipline — có case ngoại lệ học podcast. Tâm dẫn revise policy, không shame người vote cũ.\n\nPrinciple: policy theo evidence update. So scientific consensus thay đổi (vaccine, khí hậu — nhắc nhẹ factual). Essay: lần society đổi khi chứng tích lũy.\n\nTránh politicize — focus epistemology. New policy pilot + review date. Tâm đọc statement đổi ý trước lớp — applause.\n\nKết: đổi ý tập thể có thể tiến bộ.",
           "explain": [
-            "Đổi ý có căn khi có chứng cứ mới hoặc khi em nhận ra mình hiểu sai trước đó.",
-            "Bám ý sai chỉ vì ngại mất mặt thường yếu hơn là dám sửa khi đã có bằng chứng.",
-            "Nói rõ lý do đổi giúp người khác tin em học được.",
-            "Khác với đổi ý liên tục không lý do — lung tung vì nghe lời bạn đông hơn là chứng cứ.",
-            "Phân biệt sự thật kiểm được, ví dụ minh họa và ý kiến cá nhân.",
-            "Nói rõ mức chắc của kết luận khi bằng chứng còn hẹp."
+            "Trong chuyện của Tâm, policy nên update khi data mới.",
+            "Vì vậy không shame vote cũ. Em có thể thử lại bằng ví dụ trong chuyện hoặc ở nhà.",
+            "Consensus thay đổi khi chứng tích lũy.",
+            "Review date tránh set-in-stone. Em mang đi: Cả lớp, cả xã hội — đổi ý có kỷ luật là tiến."
           ],
           "examples": [
-            "Nhận sai điểm, đối chiếu, sửa.",
-            "Tin đồn sai, thầy xác nhận, rút tin.",
-            "Thử lại game/app, review mới."
+            "Survey 200.",
+            "Pilot policy.",
+            "Review date."
           ],
           "watchOut": [
-            "Đổi ý theo bạn đông không phải theo chứng cứ.",
-            "Không chịu đổi vì sợ mất mặt."
+            "Hay shame người vote cũ.",
+            "Hay politicize mọi update."
           ],
           "practice": [
             {
@@ -3480,10 +3479,11 @@
                 "Sửa sai"
               ],
               "right": [
-                "Dữ kiện chưa có trước đó.",
-                "Giữ quan điểm dù đã sai.",
-                "Thừa nhận nhầm trước đó.",
-                "Sửa niềm tin khi có lý do."
+                "Sửa niềm tin khi có lý do",
+                "Dữ kiện chưa có trước đó",
+                "Giữ quan điểm dù đã sai",
+                "Thừa nhận nhầm trước đó",
+                "Giữ ý nhưng đổi ngay nếu chứng cứ mới đủ mạnh"
               ],
               "pairs": [
                 3,
@@ -3509,37 +3509,37 @@
               "feedbackWrong": "Đừng phóng đại."
             }
           ],
-          "idea": "Chứng cứ mới là lý do đổi ý đáng tự hào.",
-          "tryToday": "Ghi một ý em đã sửa gần đây và vì sao (chứng cứ gì).",
+          "idea": "Cả lớp, cả xã hội — đổi ý có kỷ luật là tiến.",
+          "tryToday": "Đề xuất một quy tắc lớp nên có ngày review — vì sao.",
           "cards": [
             {
               "id": "c1",
               "front": "Đổi ý",
-              "back": "Sửa niềm tin khi có lý do.",
+              "back": "Sửa niềm tin khi có lý do. Dùng khi có dữ kiện mới.",
               "hint": "Tưới sâu"
             },
             {
               "id": "c2",
               "front": "Chứng cứ mới",
-              "back": "Dữ kiện chưa có trước đó.",
+              "back": "Dữ kiện chưa có trước đó. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Đất khô sâu"
             },
             {
               "id": "c3",
               "front": "Bám ý",
-              "back": "Giữ quan điểm dù đã sai.",
+              "back": "Giữ quan điểm dù đã sai. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Ngại mất mặt"
             },
             {
               "id": "c4",
               "front": "Sửa sai",
-              "back": "Thừa nhận nhầm trước đó.",
+              "back": "Thừa nhận nhầm trước đó. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Bước 2 toán"
             },
             {
               "id": "c5",
               "front": "Sửa khi có chứng",
-              "back": "Giữ ý nhưng đổi ngay nếu chứng cứ mới đủ mạnh.",
+              "back": "Giữ ý nhưng đổi ngay nếu chứng cứ mới đủ mạnh. Dùng khi em đọc tin hoặc dùng AI.",
               "hint": "Tưới cây"
             }
           ],

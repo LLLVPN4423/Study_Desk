@@ -18,13 +18,13 @@
       "durationMin": 8,
       "byLevel": {
         "1": {
-          "hook": "Hai tranh gần giống — ai nhìn chậm sẽ thấy chỗ khác trước.",
-          "story": "Sáng chủ nhật, bé An và chị Mai ngồi bàn ăn chơi trò tìm khác. Chị đặt hai tờ giấy vẽ nhà, cây và mèo — gần như y hệt. An muốn chọn nhanh; chị bảo quét từ góc trái sang phải, từng vùng một. An đếm cửa sổ: bên trái có rèm, bên phải không có rèm. Chị khen vì An chỉ nói khi đã thấy rõ, không đoán. Mẹ mang bánh qua — An vẫn giữ mắt trên tranh thêm một vòng. An dán nhãn nhỏ lên chỗ khác để nhớ cách nhìn lần sau.",
+          "hook": "Hai tranh gần giống trên bàn ăn — An học nhìn chậm để không đoán sai.",
+          "story": "Sáng chủ nhật, bé An và chị Mai ngồi bàn ăn chơi trò tìm khác. Chị đặt hai tờ giấy vẽ nhà, cây và mèo — gần như y hệt. An muốn chọn nhanh; chị bảo quét từ góc trái sang phải, từng vùng một.\n\nAn đếm cửa sổ: bên trái có rèm, bên phải không có rèm. Chị khen vì An chỉ nói khi đã thấy rõ, không đoán. Mẹ mang bánh qua — An vẫn giữ mắt trên tranh thêm một vòng.\n\nAn dán nhãn nhỏ lên chỗ khác để nhớ cách nhìn lần sau.",
           "explain": [
-            "Quan sát là nhìn có chủ đích, không vội kết luận.",
-            "So từng vùng: góc, giữa, cạnh — hai bên cân nhau.",
-            "Chỉ đúng chỗ khác để người khác kiểm lại được.",
-            "Một chi tiết nhỏ vẫn là khác biệt thật."
+            "Trong chuyện của An và chị Mai, quan sát là nhìn có chủ đích, không chọn vội.",
+            "Quét tranh từ góc trái sang phải giúp não so từng vùng, không bỏ sót rèm cửa.",
+            "An chỉ đúng chỗ khác (cửa sổ có/không rèm) — người khác kiểm lại được.",
+            "Vì vậy một chi tiết nhỏ vẫn là khác biệt thật, không cần khác cả tranh."
           ],
           "examples": [
             "So hai bức ảnh lớp: ai đội mũ đỏ.",
@@ -46,30 +46,30 @@
             }
           ],
           "idea": "Nhìn theo lộ trình giúp não không bỏ sót chi tiết.",
-          "tryToday": "Chọn hai đồ trong nhà (giày hoặc cốc) và tìm ba điểm giống–khác.",
+          "tryToday": "Em chọn hai đồ trong nhà (giày hoặc cốc) và tìm ba điểm giống–khác — viết nhanh (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Quan sát",
-              "back": "Nhìn có chủ đích, chậm một chút.",
+              "back": "Nhìn có chủ đích, chậm một chút. Dùng khi cần nhìn kỹ trước khi kết luận.",
               "hint": "Không lướt"
             },
             {
               "id": "c2",
               "front": "Quét tranh",
-              "back": "Đi mắt từ góc này sang góc kia.",
+              "back": "Đi mắt từ góc này sang góc kia. Dùng khi so hai tranh hoặc hai ảnh từng vùng.",
               "hint": "Trái → phải"
             },
             {
               "id": "c3",
               "front": "Chi tiết",
-              "back": "Một điểm nhỏ vẫn tính.",
+              "back": "Một điểm nhỏ vẫn tính. Dùng khi một điểm nhỏ vẫn là khác biệt thật.",
               "hint": "Rèm cửa"
             },
             {
               "id": "c4",
               "front": "Chỉ rõ",
-              "back": "Nói đúng vị trí khác.",
+              "back": "Nói đúng vị trí khác. Dùng khi nói đúng vị trí khác để bạn kiểm lại.",
               "hint": "Không đoán"
             }
           ],
@@ -133,13 +133,13 @@
           ]
         },
         "2": {
-          "hook": "Bài tìm khác trên bảng: hai dãy số lệch một ô — làm sao không đoán?",
-          "story": "Lớp 5A làm bài tìm khác trên máy chiếu — hai bảng số gần giống. Cô dạy so theo cột dọc thay vì chỉ nhìn dòng đầu. Lan thấy cột thứ tư: trái là 8, phải là 6 — các hàng khác khớp. Đức đoán khác ở hàng cuối nhưng không chỉ ô — Lan mời cùng đếm lại. Hai bạn ghi tọa độ hàng 2, cột 4 — cô chấm đúng. Cô nói: sao chép sai một ô vẫn làm cả bài lệch. Lan áp dụng cho đồ thị: trục giống, một cột cao hơn. Chiều Lan so hai đoạn văn — một từ đổi nghĩa cả câu. Lan hiểu quan sát kỹ là nền cho mọi suy luận sau.",
+          "hook": "Trên bảng lớp, một ô số lệch — Lan học so theo cột, không đoán hàng cuối.",
+          "story": "Lớp 5A làm bài tìm khác trên máy chiếu — hai bảng số gần giống. Cô dạy so theo cột dọc thay vì chỉ nhìn dòng đầu. Lan thấy cột thứ tư: trái là 8, phải là 6 — các hàng khác khớp.\n\nĐức đoán khác ở hàng cuối nhưng không chỉ ô — Lan mời cùng đếm lại. Hai bạn ghi tọa độ hàng 2, cột 4 — cô chấm đúng. Cô nói: sao chép sai một ô vẫn làm cả bài lệch.\n\nLan áp dụng cho đồ thị: trục giống, một cột cao hơn. Chiều Lan so hai đoạn văn — một từ đổi nghĩa cả câu. Lan hiểu quan sát kỹ là nền cho mọi suy luận sau.",
           "explain": [
-            "So theo cấu trúc: hàng–cột, trái–phải, trên–dưới.",
-            "Ghi vị trí khác bằng từ rõ: hàng mấy, cột mấy.",
-            "Một ô sai có thể đổi cả quy luật nhìn thấy.",
-            "Đối chiếu phần tương ứng, không chỉ tổng thể."
+            "Trong bài tìm khác của Lan, so cột dọc giúp thấy ô lệch ở cột thứ tư.",
+            "Ghi tọa độ hàng 2 cột 4 giúp bạn Đức cùng kiểm, không tranh miệng.",
+            "Một ô sai có thể làm cả dãy trông sai quy luật — đối chiếu từng phần tương ứng.",
+            "Vì vậy chỉ vị trí cụ thể mới thuyết phục được trong lớp."
           ],
           "examples": [
             "Hai bảng giờ học — khác tiết Thể dục.",
@@ -175,36 +175,36 @@
             }
           ],
           "idea": "Khác một chi tiết có vị trí — ghi vị trí thì tranh luận được.",
-          "tryToday": "So bài làm với đáp án: tìm dòng hoặc bước đầu tiên khác.",
+          "tryToday": "Em so bài làm với đáp án: tìm dòng hoặc bước đầu tiên khác và ghi vị trí (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "So cột",
-              "back": "Đọc dọc từng cột số hoặc hình.",
+              "back": "Đọc dọc từng cột số hoặc hình. Dùng khi đọc dọc từng cột số hoặc hình.",
               "hint": "Cột 4"
             },
             {
               "id": "c2",
               "front": "Tọa độ",
-              "back": "Hàng + cột mô tả chỗ khác.",
+              "back": "Hàng + cột mô tả chỗ khác. Dùng khi ghi hàng và cột của ô khác.",
               "hint": "H2C4"
             },
             {
               "id": "c3",
               "front": "Đối chiếu",
-              "back": "Phần tương ứng phải khớp.",
+              "back": "Phần tương ứng phải khớp. Dùng khi so phần tương ứng hai bên phải khớp.",
               "hint": "Trái–phải"
             },
             {
               "id": "c4",
               "front": "Một ô lệch",
-              "back": "Cả dãy có thể sai quy luật.",
+              "back": "Cả dãy có thể sai quy luật. Dùng khi chỉ một ô sai làm cả bài lệch.",
               "hint": "8 và 6"
             },
             {
               "id": "c5",
               "front": "Kiểm chung",
-              "back": "Hai người đếm giảm bỏ sót.",
+              "back": "Hai người đếm giảm bỏ sót. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Lan và Đức"
             }
           ],
@@ -268,13 +268,13 @@
           ]
         },
         "3": {
-          "hook": "Tranh luận nhóm: “trông khác” chưa đủ — cần đo được cái gì khác.",
-          "story": "Nhóm Khoa học xã hội so hai biểu đồ nhiệt độ của hai thành phố. Minh nói A nóng hơn vì cột đỏ trông dài — chưa đọc trục. Hương mở bảng số: trục trái 0–40, trục phải 0–25 — hình lừa mắt. Nhóm quy ước: luôn đọc trục trước khi so độ cao cột. Tháng 7: A 32°C, B 28°C — khác có số, không chỉ màu. Minh nhận đã nhìn tổng thể, bỏ qua thang đo khác nhau. Thầy khen vì sửa bằng dữ kiện, không sửa bằng to tiếng. Tối Minh áp dụng tin mạng: hai ảnh crop — so khung hình đầy đủ. Minh viết quy tắc: khác biệt phải kèm đo gì, ở đâu, đơn vị gì. Nhóm nộp báo cáo có chú thích trục — rõ hơn bản nháp cảm tính.",
+          "hook": "Cuộc thi tìm khác toàn trường — đội An dùng lưới ô vuông, không nhìn lướt.",
+          "story": "Nhóm Khoa học xã hội so hai biểu đồ nhiệt độ của hai thành phố. Minh nói A nóng hơn vì cột đỏ trông dài — chưa đọc trục.\n\nHương mở bảng số: trục trái 0–40, trục phải 0–25 — hình lừa mắt. Nhóm quy ước: luôn đọc trục trước khi so độ cao cột.\n\nTháng 7: A 32°C, B 28°C — khác có số, không chỉ màu. Minh nhận đã nhìn tổng thể, bỏ qua thang đo khác nhau.\n\nThầy khen vì sửa bằng dữ kiện, không sửa bằng to tiếng. Tối Minh áp dụng tin mạng: hai ảnh crop — so khung hình đầy đủ.\n\nMinh viết quy tắc: khác biệt phải kèm đo gì, ở đâu, đơn vị gì. Nhóm nộp báo cáo có chú thích trục — rõ hơn bản nháp cảm tính.",
           "explain": [
-            "Biểu đồ có thể lừa mắt nếu trục hoặc tỉ lệ khác nhau.",
-            "Quan sát kỹ gồm đọc chú thích, đơn vị, phần ảnh bị cắt.",
-            "Mô tả khác: biến + giá trị + vị trí.",
-            "Cảm giác “trông hơn” không thay cho đo khi đã có số."
+            "Trong cuộc thi, chia tranh thành ô giúp không bỏ góc — quét có hệ thống.",
+            "Đội ghi tọa độ từng khác biệt để giám khảo kiểm nhanh.",
+            "Khi bạn nói ‘khác rồi’ mà không chỉ chỗ, An mời quét lại cùng nhau.",
+            "Vì vậy quan sát kỹ là nền cho mọi bài suy luận sau này."
           ],
           "examples": [
             "So hai screenshot app — khác phiên bản ở dòng phụ.",
@@ -323,37 +323,37 @@
               "feedbackWrong": "Dài trên giấy chưa chắc lớn hơn."
             }
           ],
-          "idea": "Khác biệt thật phải nói được đo gì, ở đâu — không chỉ “trông vậy”.",
-          "tryToday": "Một đồ thị hoặc ảnh tin: ghi trục/đơn vị hoặc phần bị cắt trước khi tin.",
+          "idea": "Có khung quan sát thì ít tranh cãi mơ hồ hơn.",
+          "tryToday": "Em in hoặc vẽ lưới ô lên một tranh trong sách và quét tìm một chi tiết lạ (mười lăm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Trục số",
-              "back": "Giới hạn dưới–trên quyết định hình.",
+              "back": "Giới hạn dưới–trên quyết định hình. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "0–25 vs 0–40"
             },
             {
               "id": "c2",
               "front": "Crop ảnh",
-              "back": "Cắt khung làm khác quy mô.",
+              "back": "Cắt khung làm khác quy mô. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Đám đông"
             },
             {
               "id": "c3",
               "front": "Mô tả khác",
-              "back": "Biến + giá trị + vị trí.",
+              "back": "Biến + giá trị + vị trí. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Tháng 7"
             },
             {
               "id": "c4",
               "front": "Cảm tính",
-              "back": "“Trông hơn” cần kiểm số.",
+              "back": "“Trông hơn” cần kiểm số. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Cột dài"
             },
             {
               "id": "c5",
               "front": "Chú thích",
-              "back": "Ghi trục trong báo cáo.",
+              "back": "Ghi trục trong báo cáo. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Điểm nhóm"
             }
           ],
@@ -440,13 +440,13 @@
       "durationMin": 9,
       "byLevel": {
         "1": {
-          "hook": "Dãy kẹo: đỏ–xanh–đỏ–xanh… viên tiếp theo màu gì?",
-          "story": "Bé Nam xếp kẹo theo hàng trên bàn học. Mẹ hỏi: đỏ, xanh, đỏ, xanh — viên thứ năm là gì? Nam nói đỏ vì “thích đỏ” — mẹ bảo hãy nhìn lại cặp. Nam đếm: 1 đỏ, 2 xanh, 3 đỏ, 4 xanh — cặp lặp lại. Nam đoán viên 5 đỏ và kiểm bằng cách xếp thử. Mẹ đổi dãy: tròn–vuông–tròn–vuông — Nam cũng tìm cặp. Nam hiểu quy luật là “cái gì lặp lại đúng cách”. Tối Nam dạy em gái chơi đoán hình tiếp theo.",
+          "hook": "Dãy hình tròn, vuông, tròn, vuông — Bình đoán hình tiếp theo ra sao?",
+          "story": "Bé Nam xếp kẹo theo hàng trên bàn học. Mẹ hỏi: đỏ, xanh, đỏ, xanh — viên thứ năm là gì? Nam nói đỏ vì “thích đỏ” — mẹ bảo hãy nhìn lại cặp.\n\nNam đếm: 1 đỏ, 2 xanh, 3 đỏ, 4 xanh — cặp lặp lại. Nam đoán viên 5 đỏ và kiểm bằng cách xếp thử. Mẹ đổi dãy: tròn–vuông–tròn–vuông — Nam cũng tìm cặp.\n\nNam hiểu quy luật là “cái gì lặp lại đúng cách”. Tối Nam dạy em gái chơi đoán hình tiếp theo.",
           "explain": [
-            "Quy luật là cách lặp lại có thể kiểm lại.",
-            "Tìm cặp hoặc nhóm nhỏ rồi thử bước tiếp.",
-            "Đoán theo thích không phải quy luật.",
-            "Kiểm bằng cách xếp thêm một phần tử."
+            "Trong chuyện của Bình, quy luật là điều lặp lại theo thứ tự (cặp tròn–vuông).",
+            "Đừng đoán bừa — đếm hai, ba bước để thấy nhịp lặp.",
+            "Dự đoán phải kiểm thử bằng một ô nữa; nếu sai thì sửa quy luật.",
+            "Vì vậy nói to quy luật trước khi khoanh đáp án."
           ],
           "examples": [
             "Chuông cửa: ding–dong–ding–dong.",
@@ -487,31 +487,31 @@
               "feedbackWrong": "Phải nhìn cặp lặp."
             }
           ],
-          "idea": "Quy luật là mẫu lặp lại — kiểm bằng phần tử tiếp theo.",
-          "tryToday": "Xếp 6 viên kẹo hoặc hình giấy theo một quy luật và nhờ người nhà đoán.",
+          "idea": "Tìm quy luật là nhìn lặp lại, không phải đoán may.",
+          "tryToday": "Em nhìn dãy đồ trên giá sách (hoặc vẽ ba hình) và nói quy luật màu hoặc hình (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Quy luật",
-              "back": "Cách lặp lại có thể kiểm.",
+              "back": "Cách lặp lại có thể kiểm. Dùng khi tìm điều lặp lại trong dãy số hoặc hình.",
               "hint": "Đỏ–xanh"
             },
             {
               "id": "c2",
               "front": "Cặp lặp",
-              "back": "Hai phần tử rồi lại hai phần tử.",
+              "back": "Hai phần tử rồi lại hai phần tử. Dùng khi nhận nhóm lặp hai, ba lần.",
               "hint": "1–2–1–2"
             },
             {
               "id": "c3",
               "front": "Dự đoán",
-              "back": "Nói phần tử tiếp theo.",
+              "back": "Nói phần tử tiếp theo. Dùng khi đoán bước tiếp theo theo quy luật.",
               "hint": "Viên 5"
             },
             {
               "id": "c4",
               "front": "Kiểm thử",
-              "back": "Xếp thêm để xem đúng không.",
+              "back": "Xếp thêm để xem đúng không. Dùng khi thử đoán trên một ví dụ mới.",
               "hint": "Xếp thử"
             }
           ],
@@ -575,13 +575,13 @@
           ]
         },
         "2": {
-          "hook": "Dãy số tăng đều và dãy hình xoay — tìm quy tắc rồi kiểm.",
-          "story": "Trong giờ Toán, cô đưa dãy 2, 5, 8, 11, ? Hùng cộng thêm 3 mỗi bước: 11+3=14 — kiểm ngược 14−3=11. Bạn Mai đoán nhân đôi nhưng 5×2≠8 — quy luật sai. Cô chuyển sang hình: mũi tên lên, phải, xuống, trái, ? Nhóm nhận ra xoay theo chiều kim đồng hồ 90 độ — tiếp là lên. Hùng ghi: nói quy tắc bằng câu, rồi thử một bước. Bài tập về nhà: 1, 2, 4, 8 — Hùng nhận nhân 2, không cộng cố định. Hùng phân biệt quy luật cộng đều và nhân đều. Cuối giờ Hùng giúp Mai kiểm bằng chạy ngược một bước.",
+          "hook": "Bài toán nhảy hai đơn vị — Lan kiểm bằng cách thử thêm một số.",
+          "story": "Trong giờ Toán, cô đưa dãy 2, 5, 8, 11, ? Hùng cộng thêm 3 mỗi bước: 11+3=14 — kiểm ngược 14−3=11. Bạn Mai đoán nhân đôi nhưng 5×2≠8 — quy luật sai.\n\nCô chuyển sang hình: mũi tên lên, phải, xuống, trái, ? Nhóm nhận ra xoay theo chiều kim đồng hồ 90 độ — tiếp là lên. Hùng ghi: nói quy tắc bằng câu, rồi thử một bước.\n\nBài tập về nhà: 1, 2, 4, 8 — Hùng nhận nhân 2, không cộng cố định. Hùng phân biệt quy luật cộng đều và nhân đều. Cuối giờ Hùng giúp Mai kiểm bằng chạy ngược một bước.",
           "explain": [
-            "Thử một quy tắc rồi kiểm với mọi bước đã cho.",
-            "Nếu một bước không khớp — bỏ quy tắc đó.",
-            "Hình cũng có quy luật: xoay, lật, đổi màu theo chu kỳ.",
-            "Kiểm ngược giúp phát hiện lỗi."
+            "Trong lớp, Lan viết nhảy +2 và thử trên số mới để chắc không nhầm +3.",
+            "Quy luật ẩn có thể là nhóm ba số lặp — liệt kê giúp não bớt rối.",
+            "Đối chiếu hai dãy song song để thấy cột nào đổi cùng lúc.",
+            "Vì vậy kiểm thử một bước tiếp là thói quen khôn."
           ],
           "examples": [
             "Giờ học: mỗi tiết 45 phút — cộng đều thời gian.",
@@ -616,37 +616,37 @@
               "feedbackWrong": "Ngược là kiểm tốt."
             }
           ],
-          "idea": "Quy luật đúng phải khớp mọi phần tử đã cho, không chỉ hai số đầu.",
-          "tryToday": "Tự tạo một dãy 5 số; nhờ bạn đoán quy tắc rồi kiểm.",
+          "idea": "Quy luật đúng phải dự đoán đúng bước kế tiếp.",
+          "tryToday": "Em tạo dãy năm số cho bạn đoán, rồi đổi vai — chơi hai vòng (mười lăm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Cộng đều",
-              "back": "Mỗi bước cộng cùng một số.",
+              "back": "Mỗi bước cộng cùng một số. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "+3"
             },
             {
               "id": "c2",
               "front": "Nhân đều",
-              "back": "Mỗi bước nhân cùng một số.",
+              "back": "Mỗi bước nhân cùng một số. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "×2"
             },
             {
               "id": "c3",
               "front": "Kiểm ngược",
-              "back": "Lùi một bước xem khớp.",
+              "back": "Lùi một bước xem khớp. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "14−3"
             },
             {
               "id": "c4",
               "front": "Xoay hình",
-              "back": "Đổi hướng theo góc cố định.",
+              "back": "Đổi hướng theo góc cố định. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "90°"
             },
             {
               "id": "c5",
               "front": "Loại quy tắc",
-              "back": "Một bước lệch → bỏ.",
+              "back": "Một bước lệch → bỏ. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "5×2≠8"
             }
           ],
@@ -710,13 +710,13 @@
           ]
         },
         "3": {
-          "hook": "Quy luật giả và ngoại lệ: khi nào dừng tin một mẫu?",
-          "story": "Câu lạc bộ lập trình nhận dãy log lỗi: 3,6,12,24 — tưởng ×2. Bước sau hiện 50 — không khớp ×2; nhóm dừng và tìm nguyên nhân. Hà nhận ra có hai quy trình xen kẽ, không một công thức duy nhất. Thầy nhắc: mẫu đẹp trên vài điểm chưa phải định luật. Nhóm vẽ biểu đồ và đánh dấu điểm lệch thay vì ép công thức. Tranh luận: giữ mô hình đơn giản hay tách thành hai đoạn. Họ chọn mô tả: “×2 đến bước 4, sau đó quy tắc khác”. Áp dụng tin khoa học phổ thông: đồ thị mượt có thể ẩn ngoại lệ. Hà viết checklist: khớp bao nhiêu điểm? có ngoại lệ? có giải thích khác? Báo cáo cuối ghi giới hạn của quy luật thay vì khẳng định tuyệt đối.",
+          "hook": "Thiết kế mã pin của lớp — mỗi màu là một quy tắc, phải giải mới mở khóa.",
+          "story": "Câu lạc bộ lập trình nhận dãy log lỗi: 3,6,12,24 — tưởng ×2. Bước sau hiện 50 — không khớp ×2; nhóm dừng và tìm nguyên nhân.\n\nHà nhận ra có hai quy trình xen kẽ, không một công thức duy nhất. Thầy nhắc: mẫu đẹp trên vài điểm chưa phải định luật.\n\nNhóm vẽ biểu đồ và đánh dấu điểm lệch thay vì ép công thức. Tranh luận: giữ mô hình đơn giản hay tách thành hai đoạn.\n\nHọ chọn mô tả: “×2 đến bước 4, sau đó quy tắc khác”. Áp dụng tin khoa học phổ thông: đồ thị mượt có thể ẩn ngoại lệ.\n\nHà viết checklist: khớp bao nhiêu điểm? có ngoại lệ?\n\ncó giải thích khác? Báo cáo cuối ghi giới hạn của quy luật thay vì khẳng định tuyệt đối.",
           "explain": [
-            "Quy luật tạm thời cần kiểm với điểm mới.",
-            "Ngoại lệ là tín hiệu xem lại mô hình, không chỉ “nhiễu”.",
-            "Đôi khi có nhiều quy tắc nối tiếp.",
-            "Nói rõ giới hạn giúp tránh kết luận quá đà."
+            "Trong trò mã, nhiều quy luật chồng nhau — tách từng lớp quy luật một.",
+            "Nhóm thử giả thuyết và báo sai sớm, không giữ quy luật sai đến cuối.",
+            "Quy luật giải thích được bằng lời giúp người khác học theo.",
+            "Vì vậy logic là công cụ thiết kế trò chơi, không chỉ bài kiểm tra."
           ],
           "examples": [
             "Giá app “tăng đều” rồi nhảy vì khuyến mãi.",
@@ -762,37 +762,37 @@
               "feedbackWrong": "Đừng sửa số cho đẹp."
             }
           ],
-          "idea": "Mẫu đẹp chưa đủ — điểm mới và ngoại lệ quyết định có giữ quy luật không.",
-          "tryToday": "Tìm một biểu đồ trên bài báo: ghi quy luật bạn thấy và một điểm có thể phá nó.",
+          "idea": "Quy luật tốt vừa đúng vừa giải thích được cho bạn nghe.",
+          "tryToday": "Em thiết kế mã ba màu cho một từ bí mật và thử với bạn một lần (mười lăm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Ngoại lệ",
-              "back": "Điểm không khớp mẫu đang dùng.",
+              "back": "Điểm không khớp mẫu đang dùng. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "50"
             },
             {
               "id": "c2",
               "front": "Mô hình tạm",
-              "back": "Quy tắc chờ kiểm thêm.",
+              "back": "Quy tắc chờ kiểm thêm. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "×2 đến bước 4"
             },
             {
               "id": "c3",
               "front": "Tách đoạn",
-              "back": "Hai quy tắc nối tiếp.",
+              "back": "Hai quy tắc nối tiếp. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Hai quy trình"
             },
             {
               "id": "c4",
               "front": "Giới hạn",
-              "back": "Nói rõ mẫu đúng tới đâu.",
+              "back": "Nói rõ mẫu đúng tới đâu. Dùng khi nói về mức không vượt qua được (hai máy wifi, mười kính).",
               "hint": "Checklist"
             },
             {
               "id": "c5",
               "front": "Ép công thức",
-              "back": "Giữ mẫu đẹp dù lệch — rủi ro.",
+              "back": "Giữ mẫu đẹp dù lệch — rủi ro. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Che số"
             }
           ],
@@ -879,13 +879,13 @@
       "durationMin": 10,
       "byLevel": {
         "1": {
-          "hook": "Cây đổ — có phải vì em đứng gần?",
-          "story": "Sau cơn gió lớn, cây trước sân trường nghiêng. Bé Bi đứng gần gốc và sợ bị trách. Cô bảo: gió mạnh làm nhiều cây nghiêng, không phải vì Bi đứng. Bi học: việc xảy ra sau không luôn do việc trước. Lớp xem ảnh: mưa → đường ướt là chuỗi dễ hiểu. Bạn bảo Bi làm cây đổ vì Bi đến trước — cô giải thích thiếu bằng chứng. Bi vẽ mũi tên: gió → cây nghiêng. Bi nhẹ nhõm và giúp nhặt lá thay vì tự trách.",
+          "hook": "Cây nghiêng sau bão — Tú hỏi vì gió hay vì đất lún?",
+          "story": "Sau cơn gió lớn, cây trước sân trường nghiêng. Bé Bi đứng gần gốc và sợ bị trách. Cô bảo: gió mạnh làm nhiều cây nghiêng, không phải vì Bi đứng.\n\nBi học: việc xảy ra sau không luôn do việc trước. Lớp xem ảnh: mưa → đường ướt là chuỗi dễ hiểu. Bạn bảo Bi làm cây đổ vì Bi đến trước — cô giải thích thiếu bằng chứng.\n\nBi vẽ mũi tên: gió → cây nghiêng. Bi nhẹ nhõm và giúp nhặt lá thay vì tự trách.",
           "explain": [
-            "Nguyên nhân là thứ làm ra kết quả.",
-            "Hai việc kế tiếp nhau chưa chắc liên quan nhân–quả.",
-            "Cần lý do nối được: vì sao A làm ra B.",
-            "Hỏi: còn cách giải thích khác không?"
+            "Trong chuyện của Tú, nguyên nhân là vì sao; kết quả là cây nghiêng sau đó.",
+            "Thứ xảy ra trước chưa chắc là nguyên nhân — cần hỏi thêm (giải thích khác).",
+            "Mưa làm đường ướt: mưa trước, ướt sau — mũi tên thời gian đúng hướng.",
+            "Vì vậy nói ‘có thể vì…’ an toàn hơn chắc chắn một ý."
           ],
           "examples": [
             "Mưa → đường ướt.",
@@ -920,31 +920,31 @@
               "feedbackWrong": "Gió là ứng viên tốt hơn."
             }
           ],
-          "idea": "Trước–sau chưa đủ; cần lý do nối việc này với việc kia.",
-          "tryToday": "Kể một việc hôm nay và hỏi: nguyên nhân là gì, còn giải thích khác không?",
+          "idea": "Nhân–quả cần đúng thứ tự thời gian và còn kiểm được.",
+          "tryToday": "Em chọn một việc hôm nay (ví dụ trễ học) và viết một nguyên nhân + một kết quả — trong vở (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Nguyên nhân",
-              "back": "Thứ làm ra kết quả.",
+              "back": "Thứ làm ra kết quả. Dùng khi nói vì sao việc xảy ra.",
               "hint": "Gió"
             },
             {
               "id": "c2",
               "front": "Kết quả",
-              "back": "Điều xảy ra vì nguyên nhân.",
+              "back": "Điều xảy ra vì nguyên nhân. Dùng khi nói điều xảy ra sau.",
               "hint": "Cây nghiêng"
             },
             {
               "id": "c3",
               "front": "Trước–sau",
-              "back": "Thứ tự thời gian, chưa chắc nhân–quả.",
+              "back": "Thứ tự thời gian, chưa chắc nhân–quả. Dùng khi xếp thứ tự thời gian đúng.",
               "hint": "Bi đứng gần"
             },
             {
               "id": "c4",
               "front": "Giải thích khác",
-              "back": "Còn cách hiểu khác không?",
+              "back": "Còn cách hiểu khác không?. Dùng khi còn cách giải thích khác cần kiểm.",
               "hint": "Gió mạnh"
             }
           ],
@@ -1008,13 +1008,13 @@
           ]
         },
         "2": {
-          "hook": "Điểm thấp vì “không may” hay vì thiếu ngủ và ôn lệch?",
-          "story": "Tuấn thi Toán thấp và bảo do ghế ngồi xấu. Chị xem sổ: tối trước chơi game tới khuya, sáng ngủ gật. Tuấn cũng ôn lệch chương — nhiều câu đúng phần đã học. Chị giúp tách: nguyên nhân chính (ngủ + ôn) và yếu tố phụ (ồn). Tuấn thử tuần sau: ngủ sớm hơn, ôn đúng mục — điểm khá hơn. Lớp học về “nhiều nguyên nhân”: một kết quả có thể có vài nguyên nhân. Tuấn không phủ nhận ghế ồn, nhưng không lấy đó làm lý do duy nhất. Thầy khen vì Tuấn kiểm bằng thay đổi hành vi rồi xem kết quả. Tuấn viết nhật ký nhân–quả cho việc nhà: quên hộp bút → thiếu đồ kiểm tra.",
+          "hook": "Thí nghiệm đậu nảy mầm — nhóm trồng thiếu nước để so với nhóm đủ nước.",
+          "story": "Tuấn thi Toán thấp và bảo do ghế ngồi xấu. Chị xem sổ: tối trước chơi game tới khuya, sáng ngủ gật. Tuấn cũng ôn lệch chương — nhiều câu đúng phần đã học.\n\nChị giúp tách: nguyên nhân chính (ngủ + ôn) và yếu tố phụ (ồn). Tuấn thử tuần sau: ngủ sớm hơn, ôn đúng mục — điểm khá hơn. Lớp học về “nhiều nguyên nhân”: một kết quả có thể có vài nguyên nhân.\n\nTuấn không phủ nhận ghế ồn, nhưng không lấy đó làm lý do duy nhất. Thầy khen vì Tuấn kiểm bằng thay đổi hành vi rồi xem kết quả. Tuấn viết nhật ký nhân–quả cho việc nhà: quên hộp bút → thiếu đồ kiểm tra.",
           "explain": [
-            "Một kết quả có thể có nhiều nguyên nhân.",
-            "Tách nguyên nhân chính và yếu tố phụ.",
-            "Kiểm bằng cách thay đổi một yếu tố rồi quan sát.",
-            "Đổ lỗi một thứ tiện lợi thường bỏ sót nguyên nhân thật."
+            "Trong thí nghiệm, chỉ đổi một yếu tố (nước) để kết quả khác biệt có ý nghĩa.",
+            "Kết quả chậm nảy mầm gợi ý nguyên nhân thiếu nước, nhưng cần đo vài ngày.",
+            "Báo cáo nói rõ trước–sau, không đảo thời gian.",
+            "Vì vậy khoa học nhỏ ở lớp cũng là luyện nhân–quả."
           ],
           "examples": [
             "Ngủ muộn → mệt → dễ sai bài.",
@@ -1049,37 +1049,37 @@
               "feedbackWrong": "Đó là thử nghiệm nhỏ."
             }
           ],
-          "idea": "Tìm vài nguyên nhân, xếp mức ảnh hưởng, rồi kiểm bằng thay đổi nhỏ.",
-          "tryToday": "Chọn một kết quả tuần này; liệt kê 3 nguyên nhân có thể và cách kiểm một cái.",
+          "idea": "Thay một yếu tố và quan sát kết quả là cách kiểm nguyên nhân.",
+          "tryToday": "Em ghi ba bước làm một việc đơn giản (pha sữa) theo đúng thứ tự — không đảo bước (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Nhiều nguyên nhân",
-              "back": "Một kết quả ← vài yếu tố.",
+              "back": "Một kết quả ← vài yếu tố. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Ngủ + ôn"
             },
             {
               "id": "c2",
               "front": "Chính / phụ",
-              "back": "Mức ảnh hưởng khác nhau.",
+              "back": "Mức ảnh hưởng khác nhau. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Ồn nhẹ"
             },
             {
               "id": "c3",
               "front": "Kiểm bằng đổi",
-              "back": "Đổi một yếu tố, xem kết quả.",
+              "back": "Đổi một yếu tố, xem kết quả. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Ngủ sớm"
             },
             {
               "id": "c4",
               "front": "Lý do tiện",
-              "back": "Đổ lỗi dễ nói, có thể lệch.",
+              "back": "Đổ lỗi dễ nói, có thể lệch. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Ghế xấu"
             },
             {
               "id": "c5",
               "front": "Nhật ký",
-              "back": "Ghi chuỗi việc → hậu quả.",
+              "back": "Ghi chuỗi việc → hậu quả. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Hộp bút"
             }
           ],
@@ -1143,13 +1143,13 @@
           ]
         },
         "3": {
-          "hook": "Tương quan không phải nhân quả — và bẫy “vì sau đó nên do đó”.",
-          "story": "Nhóm tranh biện đọc bài: “Ăn kem tăng thì đuối nước tăng”. An chỉ ra cả hai tăng vào mùa hè — nắng nóng là yếu tố chung. Thầy giới thiệu: hai việc cùng tăng chưa chứng minh cái này gây cái kia. Nhóm tìm ví dụ: điểm cao và giày mới cùng lúc — không chứng minh giày gây điểm. Họ học lỗi “sau đó nên do đó”: việc B sau A không đủ kết luận A gây B. An đề xuất kiểm: tìm trường hợp kem tăng mà đuối nước không, hoặc ngược. Bài tập: phân tích tin “game gây điểm kém” — cần tách thời gian học, ngủ, chọn lọc. Nhóm viết tiêu chí: có cơ chế? có yếu tố thứ ba? có thử đối chứng không? An nhận ra ngôn ngữ tuyệt đối (“luôn”, “chắc chắn gây”) thường quá mạnh. Báo cáo nhóm kết luận thận trọng: cần thêm bằng chứng cơ chế, không chỉ biểu đồ.",
+          "hook": "Tin mạng ‘ăn kẹo → điểm mười’ — lớp Tú lập bảng nhân–quả cần kiểm chứng.",
+          "story": "Nhóm tranh biện đọc bài: “Ăn kem tăng thì đuối nước tăng”. An chỉ ra cả hai tăng vào mùa hè — nắng nóng là yếu tố chung.\n\nThầy giới thiệu: hai việc cùng tăng chưa chứng minh cái này gây cái kia. Nhóm tìm ví dụ: điểm cao và giày mới cùng lúc — không chứng minh giày gây điểm.\n\nHọ học lỗi “sau đó nên do đó”: việc B sau A không đủ kết luận A gây B. An đề xuất kiểm: tìm trường hợp kem tăng mà đuối nước không, hoặc ngược.\n\nBài tập: phân tích tin “game gây điểm kém” — cần tách thời gian học, ngủ, chọn lọc. Nhóm viết tiêu chí: có cơ chế?\n\ncó yếu tố thứ ba? có thử đối chứng không?\n\nAn nhận ra ngôn ngữ tuyệt đối (“luôn”, “chắc chắn gây”) thường quá mạnh. Báo cáo nhóm kết luận thận trọng: cần thêm bằng chứng cơ chế, không chỉ biểu đồ.",
           "explain": [
-            "Tương quan: hai việc cùng biến đổi.",
-            "Nhân quả cần cơ chế hoặc bằng chứng mạnh hơn tương quan.",
-            "Yếu tố thứ ba có thể gây cả hai.",
-            "“Sau đó nên do đó” là lỗi logic phổ biến."
+            "Trong tranh luận, kết luận to cần bằng chứng, không chỉ một câu chuyện.",
+            "Nhiều nguyên nhân cùng lúc (ngủ đủ, ôn bài) có thể giải thích điểm tốt.",
+            "Nhân–quả sai hướng hay nhầm tương quan làm ta trách nhầm.",
+            "Vì vậy hỏi ‘còn cách giải thích nào khác?’ trước khi share."
           ],
           "examples": [
             "Kem và đuối nước cùng tăng mùa hè.",
@@ -1184,37 +1184,37 @@
               "feedbackWrong": "Cần cơ chế/bằng chứng thêm."
             }
           ],
-          "idea": "Thấy cùng tăng/cùng lúc mới là manh mối — chưa đủ kết luận “gây ra”.",
-          "tryToday": "Đọc một headline có chữ “gây”; hỏi cơ chế và yếu tố thứ ba có thể là gì.",
+          "idea": "Không phải cứ xảy ra sau là do việc trước — cần kiểm.",
+          "tryToday": "Em viết một tin ‘sốc’ vừa đọc và thêm dòng: cần bằng chứng gì để tin? (mười lăm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Tương quan",
-              "back": "Cùng biến đổi, chưa chắc nhân quả.",
+              "back": "Cùng biến đổi, chưa chắc nhân quả. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Kem & đuối nước"
             },
             {
               "id": "c2",
               "front": "Yếu tố thứ ba",
-              "back": "Gây cả hai phía.",
+              "back": "Gây cả hai phía. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Mùa hè"
             },
             {
               "id": "c3",
               "front": "Sau đó→do đó",
-              "back": "Lỗi lấy thứ tự làm nhân quả.",
+              "back": "Lỗi lấy thứ tự làm nhân quả. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Post hoc"
             },
             {
               "id": "c4",
               "front": "Cơ chế",
-              "back": "Lời giải thích cách A làm ra B.",
+              "back": "Lời giải thích cách A làm ra B. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Tiêu chí nhóm"
             },
             {
               "id": "c5",
               "front": "Ngôn ngữ mạnh",
-              "back": "“Luôn gây” cần bằng chứng mạnh.",
+              "back": "“Luôn gây” cần bằng chứng mạnh. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Headline"
             }
           ],
@@ -1301,13 +1301,13 @@
       "durationMin": 10,
       "byLevel": {
         "1": {
-          "hook": "Làm bánh: đổ bột trước hay bật lò trước?",
-          "story": "Bé My giúp mẹ làm bánh quy. My muốn cho vào lò ngay khi chưa trộn bột. Mẹ cười: cần thứ tự — chuẩn bị, trộn, tạo hình, rồi mới nướng. My xếp thẻ việc theo hàng: rửa tay → lấy bột → trộn → nặn → nướng. Một lần My quên rửa tay — mẹ dừng và xếp lại thẻ. My thấy nếu đảo bước, bánh có thể sống hoặc cháy. Tối My kể lại các bước cho bố nghe đúng thứ tự. My hiểu trình tự giúp việc hoàn thành và an toàn hơn.",
+          "hook": "Nấu mỳ: đun nước trước hay cho mỳ trước? — Hà xếp thẻ bước.",
+          "story": "Bé My giúp mẹ làm bánh quy. My muốn cho vào lò ngay khi chưa trộn bột. Mẹ cười: cần thứ tự — chuẩn bị, trộn, tạo hình, rồi mới nướng.\n\nMy xếp thẻ việc theo hàng: rửa tay → lấy bột → trộn → nặn → nướng. Một lần My quên rửa tay — mẹ dừng và xếp lại thẻ. My thấy nếu đảo bước, bánh có thể sống hoặc cháy.\n\nTối My kể lại các bước cho bố nghe đúng thứ tự. My hiểu trình tự giúp việc hoàn thành và an toàn hơn.",
           "explain": [
-            "Trình tự là thứ tự các bước phải xảy ra.",
-            "Một số bước phụ thuộc bước trước.",
-            "Xếp thẻ hoặc đánh số giúp khỏi quên.",
-            "Đảo bước có thể làm hỏng kết quả."
+            "Trong bếp nhỏ của Hà, trình tự đúng giúp không bỏ sót bước (đun nước trước).",
+            "Phụ thuộc nghĩa là bước sau cần bước trước xong — nêm sau khi sôi.",
+            "Thẻ bước có thể đảo thử để thấy sai ngay.",
+            "Vì vậy đọc đề bài trước khi làm giống đọc công thức trước khi nấu."
           ],
           "examples": [
             "Rửa tay trước khi nặn bột.",
@@ -1339,31 +1339,31 @@
               "feedbackWrong": "Nướng cuối cùng."
             }
           ],
-          "idea": "Việc có bước phụ thuộc nhau — xếp đúng thứ tự trước khi làm.",
-          "tryToday": "Chọn một việc nhỏ (pha sữa, xếp cặp) và viết 4 bước có số.",
+          "idea": "Trình tự đúng tiết kiệm thời gian và giảm lỗi.",
+          "tryToday": "Em viết năm bước đánh răng hoặc gói sách sáng mai — sắp thẻ giấy (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Trình tự",
-              "back": "Thứ tự các bước.",
+              "back": "Thứ tự các bước. Dùng khi nói thứ tự bước đúng.",
               "hint": "1-2-3"
             },
             {
               "id": "c2",
               "front": "Phụ thuộc",
-              "back": "Bước sau cần bước trước.",
+              "back": "Bước sau cần bước trước. Dùng khi bước sau cần bước trước xong.",
               "hint": "Trộn trước nướng"
             },
             {
               "id": "c3",
               "front": "Thẻ bước",
-              "back": "Công cụ xếp thứ tự.",
+              "back": "Công cụ xếp thứ tự. Dùng khi ghi từng bước lên thẻ xếp lại.",
               "hint": "My xếp thẻ"
             },
             {
               "id": "c4",
               "front": "Đảo bước",
-              "back": "Có thể làm hỏng kết quả.",
+              "back": "Có thể làm hỏng kết quả. Dùng khi thử đổi thứ tự để thấy sai.",
               "hint": "Bột sống"
             }
           ],
@@ -1427,13 +1427,13 @@
           ]
         },
         "2": {
-          "hook": "Kế hoạch thuyết trình: nghiên cứu → dàn ý → slide → luyện — không ngược.",
-          "story": "Nhóm Địa lý phải thuyết trình tuần sau. Kiên mở PowerPoint trống và trang trí màu trước khi có nội dung. Trang nhắc: cần câu hỏi nghiên cứu và dàn ý trước khi thiết kế. Họ xếp lại: chọn chủ đề → tìm nguồn → dàn ý → slide → luyện nói. Khi đảo, nhóm mất giờ chỉnh màu rồi phải xóa vì dàn ý đổi. Đồng hồ đếm ngược buộc họ giữ trình tự chặt. Buổi diễn tập lộ chỗ thiếu dẫn chứng — họ chèn lại đúng bước nguồn. Thầy nhận xét trình tự rõ làm bài ổn định hơn lần trước. Kiên ghi checklist có số thứ tự dán trong sổ nhóm.",
+          "hook": "Dự án poster — nhóm Hà tranh vì muốn in trước khi vẽ xong.",
+          "story": "Nhóm Địa lý phải thuyết trình tuần sau. Kiên mở PowerPoint trống và trang trí màu trước khi có nội dung. Trang nhắc: cần câu hỏi nghiên cứu và dàn ý trước khi thiết kế.\n\nHọ xếp lại: chọn chủ đề → tìm nguồn → dàn ý → slide → luyện nói. Khi đảo, nhóm mất giờ chỉnh màu rồi phải xóa vì dàn ý đổi. Đồng hồ đếm ngược buộc họ giữ trình tự chặt.\n\nBuổi diễn tập lộ chỗ thiếu dẫn chứng — họ chèn lại đúng bước nguồn. Thầy nhận xét trình tự rõ làm bài ổn định hơn lần trước. Kiên ghi checklist có số thứ tự dán trong sổ nhóm.",
           "explain": [
-            "Kế hoạch học cũng có phụ thuộc bước.",
-            "Làm bước bề mặt sớm dễ phải làm lại.",
-            "Checklist có số giúp nhóm đồng bộ.",
-            "Chèn kiểm tra giữa chừng (diễn tập) để bắt lỗi trình tự."
+            "Trong dự án, in poster phụ thuộc vào hoàn thành bản vẽ — đảo bước làm lãng phí.",
+            "Thẻ bước trên bàn giúp cả nhóm thấy đang ở đâu.",
+            "Một bước bị kẹt (xin phép in) cần xử trước khi tăng tốc bước sau.",
+            "Vì vậy trình tự là công cụ hợp tác, không chỉ cho một người."
           ],
           "examples": [
             "Đọc nguồn trước khi viết kết luận.",
@@ -1473,37 +1473,37 @@
               "feedbackWrong": "Nội dung quyết định hình thức."
             }
           ],
-          "idea": "Trong làm việc nhóm, trình tự đúng tiết kiệm thời gian hơn làm “thấy có việc”.",
-          "tryToday": "Viết checklist 5 bước cho một bài tập tuần này và đánh số phụ thuộc.",
+          "idea": "Khi nhóm kẹt, nhìn trình tự để biết nên hỏi ai, làm gì tiếp.",
+          "tryToday": "Em sắp lại các thẻ bước một công việc lớp đang làm dở theo thứ tự đúng (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Checklist",
-              "back": "Danh sách bước có thứ tự.",
+              "back": "Danh sách bước có thứ tự. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Sổ nhóm"
             },
             {
               "id": "c2",
               "front": "Bề mặt sớm",
-              "back": "Làm hình thức trước nội dung — rủi ro.",
+              "back": "Làm hình thức trước nội dung — rủi ro. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Màu slide"
             },
             {
               "id": "c3",
               "front": "Diễn tập",
-              "back": "Kiểm giữa chừng.",
+              "back": "Kiểm giữa chừng. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Lộ thiếu chứng"
             },
             {
               "id": "c4",
               "front": "Phụ thuộc",
-              "back": "Dàn ý sau nguồn.",
+              "back": "Dàn ý sau nguồn. Dùng khi bước sau cần bước trước xong.",
               "hint": "Nguồn→ý"
             },
             {
               "id": "c5",
               "front": "Làm lại",
-              "back": "Hậu quả của đảo bước.",
+              "back": "Hậu quả của đảo bước. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Xóa slide"
             }
           ],
@@ -1567,13 +1567,13 @@
           ]
         },
         "3": {
-          "hook": "Timeline sự kiện và lập luận: thứ tự sai làm méo nguyên nhân.",
-          "story": "Trong môn Lịch sử, nhóm dựng timeline biểu tình và thay đổi luật. Một thành viên đặt “luật đổi” trước “biểu tình” vì nhớ nhầm năm. Khi sửa năm, mũi tên nhân quả phải đảo — bài luận đổi kết luận. Giáo viên nhấn: trình tự thời gian là xương sống của giải thích nhân quả lịch sử. Nhóm học cách đánh dấu nguồn cho mỗi mốc (sách nào, trang nào). Họ phát hiện tin mạng đảo thứ tự để buộc tội một phía. Tiêu chí mới: trước khi kết luận “A gây B”, xác minh A đứng trước B. Nếu đồng thời, nói “cùng giai đoạn”, không ép nhân quả. Bài nộp cuối có timeline có chú thích nguồn — được khen minh bạch. Nhóm áp dụng sang tranh luận đời thường: ai nhắn trước, ai phản hồi.",
+          "hook": "Tổ chức giờ trải nghiệm — Hà làm sơ đồ thời gian cho cả khối.",
+          "story": "Trong môn Lịch sử, nhóm dựng timeline biểu tình và thay đổi luật. Một thành viên đặt “luật đổi” trước “biểu tình” vì nhớ nhầm năm.\n\nKhi sửa năm, mũi tên nhân quả phải đảo — bài luận đổi kết luận. Giáo viên nhấn: trình tự thời gian là xương sống của giải thích nhân quả lịch sử.\n\nNhóm học cách đánh dấu nguồn cho mỗi mốc (sách nào, trang nào). Họ phát hiện tin mạng đảo thứ tự để buộc tội một phía.\n\nTiêu chí mới: trước khi kết luận “A gây B”, xác minh A đứng trước B. Nếu đồng thời, nói “cùng giai đoạn”, không ép nhân quả.\n\nBài nộp cuối có timeline có chú thích nguồn — được khen minh bạch. Nhóm áp dụng sang tranh luận đời thường: ai nhắn trước, ai phản hồi.",
           "explain": [
-            "Thứ tự thời gian ràng buộc giả thuyết nhân quả.",
-            "Nhầm mốc làm đảo lập luận.",
-            "Nguồn cho từng mốc giúp kiểm lại.",
-            "Đồng thời ≠ cái này gây cái kia."
+            "Trong sơ đồ khối, nhiều lớp phụ thuộc nhau (khai mạc trước trạm).",
+            "Đảo trình tự một hoạt động có thể làm tắc cả hành lang.",
+            "Buffer năm phút giữa các mốc giúp đỡ trễ dây chuyền.",
+            "Vì vậy lập trình tự lớn cũng là tư duy logic."
           ],
           "examples": [
             "Tin đảo thứ tự để đổ lỗi.",
@@ -1619,37 +1619,37 @@
               "feedbackWrong": "Share sớm nguy hiểm."
             }
           ],
-          "idea": "Trước khi nói A gây B, hãy chắc A đứng trước B — và có nguồn cho mốc.",
-          "tryToday": "Chọn một tranh cãi nhỏ; dựng timeline 4 mốc và ghi nguồn từng mốc.",
+          "idea": "Trình tự tốt cho nhiều người cần dự phòng chỗ trễ nhỏ.",
+          "tryToday": "Em vẽ sơ đồ ba mốc sáng mai (thức dậy – ăn – đến lớp) và đánh dấu phụ thuộc (mười lăm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Timeline",
-              "back": "Trục thời gian các mốc.",
+              "back": "Trục thời gian các mốc. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Năm sự kiện"
             },
             {
               "id": "c2",
               "front": "Mốc có nguồn",
-              "back": "Mỗi điểm gắn tài liệu.",
+              "back": "Mỗi điểm gắn tài liệu. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Sách/trang"
             },
             {
               "id": "c3",
               "front": "Đảo thứ tự",
-              "back": "Làm méo nhân quả.",
+              "back": "Làm méo nhân quả. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Luật/biểu tình"
             },
             {
               "id": "c4",
               "front": "Đồng thời",
-              "back": "Cùng giai đoạn, chưa chắc gây.",
+              "back": "Cùng giai đoạn, chưa chắc gây. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Cùng lúc"
             },
             {
               "id": "c5",
               "front": "Claim",
-              "back": "Khẳng định cần kiểm thứ tự.",
+              "back": "Khẳng định cần kiểm thứ tự. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "A gây B"
             }
           ],
@@ -1736,13 +1736,13 @@
       "durationMin": 11,
       "byLevel": {
         "1": {
-          "hook": "Bạn ngồi im — có phải đang giận mình?",
-          "story": "Bé Hoa thấy bạn Linh ngồi im ở góc sân. Hoa đoán Linh giận vì sáng Hoa không chia kẹo. Cô hỏi Hoa: em thấy gì, và em đoán gì — tách hai cột. Thấy: Linh ngồi, không nói, mắt nhìn xuống. Đoán: giận vì kẹo — chưa hỏi thì chưa chắc. Hoa lại gần hỏi; Linh nói đang mệt vì sốt nhẹ. Hoa hiểu suy đoán có thể sai nếu chưa kiểm. Hoa tập nói: “Mình thấy… Mình đoán… Có đúng không?”",
+          "hook": "Bạn nói ‘chắc mai kiểm tra Toán’ — Ngọc hỏi: em nhìn thấy hay đoán?",
+          "story": "Bé Hoa thấy bạn Linh ngồi im ở góc sân. Hoa đoán Linh giận vì sáng Hoa không chia kẹo. Cô hỏi Hoa: em thấy gì, và em đoán gì — tách hai cột.\n\nThấy: Linh ngồi, không nói, mắt nhìn xuống. Đoán: giận vì kẹo — chưa hỏi thì chưa chắc. Hoa lại gần hỏi; Linh nói đang mệt vì sốt nhẹ.\n\nHoa hiểu suy đoán có thể sai nếu chưa kiểm. Hoa tập nói: “Mình thấy… Mình đoán…\n\nCó đúng không?”",
           "explain": [
-            "Sự thật ở đây là điều quan sát/kiểm được.",
-            "Suy đoán là ý mình thêm vào.",
-            "Hỏi kiểm giúp sửa suy đoán.",
-            "Nhầm đoán thành thật dễ làm tổn thương bạn."
+            "Trong chuyện, quan sát là có thể chỉ ra (thầy treo đề); suy đoán là ‘chắc’ khi chưa chắc.",
+            "Câu ‘có thể’ an toàn hơn ‘chắc chắn’ khi chưa có thông báo.",
+            "Hỏi kiểm (‘sao em biết?’) giúp tách suy đoán khỏi sự thật.",
+            "Vì vậy đừng lan tin đoán như sự thật."
           ],
           "examples": [
             "Thấy bạn im — chưa chắc đang giận.",
@@ -1777,31 +1777,31 @@
               "feedbackWrong": "Buộc tội dễ sai."
             }
           ],
-          "idea": "Tách “thấy” và “đoán”, rồi hỏi kiểm trước khi tin chắc.",
-          "tryToday": "Hôm nay gặp một tình huống: viết 1 câu thấy, 1 câu đoán.",
+          "idea": "Phân biệt thấy và đoán giúp em không hoảng vì tin đồn.",
+          "tryToday": "Em ghi một câu bạn nói hôm nay và gạch chữ thể hiện suy đoán (có thể, chắc, nghe nói) — mười phút.",
           "cards": [
             {
               "id": "c1",
               "front": "Quan sát",
-              "back": "Điều thấy/nghe được.",
+              "back": "Điều thấy/nghe được. Dùng khi cần nhìn kỹ trước khi kết luận.",
               "hint": "Ngồi im"
             },
             {
               "id": "c2",
               "front": "Suy đoán",
-              "back": "Ý mình thêm vào.",
+              "back": "Ý mình thêm vào. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Đang giận"
             },
             {
               "id": "c3",
               "front": "Hỏi kiểm",
-              "back": "Xác nhận với người/sự việc.",
+              "back": "Xác nhận với người/sự việc. Dùng khi hỏi 'sao em biết?' để tách suy đoán.",
               "hint": "Có đúng không"
             },
             {
               "id": "c4",
               "front": "Nhầm lẫn",
-              "back": "Kể đoán như thật.",
+              "back": "Kể đoán như thật. Dùng khi nhầm phỏng đoán với việc nhìn thấy.",
               "hint": "Vì kẹo"
             }
           ],
@@ -1865,13 +1865,13 @@
           ]
         },
         "2": {
-          "hook": "Tin nhóm chat: đâu là tin đã kiểm, đâu là suy diễn?",
-          "story": "Nhóm lớp lan tin “cô phạt cả lớp vì một bạn”. Phúc tách tin nhắn: phần nào ai thấy, phần nào ai đoán. Chỉ có hai bạn ở lại muộn — chưa đủ kết luận cả lớp bị phạt. Phúc hỏi lớp trưởng; được biết chỉ nhắc việc nộp bài. Nhóm học gắn nhãn: Quan sát / Suy diễn / Tin đồn. Phúc không forward tin chưa gắn nguồn quan sát. Buổi sinh hoạt, cô khen cách hỏi lại thay vì share nóng. Phúc áp dụng vào bài văn: không viết đoán như chứng cứ. Checklist: ai nói? thấy gì? suy gì? đã hỏi chưa?",
+          "hook": "Bài báo trường thiếu ngày — Ngọc thêm vào thẻ ‘chưa có bằng chứng’.",
+          "story": "Nhóm lớp lan tin “cô phạt cả lớp vì một bạn”. Phúc tách tin nhắn: phần nào ai thấy, phần nào ai đoán. Chỉ có hai bạn ở lại muộn — chưa đủ kết luận cả lớp bị phạt.\n\nPhúc hỏi lớp trưởng; được biết chỉ nhắc việc nộp bài. Nhóm học gắn nhãn: Quan sát / Suy diễn / Tin đồn. Phúc không forward tin chưa gắn nguồn quan sát.\n\nBuổi sinh hoạt, cô khen cách hỏi lại thay vì share nóng. Phúc áp dụng vào bài văn: không viết đoán như chứng cứ. Checklist: ai nói?\n\nthấy gì? suy gì? đã hỏi chưa?",
           "explain": [
-            "Tin nhóm dễ trộn quan sát và suy diễn.",
-            "Mẫu nhỏ không đủ kết luận lớn.",
-            "Gắn nhãn giúp chậm lại trước khi share.",
-            "Hỏi nguồn gần sự việc nhất."
+            "Trong bài đọc, thiếu ngày tháng làm ta không chắc còn đúng hay không.",
+            "Suy đoán dựa trên mẫu cũ có thể đúng nhưng vẫn cần nguồn mới.",
+            "Ghi nhãn mức chắc trên ghi chú giúp ôn sau này.",
+            "Vì vậy sự thật cần chi tiết có thể kiểm."
           ],
           "examples": [
             "Hai bạn ở lại ≠ cả lớp bị phạt.",
@@ -1906,37 +1906,37 @@
               "feedbackWrong": "Kết luận lớn cần thêm."
             }
           ],
-          "idea": "Trước khi share: gắn nhãn quan sát / suy diễn / tin đồn và hỏi nguồn.",
-          "tryToday": "Lấy một tin nhắn nhóm (không nhạy cảm); gắn 3 nhãn cho từng câu.",
+          "idea": "Ghi chú rõ ‘đoán’ hay ‘đã thấy’ giúp học nhóm bớt tranh.",
+          "tryToday": "Em đọc một tin nhắn lớp và tô vàng phần là suy đoán, gạch chân phần là thông báo chính thức (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Suy diễn",
-              "back": "Kéo dài từ ít dữ kiện.",
+              "back": "Kéo dài từ ít dữ kiện. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Cả lớp phạt"
             },
             {
               "id": "c2",
               "front": "Tin đồn",
-              "back": "Nghe lại, chưa rõ nguồn.",
+              "back": "Nghe lại, chưa rõ nguồn. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Nghe nói"
             },
             {
               "id": "c3",
               "front": "Mẫu nhỏ",
-              "back": "Ít trường hợp, kết luận lớn — rủi ro.",
+              "back": "Ít trường hợp, kết luận lớn — rủi ro. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Hai bạn"
             },
             {
               "id": "c4",
               "front": "Nguồn gần",
-              "back": "Người chứng kiến/sự việc.",
+              "back": "Người chứng kiến/sự việc. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Lớp trưởng"
             },
             {
               "id": "c5",
               "front": "Forward",
-              "back": "Chia sẻ tiếp — cần kiểm trước.",
+              "back": "Chia sẻ tiếp — cần kiểm trước. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Không vội"
             }
           ],
@@ -2000,13 +2000,13 @@
           ]
         },
         "3": {
-          "hook": "Báo cáo và ý kiến: dấu hiệu ngôn ngữ và tiêu chuẩn chứng cứ.",
-          "story": "Câu lạc bộ báo chí trường phân tích hai đoạn văn về sân vận động mới. Đoạn A: số liệu ngân sách, ngày khởi công, trích dẫn biên bản. Đoạn B: “chắc chắn lãng phí”, “ai cũng biết”, không dẫn nguồn. Họ lập bảng: khẳng định nào kiểm được, khẳng định nào là đánh giá. Từ tuyệt đối và không nguồn là tín hiệu suy đoán/ý kiến mạnh. Nhóm tập viết lại đoạn B thành ý kiến có điều kiện: “theo mình… vì…”. Giáo viên nhấn: ý kiến hợp lệ khi gắn lý do và phạm vi, không giả làm sự thật. Áp dụng phản biện: yêu cầu operationalize — đo bằng gì? Một bạn thừa nhận đã share đoạn B vì đồng cảm, không vì chứng cứ. Chuẩn nhóm: tách fact-checkable claims trước khi tranh luận giá trị.",
+          "hook": "Tranh biếm hoạ ‘mọi người đều ghét môn X’ — Ngọc hỏi có khảo sát không.",
+          "story": "Câu lạc bộ báo chí trường phân tích hai đoạn văn về sân vận động mới. Đoạn A: số liệu ngân sách, ngày khởi công, trích dẫn biên bản.\n\nĐoạn B: “chắc chắn lãng phí”, “ai cũng biết”, không dẫn nguồn. Họ lập bảng: khẳng định nào kiểm được, khẳng định nào là đánh giá.\n\nTừ tuyệt đối và không nguồn là tín hiệu suy đoán/ý kiến mạnh. Nhóm tập viết lại đoạn B thành ý kiến có điều kiện: “theo mình…\n\nvì…”. Giáo viên nhấn: ý kiến hợp lệ khi gắn lý do và phạm vi, không giả làm sự thật.\n\nÁp dụng phản biện: yêu cầu operationalize — đo bằng gì? Một bạn thừa nhận đã share đoạn B vì đồng cảm, không vì chứng cứ.\n\nChuẩn nhóm: tách fact-checkable claims trước khi tranh luận giá trị.",
           "explain": [
-            "Sự thật kiểm được bằng quan sát/ghi chép/nguồn.",
-            "Ý kiến/đánh giá cần lý do và phạm vi.",
-            "Ngôn ngữ tuyệt đối thiếu nguồn là tín hiệu cảnh báo.",
-            "Đồng cảm không thay chứng cứ khi khẳng định sự thật."
+            "Trong tranh biếm họa, ‘mọi người’ thường là phóng đại — cần hỏi số liệu.",
+            "Suy đoán cảm xúc khác quan sát đếm được.",
+            "Phản hồi lịch sự: ‘bạn lấy ví dụ cụ thể được không?’",
+            "Vì vậy tôn trọng bạn mà vẫn giữ logic."
           ],
           "examples": [
             "Ngân sách có số vs “chắc lãng phí”.",
@@ -2041,37 +2041,37 @@
               "feedbackWrong": "Ý kiến ≠ cấm, nhưng phải rõ."
             }
           ],
-          "idea": "Tách claim kiểm được và đánh giá; đừng giả đánh giá là sự thật đã kiểm.",
-          "tryToday": "Chọn một post ngắn: gạch chân câu kiểm được và câu ý kiến.",
+          "idea": "Chất vấn nhẹ nhàng cũng là kỹ năng logic.",
+          "tryToday": "Em viết hai câu trả lời lịch sự khi bạn khẳng định quá mạnh mà chưa có chứng cứ (mười lăm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Claim kiểm được",
-              "back": "Có thể xác minh bằng nguồn/đo.",
+              "back": "Có thể xác minh bằng nguồn/đo. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Ngày khởi công"
             },
             {
               "id": "c2",
               "front": "Đánh giá",
-              "back": "Phán xét giá trị/ý kiến.",
+              "back": "Phán xét giá trị/ý kiến. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Lãng phí"
             },
             {
               "id": "c3",
               "front": "Tuyệt đối",
-              "back": "“Chắc chắn/ai cũng” — cảnh báo.",
+              "back": "“Chắc chắn/ai cũng” — cảnh báo. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Ai cũng biết"
             },
             {
               "id": "c4",
               "front": "Phạm vi",
-              "back": "Nói rõ theo góc nhìn nào.",
+              "back": "Nói rõ theo góc nhìn nào. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Theo mình"
             },
             {
               "id": "c5",
               "front": "Operationalize",
-              "back": "Đo bằng chỉ số gì?",
+              "back": "Đo bằng chỉ số gì?. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Tiêu chí"
             }
           ],
@@ -2158,13 +2158,13 @@
       "durationMin": 12,
       "byLevel": {
         "1": {
-          "hook": "Ba dấu chân ướt — kết luận thế nào cho vừa phải?",
-          "story": "Sáng mưa, mẹ thấy dấu chân ướt từ cửa vào bếp. Bé Tí đoán “có trộm” và sợ. Bố chỉ bằng chứng: dấu chân nhỏ, có dù đứng ở cửa, áo mưa của Tí ướt. Kết luận vừa: Tí đi vào khi mưa — khớp bằng chứng hơn là trộm. Tí học nói mức chắc: “có lẽ”, “chắc chắn”, “chưa đủ”. Họ kiểm thêm: hỏi Tí — đúng là Tí quên lau chân. Tí thấy kết luận lớn cần bằng chứng lớn. Tí vẽ thang: manh mối → kết luận nhỏ → kiểm thêm.",
+          "hook": "Mưa sớm, sân ướt — Kim nói ‘có lẽ vừa mưa’, không nói ‘chắc do vòi nước’.",
+          "story": "Sáng mưa, mẹ thấy dấu chân ướt từ cửa vào bếp. Bé Tí đoán “có trộm” và sợ. Bố chỉ bằng chứng: dấu chân nhỏ, có dù đứng ở cửa, áo mưa của Tí ướt.\n\nKết luận vừa: Tí đi vào khi mưa — khớp bằng chứng hơn là trộm. Tí học nói mức chắc: “có lẽ”, “chắc chắn”, “chưa đủ”. Họ kiểm thêm: hỏi Tí — đúng là Tí quên lau chân.\n\nTí thấy kết luận lớn cần bằng chứng lớn. Tí vẽ thang: manh mối → kết luận nhỏ → kiểm thêm.",
           "explain": [
-            "Kết luận nên khớp với những bằng chứng đang có trước mặt.",
-            "Dùng từ mức chắc: có lẽ, khá chắc, hoặc chưa đủ để tin.",
-            "Kết luận lớn như “có trộm” cần bằng chứng mạnh hơn vài dấu chân.",
-            "Hỏi thêm người liên quan là một cách kiểm kết luận nhanh."
+            "Trong sân trường, sân ướt là bằng chứng nhìn được; vòi nước là đoán chưa kiểm.",
+            "Kết luận vừa khớp với bằng chứng có — không nhảy xa hơn.",
+            "Mức chắc thể hiện bằng từ ‘có lẽ’, ‘chắc’, ‘chắc chắn’.",
+            "Vì vậy em thử đi kiểm thêm (hỏi bạn Duty) trước khi kết luận dứt."
           ],
           "examples": [
             "Áo mưa ướt + dấu chân nhỏ → trẻ vào nhà trời mưa.",
@@ -2191,31 +2191,31 @@
               "feedbackWrong": "Trộm quá lớn so với chứng."
             }
           ],
-          "idea": "Kết luận vừa với bằng chứng; dùng từ mức chắc và kiểm thêm.",
-          "tryToday": "Tìm 2 manh mối ở nhà và nói một kết luận “có lẽ…”.",
+          "idea": "Kết luận khôn bám sát những gì mắt thấy và có thể kiểm thêm.",
+          "tryToday": "Em chọn một vết trên sách hoặc quần áo và liệt kê hai bằng chứng + một kết luận vừa (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Bằng chứng",
-              "back": "Dấu hiệu quan sát được.",
+              "back": "Dấu hiệu quan sát được. Dùng khi nêu điều quan sát được hoặc dữ kiện rõ.",
               "hint": "Dấu chân"
             },
             {
               "id": "c2",
               "front": "Kết luận vừa",
-              "back": "Không lớn hơn chứng.",
+              "back": "Không lớn hơn chứng. Dùng khi nói vừa sức với bằng chứng có.",
               "hint": "Tí vào nhà"
             },
             {
               "id": "c3",
               "front": "Mức chắc",
-              "back": "Có lẽ / khá chắc / chưa đủ.",
+              "back": "Có lẽ / khá chắc / chưa đủ. Dùng khi nói mình chắc bao nhiêu phần.",
               "hint": "Có lẽ"
             },
             {
               "id": "c4",
               "front": "Kiểm thêm",
-              "back": "Hỏi hoặc tìm manh mối mới.",
+              "back": "Hỏi hoặc tìm manh mối mới. Dùng khi cần thêm một nguồn hoặc thử lại.",
               "hint": "Hỏi Tí"
             }
           ],
@@ -2279,13 +2279,13 @@
           ]
         },
         "2": {
-          "hook": "Bài khoa học: từ số liệu đến câu kết — không phóng đại.",
-          "story": "Nhóm đo độ nảy của bóng trên 3 mặt sàn, mỗi sàn 5 lần. Số liệu: gỗ cao hơn gạch một chút; thảm thấp rõ. Minh muốn viết “gỗ luôn tốt nhất mọi nơi”. Lan nhắc: mới 3 sàn trong lớp, chưa thử ngoài trời hay bóng khác. Họ viết: “Trong thí nghiệm này, trên 3 sàn đã thử, bóng nảy cao hơn trên gỗ so với thảm.” Thầy chấm cao phần giới hạn: nói rõ chưa khái quát mọi sàn thế giới. Nhóm thêm biểu đồ và ghi số lần thử. Minh học: kết luận khoa học mang điều kiện của bằng chứng. Khi trình bày, họ trả lời “chưa biết” với câu hỏi ngoài phạm vi đo.",
+          "hook": "Nhóm điều tra ‘ai làm đổ nước’ — Kim lập bảng bằng chứng, không đoán tên ngay.",
+          "story": "Nhóm đo độ nảy của bóng trên 3 mặt sàn, mỗi sàn 5 lần. Số liệu: gỗ cao hơn gạch một chút; thảm thấp rõ. Minh muốn viết “gỗ luôn tốt nhất mọi nơi”.\n\nLan nhắc: mới 3 sàn trong lớp, chưa thử ngoài trời hay bóng khác. Họ viết: “Trong thí nghiệm này, trên 3 sàn đã thử, bóng nảy cao hơn trên gỗ so với thảm.” Thầy chấm cao phần giới hạn: nói rõ chưa khái quát mọi sàn thế giới. Nhóm thêm biểu đồ và ghi số lần thử.\n\nMinh học: kết luận khoa học mang điều kiện của bằng chứng. Khi trình bày, họ trả lời “chưa biết” với câu hỏi ngoài phạm vi đo.",
           "explain": [
-            "Kết luận khoa học gắn điều kiện thí nghiệm.",
-            "Không khái quát vượt mẫu đã đo.",
-            "Ghi số lần thử và giới hạn.",
-            "“Chưa biết” là câu trả lời hợp lệ ngoài phạm vi."
+            "Trong điều tra nhỏ, mỗi bằng chứng là quan sát hoặc lời kể có thể kiểm.",
+            "Kết luận chỉ nên mạnh khi nhiều bằng chứng cùng hướng.",
+            "Kiểm thêm một nguồn (camera, giáo viên) trước khi buộc tội.",
+            "Vì vậy công bằng và logic đi cùng nhau."
           ],
           "examples": [
             "3 sàn lớp ≠ mọi sàn thế giới.",
@@ -2320,37 +2320,37 @@
               "feedbackWrong": "Tránh tuyệt đối."
             }
           ],
-          "idea": "Viết kết luận có điều kiện của bằng chứng; đừng phóng đại mẫu.",
-          "tryToday": "Viết lại một câu tuyệt đối trong vở thành câu có phạm vi.",
+          "idea": "Bằng chứng nhiều chiều giúp kết luận đứng vững hơn.",
+          "tryToday": "Em viết ‘tôi nghĩ… vì…’ cho một vật lạ trong lớp (ba dòng, mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Phạm vi",
-              "back": "Giới hạn của dữ liệu.",
+              "back": "Giới hạn của dữ liệu. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "3 sàn lớp"
             },
             {
               "id": "c2",
               "front": "Mẫu",
-              "back": "Những gì đã đo/thử.",
+              "back": "Những gì đã đo/thử. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "5 lần/sàn"
             },
             {
               "id": "c3",
               "front": "Khái quát",
-              "back": "Kéo ra ngoài mẫu — rủi ro.",
+              "back": "Kéo ra ngoài mẫu — rủi ro. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Mọi nơi"
             },
             {
               "id": "c4",
               "front": "Giới hạn",
-              "back": "Nói rõ chưa làm gì.",
+              "back": "Nói rõ chưa làm gì. Dùng khi nói về mức không vượt qua được (hai máy wifi, mười kính).",
               "hint": "Ngoài trời chưa thử"
             },
             {
               "id": "c5",
               "front": "Chưa biết",
-              "back": "Ngoài phạm vi đo.",
+              "back": "Ngoài phạm vi đo. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Hợp lệ"
             }
           ],
@@ -2414,13 +2414,13 @@
           ]
         },
         "3": {
-          "hook": "Suy luận mạnh/yếu: sufficiency, alternative explanations, confidence.",
-          "story": "Đội tranh biện nhận case: “Trường nên cấm điện thoại vì điểm trung bình giảm sau khi mang máy vào lớp”. Hải chỉ ra bằng chứng mới là tương quan theo thời gian — thiếu đối chứng. Có giải thích khác: chương trình khó hơn, ít ngủ, đổi cách chấm. Đội phân loại lập luận: bằng chứng đủ / gợi ý / không đủ. Họ tập nói confidence: “manh mối yếu”, “hỗ trợ một phần”, “chưa đủ chính sách”. Phía đối yêu cầu RCT hoặc ít nhất nhóm so sánh — đội thừa nhận chưa có. Hải đề xuất chính sách thử nghiệm hẹp thay vì cấm toàn trường ngay. Ban giám khảo khen vì tách claim chính sách khỏi độ mạnh dữ liệu. Sau trận, đội viết memo: cần dữ liệu nào để nâng mức chắc. Hải nhận ra kết luận trách nhiệm công gắn mức bằng chứng, không gắn cảm xúc bàn luận.",
+          "hook": "Bài luận ‘điện thoại làm học kém’ — Kim yêu cầu trích số liệu hoặc thí nghiệm.",
+          "story": "Đội tranh biện nhận case: “Trường nên cấm điện thoại vì điểm trung bình giảm sau khi mang máy vào lớp”. Hải chỉ ra bằng chứng mới là tương quan theo thời gian — thiếu đối chứng.\n\nCó giải thích khác: chương trình khó hơn, ít ngủ, đổi cách chấm. Đội phân loại lập luận: bằng chứng đủ / gợi ý / không đủ.\n\nHọ tập nói confidence: “manh mối yếu”, “hỗ trợ một phần”, “chưa đủ chính sách”. Phía đối yêu cầu RCT hoặc ít nhất nhóm so sánh — đội thừa nhận chưa có.\n\nHải đề xuất chính sách thử nghiệm hẹp thay vì cấm toàn trường ngay. Ban giám khảo khen vì tách claim chính sách khỏi độ mạnh dữ liệu.\n\nSau trận, đội viết memo: cần dữ liệu nào để nâng mức chắc. Hải nhận ra kết luận trách nhiệm công gắn mức bằng chứng, không gắn cảm xúc bàn luận.",
           "explain": [
-            "Bằng chứng có mức đủ khác nhau cho claim khác nhau.",
-            "Luôn hỏi giải thích thay thế.",
-            "Chính sách mạnh cần bằng chứng mạnh hơn manh mối.",
-            "Nói rõ confidence và dữ liệu còn thiếu."
+            "Trong bài luận, kết luận to cần nguồn, không chỉ cảm giác.",
+            "Một ví dụ bạn chơi nhiều chưa đủ chứng minh cả lớp.",
+            "Mức chắc và giới hạn (‘trong nhóm khảo sát nhỏ’) làm bài thật hơn.",
+            "Vì vậy kiểm thêm trước khi share kết luận lên mạng."
           ],
           "examples": [
             "Điểm giảm sau mang máy — tương quan thời gian.",
@@ -2466,37 +2466,37 @@
               "feedbackWrong": "Chính sách không đứng đầu."
             }
           ],
-          "idea": "Khớp độ mạnh kết luận với độ mạnh bằng chứng; nêu giải thích khác và dữ liệu thiếu.",
-          "tryToday": "Chọn một đề xuất trường/lớp; viết claim, chứng hiện có, chứng còn thiếu.",
+          "idea": "Luận điểm mạnh nêu rõ bằng chứng và chỗ chưa chắc.",
+          "tryToday": "Em hoàn thành câu: ‘Tôi chắc khoảng … vì …; cần kiểm thêm …’ về một điều ở lớp (mười lăm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Đủ / gợi ý / thiếu",
-              "back": "Mức bằng chứng cho claim.",
+              "back": "Mức bằng chứng cho claim. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Phân loại"
             },
             {
               "id": "c2",
               "front": "Giải thích khác",
-              "back": "Cách hiểu khác cùng dữ liệu.",
+              "back": "Cách hiểu khác cùng dữ liệu. Dùng khi còn cách giải thích khác cần kiểm.",
               "hint": "Đề khó"
             },
             {
               "id": "c3",
               "front": "Đối chứng",
-              "back": "So sánh có/không yếu tố.",
+              "back": "So sánh có/không yếu tố. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Nhóm so"
             },
             {
               "id": "c4",
               "front": "Confidence",
-              "back": "Mức chắc tuyên bố.",
+              "back": "Mức chắc tuyên bố. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Manh mối yếu"
             },
             {
               "id": "c5",
               "front": "Chính sách hẹp",
-              "back": "Thử nhỏ trước quyết định lớn.",
+              "back": "Thử nhỏ trước quyết định lớn. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Thử nghiệm"
             }
           ],
@@ -2583,13 +2583,13 @@
       "durationMin": 12,
       "byLevel": {
         "1": {
-          "hook": "Quên hộp bút — chỉ có một cách duy nhất?",
-          "story": "Bé Long quên hộp bút ngày kiểm tra. Long muốn về nhà lấy — hết giờ. Cô gợi ý liệt kê cách: mượn bạn, dùng bút dự phòng lớp, viết chì rồi tô sau. Long chọn mượn bạn và cảm ơn; giờ kiểm tra kịp. Sau giờ, Long để bút dự phòng trong cặp. Long thấy nhiều cách giúp đỡ hoảng hơn một cách duy nhất. Ở nhà Long chơi “ba cách” với việc quên áo mưa. Mẹ khen vì Long không dừng ở “không làm được”.",
+          "hook": "Xe đạp xịt lốp — Long thử vá, gọi bố, hoặc đi bộ: liệt kê trước khi chọn.",
+          "story": "Bé Long quên hộp bút ngày kiểm tra. Long muốn về nhà lấy — hết giờ. Cô gợi ý liệt kê cách: mượn bạn, dùng bút dự phòng lớp, viết chì rồi tô sau.\n\nLong chọn mượn bạn và cảm ơn; giờ kiểm tra kịp. Sau giờ, Long để bút dự phòng trong cặp. Long thấy nhiều cách giúp đỡ hoảng hơn một cách duy nhất.\n\nỞ nhà Long chơi “ba cách” với việc quên áo mưa. Mẹ khen vì Long không dừng ở “không làm được”.",
           "explain": [
-            "Một vấn đề thường có nhiều cách xử lý, không chỉ một lối.",
-            "Hãy liệt kê vài cách ra giấy trước khi chọn cách làm.",
-            "Chọn cách vừa kịp thời gian vừa ổn với hoàn cảnh lúc đó.",
-            "Sau khi xử lý xong, thêm bước phòng ngừa để lần sau đỡ kẹt."
+            "Trong chuyện của Long, nhiều cách là không bám một ý duy nhất.",
+            "Liệt kê ít nhất hai hướng giúp não bình tĩnh hơn.",
+            "Chọn kịp: cách nhanh và an toàn khi trễ giờ học.",
+            "Vì vậy sau khi xử lý, nghĩ phòng ngừa (mang bơm nhỏ)."
           ],
           "examples": [
             "Mượn bạn / bút lớp / viết chì.",
@@ -2624,31 +2624,31 @@
               "feedbackWrong": "Nhiều án → bớt kẹt."
             }
           ],
-          "idea": "Kẹt thì liệt kê vài cách, chọn cái kịp và ổn, rồi phòng ngừa lần sau.",
-          "tryToday": "Chọn một việc quên thường gặp; viết 3 cách xử lý.",
+          "idea": "Có vài cách trong đầu giúp em bớt hoảng khi trục trặc.",
+          "tryToday": "Em chọn một rắc rối nhỏ (quên đồ dùng) và viết ba cách xử lý — khoanh cách nhanh nhất (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Nhiều cách",
-              "back": "Không chỉ một lối.",
+              "back": "Không chỉ một lối. Dùng khi cùng một vấn đề có hơn một cách giải.",
               "hint": "3 ý"
             },
             {
               "id": "c2",
               "front": "Liệt kê",
-              "back": "Viết ra trước khi chọn.",
+              "back": "Viết ra trước khi chọn. Dùng khi viết ra ít nhất hai hướng trước khi chọn.",
               "hint": "Cô gợi ý"
             },
             {
               "id": "c3",
               "front": "Chọn kịp",
-              "back": "Phù hợp thời gian.",
+              "back": "Phù hợp thời gian. Dùng khi chọn cách nhanh và an toàn trong lúc cần.",
               "hint": "Mượn bạn"
             },
             {
               "id": "c4",
               "front": "Phòng ngừa",
-              "back": "Giảm lần sau.",
+              "back": "Giảm lần sau. Dùng khi nghĩ cách tránh lặp lại sự cố.",
               "hint": "Bút dự phòng"
             }
           ],
@@ -2712,13 +2712,13 @@
           ]
         },
         "2": {
-          "hook": "Dự án nhóm trễ tiến độ — brainstorm rồi chấm điểm tiêu chí.",
-          "story": "Nhóm làm poster môi trường còn 3 ngày, nội dung chưa xong. Mọi người muốn “làm xuyên đêm” là cách duy nhất. Điều phối viên mở bảng: giảm phạm vi, chia việc, xin gia hạn nửa ngày, dùng mẫu có sẵn. Họ chấm mỗi cách theo tiêu chí: kịp hạn, chất lượng tối thiểu, sức khỏe. Chọn: cắt bớt hiệu ứng, chia việc rõ, ngủ đủ — không xuyên đêm. Poster nộp đúng hạn, nội dung đủ ý chính. Nhóm họp ngắn: cách nào đã thử, cách nào giữ cho lần sau. Giáo viên khen vì có tiêu chí thay vì chỉ cố “gắng hơn”. Họ lưu template checklist cho dự án sau.",
+          "hook": "Bài nhóm kẹt vì một cách làm — Long đề xuất ‘plan B’ trong mười phút.",
+          "story": "Nhóm làm poster môi trường còn 3 ngày, nội dung chưa xong. Mọi người muốn “làm xuyên đêm” là cách duy nhất. Điều phối viên mở bảng: giảm phạm vi, chia việc, xin gia hạn nửa ngày, dùng mẫu có sẵn.\n\nHọ chấm mỗi cách theo tiêu chí: kịp hạn, chất lượng tối thiểu, sức khỏe. Chọn: cắt bớt hiệu ứng, chia việc rõ, ngủ đủ — không xuyên đêm. Poster nộp đúng hạn, nội dung đủ ý chính.\n\nNhóm họp ngắn: cách nào đã thử, cách nào giữ cho lần sau. Giáo viên khen vì có tiêu chí thay vì chỉ cố “gắng hơn”. Họ lưu template checklist cho dự án sau.",
           "explain": [
-            "Brainstorm tách khỏi bước chọn.",
-            "Tiêu chí giúp so phương án công bằng.",
-            "Giảm phạm vi đôi khi tốt hơn tăng giờ mệt.",
-            "Đánh giá lại sau khi làm."
+            "Trong nhóm, thử cách A không được thì chuyển B, không tranh đổ lỗi.",
+            "Đánh giá nhanh: cách nào đủ tốt trong thời gian còn?",
+            "Phòng ngừa: chia file sớm để không mất hết khi máy hỏng.",
+            "Vì vậy linh hoạt có kế hoạch khác là kỹ năng, không phải bỏ cuộc."
           ],
           "examples": [
             "Cắt hiệu ứng thay vì thức đêm.",
@@ -2764,37 +2764,37 @@
               "feedbackWrong": "Đẹp tuyệt đối có thể làm trễ."
             }
           ],
-          "idea": "Tách tạo ý và chọn ý; dùng tiêu chí kịp–đủ–khỏe thay vì chỉ “gắng hơn”.",
-          "tryToday": "Với việc đang kẹt, viết 4 cách và chấm 1–5 theo 2 tiêu chí.",
+          "idea": "Plan B không xấu nếu giúp nhóm hoàn thành đúng hạn.",
+          "tryToday": "Em viết plan B cho bài tập đang làm (một đoạn ngắn, mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Brainstorm",
-              "back": "Tạo nhiều ý chưa phán xét.",
+              "back": "Tạo nhiều ý chưa phán xét. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Bảng cách"
             },
             {
               "id": "c2",
               "front": "Tiêu chí",
-              "back": "Thước đo để chọn.",
+              "back": "Thước đo để chọn. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Kịp/đủ/khỏe"
             },
             {
               "id": "c3",
               "front": "Giảm phạm vi",
-              "back": "Bớt phần phụ để kịp.",
+              "back": "Bớt phần phụ để kịp. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Cắt hiệu ứng"
             },
             {
               "id": "c4",
               "front": "Đánh giá lại",
-              "back": "Họp ngắn sau khi xong.",
+              "back": "Họp ngắn sau khi xong. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Lần sau"
             },
             {
               "id": "c5",
               "front": "Cách anh hùng",
-              "back": "Thức đêm — thường kém bền.",
+              "back": "Thức đêm — thường kém bền. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Xuyên đêm"
             }
           ],
@@ -2858,13 +2858,13 @@
           ]
         },
         "3": {
-          "hook": "Thiết kế giải pháp: constraints, trade-offs, thử nhỏ.",
-          "story": "Câu lạc bộ kỹ thuật nhận bài: giảm rác căn tin trong ngân sách nhỏ. Họ liệt kê ràng buộc: tiền, thời gian tình nguyện, quy định nhà trường. Phương án: thêm thùng phân loại, chiến dịch truyền thông, đổi khay, phạt tiền. Ma trận trade-off: hiệu quả dự kiến × chi phí × rủi ro phản ứng. Phạt tiền điểm cao hiệu quả giấy nhưng rủi ro công bằng và phê duyệt thấp. Họ chọn thử nhỏ: 2 thùng + biển hướng dẫn 2 tuần, đo khối lượng. Sau thử, điều chỉnh vị trí thùng — rác lẫn giảm rõ ở khung giờ trưa. Báo cáo nhấn trade-off đã chấp nhận: chưa phủ toàn trường ngay. Ban nhà trường đồng ý mở rộng vì có số liệu thử. Nhóm rút ra: thử nhỏ biến tranh luận thành bằng chứng.",
+          "hook": "Hackathon nhỏ — đội Long thiết kế hai luồng giải, chọn theo điểm thời gian.",
+          "story": "Câu lạc bộ kỹ thuật nhận bài: giảm rác căn tin trong ngân sách nhỏ. Họ liệt kê ràng buộc: tiền, thời gian tình nguyện, quy định nhà trường.\n\nPhương án: thêm thùng phân loại, chiến dịch truyền thông, đổi khay, phạt tiền. Ma trận trade-off: hiệu quả dự kiến × chi phí × rủi ro phản ứng.\n\nPhạt tiền điểm cao hiệu quả giấy nhưng rủi ro công bằng và phê duyệt thấp. Họ chọn thử nhỏ: 2 thùng + biển hướng dẫn 2 tuần, đo khối lượng.\n\nSau thử, điều chỉnh vị trí thùng — rác lẫn giảm rõ ở khung giờ trưa. Báo cáo nhấn trade-off đã chấp nhận: chưa phủ toàn trường ngay.\n\nBan nhà trường đồng ý mở rộng vì có số liệu thử. Nhóm rút ra: thử nhỏ biến tranh luận thành bằng chứng.",
           "explain": [
-            "Ràng buộc làm rõ không gian giải pháp.",
-            "Trade-off: được cái này mất/giảm cái khác.",
-            "Thử nhỏ giảm rủi ro trước khi scale.",
-            "Đo kết quả để quyết định mở rộng."
+            "Trong hackathon, điểm số đơn giản (dễ, nhanh, ổn) giúp chọn cách.",
+            "Không phải cách hay nhất lý thuyết mà là đủ tốt kịp thời.",
+            "Sau sự kiện, rút kinh nghiệm phòng ngừa cho lần sau.",
+            "Vì vậy sáng tạo cũng cần logic chấm cách."
           ],
           "examples": [
             "Phạt tiền vs truyền thông — trade-off khác nhau.",
@@ -2899,37 +2899,37 @@
               "feedbackWrong": "Cần nói rõ mất/giảm gì."
             }
           ],
-          "idea": "Đặt ràng buộc, so trade-off, thử nhỏ có đo — rồi mới mở rộng.",
-          "tryToday": "Chọn một vấn đề lớp; viết 3 ràng buộc, 3 cách, và một thử nhỏ.",
+          "idea": "Chấm điểm cách giúp nhóm quyết nhanh mà vẫn công bằng.",
+          "tryToday": "Cùng một bạn, em liệt kê hai cách ôn bài cho kiểm tra và chấm điểm dễ/nhanh/ổn (mười lăm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Ràng buộc",
-              "back": "Giới hạn tiền/thời gian/luật.",
+              "back": "Giới hạn tiền/thời gian/luật. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Ngân sách"
             },
             {
               "id": "c2",
               "front": "Trade-off",
-              "back": "Được–mất khi chọn.",
+              "back": "Được–mất khi chọn. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Ma trận"
             },
             {
               "id": "c3",
               "front": "Thử nhỏ",
-              "back": "Pilot có đo.",
+              "back": "Pilot có đo. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "2 thùng/2 tuần"
             },
             {
               "id": "c4",
               "front": "Scale",
-              "back": "Mở rộng sau bằng chứng.",
+              "back": "Mở rộng sau bằng chứng. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Toàn trường"
             },
             {
               "id": "c5",
               "front": "Rủi ro",
-              "back": "Phản ứng/phê duyệt thất bại.",
+              "back": "Phản ứng/phê duyệt thất bại. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Phạt tiền"
             }
           ],
@@ -3016,13 +3016,13 @@
       "durationMin": 12,
       "byLevel": {
         "1": {
-          "hook": "“Bạn ấy xấu tính vì quên trả bút một lần” — có ổn?",
-          "story": "Bé Na nghe bạn bảo Minh xấu tính vì quên trả bút. Na nhớ Minh từng giúp Na mang cặp. Cô dạy: một việc chưa đủ kết luận cả người. Đó là lỗi lấy ít việc nói cả tính cách. Na tập hỏi: “Còn chuyện khác về Minh không?” Nhóm kể thêm Minh hay chia đồ — bức tranh đủ hơn. Na không gọi bạn nói xấu; Na nhắc cần thêm ví dụ. Cô khen Na giữ lịch sự khi sửa lập luận.",
+          "hook": "Bạn nói ‘học giỏi là do may’ — Vy hỏi thêm vì sao, không gán nhãn ngay.",
+          "story": "Bé Na nghe bạn bảo Minh xấu tính vì quên trả bút. Na nhớ Minh từng giúp Na mang cặp. Cô dạy: một việc chưa đủ kết luận cả người.\n\nĐó là lỗi lấy ít việc nói cả tính cách. Na tập hỏi: “Còn chuyện khác về Minh không?” Nhóm kể thêm Minh hay chia đồ — bức tranh đủ hơn. Na không gọi bạn nói xấu; Na nhắc cần thêm ví dụ.\n\nCô khen Na giữ lịch sự khi sửa lập luận.",
           "explain": [
-            "Một ví dụ chưa đủ kết luận cả người.",
-            "Hỏi thêm ví dụ làm bức tranh đủ hơn.",
-            "Sửa ý, không tấn công người.",
-            "Lỗi phổ biến: lấy ít nói nhiều."
+            "Trong sân chơi, gán ‘may’ cho cả nhóm vì một bạn là lỗi ít → nhiều.",
+            "Hỏi thêm ví dụ giúp thấy có ôn bài, có hỏi thầy — không chỉ may.",
+            "Nhãn người làm ta quên xem việc người đó đã làm gì.",
+            "Vì vậy sửa lịch sự: ‘còn cách giải thích nào khác không?’"
           ],
           "examples": [
             "Quên bút một lần ≠ xấu tính.",
@@ -3057,31 +3057,31 @@
               "feedbackWrong": "Không gắn nhãn vội."
             }
           ],
-          "idea": "Ít ví dụ không đủ kết luận lớn về người; hỏi thêm và giữ lịch sự.",
-          "tryToday": "Khi nghe gắn nhãn ai đó, hỏi thêm một ví dụ khác.",
+          "idea": "Hỏi thêm một câu có thể cứu cuộc nói chuyện khỏi lệch.",
+          "tryToday": "Em ghi một câu bạn nói tuyệt đối (luôn, không bao giờ) và viết câu hỏi lịch sự để kiểm (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Ít → nhiều",
-              "back": "Lỗi lấy ít việc nói cả người.",
+              "back": "Lỗi lấy ít việc nói cả người. Dùng khi không được gán cho cả nhóm chỉ vì vài người.",
               "hint": "Quên bút"
             },
             {
               "id": "c2",
               "front": "Hỏi thêm",
-              "back": "Xin ví dụ khác.",
+              "back": "Xin ví dụ khác. Dùng khi cần thêm ví dụ trước khi tin.",
               "hint": "Còn gì nữa"
             },
             {
               "id": "c3",
               "front": "Nhãn người",
-              "back": "Gắn tính cách sớm — rủi ro.",
+              "back": "Gắn tính cách sớm — rủi ro. Dùng khi tránh gán tính từ xấu cho cả nhóm.",
               "hint": "Xấu tính"
             },
             {
               "id": "c4",
               "front": "Lịch sự",
-              "back": "Sửa ý, không công kích.",
+              "back": "Sửa ý, không công kích. Dùng khi sửa lỗi lập luận mà không chế nhạo.",
               "hint": "Na hỏi"
             }
           ],
@@ -3145,13 +3145,13 @@
           ]
         },
         "2": {
-          "hook": "Tấn công người, lệch chủ đề, và “mọi người đều nói”.",
-          "story": "Buổi tranh luận lớp về giờ chơi điện thoại. Một bạn nói: “Cậu phản đối vì cậu không có bạn” — lệch sang tấn công người. Bạn khác: “Chuyện này sang món ăn căng tin đã…” — lệch chủ đề. Một nhóm: “Mọi người đều biết thức khuya hại” — thiếu dẫn chứng cụ thể. Lớp học tên lỗi đơn giản: tấn công người, lệch đề, hô “mọi người”. Họ tập câu hỏi: “Bằng chứng cho ý này là gì?” và “Ta đang bàn điều gì?” Người bị tấn công được hỗ trợ quay lại lập luận giờ giấc–học tập. Giáo viên chấm điểm lập luận, không chấm “thắng miệng”. Học sinh ghi sổ ba lỗi và một câu hỏi sửa cho mỗi lỗi.",
+          "hook": "Poster ‘ai không mua là bỉ’ — Vy đề xuất sửa thành lợi ích thật của sản phẩm.",
+          "story": "Buổi tranh luận lớp về giờ chơi điện thoại. Một bạn nói: “Cậu phản đối vì cậu không có bạn” — lệch sang tấn công người. Bạn khác: “Chuyện này sang món ăn căng tin đã…” — lệch chủ đề.\n\nMột nhóm: “Mọi người đều biết thức khuya hại” — thiếu dẫn chứng cụ thể. Lớp học tên lỗi đơn giản: tấn công người, lệch đề, hô “mọi người”. Họ tập câu hỏi: “Bằng chứng cho ý này là gì?” và “Ta đang bàn điều gì?” Người bị tấn công được hỗ trợ quay lại lập luận giờ giấc–học tập.\n\nGiáo viên chấm điểm lập luận, không chấm “thắng miệng”. Học sinh ghi sổ ba lỗi và một câu hỏi sửa cho mỗi lỗi.",
           "explain": [
-            "Tấn công người không trả lời nội dung.",
-            "Lệch đề tránh câu hỏi đang bàn.",
-            "“Mọi người” cần số liệu hoặc nguồn.",
-            "Câu hỏi sửa giúp kéo về lập luận."
+            "Trong CLB, ép cảm xúc (xấu hổ) thay vì lập luận là lỗi thường gặp.",
+            "Liệt kê bằng chứng sản phẩm tốt thay vì gán nhãn người không mua.",
+            "Phản hồi lịch sự trong nhóm giữ bạn mà vẫn đúng logic.",
+            "Vì vậy quảng cáo nhóm cũng cần logic."
           ],
           "examples": [
             "“Cậu không có bạn” ≠ trả lời giờ chơi.",
@@ -3186,37 +3186,37 @@
               "feedbackWrong": "Đa số miệng ≠ chứng."
             }
           ],
-          "idea": "Nhận tấn công người, lệch đề, hô đám đông — và kéo về bằng chứng + chủ đề.",
-          "tryToday": "Xem một đoạn tranh luận (clip/lớp); gắn nhãn 1 lỗi và viết câu hỏi sửa.",
+          "idea": "Lập luận tốt dùng lý do, không dùng nhãn xấu cho bạn.",
+          "tryToday": "Em sửa một câu hù dọa thành câu nêu lý do vừa phải (hai câu, mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Tấn công người",
-              "back": "Đánh tư cách thay vì ý.",
+              "back": "Đánh tư cách thay vì ý. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Không có bạn"
             },
             {
               "id": "c2",
               "front": "Lệch đề",
-              "back": "Sang chuyện khác.",
+              "back": "Sang chuyện khác. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Món ăn"
             },
             {
               "id": "c3",
               "front": "Hô mọi người",
-              "back": "Thiếu nguồn/số.",
+              "back": "Thiếu nguồn/số. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Ai cũng biết"
             },
             {
               "id": "c4",
               "front": "Câu hỏi sửa",
-              "back": "Bằng chứng? Đang bàn gì?",
+              "back": "Bằng chứng? Đang bàn gì?. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Hai câu"
             },
             {
               "id": "c5",
               "front": "Thắng miệng",
-              "back": "Không phải tiêu chí logic.",
+              "back": "Không phải tiêu chí logic. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Chấm lập luận"
             }
           ],
@@ -3280,13 +3280,13 @@
           ]
         },
         "3": {
-          "hook": "Ngụy biện chọn lọc, giả lưỡng phân, và gánh nặng chứng minh.",
-          "story": "Câu lạc bộ triết học tuổi teen phân tích bài opinion về đồng phục. Tác giả chỉ dẫn trường A thành công, bỏ trường B thất bại — chọn lọc bằng chứng. Câu “hoặc cấm tuyệt đối hoặc loạn” là giả lưỡng phân — còn tùy chọn giữa. Tác giả đòi người phản biện “chứng minh không có hại tuyệt đối” — đẩy gánh nặng chứng minh lệch. Nhóm lập bảng: lỗi / ví dụ / câu hỏi phản biện tôn trọng. Họ tập: yêu cầu mẫu đại diện hơn; nêu phương án thứ ba; hỏi ai phải chứng minh claim tích cực. Thầy nhấn: mục tiêu là làm rõ suy luận, không “bắt lỗi để thắng”. Một thành viên thừa nhận từng dùng giả lưỡng phân trong tranh luận gia đình. Bài viết lại của nhóm cân bằng hơn: nêu giới hạn dữ liệu và lựa chọn trung gian. Họ xuất bản guide một trang cho ban biên tập báo tường.",
+          "hook": "Debate lớp: ‘cấm game’ vs ‘tự quản’ — Vy chỉ lỗi người mách nước đôi bên.",
+          "story": "Câu lạc bộ triết học tuổi teen phân tích bài opinion về đồng phục. Tác giả chỉ dẫn trường A thành công, bỏ trường B thất bại — chọn lọc bằng chứng.\n\nCâu “hoặc cấm tuyệt đối hoặc loạn” là giả lưỡng phân — còn tùy chọn giữa. Tác giả đòi người phản biện “chứng minh không có hại tuyệt đối” — đẩy gánh nặng chứng minh lệch.\n\nNhóm lập bảng: lỗi / ví dụ / câu hỏi phản biện tôn trọng. Họ tập: yêu cầu mẫu đại diện hơn; nêu phương án thứ ba; hỏi ai phải chứng minh claim tích cực.\n\nThầy nhấn: mục tiêu là làm rõ suy luận, không “bắt lỗi để thắng”. Một thành viên thừa nhận từng dùng giả lưỡng phân trong tranh luận gia đình.\n\nBài viết lại của nhóm cân bằng hơn: nêu giới hạn dữ liệu và lựa chọn trung gian. Họ xuất bản guide một trang cho ban biên tập báo tường.",
           "explain": [
-            "Chọn lọc bằng chứng làm lệch kết luận.",
-            "Giả lưỡng phân bỏ phương án giữa.",
-            "Ai đưa claim mạnh thường mang gánh nặng chứng minh.",
-            "Phản biện nhằm làm rõ, không nhằm hạ nhục."
+            "Trong debate, lỗi mách nước là chỉ tấn công người, không bàn ý.",
+            "Hỏi thêm số liệu hoặc ví dụ trước khi tin khẩu hiệu.",
+            "Góp ý lịch sự: ‘bạn có thể nêu chính sách cụ thể không?’",
+            "Vì vậy tranh biện khôn vẫn tôn trọng đối thủ."
           ],
           "examples": [
             "Chỉ nêu trường thành công, giấu thất bại.",
@@ -3332,37 +3332,37 @@
               "feedbackWrong": "Tấn công không giúp sự thật."
             }
           ],
-          "idea": "Nhận chọn lọc chứng, giả hai lựa chọn, và gánh chứng minh lệch — phản biện để làm rõ.",
-          "tryToday": "Phân tích một opinion ngắn: gắn ít nhất một lỗi và viết câu hỏi phản biện.",
+          "idea": "Bắt lỗi lập luận để cải thiện ý, không để thắng hạ người.",
+          "tryToday": "Em xem một comment tranh luận và viết một câu sửa lịch sự hướng về lý do (mười lăm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Chọn lọc chứng",
-              "back": "Chỉ lấy phần có lợi.",
+              "back": "Chỉ lấy phần có lợi. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Trường A"
             },
             {
               "id": "c2",
               "front": "Giả lưỡng phân",
-              "back": "Ép hai cực, bỏ giữa.",
+              "back": "Ép hai cực, bỏ giữa. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Cấm hoặc loạn"
             },
             {
               "id": "c3",
               "front": "Gánh chứng minh",
-              "back": "Ai claim mạnh phải chứng.",
+              "back": "Ai claim mạnh phải chứng. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Không hại tuyệt đối"
             },
             {
               "id": "c4",
               "front": "Phương án ba",
-              "back": "Lựa chọn trung gian.",
+              "back": "Lựa chọn trung gian. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Tùy chọn giữa"
             },
             {
               "id": "c5",
               "front": "Phản biện rõ",
-              "back": "Làm rõ suy luận, không hạ nhục.",
+              "back": "Làm rõ suy luận, không hạ nhục. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Guide"
             }
           ],

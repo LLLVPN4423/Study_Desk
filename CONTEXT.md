@@ -2,7 +2,7 @@
 
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
-**Last updated:** 2026-12-13 (Vercel deploy green for Office UDW)
+**Last updated:** 2026-12-13 (Skills voice: tiểu học hiểu + áp dụng)
 **HEAD at last note:** `119e866`
 
 ---
@@ -95,6 +95,12 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 ---
 
 ## Changelog
+
+### 2026-12-13 — Skills voice polish (tiểu học hiểu + áp dụng)
+- **Why:** Nội dung chủ đề ổn nhưng kể/giải thích máy móc; cần học sinh tiểu học hiểu và làm được ngay.
+- **Change:** Voice guide; UI reader (đoạn văn, explain có dẫn, khối “Việc em làm được hôm nay”); rewrite 6 pack × 8 unit × L1–L3 (giữ id); audit tryToday + L1 apply/scenario; help cập nhật.
+- **Files:** `docs/SKILLS_VOICE_GUIDE.md`, `src/data/skills/*.json`, `SkillsProse.tsx`, `library/.../page.tsx`, `globals.css`, `audit-skills-quality.mjs`, `help-content.ts`, `CONTEXT.md`
+- **Gates:** `node scripts/audit-skills-quality.mjs` ✅
 
 ### 2026-12-13 — Fix Vercel build (Office CSS + exclude spikes)
 - **Why:** Deploy #1 failed on missing xlsx/pptx `styles.css`; #2 failed typechecking `spikes/**` (no vite on Vercel).

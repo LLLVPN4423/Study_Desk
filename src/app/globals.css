@@ -369,8 +369,8 @@
 }
 .skills-unit-reader .skills-hook {
   color: color-mix(in srgb, var(--ink) 78%, var(--muted));
-  font-size: clamp(17px, 2.1vw, 20px);
-  line-height: 1.65;
+  font-size: clamp(18px, 2.3vw, 22px);
+  line-height: 1.7;
   margin: 0;
 }
 .skills-goal {
@@ -445,6 +445,13 @@
   line-height: 1.25;
   margin-top: 2px;
 }
+.skills-step-dot .sub {
+  display: block;
+  font-size: 10px;
+  color: color-mix(in srgb, var(--muted) 85%, var(--accent));
+  line-height: 1.2;
+  margin-top: 2px;
+}
 .skills-step-dot.active {
   border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
   background: color-mix(in srgb, #E8F1EA 55%, var(--paper));
@@ -458,11 +465,54 @@
   padding: 18px 18px 16px;
   box-shadow: var(--shadow-soft);
 }
+.skills-step-lead {
+  margin: 0 0 14px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--muted);
+  max-width: 42rem;
+}
 .skills-prose {
   line-height: 1.75;
   white-space: pre-wrap;
   max-width: 42rem;
   margin: 0;
+}
+.skills-prose-block {
+  max-width: 42rem;
+}
+.skills-prose-para {
+  margin: 0 0 1em;
+  line-height: 1.8;
+  font-size: clamp(16px, 2vw, 18px);
+  max-width: 42rem;
+}
+.skills-prose-para:last-child {
+  margin-bottom: 0;
+}
+.skills-explain-flow {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 42rem;
+}
+.skills-explain-card {
+  background: color-mix(in srgb, var(--paper) 88%, #E8F1EA);
+  border-radius: 12px;
+  padding: 12px 14px;
+  border: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+}
+.skills-explain-tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 650;
+  color: color-mix(in srgb, var(--accent) 70%, var(--ink));
+  margin-bottom: 6px;
+}
+.skills-explain-card p {
+  margin: 0;
+  line-height: 1.7;
+  font-size: clamp(15px, 1.9vw, 17px);
 }
 .skills-explain-list,
 .skills-bullet-list {
@@ -481,7 +531,30 @@
 .skills-takeaway,
 .skills-try-today {
   margin-top: 16px;
-  line-height: 1.6;
+  line-height: 1.65;
+  font-size: clamp(15px, 1.9vw, 17px);
+}
+.skills-apply-box {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: color-mix(in srgb, #FFF8E8 65%, var(--paper));
+  border: 1px solid color-mix(in srgb, #E8D4A8 55%, var(--line));
+  max-width: 42rem;
+}
+.skills-apply-box h3 {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+.skills-apply-box p {
+  margin: 0;
+  line-height: 1.65;
+  font-size: clamp(15px, 1.9vw, 17px);
+}
+.skills-apply-box-soft {
+  background: color-mix(in srgb, #E8F1EA 40%, var(--paper));
+  border-color: color-mix(in srgb, var(--accent) 25%, var(--line));
+  margin-bottom: 14px;
 }
 .skills-step-actions {
   display: flex;

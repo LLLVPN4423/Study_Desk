@@ -18,13 +18,13 @@
       "durationMin": 8,
       "byLevel": {
         "1": {
-          "hook": "Hôm nay muốn làm mười việc — não loạn; một câu mục tiêu rõ giúp biết đi đâu trước.",
-          "story": "Sáng thứ Hai, Linh mở sổ ghi: học, dọn phòng, gọi bà, vẽ, chạy, xem phim, sửa dép, ôn tiếng Anh. Đến trưa Linh chưa xong việc nào vì nhảy qua nhảy lại. Chị Minh gợi ý: chọn một mục tiêu chính cho ngày — viết một câu có thể đọc to. Linh thử: 'Hôm nay em hoàn thành bài tập Toán và nộp trước 21 giờ.' Câu đó giúp Linh từ chối game lúc 17 giờ vì biết 21 giờ còn phải kiểm tra bài. Việc phụ như dọn bàn chỉ làm khi mục tiêu chính đã tick. Buổi chiều Linh chia nhỏ: 16–17 giờ làm bài, 20 giờ rà lại. Tối Linh tick xong — cảm giác nhẹ hơn hôm trước ôm mười việc.",
+          "hook": "Linh muốn làm mười việc một lúc — đến trưa chưa xong việc nào. Một câu mục tiêu giúp em biết đi đâu trước.",
+          "story": "Sáng thứ Hai, Linh ghi học, dọn phòng, gọi bà, vẽ… list dài. Linh nhảy việc hoài.\n\nChị Minh bảo: chọn một mục tiêu chính — một câu đọc to được. Linh viết: “Hôm nay em làm xong bài Toán và nộp trước 21 giờ.”\n\nChiều Linh làm Toán trước. Việc phụ như dọn bàn chỉ làm sau khi tick mục tiêu chính.",
           "explain": [
-            "Mục tiêu một câu: đích chính của ngày, đọc là hiểu.",
-            "Câu nên cụ thể: việc gì, hạn hoặc mốc.",
+            "Trong chuyện của Linh, đích chính của ngày, đọc là hiểu.",
+            "Em thử nhớ: Câu nên cụ thể: việc gì, hạn hoặc mốc.",
             "Giúp lọc việc phụ không tranh giờ vàng.",
-            "Khác với danh sách dài — chỉ một neo ưu tiên."
+            "Vì vậy, một câu mục tiêu rõ là la bàn nhỏ cho cả ngày."
           ],
           "examples": [
             "Hôm nay em luyện 20 câu ngữ pháp trước tối.",
@@ -40,35 +40,35 @@
               "id": "p1",
               "prompt": "Mục tiêu một câu phải liệt kê cả mười việc trong ngày.",
               "answer": false,
-              "feedbackCorrect": "Đúng — chỉ một neo chính, việc khác là phụ.",
+              "feedbackCorrect": "Đúng  —  chỉ một neo chính, việc khác là phụ.",
               "feedbackWrong": "Một câu rõ đủ làm la bàn."
             }
           ],
           "idea": "Một câu mục tiêu rõ là la bàn nhỏ cho cả ngày.",
-          "tryToday": "Viết một câu mục tiêu chính hôm nay — đọc to trước khi học.",
+          "tryToday": "Ở bàn học (5 phút): viết một câu mục tiêu chính hôm nay và đọc to. Xong khi dán câu lên bàn hoặc sổ.",
           "cards": [
             {
               "id": "c1",
               "front": "Mục tiêu một câu",
-              "back": "Đích chính ngày bằng một câu.",
+              "back": "Đích chính ngày bằng một câu. Dùng khi sáng em không biết ưu tiên gì.",
               "hint": "Đọc to"
             },
             {
               "id": "c2",
               "front": "Neo ưu tiên",
-              "back": "Việc quan trọng nhất trước.",
+              "back": "Việc quan trọng nhất trước. Dùng khi nhiều việc chen nhau.",
               "hint": "21h nộp"
             },
             {
               "id": "c3",
               "front": "Cụ thể",
-              "back": "Việc + mốc hoặc hạn.",
+              "back": "Việc + mốc hoặc hạn. Dùng khi câu mục tiêu mơ hồ khó làm.",
               "hint": "Toán trước 21h"
             },
             {
               "id": "c4",
               "front": "Việc phụ",
-              "back": "Làm sau khi neo xong.",
+              "back": "Làm sau khi neo xong. Dùng khi việc phụ tranh giờ việc chính.",
               "hint": "Dọn bàn"
             }
           ],
@@ -133,12 +133,13 @@
         },
         "2": {
           "hook": "Hôm nay muốn làm mười việc — não loạn; một câu mục tiêu rõ giúp biết đi đâu trước.",
-          "story": "Sáng thứ Hai, Linh mở sổ ghi: học, dọn phòng, gọi bà, vẽ, chạy, xem phim, sửa dép, ôn tiếng Anh. Đến trưa Linh chưa xong việc nào vì nhảy qua nhảy lại. Chị Minh gợi ý: chọn một mục tiêu chính cho ngày — viết một câu có thể đọc to. Linh thử: 'Hôm nay em hoàn thành bài tập Toán và nộp trước 21 giờ.' Câu đó giúp Linh từ chối game lúc 17 giờ vì biết 21 giờ còn phải kiểm tra bài. Việc phụ như dọn bàn chỉ làm khi mục tiêu chính đã tick. Buổi chiều Linh chia nhỏ: 16–17 giờ làm bài, 20 giờ rà lại. Tối Linh tick xong — cảm giác nhẹ hơn hôm trước ôm mười việc. Chị nhắc: mục tiêu một câu không cấm làm việc khác, chỉ đặt neo ưu tiên. Linh dán câu mục tiêu lên bảng nhỏ trên bàn — sáng mai đọc lại trước khi mở máy. Bạn Trang hỏi sao không ghi cả tuần — Linh nói hôm nay rõ trước, tuần là bước sau. Cuối tuần Linh thấy ngày có câu mục tiêu ít căng và ít quên nộp bài hơn.",
+          "story": "Sáng thứ Hai, Linh mở sổ ghi: học, dọn phòng, gọi bà, vẽ, chạy, xem phim, sửa dép, ôn tiếng Anh. Đến trưa Linh chưa xong việc nào vì nhảy qua nhảy lại. Chị Minh gợi ý: chọn một mục tiêu chính cho ngày — viết một câu có thể đọc to.\n\nLinh thử: 'Hôm nay em hoàn thành bài tập Toán và nộp trước 21 giờ. ' Câu đó giúp Linh từ chối game lúc 17 giờ vì biết 21 giờ còn phải kiểm tra bài. Việc phụ như dọn bàn chỉ làm khi mục tiêu chính đã tick.\n\nBuổi chiều Linh chia nhỏ: 16–17 giờ làm bài, 20 giờ rà lại. Tối Linh tick xong — cảm giác nhẹ hơn hôm trước ôm mười việc. Chị nhắc: mục tiêu một câu không cấm làm việc khác, chỉ đặt neo ưu tiên.\n\nLinh dán câu mục tiêu lên bảng nhỏ trên bàn — sáng mai đọc lại trước khi mở máy. Bạn Trang hỏi sao không ghi cả tuần — Linh nói hôm nay rõ trước, tuần là bước sau. Cuối tuần Linh thấy ngày có câu mục tiêu ít căng và ít quên nộp bài hơn.",
           "explain": [
-            "Mục tiêu một câu: đích chính của ngày, đọc là hiểu.",
-            "Câu nên cụ thể: việc gì, hạn hoặc mốc.",
+            "Trong chuyện của Linh, đích chính của ngày, đọc là hiểu.",
+            "Em thử nhớ: Câu nên cụ thể: việc gì, hạn hoặc mốc.",
             "Giúp lọc việc phụ không tranh giờ vàng.",
-            "Khác với danh sách dài — chỉ một neo ưu tiên."
+            "Khác với danh sách dài — chỉ một neo ưu tiên.",
+            "Vì vậy, một câu mục tiêu rõ là la bàn nhỏ cho cả ngày."
           ],
           "examples": [
             "Hôm nay em luyện 20 câu ngữ pháp trước tối.",
@@ -155,7 +156,7 @@
               "id": "p1",
               "prompt": "Mục tiêu một câu phải liệt kê cả mười việc trong ngày.",
               "answer": false,
-              "feedbackCorrect": "Đúng — chỉ một neo chính, việc khác là phụ.",
+              "feedbackCorrect": "Đúng  —  chỉ một neo chính, việc khác là phụ.",
               "feedbackWrong": "Một câu rõ đủ làm la bàn."
             },
             {
@@ -163,41 +164,41 @@
               "id": "p2",
               "prompt": "Ghi việc xong mà chưa xếp thứ tự vẫn dễ đứng im trước bàn.",
               "answer": true,
-              "feedbackCorrect": "Đúng — list cần lộ trình.",
+              "feedbackCorrect": "Đúng  —  list cần lộ trình.",
               "feedbackWrong": "Liệt kê và xếp thứ tự là hai bước."
             }
           ],
           "idea": "Một câu mục tiêu rõ là la bàn nhỏ cho cả ngày.",
-          "tryToday": "Viết một câu mục tiêu chính hôm nay — đọc to trước khi học.",
+          "tryToday": "Ở nhà (8 phút): viết mục tiêu có việc + mốc giờ; từ chối một việc phụ tranh giờ. Xong khi tick mục tiêu.",
           "cards": [
             {
               "id": "c1",
               "front": "Mục tiêu một câu",
-              "back": "Đích chính ngày bằng một câu.",
+              "back": "Đích chính ngày bằng một câu. Dùng khi sáng em không biết ưu tiên gì.",
               "hint": "Đọc to"
             },
             {
               "id": "c2",
               "front": "Neo ưu tiên",
-              "back": "Việc quan trọng nhất trước.",
+              "back": "Việc quan trọng nhất trước. Dùng khi nhiều việc chen nhau.",
               "hint": "21h nộp"
             },
             {
               "id": "c3",
               "front": "Cụ thể",
-              "back": "Việc + mốc hoặc hạn.",
+              "back": "Việc + mốc hoặc hạn. Dùng khi câu mục tiêu mơ hồ khó làm.",
               "hint": "Toán trước 21h"
             },
             {
               "id": "c4",
               "front": "Việc phụ",
-              "back": "Làm sau khi neo xong.",
+              "back": "Làm sau khi neo xong. Dùng khi việc phụ tranh giờ việc chính.",
               "hint": "Dọn bàn"
             },
             {
               "id": "c5",
               "front": "Danh sách dài",
-              "back": "Nhiều việc không neo — dễ loạn.",
+              "back": "Nhiều việc không neo — dễ loạn. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "10 việc sáng"
             }
           ],
@@ -262,12 +263,13 @@
         },
         "3": {
           "hook": "Hôm nay muốn làm mười việc — não loạn; một câu mục tiêu rõ giúp biết đi đâu trước.",
-          "story": "Sáng thứ Hai, Linh mở sổ ghi: học, dọn phòng, gọi bà, vẽ, chạy, xem phim, sửa dép, ôn tiếng Anh. Đến trưa Linh chưa xong việc nào vì nhảy qua nhảy lại. Chị Minh gợi ý: chọn một mục tiêu chính cho ngày — viết một câu có thể đọc to. Linh thử: 'Hôm nay em hoàn thành bài tập Toán và nộp trước 21 giờ.' Câu đó giúp Linh từ chối game lúc 17 giờ vì biết 21 giờ còn phải kiểm tra bài. Việc phụ như dọn bàn chỉ làm khi mục tiêu chính đã tick. Buổi chiều Linh chia nhỏ: 16–17 giờ làm bài, 20 giờ rà lại. Tối Linh tick xong — cảm giác nhẹ hơn hôm trước ôm mười việc. Chị nhắc: mục tiêu một câu không cấm làm việc khác, chỉ đặt neo ưu tiên. Linh dán câu mục tiêu lên bảng nhỏ trên bàn — sáng mai đọc lại trước khi mở máy. Bạn Trang hỏi sao không ghi cả tuần — Linh nói hôm nay rõ trước, tuần là bước sau. Cuối tuần Linh thấy ngày có câu mục tiêu ít căng và ít quên nộp bài hơn. Linh đọc lại câu mục tiêu trước giờ nghỉ trưa — thấy chiều ít nhảy việc hơn. Một ngày mơ hồ Linh sửa câu thành có mốc giờ — tối tick được việc chính.",
+          "story": "Sáng thứ Hai, Linh mở sổ ghi: học, dọn phòng, gọi bà, vẽ, chạy, xem phim, sửa dép, ôn tiếng Anh. Đến trưa Linh chưa xong việc nào vì nhảy qua nhảy lại. Chị Minh gợi ý: chọn một mục tiêu chính cho ngày — viết một câu có thể đọc to. Linh thử: 'Hôm nay em hoàn thành bài tập Toán và nộp trước 21 giờ.\n\n' Câu đó giúp Linh từ chối game lúc 17 giờ vì biết 21 giờ còn phải kiểm tra bài. Việc phụ như dọn bàn chỉ làm khi mục tiêu chính đã tick. Buổi chiều Linh chia nhỏ: 16–17 giờ làm bài, 20 giờ rà lại. Tối Linh tick xong — cảm giác nhẹ hơn hôm trước ôm mười việc.\n\nChị nhắc: mục tiêu một câu không cấm làm việc khác, chỉ đặt neo ưu tiên. Linh dán câu mục tiêu lên bảng nhỏ trên bàn — sáng mai đọc lại trước khi mở máy. Bạn Trang hỏi sao không ghi cả tuần — Linh nói hôm nay rõ trước, tuần là bước sau. Cuối tuần Linh thấy ngày có câu mục tiêu ít căng và ít quên nộp bài hơn.\n\nLinh đọc lại câu mục tiêu trước giờ nghỉ trưa — thấy chiều ít nhảy việc hơn. Một ngày mơ hồ Linh sửa câu thành có mốc giờ — tối tick được việc chính.",
           "explain": [
-            "Mục tiêu một câu: đích chính của ngày, đọc là hiểu.",
-            "Câu nên cụ thể: việc gì, hạn hoặc mốc.",
+            "Trong chuyện của Linh, đích chính của ngày, đọc là hiểu.",
+            "Em thử nhớ: Câu nên cụ thể: việc gì, hạn hoặc mốc.",
             "Giúp lọc việc phụ không tranh giờ vàng.",
-            "Khác với danh sách dài — chỉ một neo ưu tiên."
+            "Khác với danh sách dài — chỉ một neo ưu tiên.",
+            "Vì vậy, một câu mục tiêu rõ là la bàn nhỏ cho cả ngày."
           ],
           "examples": [
             "Hôm nay em luyện 20 câu ngữ pháp trước tối.",
@@ -284,13 +286,13 @@
               "id": "p1",
               "prompt": "Mục tiêu một câu phải liệt kê cả mười việc trong ngày.",
               "answer": false,
-              "feedbackCorrect": "Đúng — chỉ một neo chính, việc khác là phụ.",
+              "feedbackCorrect": "Đúng  —  chỉ một neo chính, việc khác là phụ.",
               "feedbackWrong": "Một câu rõ đủ làm la bàn."
             },
             {
               "type": "scenario",
               "id": "p2",
-              "prompt": "List dài quá khiến em nản — em làm gì?",
+              "prompt": "List dài quá khiến em nản  —  em làm gì?",
               "choices": [
                 "Xóa hết không học",
                 "Chọn một neo và ba việc có số thứ tự",
@@ -303,36 +305,36 @@
             }
           ],
           "idea": "Một câu mục tiêu rõ là la bàn nhỏ cho cả ngày.",
-          "tryToday": "Viết một câu mục tiêu chính hôm nay — đọc to trước khi học.",
+          "tryToday": "Ở nhà (10 phút): thử mục tiêu một câu ba ngày liên tiếp. Xong khi em ghi một điều học được.",
           "cards": [
             {
               "id": "c4",
               "front": "Việc phụ",
-              "back": "Làm sau khi neo xong.",
+              "back": "Làm sau khi neo xong. Dùng khi việc phụ tranh giờ việc chính.",
               "hint": "Dọn bàn"
             },
             {
               "id": "c5",
               "front": "Danh sách dài",
-              "back": "Nhiều việc không neo — dễ loạn.",
+              "back": "Nhiều việc không neo — dễ loạn. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "10 việc sáng"
             },
             {
               "id": "c6",
               "front": "Mục tiêu một câu",
-              "back": "Đích chính ngày bằng một câu.",
+              "back": "Đích chính ngày bằng một câu. Dùng khi sáng em không biết ưu tiên gì.",
               "hint": "Đọc to"
             },
             {
               "id": "c7",
               "front": "Neo ưu tiên",
-              "back": "Việc quan trọng nhất trước.",
+              "back": "Việc quan trọng nhất trước. Dùng khi nhiều việc chen nhau.",
               "hint": "21h nộp"
             },
             {
               "id": "c8",
               "front": "Cụ thể",
-              "back": "Việc + mốc hoặc hạn.",
+              "back": "Việc + mốc hoặc hạn. Dùng khi câu mục tiêu mơ hồ khó làm.",
               "hint": "Toán trước 21h"
             }
           ],
@@ -419,13 +421,13 @@
       "durationMin": 8,
       "byLevel": {
         "1": {
-          "hook": "Việc nằm trong đầu dễ quên — ghi ra giấy hoặc app là bước đầu để không bỏ sót.",
-          "story": "Hùng nhớ 'mai có việc' nhưng đến lớp mới nhớ quên mang giấy khai báo y tế. Cô chủ nhiệm nhắc lớp: não không phải kho — việc nên xuống giấy. Hùng mở điện thoại, ghi nhanh: nộp bài, mang giấy, trả sách thư viện, gọi mẹ mua mực. Mỗi dòng một việc — không gộp 'học và dọn' thành một mớ. Hùng đặt ★ cho việc có hạn trong ngày. Bạn học nhóm thêm việc chung vào list — mọi người thấy ai làm gì. Tối Hùng tick việc xong, gạch xám việc hoãn sang mai có lý do.",
+          "hook": "Hùng nhớ “mai có việc” trong đầu — đến lớp mới quên mang giấy. Ghi ra ngoài giúp não nhẹ hơn.",
+          "story": "Hùng nhớ mai phải nộp giấy khai báo y tế nhưng chỉ nhớ trong đầu. Sáng đến lớp, mở cặp — không thấy giấy. Hùng đỏ mặt xin cô cho về lấy.\n\nCô nhắc cả lớp: đầu không phải kho — việc nên xuống giấy hoặc app. Hùng tối mở điện thoại, ghi từng dòng một việc: nộp bài, mang giấy, trả sách thư viện.\n\nHùng đánh sao cho việc hạn hôm nay. Tối tick từng dòng — thấy rõ đã làm gì, não bớt lo quên nửa chừng.",
           "explain": [
-            "Đổ việc ra ngoài: đổ hết việc trong đầu ra giấy hoặc app — não nhẹ hơn, ít quên hơn.",
-            "Một dòng một việc, không gộp chung — tick từng việc dễ thấy mình đã làm gì.",
+            "Trong chuyện của Hùng, đổ hết việc trong đầu ra giấy hoặc app — não nhẹ hơn, ít quên hơn.",
+            "Em thử nhớ: Một dòng một việc, không gộp chung — tick từng việc dễ thấy mình đã làm gì.",
             "Đánh dấu sao hoặc ghi giờ cho việc hạn trong ngày để không bỏ sót nộp bài.",
-            "Danh sách giúp bạn nhớ; xếp thứ tự và chọn mục tiêu chính là bước tiếp theo."
+            "Vì vậy, việc trên giấy không mất khi não bận chuyện khác."
           ],
           "examples": [
             "Ghi ba việc sáng trên giấy nhỏ.",
@@ -441,35 +443,35 @@
               "id": "p1",
               "prompt": "Ghi việc ra giấy giúp não nhẹ và ít quên hơn nhớ miệng.",
               "answer": true,
-              "feedbackCorrect": "Đúng — đầu không phải kho chứa mọi thứ.",
+              "feedbackCorrect": "Đúng  —  đầu không phải chỗ cất mọi thứ chứa mọi thứ.",
               "feedbackWrong": "List là bước đầu của kế hoạch."
             }
           ],
-          "idea": "Việc trên giấy không đổ mất khi não bận chuyện khác.",
-          "tryToday": "Ghi trong 2 phút mọi việc nhớ hôm nay — một dòng một việc.",
+          "idea": "Việc trên giấy không mất khi não bận chuyện khác.",
+          "tryToday": "Ở bàn học (5 phút): ghi mọi việc nhớ hôm nay — một dòng một việc. Xong khi list có ít nhất năm dòng.",
           "cards": [
             {
               "id": "c1",
               "front": "Đổ việc ra ngoài",
-              "back": "Đổ việc từ đầu ra ngoài.",
+              "back": "Đổ việc từ đầu ra ngoài. Dùng khi đầu em bận quá nhiều việc.",
               "hint": "Xả não"
             },
             {
               "id": "c2",
               "front": "Một dòng một việc",
-              "back": "Không gộp lộn.",
+              "back": "Không gộp lộn. Dùng khi list dính thành một cục.",
               "hint": "Dễ tick"
             },
             {
               "id": "c3",
               "front": "Hạn trong ngày",
-              "back": "Đánh ★ hoặc giờ.",
+              "back": "Đánh ★ hoặc giờ. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Nộp bài"
             },
             {
               "id": "c4",
               "front": "List chung nhóm",
-              "back": "Ai thấy việc ai.",
+              "back": "Ai thấy việc ai. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Slide"
             }
           ],
@@ -534,12 +536,13 @@
         },
         "2": {
           "hook": "Việc nằm trong đầu dễ quên — ghi ra giấy hoặc app là bước đầu để không bỏ sót.",
-          "story": "Hùng nhớ 'mai có việc' nhưng đến lớp mới nhớ quên mang giấy khai báo y tế. Cô chủ nhiệm nhắc lớp: não không phải kho — việc nên xuống giấy. Hùng mở điện thoại, ghi nhanh: nộp bài, mang giấy, trả sách thư viện, gọi mẹ mua mực. Mỗi dòng một việc — không gộp 'học và dọn' thành một mớ. Hùng đặt ★ cho việc có hạn trong ngày. Bạn học nhóm thêm việc chung vào list — mọi người thấy ai làm gì. Tối Hùng tick việc xong, gạch xám việc hoãn sang mai có lý do. Một việc lặp 'ôn từ' gom thành một dòng mỗi ngày thay vì nhớ miệng. Hùng không ghi quá chi tiết 'mở trang 5' — chỉ mức làm được. Cuối tuần list ngắn hơn vì không nhồi việc ảo 'để nhớ sau'. Mẹ khen Hùng ít quên đồ vì có dòng 'chuẩn bị cặp' tối hôm trước.",
+          "story": "Hùng nhớ 'mai có việc' nhưng đến lớp mới nhớ quên mang giấy khai báo y tế. Cô chủ nhiệm nhắc lớp: não không phải kho — việc nên xuống giấy. Hùng mở điện thoại, ghi nhanh: nộp bài, mang giấy, trả sách thư viện, gọi mẹ mua mực.\n\nMỗi dòng một việc — không gộp 'học và dọn' thành một mớ. Hùng đặt ★ cho việc có hạn trong ngày. Bạn học nhóm thêm việc chung vào list — mọi người thấy ai làm gì.\n\nTối Hùng tick việc xong, gạch xám việc hoãn sang mai có lý do. Một việc lặp 'ôn từ' gom thành một dòng mỗi ngày thay vì nhớ miệng. Hùng không ghi quá chi tiết 'mở trang 5' — chỉ mức làm được.\n\nCuối tuần list ngắn hơn vì không nhồi việc ảo 'để nhớ sau'. Mẹ khen Hùng ít quên đồ vì có dòng 'chuẩn bị cặp' tối hôm trước.",
           "explain": [
-            "Đổ việc ra ngoài: đổ hết việc trong đầu ra giấy hoặc app — não nhẹ hơn, ít quên hơn.",
-            "Một dòng một việc, không gộp chung — tick từng việc dễ thấy mình đã làm gì.",
+            "Trong chuyện của Hùng, đổ hết việc trong đầu ra giấy hoặc app — não nhẹ hơn, ít quên hơn.",
+            "Em thử nhớ: Một dòng một việc, không gộp chung — tick từng việc dễ thấy mình đã làm gì.",
             "Đánh dấu sao hoặc ghi giờ cho việc hạn trong ngày để không bỏ sót nộp bài.",
-            "Danh sách giúp bạn nhớ; xếp thứ tự và chọn mục tiêu chính là bước tiếp theo."
+            "Danh sách giúp bạn nhớ; xếp thứ tự và chọn mục tiêu chính là bước tiếp theo.",
+            "Vì vậy, việc trên giấy không mất khi não bận chuyện khác."
           ],
           "examples": [
             "Ghi ba việc sáng trên giấy nhỏ.",
@@ -556,7 +559,7 @@
               "id": "p1",
               "prompt": "Ghi việc ra giấy giúp não nhẹ và ít quên hơn nhớ miệng.",
               "answer": true,
-              "feedbackCorrect": "Đúng — đầu không phải kho chứa mọi thứ.",
+              "feedbackCorrect": "Đúng  —  đầu không phải chỗ cất mọi thứ chứa mọi thứ.",
               "feedbackWrong": "List là bước đầu của kế hoạch."
             },
             {
@@ -564,41 +567,41 @@
               "id": "p2",
               "prompt": "Ghi việc xong mà chưa xếp thứ tự vẫn dễ đứng im trước bàn.",
               "answer": true,
-              "feedbackCorrect": "Đúng — list cần lộ trình.",
+              "feedbackCorrect": "Đúng  —  list cần lộ trình.",
               "feedbackWrong": "Liệt kê và xếp thứ tự là hai bước."
             }
           ],
-          "idea": "Việc trên giấy không đổ mất khi não bận chuyện khác.",
-          "tryToday": "Ghi trong 2 phút mọi việc nhớ hôm nay — một dòng một việc.",
+          "idea": "Việc trên giấy không mất khi não bận chuyện khác.",
+          "tryToday": "Ở nhà (8 phút): ghi và đánh sao việc hạn hôm nay. Xong khi có ít nhất một sao.",
           "cards": [
             {
               "id": "c1",
               "front": "Đổ việc ra ngoài",
-              "back": "Đổ việc từ đầu ra ngoài.",
+              "back": "Đổ việc từ đầu ra ngoài. Dùng khi đầu em bận quá nhiều việc.",
               "hint": "Xả não"
             },
             {
               "id": "c2",
               "front": "Một dòng một việc",
-              "back": "Không gộp lộn.",
+              "back": "Không gộp lộn. Dùng khi list dính thành một cục.",
               "hint": "Dễ tick"
             },
             {
               "id": "c3",
               "front": "Hạn trong ngày",
-              "back": "Đánh ★ hoặc giờ.",
+              "back": "Đánh ★ hoặc giờ. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Nộp bài"
             },
             {
               "id": "c4",
               "front": "List chung nhóm",
-              "back": "Ai thấy việc ai.",
+              "back": "Ai thấy việc ai. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Slide"
             },
             {
               "id": "c5",
               "front": "Gạch xám",
-              "back": "Hoãn có chủ đích.",
+              "back": "Hoãn có chủ đích. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Sang mai"
             }
           ],
@@ -663,12 +666,13 @@
         },
         "3": {
           "hook": "Việc nằm trong đầu dễ quên — ghi ra giấy hoặc app là bước đầu để không bỏ sót.",
-          "story": "Hùng nhớ 'mai có việc' nhưng đến lớp mới nhớ quên mang giấy khai báo y tế. Cô chủ nhiệm nhắc lớp: não không phải kho — việc nên xuống giấy. Hùng mở điện thoại, ghi nhanh: nộp bài, mang giấy, trả sách thư viện, gọi mẹ mua mực. Mỗi dòng một việc — không gộp 'học và dọn' thành một mớ. Hùng đặt ★ cho việc có hạn trong ngày. Bạn học nhóm thêm việc chung vào list — mọi người thấy ai làm gì. Tối Hùng tick việc xong, gạch xám việc hoãn sang mai có lý do. Một việc lặp 'ôn từ' gom thành một dòng mỗi ngày thay vì nhớ miệng. Hùng không ghi quá chi tiết 'mở trang 5' — chỉ mức làm được. Cuối tuần list ngắn hơn vì không nhồi việc ảo 'để nhớ sau'. Mẹ khen Hùng ít quên đồ vì có dòng 'chuẩn bị cặp' tối hôm trước. Hùng hiểu liệt kê là xả não — sau đó mới xếp thứ tự ở bước khác. Hùng dán list trên tủ lạnh — mẹ nhìn thấy và nhắc mang giấy sáng mai. Hùng xóa việc ảo 'để nhớ' khỏi list — còn việc thật cần tay.",
+          "story": "Hùng nhớ 'mai có việc' nhưng đến lớp mới nhớ quên mang giấy khai báo y tế. Cô chủ nhiệm nhắc lớp: não không phải kho — việc nên xuống giấy. Hùng mở điện thoại, ghi nhanh: nộp bài, mang giấy, trả sách thư viện, gọi mẹ mua mực. Mỗi dòng một việc — không gộp 'học và dọn' thành một mớ.\n\nHùng đặt ★ cho việc có hạn trong ngày. Bạn học nhóm thêm việc chung vào list — mọi người thấy ai làm gì. Tối Hùng tick việc xong, gạch xám việc hoãn sang mai có lý do. Một việc lặp 'ôn từ' gom thành một dòng mỗi ngày thay vì nhớ miệng.\n\nHùng không ghi quá chi tiết 'mở trang 5' — chỉ mức làm được. Cuối tuần list ngắn hơn vì không nhồi việc ảo 'để nhớ sau'. Mẹ khen Hùng ít quên đồ vì có dòng 'chuẩn bị cặp' tối hôm trước. Hùng hiểu liệt kê là xả não — sau đó mới xếp thứ tự ở bước khác.\n\nHùng dán list trên tủ lạnh — mẹ nhìn thấy và nhắc mang giấy sáng mai. Hùng xóa việc ảo 'để nhớ' khỏi list — còn việc thật cần tay.",
           "explain": [
-            "Đổ việc ra ngoài: đổ hết việc trong đầu ra giấy hoặc app — não nhẹ hơn, ít quên hơn.",
-            "Một dòng một việc, không gộp chung — tick từng việc dễ thấy mình đã làm gì.",
+            "Trong chuyện của Hùng, đổ hết việc trong đầu ra giấy hoặc app — não nhẹ hơn, ít quên hơn.",
+            "Em thử nhớ: Một dòng một việc, không gộp chung — tick từng việc dễ thấy mình đã làm gì.",
             "Đánh dấu sao hoặc ghi giờ cho việc hạn trong ngày để không bỏ sót nộp bài.",
-            "Danh sách giúp bạn nhớ; xếp thứ tự và chọn mục tiêu chính là bước tiếp theo."
+            "Danh sách giúp bạn nhớ; xếp thứ tự và chọn mục tiêu chính là bước tiếp theo.",
+            "Vì vậy, việc trên giấy không mất khi não bận chuyện khác."
           ],
           "examples": [
             "Ghi ba việc sáng trên giấy nhỏ.",
@@ -685,13 +689,13 @@
               "id": "p1",
               "prompt": "Ghi việc ra giấy giúp não nhẹ và ít quên hơn nhớ miệng.",
               "answer": true,
-              "feedbackCorrect": "Đúng — đầu không phải kho chứa mọi thứ.",
+              "feedbackCorrect": "Đúng  —  đầu không phải chỗ cất mọi thứ chứa mọi thứ.",
               "feedbackWrong": "List là bước đầu của kế hoạch."
             },
             {
               "type": "scenario",
               "id": "p2",
-              "prompt": "List dài quá khiến em nản — em làm gì?",
+              "prompt": "List dài quá khiến em nản  —  em làm gì?",
               "choices": [
                 "Xóa hết không học",
                 "Chọn một neo và ba việc có số thứ tự",
@@ -703,37 +707,37 @@
               "feedbackWrong": "Kế hoạch phải vừa sức."
             }
           ],
-          "idea": "Việc trên giấy không đổ mất khi não bận chuyện khác.",
-          "tryToday": "Ghi trong 2 phút mọi việc nhớ hôm nay — một dòng một việc.",
+          "idea": "Việc trên giấy không mất khi não bận chuyện khác.",
+          "tryToday": "Ở nhóm (10 phút): list chung nhóm, mỗi người một dòng việc. Xong khi mọi người thấy được ai làm gì.",
           "cards": [
             {
               "id": "c4",
               "front": "List chung nhóm",
-              "back": "Ai thấy việc ai.",
+              "back": "Ai thấy việc ai. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Slide"
             },
             {
               "id": "c5",
               "front": "Gạch xám",
-              "back": "Hoãn có chủ đích.",
+              "back": "Hoãn có chủ đích. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Sang mai"
             },
             {
               "id": "c6",
               "front": "Đổ việc ra ngoài",
-              "back": "Đổ việc từ đầu ra ngoài.",
+              "back": "Đổ việc từ đầu ra ngoài. Dùng khi đầu em bận quá nhiều việc.",
               "hint": "Xả não"
             },
             {
               "id": "c7",
               "front": "Một dòng một việc",
-              "back": "Không gộp lộn.",
+              "back": "Không gộp lộn. Dùng khi list dính thành một cục.",
               "hint": "Dễ tick"
             },
             {
               "id": "c8",
               "front": "Hạn trong ngày",
-              "back": "Đánh ★ hoặc giờ.",
+              "back": "Đánh ★ hoặc giờ. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Nộp bài"
             }
           ],
@@ -820,13 +824,13 @@
       "durationMin": 8,
       "byLevel": {
         "1": {
-          "hook": "Mười việc trên giấy vẫn hoảng — chọn việc làm trước, sau, hoặc bỏ tạm.",
-          "story": "Ngọc có list đẹp nhưng đứng trước bàn không biết bắt đầu. Bố Ngọc vẽ số 1–2–3: chỉ ba việc chiều nay theo thứ tự. Quy tắc: việc có hạn và việc nhỏ mở đường (thu sách, sạc máy) lên đầu. Ngọc đặt 'làm bài Văn' trước 'sắp xếp ảnh album' vì mai kiểm tra. Việc 'gọi bạn bàn đi chơi' xếp sau khi bài xong — tránh trôi cả tối. Một việc 'mua keo' gom vào lần đi siêu thị cuối tuần — không xen giữa học. Ngọc thử 20 phút chỉ làm việc số 1 — không mở việc số 2.",
+          "hook": "Ngọc có list đẹp nhưng đứng trước bàn hoảng — cần chọn việc làm trước và sau.",
+          "story": "Ngọc tự hào vì list mười việc được trang trí đẹp. Em đứng trước bàn vẫn hoảng, không biết bắt đầu đâu.\n\nChị dạy: viết số 1 bên việc quan trọng nhất hôm nay. Số 2 là việc tiếp theo. Việc có thể để mai thì gạch nhẹ.\n\nNgọc khoanh tròn việc một: hoàn thành bài Tiếng Việt. Ngọc làm xong việc một mới sang việc hai — không còn đứng im nhìn list đẹp mà không đụng tay.",
           "explain": [
-            "Thứ tự nghĩa là chọn việc làm trước, việc nào làm sau trong ngày hôm nay.",
-            "Việc có hạn và việc mở đường nhỏ (sạc máy, thu sách) nên xếp lên đầu danh sách.",
+            "Trong chuyện của Ngọc, thứ tự nghĩa là chọn việc làm trước, việc nào làm sau trong ngày hôm nay.",
+            "Em thử nhớ: Việc có hạn và việc mở đường nhỏ (sạc máy, thu sách) nên xếp lên đầu danh sách.",
             "Làm một việc đến khi tick xong, rồi mới chuyển sang việc tiếp theo trong list.",
-            "Việc chưa đến lượt có thể chuyển sang ngày mai — không cần ép mình thức đêm."
+            "Vì vậy, list cần thứ tự — chọn bước đầu tiên trước khi làm."
           ],
           "examples": [
             "1: Bài Toán, 2: Rửa bát, 3: Chat bạn.",
@@ -853,35 +857,35 @@
                 2,
                 3
               ],
-              "feedbackCorrect": "Hạn và mở đường trước — vui có chỗ sau.",
+              "feedbackCorrect": "Hạn và mở đường trước  —  vui có chỗ sau.",
               "feedbackWrong": "Xen vui giữa bài khó dễ trôi cả ngày."
             }
           ],
-          "idea": "Số thứ tự biến list thành lộ trình cụ thể.",
-          "tryToday": "Gắn số 1–2–3 cho ba việc chiều — chỉ mở việc 1 trước.",
+          "idea": "List cần thứ tự — chọn bước đầu tiên trước khi làm.",
+          "tryToday": "Ở bàn học (8 phút): từ list, ghi số 1, 2, 3 cho ba việc đầu. Xong khi em bắt đầu việc số 1.",
           "cards": [
             {
               "id": "c1",
               "front": "Số thứ tự",
-              "back": "1–2–3 việc theo lượt.",
+              "back": "1–2–3 việc theo lượt. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Ba việc chiều"
             },
             {
               "id": "c2",
               "front": "Việc mở đường",
-              "back": "Nhỏ, giúp việc sau.",
+              "back": "Nhỏ, giúp việc sau. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Sạc máy"
             },
             {
               "id": "c3",
               "front": "Một việc đến tick",
-              "back": "Không nhảy giữa chừng.",
+              "back": "Không nhảy giữa chừng. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "20 phút số 1"
             },
             {
               "id": "c4",
               "front": "Hạn lên đầu",
-              "back": "Kiểm tra mai → hôm nay.",
+              "back": "Kiểm tra mai → hôm nay. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Bài Văn"
             }
           ],
@@ -930,7 +934,7 @@
             },
             {
               "id": "q4",
-              "prompt": "Việc số 4 không kịp — nên?",
+              "prompt": "Việc số 4 không kịp  —  nên?",
               "choices": [
                 "Thức đêm bắt buộc",
                 "Chuyển list mai",
@@ -946,12 +950,13 @@
         },
         "2": {
           "hook": "Mười việc trên giấy vẫn hoảng — chọn việc làm trước, sau, hoặc bỏ tạm.",
-          "story": "Ngọc có list đẹp nhưng đứng trước bàn không biết bắt đầu. Bố Ngọc vẽ số 1–2–3: chỉ ba việc chiều nay theo thứ tự. Quy tắc: việc có hạn và việc nhỏ mở đường (thu sách, sạc máy) lên đầu. Ngọc đặt 'làm bài Văn' trước 'sắp xếp ảnh album' vì mai kiểm tra. Việc 'gọi bạn bàn đi chơi' xếp sau khi bài xong — tránh trôi cả tối. Một việc 'mua keo' gom vào lần đi siêu thị cuối tuần — không xen giữa học. Ngọc thử 20 phút chỉ làm việc số 1 — không mở việc số 2. Xong số 1, cảm giác nhẹ — số 2 dễ hơn. Khi mệt, Ngọc đổi số 2 và 3 nhưng không đụng hạn số 1. Cuối ngày còn việc số 4 chưa làm — chuyển sang list mai, không tự trừng. Thứ tự không phải phạt — là đường đi ngắn nhất trong giờ có.",
+          "story": "Ngọc có list đẹp nhưng đứng trước bàn không biết bắt đầu. Bố Ngọc vẽ số 1–2–3: chỉ ba việc chiều nay theo thứ tự. Quy tắc: việc có hạn và việc nhỏ mở đường (thu sách, sạc máy) lên đầu.\n\nNgọc đặt 'làm bài Văn' trước 'sắp xếp ảnh album' vì mai kiểm tra. Việc 'gọi bạn bàn đi chơi' xếp sau khi bài xong — tránh trôi cả tối. Một việc 'mua keo' gom vào lần đi siêu thị cuối tuần — không xen giữa học.\n\nNgọc thử 20 phút chỉ làm việc số 1 — không mở việc số 2. Xong số 1, cảm giác nhẹ — số 2 dễ hơn. Khi mệt, Ngọc đổi số 2 và 3 nhưng không đụng hạn số 1.\n\nCuối ngày còn việc số 4 chưa làm — chuyển sang list mai, không tự trừng. Thứ tự không phải phạt — là đường đi ngắn nhất trong giờ có.",
           "explain": [
-            "Thứ tự nghĩa là chọn việc làm trước, việc nào làm sau trong ngày hôm nay.",
-            "Việc có hạn và việc mở đường nhỏ (sạc máy, thu sách) nên xếp lên đầu danh sách.",
+            "Trong chuyện của Ngọc, thứ tự nghĩa là chọn việc làm trước, việc nào làm sau trong ngày hôm nay.",
+            "Em thử nhớ: Việc có hạn và việc mở đường nhỏ (sạc máy, thu sách) nên xếp lên đầu danh sách.",
             "Làm một việc đến khi tick xong, rồi mới chuyển sang việc tiếp theo trong list.",
-            "Việc chưa đến lượt có thể chuyển sang ngày mai — không cần ép mình thức đêm."
+            "Việc chưa đến lượt có thể chuyển sang ngày mai — không cần ép mình thức đêm.",
+            "Vì vậy, list cần thứ tự — chọn bước đầu tiên trước khi làm."
           ],
           "examples": [
             "1: Bài Toán, 2: Rửa bát, 3: Chat bạn.",
@@ -979,7 +984,7 @@
                 2,
                 3
               ],
-              "feedbackCorrect": "Hạn và mở đường trước — vui có chỗ sau.",
+              "feedbackCorrect": "Hạn và mở đường trước  —  vui có chỗ sau.",
               "feedbackWrong": "Xen vui giữa bài khó dễ trôi cả ngày."
             },
             {
@@ -987,41 +992,41 @@
               "id": "p2",
               "prompt": "Ghi việc xong mà chưa xếp thứ tự vẫn dễ đứng im trước bàn.",
               "answer": true,
-              "feedbackCorrect": "Đúng — list cần lộ trình.",
+              "feedbackCorrect": "Đúng  —  list cần lộ trình.",
               "feedbackWrong": "Liệt kê và xếp thứ tự là hai bước."
             }
           ],
-          "idea": "Số thứ tự biến list thành lộ trình cụ thể.",
-          "tryToday": "Gắn số 1–2–3 cho ba việc chiều — chỉ mở việc 1 trước.",
+          "idea": "List cần thứ tự — chọn bước đầu tiên trước khi làm.",
+          "tryToday": "Ở nhà (10 phút): gạch việc để mai, khoanh việc hôm nay. Xong khi một việc được tick.",
           "cards": [
             {
               "id": "c1",
               "front": "Số thứ tự",
-              "back": "1–2–3 việc theo lượt.",
+              "back": "1–2–3 việc theo lượt. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Ba việc chiều"
             },
             {
               "id": "c2",
               "front": "Việc mở đường",
-              "back": "Nhỏ, giúp việc sau.",
+              "back": "Nhỏ, giúp việc sau. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Sạc máy"
             },
             {
               "id": "c3",
               "front": "Một việc đến tick",
-              "back": "Không nhảy giữa chừng.",
+              "back": "Không nhảy giữa chừng. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "20 phút số 1"
             },
             {
               "id": "c4",
               "front": "Hạn lên đầu",
-              "back": "Kiểm tra mai → hôm nay.",
+              "back": "Kiểm tra mai → hôm nay. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Bài Văn"
             },
             {
               "id": "c5",
               "front": "Gom việc lặt",
-              "back": "Mua keo cuối tuần.",
+              "back": "Mua keo cuối tuần. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Không xen học"
             }
           ],
@@ -1070,7 +1075,7 @@
             },
             {
               "id": "q4",
-              "prompt": "Việc số 4 không kịp — nên?",
+              "prompt": "Việc số 4 không kịp  —  nên?",
               "choices": [
                 "Thức đêm bắt buộc",
                 "Chuyển list mai",
@@ -1086,12 +1091,13 @@
         },
         "3": {
           "hook": "Mười việc trên giấy vẫn hoảng — chọn việc làm trước, sau, hoặc bỏ tạm.",
-          "story": "Ngọc có list đẹp nhưng đứng trước bàn không biết bắt đầu. Bố Ngọc vẽ số 1–2–3: chỉ ba việc chiều nay theo thứ tự. Quy tắc: việc có hạn và việc nhỏ mở đường (thu sách, sạc máy) lên đầu. Ngọc đặt 'làm bài Văn' trước 'sắp xếp ảnh album' vì mai kiểm tra. Việc 'gọi bạn bàn đi chơi' xếp sau khi bài xong — tránh trôi cả tối. Một việc 'mua keo' gom vào lần đi siêu thị cuối tuần — không xen giữa học. Ngọc thử 20 phút chỉ làm việc số 1 — không mở việc số 2. Xong số 1, cảm giác nhẹ — số 2 dễ hơn. Khi mệt, Ngọc đổi số 2 và 3 nhưng không đụng hạn số 1. Cuối ngày còn việc số 4 chưa làm — chuyển sang list mai, không tự trừng. Thứ tự không phải phạt — là đường đi ngắn nhất trong giờ có. Ngọc dán sticky số 1 trên màn hình lúc học. Ngọc dán số 1 trên tay cầm bút khi cám dỗ mở video. Buổi học nhóm Ngọc chia sẻ: sticky số 1 giúp cả nhóm bớt lạc đề.",
+          "story": "Ngọc có list đẹp nhưng đứng trước bàn không biết bắt đầu. Bố Ngọc vẽ số 1–2–3: chỉ ba việc chiều nay theo thứ tự. Quy tắc: việc có hạn và việc nhỏ mở đường (thu sách, sạc máy) lên đầu. Ngọc đặt 'làm bài Văn' trước 'sắp xếp ảnh album' vì mai kiểm tra.\n\nViệc 'gọi bạn bàn đi chơi' xếp sau khi bài xong — tránh trôi cả tối. Một việc 'mua keo' gom vào lần đi siêu thị cuối tuần — không xen giữa học. Ngọc thử 20 phút chỉ làm việc số 1 — không mở việc số 2. Xong số 1, cảm giác nhẹ — số 2 dễ hơn.\n\nKhi mệt, Ngọc đổi số 2 và 3 nhưng không đụng hạn số 1. Cuối ngày còn việc số 4 chưa làm — chuyển sang list mai, không tự trừng. Thứ tự không phải phạt — là đường đi ngắn nhất trong giờ có. Ngọc dán sticky số 1 trên màn hình lúc học.\n\nNgọc dán số 1 trên tay cầm bút khi cám dỗ mở video. Buổi học nhóm Ngọc chia sẻ: sticky số 1 giúp cả nhóm bớt lạc đề.",
           "explain": [
-            "Thứ tự nghĩa là chọn việc làm trước, việc nào làm sau trong ngày hôm nay.",
-            "Việc có hạn và việc mở đường nhỏ (sạc máy, thu sách) nên xếp lên đầu danh sách.",
+            "Trong chuyện của Ngọc, thứ tự nghĩa là chọn việc làm trước, việc nào làm sau trong ngày hôm nay.",
+            "Em thử nhớ: Việc có hạn và việc mở đường nhỏ (sạc máy, thu sách) nên xếp lên đầu danh sách.",
             "Làm một việc đến khi tick xong, rồi mới chuyển sang việc tiếp theo trong list.",
-            "Việc chưa đến lượt có thể chuyển sang ngày mai — không cần ép mình thức đêm."
+            "Việc chưa đến lượt có thể chuyển sang ngày mai — không cần ép mình thức đêm.",
+            "Vì vậy, list cần thứ tự — chọn bước đầu tiên trước khi làm."
           ],
           "examples": [
             "1: Bài Toán, 2: Rửa bát, 3: Chat bạn.",
@@ -1119,13 +1125,13 @@
                 2,
                 3
               ],
-              "feedbackCorrect": "Hạn và mở đường trước — vui có chỗ sau.",
+              "feedbackCorrect": "Hạn và mở đường trước  —  vui có chỗ sau.",
               "feedbackWrong": "Xen vui giữa bài khó dễ trôi cả ngày."
             },
             {
               "type": "scenario",
               "id": "p2",
-              "prompt": "List dài quá khiến em nản — em làm gì?",
+              "prompt": "List dài quá khiến em nản  —  em làm gì?",
               "choices": [
                 "Xóa hết không học",
                 "Chọn một neo và ba việc có số thứ tự",
@@ -1137,37 +1143,37 @@
               "feedbackWrong": "Kế hoạch phải vừa sức."
             }
           ],
-          "idea": "Số thứ tự biến list thành lộ trình cụ thể.",
-          "tryToday": "Gắn số 1–2–3 cho ba việc chiều — chỉ mở việc 1 trước.",
+          "idea": "List cần thứ tự — chọn bước đầu tiên trước khi làm.",
+          "tryToday": "Ở lớp (12 phút): thử xếp thứ tự bài tập ba môn. Xong khi em có thứ tự và lý do một câu.",
           "cards": [
             {
               "id": "c4",
               "front": "Hạn lên đầu",
-              "back": "Kiểm tra mai → hôm nay.",
+              "back": "Kiểm tra mai → hôm nay. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Bài Văn"
             },
             {
               "id": "c5",
               "front": "Gom việc lặt",
-              "back": "Mua keo cuối tuần.",
+              "back": "Mua keo cuối tuần. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Không xen học"
             },
             {
               "id": "c6",
               "front": "Số thứ tự",
-              "back": "1–2–3 việc theo lượt.",
+              "back": "1–2–3 việc theo lượt. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Ba việc chiều"
             },
             {
               "id": "c7",
               "front": "Việc mở đường",
-              "back": "Nhỏ, giúp việc sau.",
+              "back": "Nhỏ, giúp việc sau. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Sạc máy"
             },
             {
               "id": "c8",
               "front": "Một việc đến tick",
-              "back": "Không nhảy giữa chừng.",
+              "back": "Không nhảy giữa chừng. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "20 phút số 1"
             }
           ],
@@ -1216,7 +1222,7 @@
             },
             {
               "id": "q4",
-              "prompt": "Việc số 4 không kịp — nên?",
+              "prompt": "Việc số 4 không kịp  —  nên?",
               "choices": [
                 "Thức đêm bắt buộc",
                 "Chuyển list mai",
@@ -1230,7 +1236,7 @@
             },
             {
               "id": "q4",
-              "prompt": "Việc số 4 không kịp — nên?",
+              "prompt": "Việc số 4 không kịp  —  nên?",
               "choices": [
                 "Thức đêm bắt buộc",
                 "Chuyển list mai",
@@ -1254,13 +1260,13 @@
       "durationMin": 8,
       "byLevel": {
         "1": {
-          "hook": "Tin nhắn 'trả lời ngay' không phải lúc nào quan trọng bằng bài mai kiểm tra.",
-          "story": "Nam đang làm đề thì bạn gọi video — Nam bắt máy một giờ, đề dở. Sáng hôm sau kiểm tra, Nam hối vì đề chưa xong. Cô Hương vẽ ô vuông: gấp là hối thúc sắp đến hạn; quan trọng là ảnh hưởng lâu (điểm, sức khỏe, lời hứa). Tin nhắn thường gấp nhưng không luôn quan trọng. Bài kiểm tra tuần sau quan trọng hơn clip trending hôm nay. Việc 'mẹ nhờ lấy thuốc' vừa gấp vừa quan trọng — làm ngay. Dọn kho đồ chơi quan trọng ít gấp — xếp cuối tuần.",
+          "hook": "Tin “trả lời ngay” reo — bài mai kiểm tra đang chờ. Nam học phân biệt gấp và quan trọng.",
+          "story": "Nam đang làm đề thì bạn gọi video. Nam bắt máy — một tiếng trôi.\n\nTối Nam lo bài mai. Mẹ vẽ hai cột: gấp (ồn, reo nhiều) và quan trọng (ảnh hưởng điểm, sức khỏe lâu dài).\n\nNộp bài mai vào cột quan trọng. Tin trả lời ngay thường gấp chứ chưa chắc quan trọng. Nam làm bài trước, nhắn bạn: “Xong em gọi lại.”",
           "explain": [
-            "Gấp là cảm giác bị hối hoặc deadline sắp đến — tin 'trả lời ngay' thường thuộc loại này.",
-            "Quan trọng nghĩa là bỏ việc đó thì hậu quả lớn: điểm số, lời hứa, sức khỏe người thân.",
+            "Trong chuyện của Nam, gấp là cảm giác bị hối hoặc deadline sắp đến — tin 'trả lời ngay' thường thuộc loại này.",
+            "Em thử nhớ: Quan trọng nghĩa là bỏ việc đó thì hậu quả lớn: điểm số, lời hứa, sức khỏe người thân.",
             "Mỗi việc có thể chỉ Q, chỉ G, vừa Q vừa G, hoặc không cả hai — gắn nhãn cạnh dòng.",
-            "Bài kiểm tra và ôn lâu thường quan trọng hơn clip vui hay chat meme lúc trưa."
+            "Vì vậy, quan trọng là việc ảnh hưởng lớn; gấp là việc ồn — em chọn theo quan trọng trước."
           ],
           "examples": [
             "Kiểm tra tuần sau — Q; meme trưa — G nhẹ.",
@@ -1286,31 +1292,31 @@
               "feedbackWrong": "Khối học cần được bảo vệ."
             }
           ],
-          "idea": "Nhãn quan trọng và gấp giúp không nhảy theo tiếng chuông.",
-          "tryToday": "Gắn Q hoặc G cho ba việc trên list — làm Q trước một khối học.",
+          "idea": "Quan trọng là việc ảnh hưởng lớn; gấp là việc ồn — em chọn theo quan trọng trước.",
+          "tryToday": "Ở bàn học (10 phút): vẽ hai cột gấp/ quan trọng; xếp ba việc hôm nay. Xong khi việc quan trọng nhất nằm hàng đầu.",
           "cards": [
             {
               "id": "c1",
               "front": "Gấp",
-              "back": "Hối thúc, hạn sắp tới.",
+              "back": "Hối thúc, hạn sắp tới. Dùng khi điện thoại reo hoặc bạn gọi gấp.",
               "hint": "Tin 'ngay'"
             },
             {
               "id": "c2",
               "front": "Quan trọng",
-              "back": "Ảnh hưởng lớn nếu bỏ.",
+              "back": "Ảnh hưởng lớn nếu bỏ. Dùng khi em chọn việc ảnh hưởng điểm hoặc sức khỏe.",
               "hint": "Kiểm tra"
             },
             {
               "id": "c3",
               "front": "Q+G",
-              "back": "Vừa hạn vừa hậu quả.",
+              "back": "Vừa hạn vừa hậu quả. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Thuốc mẹ"
             },
             {
               "id": "c4",
               "front": "G giả",
-              "back": "Ồn nhưng ít hại.",
+              "back": "Ồn nhưng ít hại. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Meme trưa"
             }
           ],
@@ -1375,12 +1381,13 @@
         },
         "2": {
           "hook": "Tin nhắn 'trả lời ngay' không phải lúc nào quan trọng bằng bài mai kiểm tra.",
-          "story": "Nam đang làm đề thì bạn gọi video — Nam bắt máy một giờ, đề dở. Sáng hôm sau kiểm tra, Nam hối vì đề chưa xong. Cô Hương vẽ ô vuông: gấp là hối thúc sắp đến hạn; quan trọng là ảnh hưởng lâu (điểm, sức khỏe, lời hứa). Tin nhắn thường gấp nhưng không luôn quan trọng. Bài kiểm tra tuần sau quan trọng hơn clip trending hôm nay. Việc 'mẹ nhờ lấy thuốc' vừa gấp vừa quan trọng — làm ngay. Dọn kho đồ chơi quan trọng ít gấp — xếp cuối tuần. Nam lập quy tắc: khối học tắt thông báo, chỉ mẹ/ba gọi được qua. Một bài tập nhóm mai hạn — quan trọng; chat meme trưa — gấp giả. Nam viết nhãn Q (quan trọng) và G (gấp) cạnh việc trên list. Chiều Nam làm Q trước, trả lời G nhanh trong 5 phút nghỉ.",
+          "story": "Nam đang làm đề thì bạn gọi video — Nam bắt máy một giờ, đề dở. Sáng hôm sau kiểm tra, Nam hối vì đề chưa xong. Cô Hương vẽ ô vuông: gấp là hối thúc sắp đến hạn; quan trọng là ảnh hưởng lâu (điểm, sức khỏe, lời hứa).\n\nTin nhắn thường gấp nhưng không luôn quan trọng. Bài kiểm tra tuần sau quan trọng hơn clip trending hôm nay. Việc 'mẹ nhờ lấy thuốc' vừa gấp vừa quan trọng — làm ngay.\n\nDọn kho đồ chơi quan trọng ít gấp — xếp cuối tuần. Nam lập quy tắc: khối học tắt thông báo, chỉ mẹ/ba gọi được qua. Một bài tập nhóm mai hạn — quan trọng; chat meme trưa — gấp giả.\n\nNam viết nhãn Q (quan trọng) và G (gấp) cạnh việc trên list. Chiều Nam làm Q trước, trả lời G nhanh trong 5 phút nghỉ.",
           "explain": [
-            "Gấp là cảm giác bị hối hoặc deadline sắp đến — tin 'trả lời ngay' thường thuộc loại này.",
-            "Quan trọng nghĩa là bỏ việc đó thì hậu quả lớn: điểm số, lời hứa, sức khỏe người thân.",
+            "Trong chuyện của Nam, gấp là cảm giác bị hối hoặc deadline sắp đến — tin 'trả lời ngay' thường thuộc loại này.",
+            "Em thử nhớ: Quan trọng nghĩa là bỏ việc đó thì hậu quả lớn: điểm số, lời hứa, sức khỏe người thân.",
             "Mỗi việc có thể chỉ Q, chỉ G, vừa Q vừa G, hoặc không cả hai — gắn nhãn cạnh dòng.",
-            "Bài kiểm tra và ôn lâu thường quan trọng hơn clip vui hay chat meme lúc trưa."
+            "Bài kiểm tra và ôn lâu thường quan trọng hơn clip vui hay chat meme lúc trưa.",
+            "Vì vậy, quan trọng là việc ảnh hưởng lớn; gấp là việc ồn — em chọn theo quan trọng trước."
           ],
           "examples": [
             "Kiểm tra tuần sau — Q; meme trưa — G nhẹ.",
@@ -1411,41 +1418,41 @@
               "id": "p2",
               "prompt": "Ghi việc xong mà chưa xếp thứ tự vẫn dễ đứng im trước bàn.",
               "answer": true,
-              "feedbackCorrect": "Đúng — list cần lộ trình.",
+              "feedbackCorrect": "Đúng  —  list cần lộ trình.",
               "feedbackWrong": "Liệt kê và xếp thứ tự là hai bước."
             }
           ],
-          "idea": "Nhãn quan trọng và gấp giúp không nhảy theo tiếng chuông.",
-          "tryToday": "Gắn Q hoặc G cho ba việc trên list — làm Q trước một khối học.",
+          "idea": "Quan trọng là việc ảnh hưởng lớn; gấp là việc ồn — em chọn theo quan trọng trước.",
+          "tryToday": "Ở nhà (12 phút): khi bị gián đoạn, hỏi “gấp hay quan trọng?” trước khi bắt máy. Xong khi em ghi một lần chọn đúng.",
           "cards": [
             {
               "id": "c1",
               "front": "Gấp",
-              "back": "Hối thúc, hạn sắp tới.",
+              "back": "Hối thúc, hạn sắp tới. Dùng khi điện thoại reo hoặc bạn gọi gấp.",
               "hint": "Tin 'ngay'"
             },
             {
               "id": "c2",
               "front": "Quan trọng",
-              "back": "Ảnh hưởng lớn nếu bỏ.",
+              "back": "Ảnh hưởng lớn nếu bỏ. Dùng khi em chọn việc ảnh hưởng điểm hoặc sức khỏe.",
               "hint": "Kiểm tra"
             },
             {
               "id": "c3",
               "front": "Q+G",
-              "back": "Vừa hạn vừa hậu quả.",
+              "back": "Vừa hạn vừa hậu quả. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Thuốc mẹ"
             },
             {
               "id": "c4",
               "front": "G giả",
-              "back": "Ồn nhưng ít hại.",
+              "back": "Ồn nhưng ít hại. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Meme trưa"
             },
             {
               "id": "c5",
               "front": "Q không G",
-              "back": "Lên kế hoạch chỗ.",
+              "back": "Lên kế hoạch chỗ. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Dọn tủ cuối tuần"
             }
           ],
@@ -1510,12 +1517,13 @@
         },
         "3": {
           "hook": "Tin nhắn 'trả lời ngay' không phải lúc nào quan trọng bằng bài mai kiểm tra.",
-          "story": "Nam đang làm đề thì bạn gọi video — Nam bắt máy một giờ, đề dở. Sáng hôm sau kiểm tra, Nam hối vì đề chưa xong. Cô Hương vẽ ô vuông: gấp là hối thúc sắp đến hạn; quan trọng là ảnh hưởng lâu (điểm, sức khỏe, lời hứa). Tin nhắn thường gấp nhưng không luôn quan trọng. Bài kiểm tra tuần sau quan trọng hơn clip trending hôm nay. Việc 'mẹ nhờ lấy thuốc' vừa gấp vừa quan trọng — làm ngay. Dọn kho đồ chơi quan trọng ít gấp — xếp cuối tuần. Nam lập quy tắc: khối học tắt thông báo, chỉ mẹ/ba gọi được qua. Một bài tập nhóm mai hạn — quan trọng; chat meme trưa — gấp giả. Nam viết nhãn Q (quan trọng) và G (gấp) cạnh việc trên list. Chiều Nam làm Q trước, trả lời G nhanh trong 5 phút nghỉ. Nam không còn cảm giác bị dắt mũi bởi mọi tiếng ping. Nam ghi Q+G cạnh việc mẹ nhờ — làm ngay giữa bài mà không quên. Tối Nam xem lại: nhiều G giả đã ăn mất một khối Q.",
+          "story": "Nam đang làm đề thì bạn gọi video — Nam bắt máy một giờ, đề dở. Sáng hôm sau kiểm tra, Nam hối vì đề chưa xong. Cô Hương vẽ ô vuông: gấp là hối thúc sắp đến hạn; quan trọng là ảnh hưởng lâu (điểm, sức khỏe, lời hứa). Tin nhắn thường gấp nhưng không luôn quan trọng.\n\nBài kiểm tra tuần sau quan trọng hơn clip trending hôm nay. Việc 'mẹ nhờ lấy thuốc' vừa gấp vừa quan trọng — làm ngay. Dọn kho đồ chơi quan trọng ít gấp — xếp cuối tuần. Nam lập quy tắc: khối học tắt thông báo, chỉ mẹ/ba gọi được qua.\n\nMột bài tập nhóm mai hạn — quan trọng; chat meme trưa — gấp giả. Nam viết nhãn Q (quan trọng) và G (gấp) cạnh việc trên list. Chiều Nam làm Q trước, trả lời G nhanh trong 5 phút nghỉ. Nam không còn cảm giác bị dắt mũi bởi mọi tiếng ping.\n\nNam ghi Q+G cạnh việc mẹ nhờ — làm ngay giữa bài mà không quên. Tối Nam xem lại: nhiều G giả đã ăn mất một khối Q.",
           "explain": [
-            "Gấp là cảm giác bị hối hoặc deadline sắp đến — tin 'trả lời ngay' thường thuộc loại này.",
-            "Quan trọng nghĩa là bỏ việc đó thì hậu quả lớn: điểm số, lời hứa, sức khỏe người thân.",
+            "Trong chuyện của Nam, gấp là cảm giác bị hối hoặc deadline sắp đến — tin 'trả lời ngay' thường thuộc loại này.",
+            "Em thử nhớ: Quan trọng nghĩa là bỏ việc đó thì hậu quả lớn: điểm số, lời hứa, sức khỏe người thân.",
             "Mỗi việc có thể chỉ Q, chỉ G, vừa Q vừa G, hoặc không cả hai — gắn nhãn cạnh dòng.",
-            "Bài kiểm tra và ôn lâu thường quan trọng hơn clip vui hay chat meme lúc trưa."
+            "Bài kiểm tra và ôn lâu thường quan trọng hơn clip vui hay chat meme lúc trưa.",
+            "Vì vậy, quan trọng là việc ảnh hưởng lớn; gấp là việc ồn — em chọn theo quan trọng trước."
           ],
           "examples": [
             "Kiểm tra tuần sau — Q; meme trưa — G nhẹ.",
@@ -1544,7 +1552,7 @@
             {
               "type": "scenario",
               "id": "p2",
-              "prompt": "List dài quá khiến em nản — em làm gì?",
+              "prompt": "List dài quá khiến em nản  —  em làm gì?",
               "choices": [
                 "Xóa hết không học",
                 "Chọn một neo và ba việc có số thứ tự",
@@ -1556,37 +1564,37 @@
               "feedbackWrong": "Kế hoạch phải vừa sức."
             }
           ],
-          "idea": "Nhãn quan trọng và gấp giúp không nhảy theo tiếng chuông.",
-          "tryToday": "Gắn Q hoặc G cho ba việc trên list — làm Q trước một khối học.",
+          "idea": "Quan trọng là việc ảnh hưởng lớn; gấp là việc ồn — em chọn theo quan trọng trước.",
+          "tryToday": "Ở nhà (15 phút): cả tuần ghi hai lần chọn quan trọng thay vì gấp. Xong khi có hai ví dụ trên giấy.",
           "cards": [
             {
               "id": "c4",
               "front": "G giả",
-              "back": "Ồn nhưng ít hại.",
+              "back": "Ồn nhưng ít hại. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Meme trưa"
             },
             {
               "id": "c5",
               "front": "Q không G",
-              "back": "Lên kế hoạch chỗ.",
+              "back": "Lên kế hoạch chỗ. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Dọn tủ cuối tuần"
             },
             {
               "id": "c6",
               "front": "Gấp",
-              "back": "Hối thúc, hạn sắp tới.",
+              "back": "Hối thúc, hạn sắp tới. Dùng khi điện thoại reo hoặc bạn gọi gấp.",
               "hint": "Tin 'ngay'"
             },
             {
               "id": "c7",
               "front": "Quan trọng",
-              "back": "Ảnh hưởng lớn nếu bỏ.",
+              "back": "Ảnh hưởng lớn nếu bỏ. Dùng khi em chọn việc ảnh hưởng điểm hoặc sức khỏe.",
               "hint": "Kiểm tra"
             },
             {
               "id": "c8",
               "front": "Q+G",
-              "back": "Vừa hạn vừa hậu quả.",
+              "back": "Vừa hạn vừa hậu quả. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Thuốc mẹ"
             }
           ],
@@ -1673,13 +1681,13 @@
       "durationMin": 8,
       "byLevel": {
         "1": {
-          "hook": "Sáng biết ba khối chính — chiều không trôi kiểu 'tới tối mới nhớ bài'.",
-          "story": "Thứ Tư trước đây An về nhà không kế hoạch — game đến 21 giờ mới sợ bài. An thử kế hoạch ngày 5 phút sáng: học chính, nghỉ, tự do. An ghi khối 15h30–17h: Toán + Văn (mục tiêu một câu đã có). 17h–17h30: nghỉ snack, đi bộ quanh nhà. 17h30–19h: tự do có giới hạn (game một vòng, không cả tối). An để đồng hồ báo chuyển khối — não biết hết giờ tự do. Buổi sáng tranh thủ 20 phút việc nhẹ vì chiều đã cam kết bài.",
+          "hook": "An chiều trôi vì không có khối giờ — sáng ghi ba khối chính giúp chiều không trượt.",
+          "story": "Hôm trước An chiều về mở máy chơi luôn — bữa tối xong mới nhớ bài, làm vội đến khuya. Thứ Tư An muốn thử cách khác.\n\nSáng ở bàn học, An ghi ba khối: học bài (16–17h), nghỉ ngắn, phụ giúp mẹ dọn bàn ăn. Mỗi khối có giờ bắt đầu gần đúng.\n\nChiều đến 16 giờ An tự tắt game vì biết đó là giờ học. Tối An ngủ sớm hơn — không còn cảm giác “cả ngày trôi mất”.",
           "explain": [
-            "Kế hoạch ngày là khung giờ gắn với việc chính — không cần lên lịch kín từng phút.",
-            "Có slot nghỉ và tự do — tránh học hoặc chơi không lõi.",
+            "Trong chuyện của An, kế hoạch ngày là khung giờ gắn với việc chính — không cần lên lịch kín từng phút.",
+            "Em thử nhớ: Có slot nghỉ và tự do — tránh học hoặc chơi không lõi.",
             "Đặt báo hoặc nhắc khi hết khối giúp bạn giữ đúng lời hứa với chính mình.",
-            "Khi lịch trường đổi, bạn có thể đổi một khối mà vẫn giữ khối học chính."
+            "Vì vậy, ba khối ngày là khung nhẹ — em biết lúc nào việc gì."
           ],
           "examples": [
             "Sáng 5': ba khối chiều trên giấy.",
@@ -1695,35 +1703,35 @@
               "id": "p1",
               "prompt": "Không ghi khối tự do trong ngày thường khiến game tràn sang giờ học.",
               "answer": true,
-              "feedbackCorrect": "Đúng — tự do cần slot riêng.",
+              "feedbackCorrect": "Đúng  —  tự do cần slot riêng.",
               "feedbackWrong": "Khung ngày giúp học và chơi có chỗ."
             }
           ],
-          "idea": "Ngày có khung thì việc chính có chỗ đứng.",
-          "tryToday": "Phác 3 khối hôm nay (học/nghỉ/tự do) — đặt một báo chuyển khối.",
+          "idea": "Ba khối ngày là khung nhẹ — em biết lúc nào việc gì.",
+          "tryToday": "Ở bàn học sáng (8 phút): ghi ba khối ngày với giờ gần đúng. Xong khi em học đúng khối đầu chiều.",
           "cards": [
             {
               "id": "c1",
               "front": "Kế hoạch ngày",
-              "back": "Khung giờ trong 24h.",
+              "back": "Khung giờ trong 24h. Dùng khi một ngày trôi không kiểm soát.",
               "hint": "5' sáng"
             },
             {
               "id": "c2",
               "front": "Khối học chính",
-              "back": "Mục tiêu một câu nằm đây.",
+              "back": "Mục tiêu một câu nằm đây. Dùng khi em ôn bài có giờ bắt đầu và kết thúc.",
               "hint": "15h30–17h"
             },
             {
               "id": "c3",
               "front": "Slot nghỉ",
-              "back": "Snack, đi bộ.",
+              "back": "Snack, đi bộ. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "30 phút"
             },
             {
               "id": "c4",
               "front": "Tự do có giới hạn",
-              "back": "Game trong khối.",
+              "back": "Game trong khối. Dùng khi có việc phải nộp hôm nay.",
               "hint": "Không cả tối"
             }
           ],
@@ -1758,7 +1766,7 @@
             },
             {
               "id": "q3",
-              "prompt": "Học thêm buổi chiều — An nên?",
+              "prompt": "Học thêm buổi chiều  —  An nên?",
               "choices": [
                 "Bỏ kế hoạch",
                 "Rút tự do, giữ học chính",
@@ -1788,12 +1796,13 @@
         },
         "2": {
           "hook": "Sáng biết ba khối chính — chiều không trôi kiểu 'tới tối mới nhớ bài'.",
-          "story": "Thứ Tư trước đây An về nhà không kế hoạch — game đến 21 giờ mới sợ bài. An thử kế hoạch ngày 5 phút sáng: học chính, nghỉ, tự do. An ghi khối 15h30–17h: Toán + Văn (mục tiêu một câu đã có). 17h–17h30: nghỉ snack, đi bộ quanh nhà. 17h30–19h: tự do có giới hạn (game một vòng, không cả tối). An để đồng hồ báo chuyển khối — não biết hết giờ tự do. Buổi sáng tranh thủ 20 phút việc nhẹ vì chiều đã cam kết bài. Một ngày có học thêm — An rút khối tự do, không bỏ hẳn kế hoạch. Tối An tick ba khối: làm được gì, trượt chỗ nào. Bà ngoại gọi giữa khối học — An hẹn gọi lại lúc nghỉ. An dán kế hoạch ngày lên tủ — cả nhà biết giờ im tiếng.",
+          "story": "Thứ Tư trước đây An về nhà không kế hoạch — game đến 21 giờ mới sợ bài. An thử kế hoạch ngày 5 phút sáng: học chính, nghỉ, tự do. An ghi khối 15h30–17h: Toán + Văn (mục tiêu một câu đã có).\n\n17h–17h30: nghỉ snack, đi bộ quanh nhà. 17h30–19h: tự do có giới hạn (game một vòng, không cả tối). An để đồng hồ báo chuyển khối — não biết hết giờ tự do.\n\nBuổi sáng tranh thủ 20 phút việc nhẹ vì chiều đã cam kết bài. Một ngày có học thêm — An rút khối tự do, không bỏ hẳn kế hoạch. Tối An tick ba khối: làm được gì, trượt chỗ nào.\n\nBà ngoại gọi giữa khối học — An hẹn gọi lại lúc nghỉ. An dán kế hoạch ngày lên tủ — cả nhà biết giờ im tiếng.",
           "explain": [
-            "Kế hoạch ngày là khung giờ gắn với việc chính — không cần lên lịch kín từng phút.",
-            "Có slot nghỉ và tự do — tránh học hoặc chơi không lõi.",
+            "Trong chuyện của An, kế hoạch ngày là khung giờ gắn với việc chính — không cần lên lịch kín từng phút.",
+            "Em thử nhớ: Có slot nghỉ và tự do — tránh học hoặc chơi không lõi.",
             "Đặt báo hoặc nhắc khi hết khối giúp bạn giữ đúng lời hứa với chính mình.",
-            "Khi lịch trường đổi, bạn có thể đổi một khối mà vẫn giữ khối học chính."
+            "Khi lịch trường đổi, bạn có thể đổi một khối mà vẫn giữ khối học chính.",
+            "Vì vậy, ba khối ngày là khung nhẹ — em biết lúc nào việc gì."
           ],
           "examples": [
             "Sáng 5': ba khối chiều trên giấy.",
@@ -1810,7 +1819,7 @@
               "id": "p1",
               "prompt": "Không ghi khối tự do trong ngày thường khiến game tràn sang giờ học.",
               "answer": true,
-              "feedbackCorrect": "Đúng — tự do cần slot riêng.",
+              "feedbackCorrect": "Đúng  —  tự do cần slot riêng.",
               "feedbackWrong": "Khung ngày giúp học và chơi có chỗ."
             },
             {
@@ -1818,41 +1827,41 @@
               "id": "p2",
               "prompt": "Ghi việc xong mà chưa xếp thứ tự vẫn dễ đứng im trước bàn.",
               "answer": true,
-              "feedbackCorrect": "Đúng — list cần lộ trình.",
+              "feedbackCorrect": "Đúng  —  list cần lộ trình.",
               "feedbackWrong": "Liệt kê và xếp thứ tự là hai bước."
             }
           ],
-          "idea": "Ngày có khung thì việc chính có chỗ đứng.",
-          "tryToday": "Phác 3 khối hôm nay (học/nghỉ/tự do) — đặt một báo chuyển khối.",
+          "idea": "Ba khối ngày là khung nhẹ — em biết lúc nào việc gì.",
+          "tryToday": "Ở nhà (10 phút): thử ba khối một ngày, tick từng khối. Xong khi tối có ít nhất hai khối tick.",
           "cards": [
             {
               "id": "c1",
               "front": "Kế hoạch ngày",
-              "back": "Khung giờ trong 24h.",
+              "back": "Khung giờ trong 24h. Dùng khi một ngày trôi không kiểm soát.",
               "hint": "5' sáng"
             },
             {
               "id": "c2",
               "front": "Khối học chính",
-              "back": "Mục tiêu một câu nằm đây.",
+              "back": "Mục tiêu một câu nằm đây. Dùng khi em ôn bài có giờ bắt đầu và kết thúc.",
               "hint": "15h30–17h"
             },
             {
               "id": "c3",
               "front": "Slot nghỉ",
-              "back": "Snack, đi bộ.",
+              "back": "Snack, đi bộ. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "30 phút"
             },
             {
               "id": "c4",
               "front": "Tự do có giới hạn",
-              "back": "Game trong khối.",
+              "back": "Game trong khối. Dùng khi có việc phải nộp hôm nay.",
               "hint": "Không cả tối"
             },
             {
               "id": "c5",
               "front": "Báo chuyển khối",
-              "back": "Hết giờ tự do.",
+              "back": "Hết giờ tự do. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Đồng hồ"
             }
           ],
@@ -1887,7 +1896,7 @@
             },
             {
               "id": "q3",
-              "prompt": "Học thêm buổi chiều — An nên?",
+              "prompt": "Học thêm buổi chiều  —  An nên?",
               "choices": [
                 "Bỏ kế hoạch",
                 "Rút tự do, giữ học chính",
@@ -1917,12 +1926,13 @@
         },
         "3": {
           "hook": "Sáng biết ba khối chính — chiều không trôi kiểu 'tới tối mới nhớ bài'.",
-          "story": "Thứ Tư trước đây An về nhà không kế hoạch — game đến 21 giờ mới sợ bài. An thử kế hoạch ngày 5 phút sáng: học chính, nghỉ, tự do. An ghi khối 15h30–17h: Toán + Văn (mục tiêu một câu đã có). 17h–17h30: nghỉ snack, đi bộ quanh nhà. 17h30–19h: tự do có giới hạn (game một vòng, không cả tối). An để đồng hồ báo chuyển khối — não biết hết giờ tự do. Buổi sáng tranh thủ 20 phút việc nhẹ vì chiều đã cam kết bài. Một ngày có học thêm — An rút khối tự do, không bỏ hẳn kế hoạch. Tối An tick ba khối: làm được gì, trượt chỗ nào. Bà ngoại gọi giữa khối học — An hẹn gọi lại lúc nghỉ. An dán kế hoạch ngày lên tủ — cả nhà biết giờ im tiếng. Sau một tuần An ngủ đúng giờ hơn vì game nằm trong khối, không tràn. An hẹn bạn chơi đúng khối tự do — bạn không gọi giữa giờ Toán nữa. Khi ốm An chỉ giữ một khối học ngắn — không vứt cả kế hoạch ngày.",
+          "story": "Thứ Tư trước đây An về nhà không kế hoạch — game đến 21 giờ mới sợ bài. An thử kế hoạch ngày 5 phút sáng: học chính, nghỉ, tự do. An ghi khối 15h30–17h: Toán + Văn (mục tiêu một câu đã có). 17h–17h30: nghỉ snack, đi bộ quanh nhà.\n\n17h30–19h: tự do có giới hạn (game một vòng, không cả tối). An để đồng hồ báo chuyển khối — não biết hết giờ tự do. Buổi sáng tranh thủ 20 phút việc nhẹ vì chiều đã cam kết bài. Một ngày có học thêm — An rút khối tự do, không bỏ hẳn kế hoạch.\n\nTối An tick ba khối: làm được gì, trượt chỗ nào. Bà ngoại gọi giữa khối học — An hẹn gọi lại lúc nghỉ. An dán kế hoạch ngày lên tủ — cả nhà biết giờ im tiếng. Sau một tuần An ngủ đúng giờ hơn vì game nằm trong khối, không tràn.\n\nAn hẹn bạn chơi đúng khối tự do — bạn không gọi giữa giờ Toán nữa. Khi ốm An chỉ giữ một khối học ngắn — không vứt cả kế hoạch ngày.",
           "explain": [
-            "Kế hoạch ngày là khung giờ gắn với việc chính — không cần lên lịch kín từng phút.",
-            "Có slot nghỉ và tự do — tránh học hoặc chơi không lõi.",
+            "Trong chuyện của An, kế hoạch ngày là khung giờ gắn với việc chính — không cần lên lịch kín từng phút.",
+            "Em thử nhớ: Có slot nghỉ và tự do — tránh học hoặc chơi không lõi.",
             "Đặt báo hoặc nhắc khi hết khối giúp bạn giữ đúng lời hứa với chính mình.",
-            "Khi lịch trường đổi, bạn có thể đổi một khối mà vẫn giữ khối học chính."
+            "Khi lịch trường đổi, bạn có thể đổi một khối mà vẫn giữ khối học chính.",
+            "Vì vậy, ba khối ngày là khung nhẹ — em biết lúc nào việc gì."
           ],
           "examples": [
             "Sáng 5': ba khối chiều trên giấy.",
@@ -1939,13 +1949,13 @@
               "id": "p1",
               "prompt": "Không ghi khối tự do trong ngày thường khiến game tràn sang giờ học.",
               "answer": true,
-              "feedbackCorrect": "Đúng — tự do cần slot riêng.",
+              "feedbackCorrect": "Đúng  —  tự do cần slot riêng.",
               "feedbackWrong": "Khung ngày giúp học và chơi có chỗ."
             },
             {
               "type": "scenario",
               "id": "p2",
-              "prompt": "List dài quá khiến em nản — em làm gì?",
+              "prompt": "List dài quá khiến em nản  —  em làm gì?",
               "choices": [
                 "Xóa hết không học",
                 "Chọn một neo và ba việc có số thứ tự",
@@ -1957,37 +1967,37 @@
               "feedbackWrong": "Kế hoạch phải vừa sức."
             }
           ],
-          "idea": "Ngày có khung thì việc chính có chỗ đứng.",
-          "tryToday": "Phác 3 khối hôm nay (học/nghỉ/tự do) — đặt một báo chuyển khối.",
+          "idea": "Ba khối ngày là khung nhẹ — em biết lúc nào việc gì.",
+          "tryToday": "Ở nhà (12 phút): so sánh ngày có khối và không có khối. Xong khi em viết một câu khác biệt.",
           "cards": [
             {
               "id": "c4",
               "front": "Tự do có giới hạn",
-              "back": "Game trong khối.",
+              "back": "Game trong khối. Dùng khi có việc phải nộp hôm nay.",
               "hint": "Không cả tối"
             },
             {
               "id": "c5",
               "front": "Báo chuyển khối",
-              "back": "Hết giờ tự do.",
+              "back": "Hết giờ tự do. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Đồng hồ"
             },
             {
               "id": "c6",
               "front": "Kế hoạch ngày",
-              "back": "Khung giờ trong 24h.",
+              "back": "Khung giờ trong 24h. Dùng khi một ngày trôi không kiểm soát.",
               "hint": "5' sáng"
             },
             {
               "id": "c7",
               "front": "Khối học chính",
-              "back": "Mục tiêu một câu nằm đây.",
+              "back": "Mục tiêu một câu nằm đây. Dùng khi em ôn bài có giờ bắt đầu và kết thúc.",
               "hint": "15h30–17h"
             },
             {
               "id": "c8",
               "front": "Slot nghỉ",
-              "back": "Snack, đi bộ.",
+              "back": "Snack, đi bộ. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "30 phút"
             }
           ],
@@ -2022,7 +2032,7 @@
             },
             {
               "id": "q3",
-              "prompt": "Học thêm buổi chiều — An nên?",
+              "prompt": "Học thêm buổi chiều  —  An nên?",
               "choices": [
                 "Bỏ kế hoạch",
                 "Rút tự do, giữ học chính",
@@ -2074,13 +2084,13 @@
       "durationMin": 8,
       "byLevel": {
         "1": {
-          "hook": "Không cần bảng dài — năm dòng cho cả tuần đủ để không bất ngờ bài kiểm tra.",
-          "story": "Chủ nhật tối, Vy nhìn lịch trống — sợ quên bài Tập đọc thứ Hai. Vy mở trang tuần, chỉ điền siêu ngắn: kiểm tra Toán thứ Năm, nộp nhóm thứ Tư, đi thư viện thứ Bảy. Thêm một cột 'chuẩn bị tối Chủ nhật': photo dự án, sạc pin loa. Vy không lên kế hoạch từng phút — chỉ neo và hạn. Thứ Hai Vy mở trang — đọc neo tuần rồi viết kế hoạch ngày. Giữa tuần có thi đột xuất — Vy thêm một dòng, bớt một việc vui cuối tuần. Vy chia nhỏ dự án: thứ Ba phần 1, thứ Năm phần 2, không ôm Chủ nhật.",
+          "hook": "Vy nhìn lịch trống cả tuần và sợ quên kiểm tra — năm dòng tuần ngắn đủ làm neo.",
+          "story": "Chủ nhật tối Vy lo tuần mới: kiểm tra Toán thứ Năm, bài nhóm thứ Sáu, thể dục mang đồ. Vy không thích bảng kế hoạch dài ngoằn ngoèo.\n\nChị gợi ý năm cột trên một tờ: thứ, môn, việc chính, hạn, ghi chú một từ. Vy điền sáu dòng — vừa đủ nhìn một lần. Vy dán tờ lên bàn học.\n\nThứ ba Vy nhìn thấy dòng thứ Năm — ôn Toán sớm thay vì để đêm thứ Tư hoảng. Vy bớt sợ “quên bất ngờ”.",
           "explain": [
-            "Kế hoạch tuần ngắn: neo + hạn, không chi tiết phút.",
-            "Tối Chủ nhật chuẩn bị đồ và ảnh dự án giúp thứ Hai không vội vàng lục đồ.",
+            "Trong chuyện của Vy, neo + hạn, không chi tiết phút.",
+            "Em thử nhớ: Tối Chủ nhật chuẩn bị đồ và ảnh dự án giúp thứ Hai không vội vàng lục đồ.",
             "Sáng đọc neo tuần rồi viết kế hoạch ngày — không phải lập lại cả tuần mỗi sáng.",
-            "Thi đột xuất hay hẹn mới: thêm hoặc sửa một dòng giữa tuần là bình thường."
+            "Vì vậy, kế hoạch tuần siêu ngắn giúp nhìn trước hạn, không cần bảng phức tạp."
           ],
           "examples": [
             "5 dòng: thi, nộp, CLB, thư viện, nghỉ.",
@@ -2111,31 +2121,31 @@
               "feedbackWrong": "Nhảy vào ghi khi căng dễ bỏ hết."
             }
           ],
-          "idea": "Tuần ngắn là bản đồ; ngày là bước chân cụ thể.",
-          "tryToday": "Ghi 3 neo cho tuần này (hạn hoặc sự kiện) — tối đọc lại một lần.",
+          "idea": "Kế hoạch tuần siêu ngắn giúp nhìn trước hạn, không cần bảng phức tạp.",
+          "tryToday": "Ở bàn học (10 phút): viết năm dòng kế hoạch tuần này. Xong khi có ít nhất một hạn kiểm tra hoặc nộp bài.",
           "cards": [
             {
               "id": "c1",
               "front": "Neo tuần",
-              "back": "Việc/hạn lớn trong 7 ngày.",
+              "back": "Việc/hạn lớn trong 7 ngày. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "5 dòng"
             },
             {
               "id": "c2",
               "front": "Chuẩn bị CN",
-              "back": "Đồ cho thứ Hai.",
+              "back": "Đồ cho thứ Hai. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Photo dự án"
             },
             {
               "id": "c3",
               "front": "Không từng phút",
-              "back": "Tuần chỉ cần hạn lớn, không chia từng phút.",
+              "back": "Tuần chỉ cần hạn lớn, không chia từng phút. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Siêu ngắn"
             },
             {
               "id": "c4",
               "front": "Ngày từ tuần",
-              "back": "Sáng đọc neo rồi kế hoạch ngày.",
+              "back": "Sáng đọc neo rồi kế hoạch ngày. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Thứ Hai"
             }
           ],
@@ -2200,12 +2210,13 @@
         },
         "2": {
           "hook": "Không cần bảng dài — năm dòng cho cả tuần đủ để không bất ngờ bài kiểm tra.",
-          "story": "Chủ nhật tối, Vy nhìn lịch trống — sợ quên bài Tập đọc thứ Hai. Vy mở trang tuần, chỉ điền siêu ngắn: kiểm tra Toán thứ Năm, nộp nhóm thứ Tư, đi thư viện thứ Bảy. Thêm một cột 'chuẩn bị tối Chủ nhật': photo dự án, sạc pin loa. Vy không lên kế hoạch từng phút — chỉ neo và hạn. Thứ Hai Vy mở trang — đọc neo tuần rồi viết kế hoạch ngày. Giữa tuần có thi đột xuất — Vy thêm một dòng, bớt một việc vui cuối tuần. Vy chia nhỏ dự án: thứ Ba phần 1, thứ Năm phần 2, không ôm Chủ nhật. Bạn nhóm cùng xem một dòng 'nộp T4' — nhắc nhau sớm. Cuối tuần Vy gạch dòng xong, ghi một dòng học được cho tuần sau. Kế hoạch tuần ngắn nằm cạnh lịch gia đình — tránh hẹn trùng. Vy không viết tuần khi đang căng — thở 5 phút rồi mới ghi.",
+          "story": "Chủ nhật tối, Vy nhìn lịch trống — sợ quên bài Tập đọc thứ Hai. Vy mở trang tuần, chỉ điền siêu ngắn: kiểm tra Toán thứ Năm, nộp nhóm thứ Tư, đi thư viện thứ Bảy. Thêm một cột 'chuẩn bị tối Chủ nhật': photo dự án, sạc pin loa.\n\nVy không lên kế hoạch từng phút — chỉ neo và hạn. Thứ Hai Vy mở trang — đọc neo tuần rồi viết kế hoạch ngày. Giữa tuần có thi đột xuất — Vy thêm một dòng, bớt một việc vui cuối tuần.\n\nVy chia nhỏ dự án: thứ Ba phần 1, thứ Năm phần 2, không ôm Chủ nhật. Bạn nhóm cùng xem một dòng 'nộp T4' — nhắc nhau sớm. Cuối tuần Vy gạch dòng xong, ghi một dòng học được cho tuần sau.\n\nKế hoạch tuần ngắn nằm cạnh lịch gia đình — tránh hẹn trùng. Vy không viết tuần khi đang căng — thở 5 phút rồi mới ghi.",
           "explain": [
-            "Kế hoạch tuần ngắn: neo + hạn, không chi tiết phút.",
-            "Tối Chủ nhật chuẩn bị đồ và ảnh dự án giúp thứ Hai không vội vàng lục đồ.",
+            "Trong chuyện của Vy, neo + hạn, không chi tiết phút.",
+            "Em thử nhớ: Tối Chủ nhật chuẩn bị đồ và ảnh dự án giúp thứ Hai không vội vàng lục đồ.",
             "Sáng đọc neo tuần rồi viết kế hoạch ngày — không phải lập lại cả tuần mỗi sáng.",
-            "Thi đột xuất hay hẹn mới: thêm hoặc sửa một dòng giữa tuần là bình thường."
+            "Thi đột xuất hay hẹn mới: thêm hoặc sửa một dòng giữa tuần là bình thường.",
+            "Vì vậy, kế hoạch tuần siêu ngắn giúp nhìn trước hạn, không cần bảng phức tạp."
           ],
           "examples": [
             "5 dòng: thi, nộp, CLB, thư viện, nghỉ.",
@@ -2241,41 +2252,41 @@
               "id": "p2",
               "prompt": "Ghi việc xong mà chưa xếp thứ tự vẫn dễ đứng im trước bàn.",
               "answer": true,
-              "feedbackCorrect": "Đúng — list cần lộ trình.",
+              "feedbackCorrect": "Đúng  —  list cần lộ trình.",
               "feedbackWrong": "Liệt kê và xếp thứ tự là hai bước."
             }
           ],
-          "idea": "Tuần ngắn là bản đồ; ngày là bước chân cụ thể.",
-          "tryToday": "Ghi 3 neo cho tuần này (hạn hoặc sự kiện) — tối đọc lại một lần.",
+          "idea": "Kế hoạch tuần siêu ngắn giúp nhìn trước hạn, không cần bảng phức tạp.",
+          "tryToday": "Ở nhà (12 phút): dán bảng tuần; mỗi tối tick việc xong. Xong khi thứ tư đã nhìn lại một lần.",
           "cards": [
             {
               "id": "c1",
               "front": "Neo tuần",
-              "back": "Việc/hạn lớn trong 7 ngày.",
+              "back": "Việc/hạn lớn trong 7 ngày. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "5 dòng"
             },
             {
               "id": "c2",
               "front": "Chuẩn bị CN",
-              "back": "Đồ cho thứ Hai.",
+              "back": "Đồ cho thứ Hai. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Photo dự án"
             },
             {
               "id": "c3",
               "front": "Không từng phút",
-              "back": "Tuần chỉ cần hạn lớn, không chia từng phút.",
+              "back": "Tuần chỉ cần hạn lớn, không chia từng phút. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Siêu ngắn"
             },
             {
               "id": "c4",
               "front": "Ngày từ tuần",
-              "back": "Sáng đọc neo rồi kế hoạch ngày.",
+              "back": "Sáng đọc neo rồi kế hoạch ngày. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Thứ Hai"
             },
             {
               "id": "c5",
               "front": "Cập nhật giữa tuần",
-              "back": "Thi đột xuất → thêm dòng.",
+              "back": "Thi đột xuất → thêm dòng. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Linh hoạt"
             }
           ],
@@ -2340,12 +2351,13 @@
         },
         "3": {
           "hook": "Không cần bảng dài — năm dòng cho cả tuần đủ để không bất ngờ bài kiểm tra.",
-          "story": "Chủ nhật tối, Vy nhìn lịch trống — sợ quên bài Tập đọc thứ Hai. Vy mở trang tuần, chỉ điền siêu ngắn: kiểm tra Toán thứ Năm, nộp nhóm thứ Tư, đi thư viện thứ Bảy. Thêm một cột 'chuẩn bị tối Chủ nhật': photo dự án, sạc pin loa. Vy không lên kế hoạch từng phút — chỉ neo và hạn. Thứ Hai Vy mở trang — đọc neo tuần rồi viết kế hoạch ngày. Giữa tuần có thi đột xuất — Vy thêm một dòng, bớt một việc vui cuối tuần. Vy chia nhỏ dự án: thứ Ba phần 1, thứ Năm phần 2, không ôm Chủ nhật. Bạn nhóm cùng xem một dòng 'nộp T4' — nhắc nhau sớm. Cuối tuần Vy gạch dòng xong, ghi một dòng học được cho tuần sau. Kế hoạch tuần ngắn nằm cạnh lịch gia đình — tránh hẹn trùng. Vy không viết tuần khi đang căng — thở 5 phút rồi mới ghi. Sau một tháng Vy ít 'ôi không nhớ có kiểm tra' hơn hẳn. Vy dán neo tuần cạnh lịch sinh hoạt gia đình — tránh hẹn trùng. Thi đột xuất thứ Tư Vy thêm dòng ôn — bớt một việc vui không hạn.",
+          "story": "Chủ nhật tối, Vy nhìn lịch trống — sợ quên bài Tập đọc thứ Hai. Vy mở trang tuần, chỉ điền siêu ngắn: kiểm tra Toán thứ Năm, nộp nhóm thứ Tư, đi thư viện thứ Bảy. Thêm một cột 'chuẩn bị tối Chủ nhật': photo dự án, sạc pin loa. Vy không lên kế hoạch từng phút — chỉ neo và hạn.\n\nThứ Hai Vy mở trang — đọc neo tuần rồi viết kế hoạch ngày. Giữa tuần có thi đột xuất — Vy thêm một dòng, bớt một việc vui cuối tuần. Vy chia nhỏ dự án: thứ Ba phần 1, thứ Năm phần 2, không ôm Chủ nhật. Bạn nhóm cùng xem một dòng 'nộp T4' — nhắc nhau sớm.\n\nCuối tuần Vy gạch dòng xong, ghi một dòng học được cho tuần sau. Kế hoạch tuần ngắn nằm cạnh lịch gia đình — tránh hẹn trùng. Vy không viết tuần khi đang căng — thở 5 phút rồi mới ghi. Sau một tháng Vy ít 'ôi không nhớ có kiểm tra' hơn hẳn.\n\nVy dán neo tuần cạnh lịch sinh hoạt gia đình — tránh hẹn trùng. Thi đột xuất thứ Tư Vy thêm dòng ôn — bớt một việc vui không hạn.",
           "explain": [
-            "Kế hoạch tuần ngắn: neo + hạn, không chi tiết phút.",
-            "Tối Chủ nhật chuẩn bị đồ và ảnh dự án giúp thứ Hai không vội vàng lục đồ.",
+            "Trong chuyện của Vy, neo + hạn, không chi tiết phút.",
+            "Em thử nhớ: Tối Chủ nhật chuẩn bị đồ và ảnh dự án giúp thứ Hai không vội vàng lục đồ.",
             "Sáng đọc neo tuần rồi viết kế hoạch ngày — không phải lập lại cả tuần mỗi sáng.",
-            "Thi đột xuất hay hẹn mới: thêm hoặc sửa một dòng giữa tuần là bình thường."
+            "Thi đột xuất hay hẹn mới: thêm hoặc sửa một dòng giữa tuần là bình thường.",
+            "Vì vậy, kế hoạch tuần siêu ngắn giúp nhìn trước hạn, không cần bảng phức tạp."
           ],
           "examples": [
             "5 dòng: thi, nộp, CLB, thư viện, nghỉ.",
@@ -2379,7 +2391,7 @@
             {
               "type": "scenario",
               "id": "p2",
-              "prompt": "List dài quá khiến em nản — em làm gì?",
+              "prompt": "List dài quá khiến em nản  —  em làm gì?",
               "choices": [
                 "Xóa hết không học",
                 "Chọn một neo và ba việc có số thứ tự",
@@ -2391,37 +2403,37 @@
               "feedbackWrong": "Kế hoạch phải vừa sức."
             }
           ],
-          "idea": "Tuần ngắn là bản đồ; ngày là bước chân cụ thể.",
-          "tryToday": "Ghi 3 neo cho tuần này (hạn hoặc sự kiện) — tối đọc lại một lần.",
+          "idea": "Kế hoạch tuần siêu ngắn giúp nhìn trước hạn, không cần bảng phức tạp.",
+          "tryToday": "Ở nhà (15 phút): cuối tuần sửa một dòng tuần sau. Xong khi em thêm hoặc sửa một hạn.",
           "cards": [
             {
               "id": "c4",
               "front": "Ngày từ tuần",
-              "back": "Sáng đọc neo rồi kế hoạch ngày.",
+              "back": "Sáng đọc neo rồi kế hoạch ngày. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Thứ Hai"
             },
             {
               "id": "c5",
               "front": "Cập nhật giữa tuần",
-              "back": "Thi đột xuất → thêm dòng.",
+              "back": "Thi đột xuất → thêm dòng. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Linh hoạt"
             },
             {
               "id": "c6",
               "front": "Neo tuần",
-              "back": "Việc/hạn lớn trong 7 ngày.",
+              "back": "Việc/hạn lớn trong 7 ngày. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "5 dòng"
             },
             {
               "id": "c7",
               "front": "Chuẩn bị CN",
-              "back": "Đồ cho thứ Hai.",
+              "back": "Đồ cho thứ Hai. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Photo dự án"
             },
             {
               "id": "c8",
               "front": "Không từng phút",
-              "back": "Tuần chỉ cần hạn lớn, không chia từng phút.",
+              "back": "Tuần chỉ cần hạn lớn, không chia từng phút. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Siêu ngắn"
             }
           ],
@@ -2508,13 +2520,13 @@
       "durationMin": 8,
       "byLevel": {
         "1": {
-          "hook": "Sáng tìm sách trong ba mống — tối trước xếp sẵn tiết kiệm cả giọng và giờ.",
-          "story": "Một buổi Quân muộn 15 phút vì lục cặp không thấy hộp màu thí nghiệm. Cô kể chuyện 'tối trước là giờ vàng chuẩn bị' — Quân thử. 21 giờ Quân mở thời khóa biểu ngày mai: sách, vở, đồ dự án vào một góc bàn. Áo PE và giày để cạnh cửa — không soạn lúc ăn sáng vội. Quân sạc máy tính và đặt cặp quanh cửa để không quên. Túi đựng thẻ ôn để trong ngăn cặp — chiều chỉ cầm túi. Nhà có quy tắc: ai dùng đồ dự án phải trả lại góc 'mai đi học'.",
+          "hook": "Quân muộn vì lục cặp không thấy hồ sơ — tối trước xếp sẵn đồ tiết kiệm sáng sau.",
+          "story": "Sáng Quân lục cặp tìm hồ sơ báo cáo. Em tìm sách giáo khoa và áo đồng phục thể dục. Đồ nằm lẫn lộn, gần trễ xe buýt. Quân chạy bộ suốt đường, mệt vào lớp.\n\nTối mẹ đặt một góc đồ mai trên bàn: cặp mở sẵn, checklist dán cạnh. Quân xếp sách, giấy, đồ thể dục và treo áo cạnh cửa.\n\nSáng sau Quân chỉ cần xách cặp và mặc áo. Em còn thời gian ăn sáng chậm, không vội vàng cãi với mẹ.",
           "explain": [
-            "Chuẩn bị tối là xếp sách, đồ dự án và đồ cần mang cho sáng hôm sau.",
-            "Góc cố định 'mai đi học' trên bàn — cả nhà biết không lấy nhầm đồ học.",
+            "Trong chuyện của Quân, chuẩn bị tối là xếp sách, đồ dự án và đồ cần mang cho sáng hôm sau.",
+            "Em thử nhớ: Góc cố định 'mai đi học' trên bàn — cả nhà biết không lấy nhầm đồ học.",
             "Tối thiểu khi mệt: sách + đồ không thay thế được.",
-            "Checklist nhóm tối trước họp giúp mọi người thấy ai còn thiếu gì mang theo."
+            "Vì vậy, chuẩn bị tối giúp sáng không vội và ít quên đồ."
           ],
           "examples": [
             "Góc bàn: sách TKB mai + hộp màu.",
@@ -2528,7 +2540,7 @@
             {
               "type": "scenario",
               "id": "p1",
-              "prompt": "Tối mệt, chưa chuẩn bị cặp — sáng mai có thí nghiệm. Em?",
+              "prompt": "Tối mệt, chưa chuẩn bị cặp  —  sáng mai có thí nghiệm. Em?",
               "choices": [
                 "Bỏ hẳn",
                 "Tối thiểu: sách và đồ thí nghiệm vào góc bàn",
@@ -2540,31 +2552,31 @@
               "feedbackWrong": "Hoàn hảo không bắt buộc mỗi tối."
             }
           ],
-          "idea": "Tối xếp sẵn là quà tặng cho sáng mai bản thân.",
-          "tryToday": "5 phút tối: đặt sách và một đồ cần mai vào góc 'đi học'.",
+          "idea": "Chuẩn bị tối giúp sáng không vội và ít quên đồ.",
+          "tryToday": "Ở góc phòng (10 phút): xếp cặp và đồ mai cho một ngày đi học. Xong khi sáng chỉ cần xách là đi.",
           "cards": [
             {
               "id": "c1",
               "front": "Giờ vàng tối",
-              "back": "Não tỉnh chuẩn bị.",
+              "back": "Não tỉnh chuẩn bị. Dùng khi em tính giờ rảnh sau học, ngủ và ăn.",
               "hint": "21h"
             },
             {
               "id": "c2",
               "front": "Góc mai đi học",
-              "back": "Sách + đồ đặt sẵn.",
+              "back": "Sách + đồ đặt sẵn. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Một chỗ bàn"
             },
             {
               "id": "c3",
               "front": "Áo giày cửa",
-              "back": "Không soạn lúc ăn sáng.",
+              "back": "Không soạn lúc ăn sáng. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "PE"
             },
             {
               "id": "c4",
               "front": "Sạc + cặp cửa",
-              "back": "Nhìn là nhớ mang.",
+              "back": "Nhìn là nhớ mang. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Laptop"
             }
           ],
@@ -2599,7 +2611,7 @@
             },
             {
               "id": "q3",
-              "prompt": "Mệt tối — chuẩn bị?",
+              "prompt": "Mệt tối  —  chuẩn bị?",
               "choices": [
                 "Bỏ hẳn",
                 "Tối thiểu sách + đồ bắt buộc",
@@ -2629,12 +2641,13 @@
         },
         "2": {
           "hook": "Sáng tìm sách trong ba mống — tối trước xếp sẵn tiết kiệm cả giọng và giờ.",
-          "story": "Một buổi Quân muộn 15 phút vì lục cặp không thấy hộp màu thí nghiệm. Cô kể chuyện 'tối trước là giờ vàng chuẩn bị' — Quân thử. 21 giờ Quân mở thời khóa biểu ngày mai: sách, vở, đồ dự án vào một góc bàn. Áo PE và giày để cạnh cửa — không soạn lúc ăn sáng vội. Quân sạc máy tính và đặt cặp quanh cửa để không quên. Túi đựng thẻ ôn để trong ngăn cặp — chiều chỉ cầm túi. Nhà có quy tắc: ai dùng đồ dự án phải trả lại góc 'mai đi học'. Em gái Quân lấy nhầm keo — Quân dán tên lên hộp, giảm cãi. Một đêm Quân mệt — chuẩn bị tối thiểu: sách + đồ dự án, bỏ quần áo mai soạn sáng. Sáng Quân đến sớm 10 phút, thở nhẹ trước tiết. Bạn nhóm gửi checklist chung tối trước họp — ai thiếu ai biết.",
+          "story": "Một buổi Quân muộn 15 phút vì lục cặp không thấy hộp màu thí nghiệm. Cô kể chuyện 'tối trước là giờ vàng chuẩn bị' — Quân thử. 21 giờ Quân mở thời khóa biểu ngày mai: sách, vở, đồ dự án vào một góc bàn.\n\nÁo PE và giày để cạnh cửa — không soạn lúc ăn sáng vội. Quân sạc máy tính và đặt cặp quanh cửa để không quên. Túi đựng thẻ ôn để trong ngăn cặp — chiều chỉ cầm túi.\n\nNhà có quy tắc: ai dùng đồ dự án phải trả lại góc 'mai đi học'. Em gái Quân lấy nhầm keo — Quân dán tên lên hộp, giảm cãi. Một đêm Quân mệt — chuẩn bị tối thiểu: sách + đồ dự án, bỏ quần áo mai soạn sáng.\n\nSáng Quân đến sớm 10 phút, thở nhẹ trước tiết. Bạn nhóm gửi checklist chung tối trước họp — ai thiếu ai biết.",
           "explain": [
-            "Chuẩn bị tối là xếp sách, đồ dự án và đồ cần mang cho sáng hôm sau.",
-            "Góc cố định 'mai đi học' trên bàn — cả nhà biết không lấy nhầm đồ học.",
+            "Trong chuyện của Quân, chuẩn bị tối là xếp sách, đồ dự án và đồ cần mang cho sáng hôm sau.",
+            "Em thử nhớ: Góc cố định 'mai đi học' trên bàn — cả nhà biết không lấy nhầm đồ học.",
             "Tối thiểu khi mệt: sách + đồ không thay thế được.",
-            "Checklist nhóm tối trước họp giúp mọi người thấy ai còn thiếu gì mang theo."
+            "Checklist nhóm tối trước họp giúp mọi người thấy ai còn thiếu gì mang theo.",
+            "Vì vậy, chuẩn bị tối giúp sáng không vội và ít quên đồ."
           ],
           "examples": [
             "Góc bàn: sách TKB mai + hộp màu.",
@@ -2649,7 +2662,7 @@
             {
               "type": "scenario",
               "id": "p1",
-              "prompt": "Tối mệt, chưa chuẩn bị cặp — sáng mai có thí nghiệm. Em?",
+              "prompt": "Tối mệt, chưa chuẩn bị cặp  —  sáng mai có thí nghiệm. Em?",
               "choices": [
                 "Bỏ hẳn",
                 "Tối thiểu: sách và đồ thí nghiệm vào góc bàn",
@@ -2665,41 +2678,41 @@
               "id": "p2",
               "prompt": "Ghi việc xong mà chưa xếp thứ tự vẫn dễ đứng im trước bàn.",
               "answer": true,
-              "feedbackCorrect": "Đúng — list cần lộ trình.",
+              "feedbackCorrect": "Đúng  —  list cần lộ trình.",
               "feedbackWrong": "Liệt kê và xếp thứ tự là hai bước."
             }
           ],
-          "idea": "Tối xếp sẵn là quà tặng cho sáng mai bản thân.",
-          "tryToday": "5 phút tối: đặt sách và một đồ cần mai vào góc 'đi học'.",
+          "idea": "Chuẩn bị tối giúp sáng không vội và ít quên đồ.",
+          "tryToday": "Ở nhà (12 phút): checklist tối: sách, giấy, đồ thể dục. Xong khi tick đủ trước khi ngủ.",
           "cards": [
             {
               "id": "c1",
               "front": "Giờ vàng tối",
-              "back": "Não tỉnh chuẩn bị.",
+              "back": "Não tỉnh chuẩn bị. Dùng khi em tính giờ rảnh sau học, ngủ và ăn.",
               "hint": "21h"
             },
             {
               "id": "c2",
               "front": "Góc mai đi học",
-              "back": "Sách + đồ đặt sẵn.",
+              "back": "Sách + đồ đặt sẵn. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Một chỗ bàn"
             },
             {
               "id": "c3",
               "front": "Áo giày cửa",
-              "back": "Không soạn lúc ăn sáng.",
+              "back": "Không soạn lúc ăn sáng. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "PE"
             },
             {
               "id": "c4",
               "front": "Sạc + cặp cửa",
-              "back": "Nhìn là nhớ mang.",
+              "back": "Nhìn là nhớ mang. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Laptop"
             },
             {
               "id": "c5",
               "front": "Túi thẻ ôn",
-              "back": "Trong ngăn cặp.",
+              "back": "Trong ngăn cặp. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Chiều ôn"
             }
           ],
@@ -2734,7 +2747,7 @@
             },
             {
               "id": "q3",
-              "prompt": "Mệt tối — chuẩn bị?",
+              "prompt": "Mệt tối  —  chuẩn bị?",
               "choices": [
                 "Bỏ hẳn",
                 "Tối thiểu sách + đồ bắt buộc",
@@ -2764,12 +2777,13 @@
         },
         "3": {
           "hook": "Sáng tìm sách trong ba mống — tối trước xếp sẵn tiết kiệm cả giọng và giờ.",
-          "story": "Một buổi Quân muộn 15 phút vì lục cặp không thấy hộp màu thí nghiệm. Cô kể chuyện 'tối trước là giờ vàng chuẩn bị' — Quân thử. 21 giờ Quân mở thời khóa biểu ngày mai: sách, vở, đồ dự án vào một góc bàn. Áo PE và giày để cạnh cửa — không soạn lúc ăn sáng vội. Quân sạc máy tính và đặt cặp quanh cửa để không quên. Túi đựng thẻ ôn để trong ngăn cặp — chiều chỉ cầm túi. Nhà có quy tắc: ai dùng đồ dự án phải trả lại góc 'mai đi học'. Em gái Quân lấy nhầm keo — Quân dán tên lên hộp, giảm cãi. Một đêm Quân mệt — chuẩn bị tối thiểu: sách + đồ dự án, bỏ quần áo mai soạn sáng. Sáng Quân đến sớm 10 phút, thở nhẹ trước tiết. Bạn nhóm gửi checklist chung tối trước họp — ai thiếu ai biết. Quân ghi: chuẩn bị không phải siêng thêm — làm khi não còn tỉnh tối. Quân checklist nhóm online — thấy mình thiếu pin loa trước khi ngủ. Sáng Quân đến sớm giúp bạn kê bàn — cảm giác nhẹ vì tối đã chuẩn bị.",
+          "story": "Một buổi Quân muộn 15 phút vì lục cặp không thấy hộp màu thí nghiệm. Cô kể chuyện 'tối trước là giờ vàng chuẩn bị' — Quân thử. 21 giờ Quân mở thời khóa biểu ngày mai: sách, vở, đồ dự án vào một góc bàn. Áo PE và giày để cạnh cửa — không soạn lúc ăn sáng vội.\n\nQuân sạc máy tính và đặt cặp quanh cửa để không quên. Túi đựng thẻ ôn để trong ngăn cặp — chiều chỉ cầm túi. Nhà có quy tắc: ai dùng đồ dự án phải trả lại góc 'mai đi học'. Em gái Quân lấy nhầm keo — Quân dán tên lên hộp, giảm cãi.\n\nMột đêm Quân mệt — chuẩn bị tối thiểu: sách + đồ dự án, bỏ quần áo mai soạn sáng. Sáng Quân đến sớm 10 phút, thở nhẹ trước tiết. Bạn nhóm gửi checklist chung tối trước họp — ai thiếu ai biết. Quân ghi: chuẩn bị không phải siêng thêm — làm khi não còn tỉnh tối.\n\nQuân checklist nhóm online — thấy mình thiếu pin loa trước khi ngủ. Sáng Quân đến sớm giúp bạn kê bàn — cảm giác nhẹ vì tối đã chuẩn bị.",
           "explain": [
-            "Chuẩn bị tối là xếp sách, đồ dự án và đồ cần mang cho sáng hôm sau.",
-            "Góc cố định 'mai đi học' trên bàn — cả nhà biết không lấy nhầm đồ học.",
+            "Trong chuyện của Quân, chuẩn bị tối là xếp sách, đồ dự án và đồ cần mang cho sáng hôm sau.",
+            "Em thử nhớ: Góc cố định 'mai đi học' trên bàn — cả nhà biết không lấy nhầm đồ học.",
             "Tối thiểu khi mệt: sách + đồ không thay thế được.",
-            "Checklist nhóm tối trước họp giúp mọi người thấy ai còn thiếu gì mang theo."
+            "Checklist nhóm tối trước họp giúp mọi người thấy ai còn thiếu gì mang theo.",
+            "Vì vậy, chuẩn bị tối giúp sáng không vội và ít quên đồ."
           ],
           "examples": [
             "Góc bàn: sách TKB mai + hộp màu.",
@@ -2784,7 +2798,7 @@
             {
               "type": "scenario",
               "id": "p1",
-              "prompt": "Tối mệt, chưa chuẩn bị cặp — sáng mai có thí nghiệm. Em?",
+              "prompt": "Tối mệt, chưa chuẩn bị cặp  —  sáng mai có thí nghiệm. Em?",
               "choices": [
                 "Bỏ hẳn",
                 "Tối thiểu: sách và đồ thí nghiệm vào góc bàn",
@@ -2798,7 +2812,7 @@
             {
               "type": "scenario",
               "id": "p2",
-              "prompt": "List dài quá khiến em nản — em làm gì?",
+              "prompt": "List dài quá khiến em nản  —  em làm gì?",
               "choices": [
                 "Xóa hết không học",
                 "Chọn một neo và ba việc có số thứ tự",
@@ -2810,37 +2824,37 @@
               "feedbackWrong": "Kế hoạch phải vừa sức."
             }
           ],
-          "idea": "Tối xếp sẵn là quà tặng cho sáng mai bản thân.",
-          "tryToday": "5 phút tối: đặt sách và một đồ cần mai vào góc 'đi học'.",
+          "idea": "Chuẩn bị tối giúp sáng không vội và ít quên đồ.",
+          "tryToday": "Ở nhà (15 phút): thử chuẩn bị tối cả tuần học. Xong khi em ghi ngày không quên đồ.",
           "cards": [
             {
               "id": "c4",
               "front": "Sạc + cặp cửa",
-              "back": "Nhìn là nhớ mang.",
+              "back": "Nhìn là nhớ mang. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Laptop"
             },
             {
               "id": "c5",
               "front": "Túi thẻ ôn",
-              "back": "Trong ngăn cặp.",
+              "back": "Trong ngăn cặp. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Chiều ôn"
             },
             {
               "id": "c6",
               "front": "Giờ vàng tối",
-              "back": "Não tỉnh chuẩn bị.",
+              "back": "Não tỉnh chuẩn bị. Dùng khi em tính giờ rảnh sau học, ngủ và ăn.",
               "hint": "21h"
             },
             {
               "id": "c7",
               "front": "Góc mai đi học",
-              "back": "Sách + đồ đặt sẵn.",
+              "back": "Sách + đồ đặt sẵn. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Một chỗ bàn"
             },
             {
               "id": "c8",
               "front": "Áo giày cửa",
-              "back": "Không soạn lúc ăn sáng.",
+              "back": "Không soạn lúc ăn sáng. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "PE"
             }
           ],
@@ -2875,7 +2889,7 @@
             },
             {
               "id": "q3",
-              "prompt": "Mệt tối — chuẩn bị?",
+              "prompt": "Mệt tối  —  chuẩn bị?",
               "choices": [
                 "Bỏ hẳn",
                 "Tối thiểu sách + đồ bắt buộc",
@@ -2927,13 +2941,13 @@
       "durationMin": 8,
       "byLevel": {
         "1": {
-          "hook": "Ba phút tối nhìn lại: việc nào xong, trượt vì gì — ngày sau khôn hơn, không tự trách dai.",
-          "story": "Hằng hay ngủ với cảm giác 'hôm nay lại không xong' mà không biết vì sao. Chị dạy xem lại cuối ngày: tick xanh, ghi một dòng trượt, một điều mai thử khác. Hằng ngồi 3 phút trước đánh răng: mục tiêu chính đã tick — vui. Việc số 2 trượt vì game kéo dài — Hằng ghi 'đặt báo hết khối tự do'. Không viết cả trang tự trách — chỉ một nhận xét có hành động. Hằng khen mình một việc nhỏ làm tốt (trả lời bà lúc nghỉ). Mai Hằng đọc dòng 'thử khác' trước khi mở máy.",
+          "hook": "Hằng tối buồn vì “hôm nay lại không xong”. Ba phút nhìn lại giúp ngày sau khôn hơn.",
+          "story": "Hằng hay nằm xuống với cảm giác hôm nay lại hỏng. Em nhớ mơ hồ mười việc chưa làm. Em tự trách đến khó ngủ.\n\nMẹ gợi ý ba phút nhìn lại: việc nào tick, việc nào trượt, vì sao. Hằng viết một dòng sửa cho mai — không phải chửi bản thân.\n\nSáng Hằng đọc dòng sửa: Làm Toán trước 17 giờ. Hằng chỉ sửa một điều nhỏ thay vì ôm cả đống lỗi. Em thấy nhẹ hơn.",
           "explain": [
-            "Xem lại cuối ngày: tick việc xong, ghi một dòng trượt và bài học ngắn cho mai.",
-            "Chỉ mất khoảng 3–5 phút — không viết trang dài tự trách trước khi đi ngủ.",
+            "Trong chuyện của Hằng, tick việc xong, ghi một dòng trượt và bài học ngắn cho mai.",
+            "Em thử nhớ: Chỉ mất khoảng 3–5 phút — không viết trang dài tự trách trước khi đi ngủ.",
             "Ghi một hành động cụ thể cho ngày mai, ví dụ đặt báo khi hết giờ chơi game.",
-            "Nối vài dòng trượt cuối tuần — thấy lặp lại thì sửa môi trường (tắt thông báo)."
+            "Vì vậy, xem lại cuối ngày là học từ kinh nghiệm, không phải chửi bản thân."
           ],
           "examples": [
             "Tick mục tiêu; trượt số 2 — ghi 'báo hết game'.",
@@ -2949,35 +2963,35 @@
               "id": "p1",
               "prompt": "Xem lại cuối ngày là viết trang tự trách dài.",
               "answer": false,
-              "feedbackCorrect": "Đúng — tick, một dòng trượt, một bước mai là đủ.",
+              "feedbackCorrect": "Đúng  —  tick, một dòng trượt, một bước mai là đủ.",
               "feedbackWrong": "Ba phút khép ngày nhẹ hơn."
             }
           ],
-          "idea": "Cuối ngày khép sổ nhẹ — mai mở trang mới có chỉ dẫn.",
-          "tryToday": "Trước khi ngủ: tick việc chính, ghi một dòng 'mai thử khác'.",
+          "idea": "Xem lại cuối ngày là học từ kinh nghiệm, không phải chửi bản thân.",
+          "tryToday": "Ở bàn học trước ngủ (3 phút): việc xong, trượt, một dòng sửa mai. Xong khi có ba dòng trên giấy.",
           "cards": [
             {
               "id": "c1",
               "front": "Xem lại 3'",
-              "back": "Cuối ngày ngắn gọn.",
+              "back": "Cuối ngày ngắn gọn. Dùng khi tối em buồn vì chưa xong.",
               "hint": "Trước đánh răng"
             },
             {
               "id": "c2",
               "front": "Tick xanh",
-              "back": "Việc đã xong.",
+              "back": "Việc đã xong. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Mục tiêu chính"
             },
             {
               "id": "c3",
               "front": "Một dòng trượt",
-              "back": "Vì sao, không đổ cả tối.",
+              "back": "Vì sao, không đổ cả tối. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Game kéo dài"
             },
             {
               "id": "c4",
               "front": "Mai thử khác",
-              "back": "Hành động cụ thể.",
+              "back": "Hành động cụ thể. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Báo hết tự do"
             }
           ],
@@ -3026,7 +3040,7 @@
             },
             {
               "id": "q4",
-              "prompt": "Ngày trượt — mai nên?",
+              "prompt": "Ngày trượt  —  mai nên?",
               "choices": [
                 "Bỏ kế hoạch",
                 "Một bước sửa từ dòng 'thử khác'",
@@ -3042,12 +3056,13 @@
         },
         "2": {
           "hook": "Ba phút tối nhìn lại: việc nào xong, trượt vì gì — ngày sau khôn hơn, không tự trách dai.",
-          "story": "Hằng hay ngủ với cảm giác 'hôm nay lại không xong' mà không biết vì sao. Chị dạy xem lại cuối ngày: tick xanh, ghi một dòng trượt, một điều mai thử khác. Hằng ngồi 3 phút trước đánh răng: mục tiêu chính đã tick — vui. Việc số 2 trượt vì game kéo dài — Hằng ghi 'đặt báo hết khối tự do'. Không viết cả trang tự trách — chỉ một nhận xét có hành động. Hằng khen mình một việc nhỏ làm tốt (trả lời bà lúc nghỉ). Mai Hằng đọc dòng 'thử khác' trước khi mở máy. Cuối tuần Hằng nối ba dòng trượt — thấy pattern 'thông báo game'. Pattern đó dẫn tới quy tắc tắt notify khối học — không phải ý chí suốt. Hằng chia sẻ với mẹ một điều học được — không chỉ than. Một ngày xấu vẫn kết thúc bằng 'mai thử một bước' thay vì bỏ kế hoạch.",
+          "story": "Hằng hay ngủ với cảm giác 'hôm nay lại không xong' mà không biết vì sao. Chị dạy xem lại cuối ngày: tick xanh, ghi một dòng trượt, một điều mai thử khác. Hằng ngồi 3 phút trước đánh răng: mục tiêu chính đã tick — vui.\n\nViệc số 2 trượt vì game kéo dài — Hằng ghi 'đặt báo hết khối tự do'. Không viết cả trang tự trách — chỉ một nhận xét có hành động. Hằng khen mình một việc nhỏ làm tốt (trả lời bà lúc nghỉ).\n\nMai Hằng đọc dòng 'thử khác' trước khi mở máy. Cuối tuần Hằng nối ba dòng trượt — thấy pattern 'thông báo game'. Pattern đó dẫn tới quy tắc tắt notify khối học — không phải ý chí suốt.\n\nHằng chia sẻ với mẹ một điều học được — không chỉ than. Một ngày xấu vẫn kết thúc bằng 'mai thử một bước' thay vì bỏ kế hoạch.",
           "explain": [
-            "Xem lại cuối ngày: tick việc xong, ghi một dòng trượt và bài học ngắn cho mai.",
-            "Chỉ mất khoảng 3–5 phút — không viết trang dài tự trách trước khi đi ngủ.",
+            "Trong chuyện của Hằng, tick việc xong, ghi một dòng trượt và bài học ngắn cho mai.",
+            "Em thử nhớ: Chỉ mất khoảng 3–5 phút — không viết trang dài tự trách trước khi đi ngủ.",
             "Ghi một hành động cụ thể cho ngày mai, ví dụ đặt báo khi hết giờ chơi game.",
-            "Nối vài dòng trượt cuối tuần — thấy lặp lại thì sửa môi trường (tắt thông báo)."
+            "Nối vài dòng trượt cuối tuần — thấy lặp lại thì sửa môi trường (tắt thông báo).",
+            "Vì vậy, xem lại cuối ngày là học từ kinh nghiệm, không phải chửi bản thân."
           ],
           "examples": [
             "Tick mục tiêu; trượt số 2 — ghi 'báo hết game'.",
@@ -3064,7 +3079,7 @@
               "id": "p1",
               "prompt": "Xem lại cuối ngày là viết trang tự trách dài.",
               "answer": false,
-              "feedbackCorrect": "Đúng — tick, một dòng trượt, một bước mai là đủ.",
+              "feedbackCorrect": "Đúng  —  tick, một dòng trượt, một bước mai là đủ.",
               "feedbackWrong": "Ba phút khép ngày nhẹ hơn."
             },
             {
@@ -3072,41 +3087,41 @@
               "id": "p2",
               "prompt": "Ghi việc xong mà chưa xếp thứ tự vẫn dễ đứng im trước bàn.",
               "answer": true,
-              "feedbackCorrect": "Đúng — list cần lộ trình.",
+              "feedbackCorrect": "Đúng  —  list cần lộ trình.",
               "feedbackWrong": "Liệt kê và xếp thứ tự là hai bước."
             }
           ],
-          "idea": "Cuối ngày khép sổ nhẹ — mai mở trang mới có chỉ dẫn.",
-          "tryToday": "Trước khi ngủ: tick việc chính, ghi một dòng 'mai thử khác'.",
+          "idea": "Xem lại cuối ngày là học từ kinh nghiệm, không phải chửi bản thân.",
+          "tryToday": "Ở nhà (5 phút): thêm vì sao trượt (mệt, mất tập trung). Xong khi em có một hành động sửa cụ thể.",
           "cards": [
             {
               "id": "c1",
               "front": "Xem lại 3'",
-              "back": "Cuối ngày ngắn gọn.",
+              "back": "Cuối ngày ngắn gọn. Dùng khi tối em buồn vì chưa xong.",
               "hint": "Trước đánh răng"
             },
             {
               "id": "c2",
               "front": "Tick xanh",
-              "back": "Việc đã xong.",
+              "back": "Việc đã xong. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Mục tiêu chính"
             },
             {
               "id": "c3",
               "front": "Một dòng trượt",
-              "back": "Vì sao, không đổ cả tối.",
+              "back": "Vì sao, không đổ cả tối. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Game kéo dài"
             },
             {
               "id": "c4",
               "front": "Mai thử khác",
-              "back": "Hành động cụ thể.",
+              "back": "Hành động cụ thể. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Báo hết tự do"
             },
             {
               "id": "c5",
               "front": "Khen nhỏ",
-              "back": "Một việc làm tốt.",
+              "back": "Một việc làm tốt. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Gọi bà đúng giờ"
             }
           ],
@@ -3155,7 +3170,7 @@
             },
             {
               "id": "q4",
-              "prompt": "Ngày trượt — mai nên?",
+              "prompt": "Ngày trượt  —  mai nên?",
               "choices": [
                 "Bỏ kế hoạch",
                 "Một bước sửa từ dòng 'thử khác'",
@@ -3171,12 +3186,13 @@
         },
         "3": {
           "hook": "Ba phút tối nhìn lại: việc nào xong, trượt vì gì — ngày sau khôn hơn, không tự trách dai.",
-          "story": "Hằng hay ngủ với cảm giác 'hôm nay lại không xong' mà không biết vì sao. Chị dạy xem lại cuối ngày: tick xanh, ghi một dòng trượt, một điều mai thử khác. Hằng ngồi 3 phút trước đánh răng: mục tiêu chính đã tick — vui. Việc số 2 trượt vì game kéo dài — Hằng ghi 'đặt báo hết khối tự do'. Không viết cả trang tự trách — chỉ một nhận xét có hành động. Hằng khen mình một việc nhỏ làm tốt (trả lời bà lúc nghỉ). Mai Hằng đọc dòng 'thử khác' trước khi mở máy. Cuối tuần Hằng nối ba dòng trượt — thấy pattern 'thông báo game'. Pattern đó dẫn tới quy tắc tắt notify khối học — không phải ý chí suốt. Hằng chia sẻ với mẹ một điều học được — không chỉ than. Một ngày xấu vẫn kết thúc bằng 'mai thử một bước' thay vì bỏ kế hoạch. Sau tháng Hằng ít đi ngủ căng hơn vì não có điểm dừng rõ. Hằng đọc dòng 'mai thử khác' ngay sau bữa sáng — không quên sửa. Sau ba tuần Hằng tắt thông báo game khối học — pattern rõ hơn ý chí.",
+          "story": "Hằng hay ngủ với cảm giác 'hôm nay lại không xong' mà không biết vì sao. Chị dạy xem lại cuối ngày: tick xanh, ghi một dòng trượt, một điều mai thử khác. Hằng ngồi 3 phút trước đánh răng: mục tiêu chính đã tick — vui. Việc số 2 trượt vì game kéo dài — Hằng ghi 'đặt báo hết khối tự do'.\n\nKhông viết cả trang tự trách — chỉ một nhận xét có hành động. Hằng khen mình một việc nhỏ làm tốt (trả lời bà lúc nghỉ). Mai Hằng đọc dòng 'thử khác' trước khi mở máy. Cuối tuần Hằng nối ba dòng trượt — thấy pattern 'thông báo game'.\n\nPattern đó dẫn tới quy tắc tắt notify khối học — không phải ý chí suốt. Hằng chia sẻ với mẹ một điều học được — không chỉ than. Một ngày xấu vẫn kết thúc bằng 'mai thử một bước' thay vì bỏ kế hoạch. Sau tháng Hằng ít đi ngủ căng hơn vì não có điểm dừng rõ.\n\nHằng đọc dòng 'mai thử khác' ngay sau bữa sáng — không quên sửa. Sau ba tuần Hằng tắt thông báo game khối học — pattern rõ hơn ý chí.",
           "explain": [
-            "Xem lại cuối ngày: tick việc xong, ghi một dòng trượt và bài học ngắn cho mai.",
-            "Chỉ mất khoảng 3–5 phút — không viết trang dài tự trách trước khi đi ngủ.",
+            "Trong chuyện của Hằng, tick việc xong, ghi một dòng trượt và bài học ngắn cho mai.",
+            "Em thử nhớ: Chỉ mất khoảng 3–5 phút — không viết trang dài tự trách trước khi đi ngủ.",
             "Ghi một hành động cụ thể cho ngày mai, ví dụ đặt báo khi hết giờ chơi game.",
-            "Nối vài dòng trượt cuối tuần — thấy lặp lại thì sửa môi trường (tắt thông báo)."
+            "Nối vài dòng trượt cuối tuần — thấy lặp lại thì sửa môi trường (tắt thông báo).",
+            "Vì vậy, xem lại cuối ngày là học từ kinh nghiệm, không phải chửi bản thân."
           ],
           "examples": [
             "Tick mục tiêu; trượt số 2 — ghi 'báo hết game'.",
@@ -3193,13 +3209,13 @@
               "id": "p1",
               "prompt": "Xem lại cuối ngày là viết trang tự trách dài.",
               "answer": false,
-              "feedbackCorrect": "Đúng — tick, một dòng trượt, một bước mai là đủ.",
+              "feedbackCorrect": "Đúng  —  tick, một dòng trượt, một bước mai là đủ.",
               "feedbackWrong": "Ba phút khép ngày nhẹ hơn."
             },
             {
               "type": "scenario",
               "id": "p2",
-              "prompt": "List dài quá khiến em nản — em làm gì?",
+              "prompt": "List dài quá khiến em nản  —  em làm gì?",
               "choices": [
                 "Xóa hết không học",
                 "Chọn một neo và ba việc có số thứ tự",
@@ -3211,37 +3227,37 @@
               "feedbackWrong": "Kế hoạch phải vừa sức."
             }
           ],
-          "idea": "Cuối ngày khép sổ nhẹ — mai mở trang mới có chỉ dẫn.",
-          "tryToday": "Trước khi ngủ: tick việc chính, ghi một dòng 'mai thử khác'.",
+          "idea": "Xem lại cuối ngày là học từ kinh nghiệm, không phải chửi bản thân.",
+          "tryToday": "Ở nhà (8 phút): xem lại ba ngày — tìm mẫu lặp. Xong khi em chọn một thói quen sửa nhỏ.",
           "cards": [
             {
               "id": "c4",
               "front": "Mai thử khác",
-              "back": "Hành động cụ thể.",
+              "back": "Hành động cụ thể. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Báo hết tự do"
             },
             {
               "id": "c5",
               "front": "Khen nhỏ",
-              "back": "Một việc làm tốt.",
+              "back": "Một việc làm tốt. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Gọi bà đúng giờ"
             },
             {
               "id": "c6",
               "front": "Xem lại 3'",
-              "back": "Cuối ngày ngắn gọn.",
+              "back": "Cuối ngày ngắn gọn. Dùng khi tối em buồn vì chưa xong.",
               "hint": "Trước đánh răng"
             },
             {
               "id": "c7",
               "front": "Tick xanh",
-              "back": "Việc đã xong.",
+              "back": "Việc đã xong. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Mục tiêu chính"
             },
             {
               "id": "c8",
               "front": "Một dòng trượt",
-              "back": "Vì sao, không đổ cả tối.",
+              "back": "Vì sao, không đổ cả tối. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Game kéo dài"
             }
           ],
@@ -3290,7 +3306,7 @@
             },
             {
               "id": "q4",
-              "prompt": "Ngày trượt — mai nên?",
+              "prompt": "Ngày trượt  —  mai nên?",
               "choices": [
                 "Bỏ kế hoạch",
                 "Một bước sửa từ dòng 'thử khác'",
@@ -3304,7 +3320,7 @@
             },
             {
               "id": "q4",
-              "prompt": "Ngày trượt — mai nên?",
+              "prompt": "Ngày trượt  —  mai nên?",
               "choices": [
                 "Bỏ kế hoạch",
                 "Một bước sửa từ dòng 'thử khác'",

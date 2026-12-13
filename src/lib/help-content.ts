@@ -80,15 +80,16 @@ export function helpSections(lang: Lang): HelpSection[] {
       },
       {
         id: "skills",
-        title: "Skills libraries (beginner-friendly)",
+        title: "Skills libraries (elementary-friendly)",
         href: "/learn/library",
         paragraphs: [
-          "Extra Vietnamese lessons for age 10+: time, planning, logic, money sense, critical thinking, and a gentle AI intro. Designed so newcomers can start without an exam path.",
+          "Vietnamese discovery lessons written so elementary students can understand and apply: time, planning, money sense, logic, critical reading, and a calm AI intro. Start at Explore (ages 7–9) if you want the simplest voice.",
         ],
         bullets: [
-          "Suggested start: Time management → then pick what you need",
-          "Each unit: story first → optional explain → cards → 4 quick checks",
-          "Cards go into your review deck (same FSRS as language study)",
+          "Suggested start: Time → then Plan / Logic / whatever you need",
+          "Each unit: hook → story → explain (tied to the story) → try-today action → practice → cards → check",
+          "“What you can do today” is a concrete ≤15-minute task at home or class",
+          "Cards can go into your review deck (same FSRS as language study)",
           "Everything stays on this device — no account cloud required",
         ],
       },
@@ -205,15 +206,16 @@ export function helpSections(lang: Lang): HelpSection[] {
     },
     {
       id: "skills",
-      title: "Thư viện kỹ năng (dễ vào với người mới)",
+      title: "Thư viện kỹ năng (dễ với học sinh tiểu học)",
       href: "/learn/library",
       paragraphs: [
-        "Bài tiếng Việt thêm cho khoảng 10 tuổi+: thời gian, kế hoạch, logic, tiền, phản biện, và làm quen AI nhẹ nhàng. Người mới có thể học mà chưa cần lộ trình thi.",
+        "Bài tiếng Việt viết để tiểu học vừa hiểu vừa làm được: thời gian, kế hoạch, tiền, logic, đọc tin khôn, và AI an toàn. Nên chọn mức Khám phá (7–9) nếu muốn giọng đơn giản nhất.",
       ],
       bullets: [
-        "Gợi ý bắt đầu: Quản lý thời gian → rồi chọn chủ đề cần",
-        "Mỗi bài: đọc chuyện trước → mở giải thích nếu cần → thẻ → 4 câu kiểm tra",
-        "Thẻ vào bộ ôn FSRS (cùng hệ thống với lộ trình ngôn ngữ)",
+        "Gợi ý bắt đầu: Thời gian → rồi Kế hoạch / Logic / chủ đề cần",
+        "Mỗi bài: mở → chuyện → giảng gắn chuyện → việc làm hôm nay → thực hành → thẻ → kiểm tra",
+        "“Việc em làm được hôm nay” là việc cụ thể ≤15 phút ở nhà hoặc lớp",
+        "Thẻ có thể vào bộ ôn FSRS (cùng hệ với lộ trình ngôn ngữ)",
         "Dữ liệu chỉ trên máy — không cần cloud",
       ],
     },

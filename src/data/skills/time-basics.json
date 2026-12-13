@@ -18,13 +18,13 @@
       "durationMin": 8,
       "byLevel": {
         "1": {
-          "hook": "Vy tưởng cuối tuần có cả ngày rảnh — đến khi vẽ vòng tròn 24 giờ mới biết thời gian tự chọn ít hơn tưởng.",
-          "story": "Chủ nhật sáng trong, Vy trải giấy A4 và vẽ một vòng tròn chia làm 24 phần như đồng hồ thật. Vy tô màu xanh cho khoảng ngủ chín giờ, xanh lá cho học và làm bài tập khoảng tám giờ, vàng cho ăn uống đi lại. Phần còn lại chỉ khoảng bốn tiếng — Vy viết hỏng chấm: game, vẽ, đọc truyện, gọi bạn. Vy thì thầm: bốn tiếng không đủ làm hết mọi điều em thích trong một ngày. Mẹ ngồi cạnh nói thời gian giống tiền tiêu vặt: có hạn, muốn nhiều thứ thì phải chọn trước. Vy quyết định tối nay đọc truyện một tiếng, chơi game một tiếng, còn lại để linh hoạt hoặc giúp mẹ. Ở lớp kỹ năng sống, cô dạy học trong khối hai lăm phút chỉ một việc — Vy thử và thấy ít nhảy sang việc khác hơn.",
+          "hook": "Vy tưởng Chủ nhật chơi cả ngày. Vẽ vòng 24 giờ xong, em biết: giờ tự chọn ít hơn tưởng.",
+          "story": "Chủ nhật sáng, Vy trải giấy và vẽ vòng tròn 24 phần như đồng hồ. Vy tô màu cho ngủ, học và ăn uống.\n\nPhần còn lại chỉ khoảng bốn tiếng. Vy viết game, vẽ, đọc truyện — rồi thì thầm: không đủ làm hết mọi thứ em thích.\n\nMẹ bảo thời gian có hạn như tiền tiêu vặt. Vy chọn tối nay: đọc truyện một tiếng, game một tiếng. Ở lớp, cô cho học 25 phút một việc — Vy ít nhảy sang việc khác hơn.",
           "explain": [
-            "Mỗi ngày có hai mươi tư giờ cố định; thức quá khuya không tạo thêm giờ mà chỉ mượn của ngày mai.",
-            "Giờ vàng là phần thời gian còn lại sau ngủ, học, ăn và việc bắt buộc — đây là phần em tự quyết.",
-            "Không ai làm vô hạn việc trong thời gian hữu hạn; chọn hai hoặc ba việc chính giúp đỡ căng và tủi hối.",
-            "Khối thời gian ngắn, một việc một lần, giúp não bớt nhảy lung tung giữa game và bài tập."
+            "Trong chuyện của Vy, mỗi ngày có hai mươi tư giờ cố định; thức quá khuya không tạo thêm giờ mà chỉ mượn của ngày mai.",
+            "Em thử nhớ: Giờ vàng là phần thời gian còn lại sau ngủ, học, ăn và việc bắt buộc — đây là phần em tự quyết.",
+            "Không ai làm vô hạn việc trong thời gian có hạn; chọn hai hoặc ba việc chính giúp đỡ căng và buồn vì không làm được.",
+            "Vì vậy, biết còn bao nhiêu giờ tự chọn giúp em chọn việc vừa sức."
           ],
           "examples": [
             "Chờ xe buýt mười lăm phút: ôn năm thẻ từ hoặc đọc nửa chương truyện ngắn.",
@@ -40,42 +40,42 @@
               "id": "p1",
               "prompt": "Thức khuya thêm giờ vào cuối tuần không ảnh hưởng thứ Hai.",
               "answer": false,
-              "feedbackCorrect": "Đúng — mượn giờ ngủ làm mệt ngày sau.",
+              "feedbackCorrect": "Đúng  —  mượn giờ ngủ làm mệt ngày sau.",
               "feedbackWrong": "Một ngày vẫn chỉ hai mươi tư giờ."
             }
           ],
-          "idea": "Biết rõ mình còn bao nhiêu giờ tự chọn là nền móng để không hứa với bản thân điều không thể.",
-          "tryToday": "Ước còn bao nhiêu giờ vàng tối nay — viết hai việc ưu tiên trước khi bật game hay video.",
+          "idea": "Biết còn bao nhiêu giờ tự chọn giúp em chọn việc vừa sức.",
+          "tryToday": "Ở bàn học nhà (10 phút): vẽ vòng 24 giờ, tô ngủ–học–ăn. Xong khi em ghi được hai việc muốn làm tối nay.",
           "cards": [
             {
               "id": "c1",
               "front": "Giờ vàng",
-              "back": "Thời gian tự chọn sau việc bắt buộc.",
+              "back": "Thời gian tự chọn sau việc bắt buộc. Dùng khi em tính giờ rảnh sau học, ngủ và ăn.",
               "hint": "~4 tiếng"
             },
             {
               "id": "c2",
               "front": "Vòng tròn 24 giờ",
-              "back": "Nhìn tổng ngày: ngủ, học, ăn, còn lại.",
+              "back": "Nhìn tổng ngày: ngủ, học, ăn, còn lại. Dùng khi em thấy mình bận mà không biết thời gian đi đâu.",
               "hint": "Giấy A4"
             },
             {
               "id": "c3",
               "front": "Khối thời gian",
-              "back": "Một khoảng giờ cố định cho một việc.",
+              "back": "Một khoảng giờ cố định cho một việc. Dùng khi em hay nhảy việc khi học.",
               "hint": "25 phút một việc"
             },
             {
               "id": "c4",
               "front": "Quá tải",
-              "back": "Hứa nhiều hơn giờ thật có.",
+              "back": "Hứa nhiều hơn giờ thật có. Dùng khi em hứa làm quá nhiều trong một ngày.",
               "hint": "Ngủ muộn"
             }
           ],
           "checks": [
             {
               "id": "q1",
-              "prompt": "Vy có bốn tiếng tự do mà muốn mọi sở thích — vì sao không đủ?",
+              "prompt": "Vy có bốn tiếng tự do mà muốn mọi sở thích  —  vì sao không đủ?",
               "choices": [
                 "Em lười",
                 "Thời gian có hạn phải chọn",
@@ -84,7 +84,7 @@
               ],
               "answer": 1,
               "feedbackCorrect": "Mỗi ngày chỉ có một lượng giờ nhất định.",
-              "feedbackWrong": "Không phải thái độ — là giới hạn thật.",
+              "feedbackWrong": "Không phải thái độ  —  là giới hạn thật.",
               "kind": "recognize"
             },
             {
@@ -98,12 +98,12 @@
               ],
               "answer": 1,
               "feedbackCorrect": "Ít nhảy việc hơn trong khoảng giờ đó.",
-              "feedbackWrong": "Một khối — một việc chính.",
+              "feedbackWrong": "Một khối  —  một việc chính.",
               "kind": "understand"
             },
             {
               "id": "q3",
-              "prompt": "Vy ngủ quá khuya vì ôm quá nhiều việc — sáng sau thường?",
+              "prompt": "Vy ngủ quá khuya vì ôm quá nhiều việc  —  sáng sau thường?",
               "choices": [
                 "Điểm mười tự nhiên",
                 "Mệt, học kém hơn",
@@ -111,13 +111,13 @@
                 "Không ảnh hưởng"
               ],
               "answer": 1,
-              "feedbackCorrect": "Mượn giờ ngủ — trả bằng năng lượng.",
+              "feedbackCorrect": "Mượn giờ ngủ  —  trả bằng năng lượng.",
               "feedbackWrong": "Không tạo thêm thời gian thật.",
               "kind": "apply"
             },
             {
               "id": "q4",
-              "prompt": "Chờ xe mười lăm phút — cách dùng tốt?",
+              "prompt": "Chờ xe mười lăm phút  —  cách dùng tốt?",
               "choices": [
                 "Lướt điện thoại đến khi xe đến",
                 "Ôn thẻ hoặc việc nhẹ có chủ đích",
@@ -133,14 +133,14 @@
         },
         "2": {
           "hook": "Vy tưởng cuối tuần có cả ngày rảnh — đến khi vẽ vòng tròn 24 giờ mới biết thời gian tự chọn ít hơn tưởng.",
-          "story": "Chủ nhật sáng trong, Vy trải giấy A4 và vẽ một vòng tròn chia làm 24 phần như đồng hồ thật. Vy tô màu xanh cho khoảng ngủ chín giờ, xanh lá cho học và làm bài tập khoảng tám giờ, vàng cho ăn uống đi lại. Phần còn lại chỉ khoảng bốn tiếng — Vy viết hỏng chấm: game, vẽ, đọc truyện, gọi bạn. Vy thì thầm: bốn tiếng không đủ làm hết mọi điều em thích trong một ngày. Mẹ ngồi cạnh nói thời gian giống tiền tiêu vặt: có hạn, muốn nhiều thứ thì phải chọn trước. Vy quyết định tối nay đọc truyện một tiếng, chơi game một tiếng, còn lại để linh hoạt hoặc giúp mẹ. Ở lớp kỹ năng sống, cô dạy học trong khối hai lăm phút chỉ một việc — Vy thử và thấy ít nhảy sang việc khác hơn. Chiều chờ xe buýt mười lăm phút, Vy ôn vài thẻ từ thay vì lướt điện thoại không mục tiêu. Một hôm Vy hứa làm sáu việc trong bốn tiếng vàng, đến khuya mới ngủ — sáng thứ hai mệt và quên bài. Từ đó Vy đặt báo chuẩn bị đi ngủ, coi giờ ngủ quan trọng như giờ vào lớp. Bạn online khoe thức đến hai giờ sáng — Vy nhắn nhẹ: ngày mai cậu còn thiểu năng lượng đấy.",
+          "story": "Chủ nhật sáng trong, Vy trải giấy A4 và vẽ một vòng tròn chia làm 24 phần như đồng hồ thật. Vy tô màu xanh cho khoảng ngủ chín giờ, xanh lá cho học và làm bài tập khoảng tám giờ, vàng cho ăn uống đi lại. Phần còn lại chỉ khoảng bốn tiếng — Vy viết hỏng chấm: game, vẽ, đọc truyện, gọi bạn.\n\nVy thì thầm: bốn tiếng không đủ làm hết mọi điều em thích trong một ngày. Mẹ ngồi cạnh nói thời gian giống tiền tiêu vặt: có hạn, muốn nhiều thứ thì phải chọn trước. Vy quyết định tối nay đọc truyện một tiếng, chơi game một tiếng, còn lại để linh hoạt hoặc giúp mẹ.\n\nỞ lớp kỹ năng sống, cô dạy học trong khối hai lăm phút chỉ một việc — Vy thử và thấy ít nhảy sang việc khác hơn. Chiều chờ xe buýt mười lăm phút, Vy ôn vài thẻ từ thay vì lướt điện thoại không mục tiêu. Một hôm Vy hứa làm sáu việc trong bốn tiếng vàng, đến khuya mới ngủ — sáng thứ hai mệt và quên bài.\n\nTừ đó Vy đặt báo chuẩn bị đi ngủ, coi giờ ngủ quan trọng như giờ vào lớp. Bạn online khoe thức đến hai giờ sáng — Vy nhắn nhẹ: ngày mai cậu còn thiểu năng lượng đấy.",
           "explain": [
-            "Mỗi ngày có hai mươi tư giờ cố định; thức quá khuya không tạo thêm giờ mà chỉ mượn của ngày mai.",
-            "Giờ vàng là phần thời gian còn lại sau ngủ, học, ăn và việc bắt buộc — đây là phần em tự quyết.",
-            "Không ai làm vô hạn việc trong thời gian hữu hạn; chọn hai hoặc ba việc chính giúp đỡ căng và tủi hối.",
+            "Trong chuyện của Vy, mỗi ngày có hai mươi tư giờ cố định; thức quá khuya không tạo thêm giờ mà chỉ mượn của ngày mai.",
+            "Em thử nhớ: Giờ vàng là phần thời gian còn lại sau ngủ, học, ăn và việc bắt buộc — đây là phần em tự quyết.",
+            "Không ai làm vô hạn việc trong thời gian có hạn; chọn hai hoặc ba việc chính giúp đỡ căng và buồn vì không làm được.",
             "Khối thời gian ngắn, một việc một lần, giúp não bớt nhảy lung tung giữa game và bài tập.",
             "Thời gian chờ (xe, xếp hàng) dùng nhẹ cho việc nhỏ thay vì lướt điện thoại ăn mất giờ vàng.",
-            "Bảo vệ giờ ngủ giống bảo vệ lịch học — mệt kéo dài làm mọi kế hoạch trong ngày sau đều trượt."
+            "Vì vậy, biết còn bao nhiêu giờ tự chọn giúp em chọn việc vừa sức."
           ],
           "examples": [
             "Chờ xe buýt mười lăm phút: ôn năm thẻ từ hoặc đọc nửa chương truyện ngắn.",
@@ -157,7 +157,7 @@
               "id": "p1",
               "prompt": "Thức khuya thêm giờ vào cuối tuần không ảnh hưởng thứ Hai.",
               "answer": false,
-              "feedbackCorrect": "Đúng — mượn giờ ngủ làm mệt ngày sau.",
+              "feedbackCorrect": "Đúng  —  mượn giờ ngủ làm mệt ngày sau.",
               "feedbackWrong": "Một ngày vẫn chỉ hai mươi tư giờ."
             },
             {
@@ -165,48 +165,48 @@
               "id": "p2",
               "prompt": "Giữ giờ ngủ giống giữ giờ vào lớp là một cách bảo vệ kế hoạch.",
               "answer": true,
-              "feedbackCorrect": "Đúng — ngủ đủ giúp ngày sau giữ khung.",
+              "feedbackCorrect": "Đúng  —  ngủ đủ giúp ngày sau giữ khung.",
               "feedbackWrong": "Mệt kéo dài làm mọi lịch trượt."
             }
           ],
-          "idea": "Biết rõ mình còn bao nhiêu giờ tự chọn là nền móng để không hứa với bản thân điều không thể.",
-          "tryToday": "Ước còn bao nhiêu giờ vàng tối nay — viết hai việc ưu tiên trước khi bật game hay video.",
+          "idea": "Biết còn bao nhiêu giờ tự chọn giúp em chọn việc vừa sức.",
+          "tryToday": "Ở bàn học (12 phút): vẽ vòng tròn và tô giờ bắt buộc; viết ba việc vàng. Xong khi em chọn đúng hai việc ưu tiên.",
           "cards": [
             {
               "id": "c1",
               "front": "Giờ vàng",
-              "back": "Thời gian tự chọn sau việc bắt buộc.",
+              "back": "Thời gian tự chọn sau việc bắt buộc. Dùng khi em tính giờ rảnh sau học, ngủ và ăn.",
               "hint": "~4 tiếng"
             },
             {
               "id": "c2",
               "front": "Vòng tròn 24 giờ",
-              "back": "Nhìn tổng ngày: ngủ, học, ăn, còn lại.",
+              "back": "Nhìn tổng ngày: ngủ, học, ăn, còn lại. Dùng khi em thấy mình bận mà không biết thời gian đi đâu.",
               "hint": "Giấy A4"
             },
             {
               "id": "c3",
               "front": "Khối thời gian",
-              "back": "Một khoảng giờ cố định cho một việc.",
+              "back": "Một khoảng giờ cố định cho một việc. Dùng khi em hay nhảy việc khi học.",
               "hint": "25 phút một việc"
             },
             {
               "id": "c4",
               "front": "Quá tải",
-              "back": "Hứa nhiều hơn giờ thật có.",
+              "back": "Hứa nhiều hơn giờ thật có. Dùng khi em hứa làm quá nhiều trong một ngày.",
               "hint": "Ngủ muộn"
             },
             {
               "id": "c5",
               "front": "Thời gian chờ",
-              "back": "Lúc chờ xe, xếp hàng — dùng việc nhẹ.",
+              "back": "Lúc chờ xe, xếp hàng — dùng việc nhẹ. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Ôn thẻ"
             }
           ],
           "checks": [
             {
               "id": "q1",
-              "prompt": "Vy có bốn tiếng tự do mà muốn mọi sở thích — vì sao không đủ?",
+              "prompt": "Vy có bốn tiếng tự do mà muốn mọi sở thích  —  vì sao không đủ?",
               "choices": [
                 "Em lười",
                 "Thời gian có hạn phải chọn",
@@ -215,7 +215,7 @@
               ],
               "answer": 1,
               "feedbackCorrect": "Mỗi ngày chỉ có một lượng giờ nhất định.",
-              "feedbackWrong": "Không phải thái độ — là giới hạn thật.",
+              "feedbackWrong": "Không phải thái độ  —  là giới hạn thật.",
               "kind": "recognize"
             },
             {
@@ -229,12 +229,12 @@
               ],
               "answer": 1,
               "feedbackCorrect": "Ít nhảy việc hơn trong khoảng giờ đó.",
-              "feedbackWrong": "Một khối — một việc chính.",
+              "feedbackWrong": "Một khối  —  một việc chính.",
               "kind": "understand"
             },
             {
               "id": "q3",
-              "prompt": "Vy ngủ quá khuya vì ôm quá nhiều việc — sáng sau thường?",
+              "prompt": "Vy ngủ quá khuya vì ôm quá nhiều việc  —  sáng sau thường?",
               "choices": [
                 "Điểm mười tự nhiên",
                 "Mệt, học kém hơn",
@@ -242,13 +242,13 @@
                 "Không ảnh hưởng"
               ],
               "answer": 1,
-              "feedbackCorrect": "Mượn giờ ngủ — trả bằng năng lượng.",
+              "feedbackCorrect": "Mượn giờ ngủ  —  trả bằng năng lượng.",
               "feedbackWrong": "Không tạo thêm thời gian thật.",
               "kind": "apply"
             },
             {
               "id": "q4",
-              "prompt": "Chờ xe mười lăm phút — cách dùng tốt?",
+              "prompt": "Chờ xe mười lăm phút  —  cách dùng tốt?",
               "choices": [
                 "Lướt điện thoại đến khi xe đến",
                 "Ôn thẻ hoặc việc nhẹ có chủ đích",
@@ -264,14 +264,15 @@
         },
         "3": {
           "hook": "Vy tưởng cuối tuần có cả ngày rảnh — đến khi vẽ vòng tròn 24 giờ mới biết thời gian tự chọn ít hơn tưởng.",
-          "story": "Chủ nhật sáng trong, Vy trải giấy A4 và vẽ một vòng tròn chia làm 24 phần như đồng hồ thật. Vy tô màu xanh cho khoảng ngủ chín giờ, xanh lá cho học và làm bài tập khoảng tám giờ, vàng cho ăn uống đi lại. Phần còn lại chỉ khoảng bốn tiếng — Vy viết hỏng chấm: game, vẽ, đọc truyện, gọi bạn. Vy thì thầm: bốn tiếng không đủ làm hết mọi điều em thích trong một ngày. Mẹ ngồi cạnh nói thời gian giống tiền tiêu vặt: có hạn, muốn nhiều thứ thì phải chọn trước. Vy quyết định tối nay đọc truyện một tiếng, chơi game một tiếng, còn lại để linh hoạt hoặc giúp mẹ. Ở lớp kỹ năng sống, cô dạy học trong khối hai lăm phút chỉ một việc — Vy thử và thấy ít nhảy sang việc khác hơn. Chiều chờ xe buýt mười lăm phút, Vy ôn vài thẻ từ thay vì lướt điện thoại không mục tiêu. Một hôm Vy hứa làm sáu việc trong bốn tiếng vàng, đến khuya mới ngủ — sáng thứ hai mệt và quên bài. Từ đó Vy đặt báo chuẩn bị đi ngủ, coi giờ ngủ quan trọng như giờ vào lớp. Bạn online khoe thức đến hai giờ sáng — Vy nhắn nhẹ: ngày mai cậu còn thiểu năng lượng đấy. Vy dán tờ 'giờ vàng hôm nay' lên bàn: biết mình có bao nhiêu là bước đầu để không tự hứa quá sức. Vy còn tô thêm một dải màu tím cho việc giúp việc nhà — thấy giờ vàng vừa đủ nếu không ôm hết. Cuối tuần sau Vy mời bạn cùng vẽ vòng tròn; hai bạn thừa ra khoảng thời gian khác nhau và học cách không so bì.",
+          "story": "Chủ nhật sáng trong, Vy trải giấy A4 và vẽ một vòng tròn chia làm 24 phần như đồng hồ thật. Vy tô màu xanh cho khoảng ngủ chín giờ, xanh lá cho học và làm bài tập khoảng tám giờ, vàng cho ăn uống đi lại. Phần còn lại chỉ khoảng bốn tiếng — Vy viết hỏng chấm: game, vẽ, đọc truyện, gọi bạn. Vy thì thầm: bốn tiếng không đủ làm hết mọi điều em thích trong một ngày.\n\nMẹ ngồi cạnh nói thời gian giống tiền tiêu vặt: có hạn, muốn nhiều thứ thì phải chọn trước. Vy quyết định tối nay đọc truyện một tiếng, chơi game một tiếng, còn lại để linh hoạt hoặc giúp mẹ. Ở lớp kỹ năng sống, cô dạy học trong khối hai lăm phút chỉ một việc — Vy thử và thấy ít nhảy sang việc khác hơn. Chiều chờ xe buýt mười lăm phút, Vy ôn vài thẻ từ thay vì lướt điện thoại không mục tiêu.\n\nMột hôm Vy hứa làm sáu việc trong bốn tiếng vàng, đến khuya mới ngủ — sáng thứ hai mệt và quên bài. Từ đó Vy đặt báo chuẩn bị đi ngủ, coi giờ ngủ quan trọng như giờ vào lớp. Bạn online khoe thức đến hai giờ sáng — Vy nhắn nhẹ: ngày mai cậu còn thiểu năng lượng đấy. Vy dán tờ 'giờ vàng hôm nay' lên bàn: biết mình có bao nhiêu là bước đầu để không tự hứa quá sức.\n\nVy còn tô thêm một dải màu tím cho việc giúp việc nhà — thấy giờ vàng vừa đủ nếu không ôm hết. Cuối tuần sau Vy mời bạn cùng vẽ vòng tròn; hai bạn thừa ra khoảng thời gian khác nhau và học cách không so bì.",
           "explain": [
-            "Mỗi ngày có hai mươi tư giờ cố định; thức quá khuya không tạo thêm giờ mà chỉ mượn của ngày mai.",
-            "Giờ vàng là phần thời gian còn lại sau ngủ, học, ăn và việc bắt buộc — đây là phần em tự quyết.",
-            "Không ai làm vô hạn việc trong thời gian hữu hạn; chọn hai hoặc ba việc chính giúp đỡ căng và tủi hối.",
+            "Trong chuyện của Vy, mỗi ngày có hai mươi tư giờ cố định; thức quá khuya không tạo thêm giờ mà chỉ mượn của ngày mai.",
+            "Em thử nhớ: Giờ vàng là phần thời gian còn lại sau ngủ, học, ăn và việc bắt buộc — đây là phần em tự quyết.",
+            "Không ai làm vô hạn việc trong thời gian có hạn; chọn hai hoặc ba việc chính giúp đỡ căng và buồn vì không làm được.",
             "Khối thời gian ngắn, một việc một lần, giúp não bớt nhảy lung tung giữa game và bài tập.",
             "Thời gian chờ (xe, xếp hàng) dùng nhẹ cho việc nhỏ thay vì lướt điện thoại ăn mất giờ vàng.",
-            "Bảo vệ giờ ngủ giống bảo vệ lịch học — mệt kéo dài làm mọi kế hoạch trong ngày sau đều trượt."
+            "Bảo vệ giờ ngủ giống bảo vệ lịch học — mệt kéo dài làm mọi kế hoạch trong ngày sau đều trượt.",
+            "Vì vậy, biết còn bao nhiêu giờ tự chọn giúp em chọn việc vừa sức."
           ],
           "examples": [
             "Chờ xe buýt mười lăm phút: ôn năm thẻ từ hoặc đọc nửa chương truyện ngắn.",
@@ -288,13 +289,13 @@
               "id": "p1",
               "prompt": "Thức khuya thêm giờ vào cuối tuần không ảnh hưởng thứ Hai.",
               "answer": false,
-              "feedbackCorrect": "Đúng — mượn giờ ngủ làm mệt ngày sau.",
+              "feedbackCorrect": "Đúng  —  mượn giờ ngủ làm mệt ngày sau.",
               "feedbackWrong": "Một ngày vẫn chỉ hai mươi tư giờ."
             },
             {
               "type": "scenario",
               "id": "p2",
-              "prompt": "Mọi việc cùng gọi là gấp — em chọn thế nào?",
+              "prompt": "Mọi việc cùng gọi là gấp  —  em chọn thế nào?",
               "choices": [
                 "Làm việc ai hối to nhất",
                 "Hỏi việc nào có hạn và hậu quả lớn nhất",
@@ -306,44 +307,44 @@
               "feedbackWrong": "Gấp giả dễ lấn việc chính."
             }
           ],
-          "idea": "Biết rõ mình còn bao nhiêu giờ tự chọn là nền móng để không hứa với bản thân điều không thể.",
-          "tryToday": "Ước còn bao nhiêu giờ vàng tối nay — viết hai việc ưu tiên trước khi bật game hay video.",
+          "idea": "Biết còn bao nhiêu giờ tự chọn giúp em chọn việc vừa sức.",
+          "tryToday": "Ở nhà (15 phút): vẽ vòng 24 giờ với bố mẹ; thử một khối 25 phút một việc. Xong khi em tick một việc học trong khối.",
           "cards": [
             {
               "id": "c4",
               "front": "Quá tải",
-              "back": "Hứa nhiều hơn giờ thật có.",
+              "back": "Hứa nhiều hơn giờ thật có. Dùng khi em hứa làm quá nhiều trong một ngày.",
               "hint": "Ngủ muộn"
             },
             {
               "id": "c5",
               "front": "Thời gian chờ",
-              "back": "Lúc chờ xe, xếp hàng — dùng việc nhẹ.",
+              "back": "Lúc chờ xe, xếp hàng — dùng việc nhẹ. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Ôn thẻ"
             },
             {
               "id": "c6",
               "front": "Giờ vàng",
-              "back": "Thời gian tự chọn sau việc bắt buộc.",
+              "back": "Thời gian tự chọn sau việc bắt buộc. Dùng khi em tính giờ rảnh sau học, ngủ và ăn.",
               "hint": "~4 tiếng"
             },
             {
               "id": "c7",
               "front": "Vòng tròn 24 giờ",
-              "back": "Nhìn tổng ngày: ngủ, học, ăn, còn lại.",
+              "back": "Nhìn tổng ngày: ngủ, học, ăn, còn lại. Dùng khi em thấy mình bận mà không biết thời gian đi đâu.",
               "hint": "Giấy A4"
             },
             {
               "id": "c8",
               "front": "Khối thời gian",
-              "back": "Một khoảng giờ cố định cho một việc.",
+              "back": "Một khoảng giờ cố định cho một việc. Dùng khi em hay nhảy việc khi học.",
               "hint": "25 phút một việc"
             }
           ],
           "checks": [
             {
               "id": "q1",
-              "prompt": "Vy có bốn tiếng tự do mà muốn mọi sở thích — vì sao không đủ?",
+              "prompt": "Vy có bốn tiếng tự do mà muốn mọi sở thích  —  vì sao không đủ?",
               "choices": [
                 "Em lười",
                 "Thời gian có hạn phải chọn",
@@ -352,7 +353,7 @@
               ],
               "answer": 1,
               "feedbackCorrect": "Mỗi ngày chỉ có một lượng giờ nhất định.",
-              "feedbackWrong": "Không phải thái độ — là giới hạn thật.",
+              "feedbackWrong": "Không phải thái độ  —  là giới hạn thật.",
               "kind": "recognize"
             },
             {
@@ -366,12 +367,12 @@
               ],
               "answer": 1,
               "feedbackCorrect": "Ít nhảy việc hơn trong khoảng giờ đó.",
-              "feedbackWrong": "Một khối — một việc chính.",
+              "feedbackWrong": "Một khối  —  một việc chính.",
               "kind": "understand"
             },
             {
               "id": "q3",
-              "prompt": "Vy ngủ quá khuya vì ôm quá nhiều việc — sáng sau thường?",
+              "prompt": "Vy ngủ quá khuya vì ôm quá nhiều việc  —  sáng sau thường?",
               "choices": [
                 "Điểm mười tự nhiên",
                 "Mệt, học kém hơn",
@@ -379,13 +380,13 @@
                 "Không ảnh hưởng"
               ],
               "answer": 1,
-              "feedbackCorrect": "Mượn giờ ngủ — trả bằng năng lượng.",
+              "feedbackCorrect": "Mượn giờ ngủ  —  trả bằng năng lượng.",
               "feedbackWrong": "Không tạo thêm thời gian thật.",
               "kind": "apply"
             },
             {
               "id": "q4",
-              "prompt": "Chờ xe mười lăm phút — cách dùng tốt?",
+              "prompt": "Chờ xe mười lăm phút  —  cách dùng tốt?",
               "choices": [
                 "Lướt điện thoại đến khi xe đến",
                 "Ôn thẻ hoặc việc nhẹ có chủ đích",
@@ -399,7 +400,7 @@
             },
             {
               "id": "q4",
-              "prompt": "Chờ xe mười lăm phút — cách dùng tốt?",
+              "prompt": "Chờ xe mười lăm phút  —  cách dùng tốt?",
               "choices": [
                 "Lướt điện thoại đến khi xe đến",
                 "Ôn thẻ hoặc việc nhẹ có chủ đích",
@@ -423,13 +424,13 @@
       "durationMin": 8,
       "byLevel": {
         "1": {
-          "hook": "Đức mở game ngay khi về nhà — đến chín giờ tối mới nhớ bài toán chưa làm và tim đập loạn.",
-          "story": "Chiều thứ tư, Đức để cặp xuống, cắm sạc điện thoại và vào game luôn mà không mở vở. Mẹ hỏi bài tập, Đức gật 'một lát nữa' — mãi đến khi nhà nhắc đi ngủ. Đức làm toán gấp ba mươi phút, viết vội, sai nhiều chỗ, đi ngủ căng và mơ điểm kém. Sáng hôm sau mẹ ngồi cùng: việc phải làm (có hạn, ảnh hưởng điểm hoặc sức khỏe) nên xong trước. Việc muốn làm như game, video là phần thưởng — vui hơn khi không còn lo bài dở. Đức thử chiều hôm đó: bốn mươi lăm phút học, mười lăm phút chơi — lần chơi thấy nhẹ đầu hơn. Hai cột trên giấy: cột 'phải làm' và cột 'muốn làm' — mỗi chiều tick hai việc phải trước khi muốn lớn.",
+          "hook": "Đức về nhà vào game liền. Tối mới nhớ bài toán — tim đập, làm vội, đi ngủ căng.",
+          "story": "Chiều thứ tư, Đức cắm sạc điện thoại và chơi game, chưa mở vở. Mẹ hỏi bài, Đức nói “một lát nữa”.\n\nĐến giờ đi ngủ, Đức làm toán gấp ba mươi phút. Viết vội, sai nhiều. Sáng sau mệt và lo điểm.\n\nMẹ giải: việc phải làm (có hạn) làm trước; game là phần thưởng sau. Chiều sau, Đức học trước, chơi sau — lần chơi nhẹ đầu hơn.",
           "explain": [
-            "Việc phải làm có hậu quả rõ nếu bỏ: điểm, mất uy tín với nhóm, hoặc sức khỏe (ngủ, vệ sinh).",
-            "Việc muốn làm mang lại niềm vui và có thể hoãn nếu việc phải chưa hoàn thành.",
+            "Trong chuyện của Đức, điểm, mất uy tín với nhóm, hoặc sức khỏe (ngủ, vệ sinh).",
+            "Em thử nhớ: Việc muốn làm mang lại niềm vui và có thể hoãn nếu việc phải chưa hoàn thành.",
             "Làm phải trước, muốn sau giúp giảm cảm giác tội lỗi và căng thẳng lúc chơi.",
-            "Khi mệt, rút gọn việc phải xuống mức tối thiểu thay vì chuyển hết sang muốn làm."
+            "Vì vậy, làm việc phải trước giúp lúc chơi không lo bài dở."
           ],
           "examples": [
             "Bài nộp lúc hai mươi hai giờ — hoàn thành phải làm trước hai mươi giờ để kiểm tra lại.",
@@ -460,38 +461,38 @@
               "feedbackWrong": "Chơi trước bài dễ căng và làm vội."
             }
           ],
-          "idea": "Phải làm trước không phải khổ — đó là cách tự thưởng cho phần muốn làm sau mà không lo.",
-          "tryToday": "Viết một việc phải và một việc muốn chiều nay — tick phải xong rồi mới mở trò chơi hoặc video.",
+          "idea": "Làm việc phải trước giúp lúc chơi không lo bài dở.",
+          "tryToday": "Ở bàn học (8 phút): viết một việc phải và một việc muốn chiều nay. Xong khi tick phải xong trước khi bật game.",
           "cards": [
             {
               "id": "c1",
               "front": "Việc phải làm",
-              "back": "Có hạn hoặc hậu quả nếu không làm.",
+              "back": "Có hạn hoặc hậu quả nếu không làm. Dùng khi em cần phân việc có hạn ra trước.",
               "hint": "Bài tập, trực nhật"
             },
             {
               "id": "c2",
               "front": "Việc muốn làm",
-              "back": "Vui, có thể hoãn sau phải làm.",
+              "back": "Vui, có thể hoãn sau phải làm. Dùng khi em muốn chơi mà vẫn còn bài dở.",
               "hint": "Game, phim"
             },
             {
               "id": "c3",
               "front": "Hạn chót",
-              "back": "Giờ hoặc ngày phải nộp xong.",
+              "back": "Giờ hoặc ngày phải nộp xong. Dùng khi có giờ nộp bài hoặc việc lớp bắt.",
               "hint": "22h nộp online"
             },
             {
               "id": "c4",
               "front": "Phần thưởng",
-              "back": "Muốn làm sau khi phải đã tick.",
+              "back": "Muốn làm sau khi phải đã tick. Dùng khi em đã xong việc phải và muốn vui an tâm.",
               "hint": "Chơi không lo"
             }
           ],
           "checks": [
             {
               "id": "q1",
-              "prompt": "Đức chơi trước khi làm bài — hậu quả hay gặp?",
+              "prompt": "Đức chơi trước khi làm bài  —  hậu quả hay gặp?",
               "choices": [
                 "Điểm mười dễ hơn",
                 "Làm vội, sai nhiều, căng",
@@ -519,7 +520,7 @@
             },
             {
               "id": "q3",
-              "prompt": "Đức mệt sau thể thao — nên xử lý phải làm thế nào?",
+              "prompt": "Đức mệt sau thể thao  —  nên xử lý phải làm thế nào?",
               "choices": [
                 "Bỏ hết phải làm",
                 "Rút gọn tối thiểu vẫn làm",
@@ -549,14 +550,14 @@
         },
         "2": {
           "hook": "Đức mở game ngay khi về nhà — đến chín giờ tối mới nhớ bài toán chưa làm và tim đập loạn.",
-          "story": "Chiều thứ tư, Đức để cặp xuống, cắm sạc điện thoại và vào game luôn mà không mở vở. Mẹ hỏi bài tập, Đức gật 'một lát nữa' — mãi đến khi nhà nhắc đi ngủ. Đức làm toán gấp ba mươi phút, viết vội, sai nhiều chỗ, đi ngủ căng và mơ điểm kém. Sáng hôm sau mẹ ngồi cùng: việc phải làm (có hạn, ảnh hưởng điểm hoặc sức khỏe) nên xong trước. Việc muốn làm như game, video là phần thưởng — vui hơn khi không còn lo bài dở. Đức thử chiều hôm đó: bốn mươi lăm phút học, mười lăm phút chơi — lần chơi thấy nhẹ đầu hơn. Hai cột trên giấy: cột 'phải làm' và cột 'muốn làm' — mỗi chiều tick hai việc phải trước khi muốn lớn. Phải làm hôm nay: nộp bài online, tắm, đánh răng; muốn: game, chat nhóm, xem phim ngắn. Một ngày mệt sau trận thể thao, Đức rút gọn phải làm còn bài tối thiểu thay vì bỏ hết sang chơi. Thứ sáu Đức trực nhật lớp — hiểu đó là cam kết với cả lớp, không chen game lúc quét lớp. Cuối tuần muốn làm nhiều hơn vì phải làm trong tuần đã tick gần hết.",
+          "story": "Chiều thứ tư, Đức để cặp xuống, cắm sạc điện thoại và vào game luôn mà không mở vở. Mẹ hỏi bài tập, Đức gật 'một lát nữa' — mãi đến khi nhà nhắc đi ngủ. Đức làm toán gấp ba mươi phút, viết vội, sai nhiều chỗ, đi ngủ căng và mơ điểm kém.\n\nSáng hôm sau mẹ ngồi cùng: việc phải làm (có hạn, ảnh hưởng điểm hoặc sức khỏe) nên xong trước. Việc muốn làm như game, video là phần thưởng — vui hơn khi không còn lo bài dở. Đức thử chiều hôm đó: bốn mươi lăm phút học, mười lăm phút chơi — lần chơi thấy nhẹ đầu hơn.\n\nHai cột trên giấy: cột 'phải làm' và cột 'muốn làm' — mỗi chiều tick hai việc phải trước khi muốn lớn. Phải làm hôm nay: nộp bài online, tắm, đánh răng; muốn: game, chat nhóm, xem phim ngắn. Một ngày mệt sau trận thể thao, Đức rút gọn phải làm còn bài tối thiểu thay vì bỏ hết sang chơi.\n\nThứ sáu Đức trực nhật lớp — hiểu đó là cam kết với cả lớp, không chen game lúc quét lớp. Cuối tuần muốn làm nhiều hơn vì phải làm trong tuần đã tick gần hết.",
           "explain": [
-            "Việc phải làm có hậu quả rõ nếu bỏ: điểm, mất uy tín với nhóm, hoặc sức khỏe (ngủ, vệ sinh).",
-            "Việc muốn làm mang lại niềm vui và có thể hoãn nếu việc phải chưa hoàn thành.",
+            "Trong chuyện của Đức, điểm, mất uy tín với nhóm, hoặc sức khỏe (ngủ, vệ sinh).",
+            "Em thử nhớ: Việc muốn làm mang lại niềm vui và có thể hoãn nếu việc phải chưa hoàn thành.",
             "Làm phải trước, muốn sau giúp giảm cảm giác tội lỗi và căng thẳng lúc chơi.",
             "Khi mệt, rút gọn việc phải xuống mức tối thiểu thay vì chuyển hết sang muốn làm.",
             "Cam kết lớp, nhóm, gia đình thuộc phải làm — không đổi chỗ với game chỉ vì thích.",
-            "Hai cột trên giấy giúp mắt nhìn thấy thứ tự, không phải nhớ trong đầu khi đang cám dỗ."
+            "Vì vậy, làm việc phải trước giúp lúc chơi không lo bài dở."
           ],
           "examples": [
             "Bài nộp lúc hai mươi hai giờ — hoàn thành phải làm trước hai mươi giờ để kiểm tra lại.",
@@ -592,48 +593,48 @@
               "id": "p2",
               "prompt": "Giữ giờ ngủ giống giữ giờ vào lớp là một cách bảo vệ kế hoạch.",
               "answer": true,
-              "feedbackCorrect": "Đúng — ngủ đủ giúp ngày sau giữ khung.",
+              "feedbackCorrect": "Đúng  —  ngủ đủ giúp ngày sau giữ khung.",
               "feedbackWrong": "Mệt kéo dài làm mọi lịch trượt."
             }
           ],
-          "idea": "Phải làm trước không phải khổ — đó là cách tự thưởng cho phần muốn làm sau mà không lo.",
-          "tryToday": "Viết một việc phải và một việc muốn chiều nay — tick phải xong rồi mới mở trò chơi hoặc video.",
+          "idea": "Làm việc phải trước giúp lúc chơi không lo bài dở.",
+          "tryToday": "Ở nhà chiều (10 phút): kẻ hai cột phải/muốn, sắp thứ tự. Xong khi em làm xong việc phải đầu tiên.",
           "cards": [
             {
               "id": "c1",
               "front": "Việc phải làm",
-              "back": "Có hạn hoặc hậu quả nếu không làm.",
+              "back": "Có hạn hoặc hậu quả nếu không làm. Dùng khi em cần phân việc có hạn ra trước.",
               "hint": "Bài tập, trực nhật"
             },
             {
               "id": "c2",
               "front": "Việc muốn làm",
-              "back": "Vui, có thể hoãn sau phải làm.",
+              "back": "Vui, có thể hoãn sau phải làm. Dùng khi em muốn chơi mà vẫn còn bài dở.",
               "hint": "Game, phim"
             },
             {
               "id": "c3",
               "front": "Hạn chót",
-              "back": "Giờ hoặc ngày phải nộp xong.",
+              "back": "Giờ hoặc ngày phải nộp xong. Dùng khi có giờ nộp bài hoặc việc lớp bắt.",
               "hint": "22h nộp online"
             },
             {
               "id": "c4",
               "front": "Phần thưởng",
-              "back": "Muốn làm sau khi phải đã tick.",
+              "back": "Muốn làm sau khi phải đã tick. Dùng khi em đã xong việc phải và muốn vui an tâm.",
               "hint": "Chơi không lo"
             },
             {
               "id": "c5",
               "front": "Rút gọn khi mệt",
-              "back": "Phải làm tối thiểu, không bỏ sạch.",
+              "back": "Phải làm tối thiểu, không bỏ sạch. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Một phần bài"
             }
           ],
           "checks": [
             {
               "id": "q1",
-              "prompt": "Đức chơi trước khi làm bài — hậu quả hay gặp?",
+              "prompt": "Đức chơi trước khi làm bài  —  hậu quả hay gặp?",
               "choices": [
                 "Điểm mười dễ hơn",
                 "Làm vội, sai nhiều, căng",
@@ -661,7 +662,7 @@
             },
             {
               "id": "q3",
-              "prompt": "Đức mệt sau thể thao — nên xử lý phải làm thế nào?",
+              "prompt": "Đức mệt sau thể thao  —  nên xử lý phải làm thế nào?",
               "choices": [
                 "Bỏ hết phải làm",
                 "Rút gọn tối thiểu vẫn làm",
@@ -691,14 +692,15 @@
         },
         "3": {
           "hook": "Đức mở game ngay khi về nhà — đến chín giờ tối mới nhớ bài toán chưa làm và tim đập loạn.",
-          "story": "Chiều thứ tư, Đức để cặp xuống, cắm sạc điện thoại và vào game luôn mà không mở vở. Mẹ hỏi bài tập, Đức gật 'một lát nữa' — mãi đến khi nhà nhắc đi ngủ. Đức làm toán gấp ba mươi phút, viết vội, sai nhiều chỗ, đi ngủ căng và mơ điểm kém. Sáng hôm sau mẹ ngồi cùng: việc phải làm (có hạn, ảnh hưởng điểm hoặc sức khỏe) nên xong trước. Việc muốn làm như game, video là phần thưởng — vui hơn khi không còn lo bài dở. Đức thử chiều hôm đó: bốn mươi lăm phút học, mười lăm phút chơi — lần chơi thấy nhẹ đầu hơn. Hai cột trên giấy: cột 'phải làm' và cột 'muốn làm' — mỗi chiều tick hai việc phải trước khi muốn lớn. Phải làm hôm nay: nộp bài online, tắm, đánh răng; muốn: game, chat nhóm, xem phim ngắn. Một ngày mệt sau trận thể thao, Đức rút gọn phải làm còn bài tối thiểu thay vì bỏ hết sang chơi. Thứ sáu Đức trực nhật lớp — hiểu đó là cam kết với cả lớp, không chen game lúc quét lớp. Cuối tuần muốn làm nhiều hơn vì phải làm trong tuần đã tick gần hết. Đức dán dòng nhắc lên tường: phần thưởng ngon nhất là chơi khi việc phải đã xong. Đức thử viết mức tối thiểu khi mệt: một bài toán và tắm — vẫn tick phần phải làm. Cuối tuần Đức kể cho lớp: chơi sau bài giúp ngủ ngon hơn là học gấp lúc chín giờ.",
+          "story": "Chiều thứ tư, Đức để cặp xuống, cắm sạc điện thoại và vào game luôn mà không mở vở. Mẹ hỏi bài tập, Đức gật 'một lát nữa' — mãi đến khi nhà nhắc đi ngủ. Đức làm toán gấp ba mươi phút, viết vội, sai nhiều chỗ, đi ngủ căng và mơ điểm kém. Sáng hôm sau mẹ ngồi cùng: việc phải làm (có hạn, ảnh hưởng điểm hoặc sức khỏe) nên xong trước.\n\nViệc muốn làm như game, video là phần thưởng — vui hơn khi không còn lo bài dở. Đức thử chiều hôm đó: bốn mươi lăm phút học, mười lăm phút chơi — lần chơi thấy nhẹ đầu hơn. Hai cột trên giấy: cột 'phải làm' và cột 'muốn làm' — mỗi chiều tick hai việc phải trước khi muốn lớn. Phải làm hôm nay: nộp bài online, tắm, đánh răng; muốn: game, chat nhóm, xem phim ngắn.\n\nMột ngày mệt sau trận thể thao, Đức rút gọn phải làm còn bài tối thiểu thay vì bỏ hết sang chơi. Thứ sáu Đức trực nhật lớp — hiểu đó là cam kết với cả lớp, không chen game lúc quét lớp. Cuối tuần muốn làm nhiều hơn vì phải làm trong tuần đã tick gần hết. Đức dán dòng nhắc lên tường: phần thưởng ngon nhất là chơi khi việc phải đã xong.\n\nĐức thử viết mức tối thiểu khi mệt: một bài toán và tắm — vẫn tick phần phải làm. Cuối tuần Đức kể cho lớp: chơi sau bài giúp ngủ ngon hơn là học gấp lúc chín giờ.",
           "explain": [
-            "Việc phải làm có hậu quả rõ nếu bỏ: điểm, mất uy tín với nhóm, hoặc sức khỏe (ngủ, vệ sinh).",
-            "Việc muốn làm mang lại niềm vui và có thể hoãn nếu việc phải chưa hoàn thành.",
+            "Trong chuyện của Đức, điểm, mất uy tín với nhóm, hoặc sức khỏe (ngủ, vệ sinh).",
+            "Em thử nhớ: Việc muốn làm mang lại niềm vui và có thể hoãn nếu việc phải chưa hoàn thành.",
             "Làm phải trước, muốn sau giúp giảm cảm giác tội lỗi và căng thẳng lúc chơi.",
             "Khi mệt, rút gọn việc phải xuống mức tối thiểu thay vì chuyển hết sang muốn làm.",
             "Cam kết lớp, nhóm, gia đình thuộc phải làm — không đổi chỗ với game chỉ vì thích.",
-            "Hai cột trên giấy giúp mắt nhìn thấy thứ tự, không phải nhớ trong đầu khi đang cám dỗ."
+            "Hai cột trên giấy giúp mắt nhìn thấy thứ tự, không phải nhớ trong đầu khi đang cám dỗ.",
+            "Vì vậy, làm việc phải trước giúp lúc chơi không lo bài dở."
           ],
           "examples": [
             "Bài nộp lúc hai mươi hai giờ — hoàn thành phải làm trước hai mươi giờ để kiểm tra lại.",
@@ -732,7 +734,7 @@
             {
               "type": "scenario",
               "id": "p2",
-              "prompt": "Mọi việc cùng gọi là gấp — em chọn thế nào?",
+              "prompt": "Mọi việc cùng gọi là gấp  —  em chọn thế nào?",
               "choices": [
                 "Làm việc ai hối to nhất",
                 "Hỏi việc nào có hạn và hậu quả lớn nhất",
@@ -744,44 +746,44 @@
               "feedbackWrong": "Gấp giả dễ lấn việc chính."
             }
           ],
-          "idea": "Phải làm trước không phải khổ — đó là cách tự thưởng cho phần muốn làm sau mà không lo.",
-          "tryToday": "Viết một việc phải và một việc muốn chiều nay — tick phải xong rồi mới mở trò chơi hoặc video.",
+          "idea": "Làm việc phải trước giúp lúc chơi không lo bài dở.",
+          "tryToday": "Ở nhà (12 phút): lập list phải/muốn cả tuần chiều; thử một ngày phải trước. Xong khi em chơi không lo bài dở.",
           "cards": [
             {
               "id": "c4",
               "front": "Phần thưởng",
-              "back": "Muốn làm sau khi phải đã tick.",
+              "back": "Muốn làm sau khi phải đã tick. Dùng khi em đã xong việc phải và muốn vui an tâm.",
               "hint": "Chơi không lo"
             },
             {
               "id": "c5",
               "front": "Rút gọn khi mệt",
-              "back": "Phải làm tối thiểu, không bỏ sạch.",
+              "back": "Phải làm tối thiểu, không bỏ sạch. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Một phần bài"
             },
             {
               "id": "c6",
               "front": "Việc phải làm",
-              "back": "Có hạn hoặc hậu quả nếu không làm.",
+              "back": "Có hạn hoặc hậu quả nếu không làm. Dùng khi em cần phân việc có hạn ra trước.",
               "hint": "Bài tập, trực nhật"
             },
             {
               "id": "c7",
               "front": "Việc muốn làm",
-              "back": "Vui, có thể hoãn sau phải làm.",
+              "back": "Vui, có thể hoãn sau phải làm. Dùng khi em muốn chơi mà vẫn còn bài dở.",
               "hint": "Game, phim"
             },
             {
               "id": "c8",
               "front": "Hạn chót",
-              "back": "Giờ hoặc ngày phải nộp xong.",
+              "back": "Giờ hoặc ngày phải nộp xong. Dùng khi có giờ nộp bài hoặc việc lớp bắt.",
               "hint": "22h nộp online"
             }
           ],
           "checks": [
             {
               "id": "q1",
-              "prompt": "Đức chơi trước khi làm bài — hậu quả hay gặp?",
+              "prompt": "Đức chơi trước khi làm bài  —  hậu quả hay gặp?",
               "choices": [
                 "Điểm mười dễ hơn",
                 "Làm vội, sai nhiều, căng",
@@ -809,7 +811,7 @@
             },
             {
               "id": "q3",
-              "prompt": "Đức mệt sau thể thao — nên xử lý phải làm thế nào?",
+              "prompt": "Đức mệt sau thể thao  —  nên xử lý phải làm thế nào?",
               "choices": [
                 "Bỏ hết phải làm",
                 "Rút gọn tối thiểu vẫn làm",
@@ -861,13 +863,13 @@
       "durationMin": 8,
       "byLevel": {
         "1": {
-          "hook": "Lan hứa 'mười phút là xong bài' rồi xem phim cùng gia đình — bài kéo gần một tiếng và Lan lỡ mất đoạn đầu phim.",
-          "story": "Tối thứ bảy, Lan ngồi bàn học với đồng hồ đếm ngược mười phút trong đầu. Bài toán khó hơn tưởng — Lan tra tài liệu, gọi bạn hỏi, nhìn lại đồng hồ đã gần năm mươi lăm phút. Cả nhà đã bật phim ở phòng khách; Lan vào giữa chừng, vừa xem vừa nghĩ bài chưa chắc. Bố nói nhẹ: ước lượng sai không xấu hổ — xấu là không sửa cho lần sau. Bố gợi ý việc mới hoặc khó nên nhân một phẩy năm hoặc đôi lần thời gian ban đầu. Lan mở sổ nhỏ: mỗi việc ghi 'dự kiến' và 'thực tế' — một tuần thấy môn toán hay dài hơn dự. Lan bật đồng hồ khi ngồi học để biết mình tập trung được bao lâu trước khi cần đứng dậy.",
+          "hook": "Lan hứa “mười phút xong bài” — gần một tiếng sau gia đình mới xem được phim.",
+          "story": "Lan gấp bài tập để cả nhà xem phim tối. Lan nghĩ mười phút là đủ.\n\nBài toán khó hơn tưởng. Lan không dám nói, cứ làm. Phim đợi gần một tiếng.\n\nSau đó Lan học bật đồng hồ: ghi “nghĩ mất bao lâu” và “thật mất bao lâu”. Lần sau Lan nói: “Em cần khoảng ba mươi phút” — mẹ sắp phim sau đó.",
           "explain": [
-            "Ước lượng sai rất phổ biến với việc mới, bài khó, hoặc việc hay trì hoãn.",
-            "Thời gian đệm là vài phút thêm giữa hai việc hoặc trên đường đi — giảm trễ và vội vàng.",
+            "Trong chuyện của Lan, ước lượng sai rất phổ biến với việc mới, bài khó, hoặc việc hay trì hoãn.",
+            "Em thử nhớ: Thời gian đệm là vài phút thêm giữa hai việc hoặc trên đường đi — giảm trễ và vội vàng.",
             "Ghi dự kiến và thực tế mỗi tuần giúp sửa số cho lần sau — như hiệu chỉnh la bàn.",
-            "Đồng hồ khi học cho biết khả năng tập trung thật, không phải lý tưởng trong đầu."
+            "Vì vậy, ước giờ thật và ghi lại giúp hẹn đúng với gia đình và bạn."
           ],
           "examples": [
             "Đi học thêm: thêm mười đến mười lăm phút đệm cho đường và tìm chỗ gửi xe.",
@@ -881,7 +883,7 @@
             {
               "type": "scenario",
               "id": "p1",
-              "prompt": "Bạn hỏi 'mười phút là xong mà' — em vừa thấy bài khó hơn. Em?",
+              "prompt": "Bạn hỏi 'mười phút là xong mà'  —  em vừa thấy bài khó hơn. Em?",
               "choices": [
                 "Hứa lại mười phút cho chắc",
                 "Nói cần thêm thời gian và ghi lại thực tế",
@@ -893,38 +895,38 @@
               "feedbackWrong": "Ước ảo làm hỏng lịch chung."
             }
           ],
-          "idea": "Ước lượng là kỹ năng luyện được: sai thì ghi lại và sửa số, không tự trách vô ích.",
-          "tryToday": "Chọn một việc — ghi phút dự đoán, bật đồng hồ, ghi phút thực tế; chênh bao nhiêu?",
+          "idea": "Ước giờ thật và ghi lại giúp hẹn đúng với gia đình và bạn.",
+          "tryToday": "Ở bàn học (10 phút): chọn một bài, đoán phút cần, làm rồi ghi phút thật. Xong khi có hai số trên giấy.",
           "cards": [
             {
               "id": "c1",
               "front": "Ước lượng",
-              "back": "Đoán trước việc mất bao lâu.",
+              "back": "Đoán trước việc mất bao lâu. Dùng khi em hẹn giờ với mẹ, bạn hoặc nhóm.",
               "hint": "10' → 55'"
             },
             {
               "id": "c2",
               "front": "Thời gian đệm",
-              "back": "Phút thêm cho đường, chuyển việc.",
+              "back": "Phút thêm cho đường, chuyển việc. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "+10' đi hẹn"
             },
             {
               "id": "c3",
               "front": "Sổ dự và thực",
-              "back": "Ghi hai cột để học từ sai số.",
+              "back": "Ghi hai cột để học từ sai số. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Mỗi tuần xem lại"
             },
             {
               "id": "c4",
               "front": "Nhân thời gian việc mới",
-              "back": "Lần đầu ước cao hơn 1,5–2 lần.",
+              "back": "Lần đầu ước cao hơn 1,5–2 lần. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Bài khó"
             }
           ],
           "checks": [
             {
               "id": "q1",
-              "prompt": "Lan dự hai mươi phút mà mất năm mươi lăm — bài học chính?",
+              "prompt": "Lan dự hai mươi phút mà mất năm mươi lăm  —  bài học chính?",
               "choices": [
                 "Bỏ không ước nữa",
                 "Ước thấp, cần ghi log và sửa",
@@ -938,7 +940,7 @@
             },
             {
               "id": "q2",
-              "prompt": "Việc học mới, khó — lần đầu nên ước?",
+              "prompt": "Việc học mới, khó  —  lần đầu nên ước?",
               "choices": [
                 "Ít hơn lần trước",
                 "Cao hơn (nhân khoảng 1,5–2)",
@@ -952,7 +954,7 @@
             },
             {
               "id": "q3",
-              "prompt": "Hẹn bạn ra ngoài — thời gian đệm giúp gì?",
+              "prompt": "Hẹn bạn ra ngoài  —  thời gian đệm giúp gì?",
               "choices": [
                 "Làm muộn cố ý",
                 "Giảm trễ vì đường hoặc tìm đồ",
@@ -961,7 +963,7 @@
               ],
               "answer": 1,
               "feedbackCorrect": "Đường và chuẩn bị hay biến đổi.",
-              "feedbackWrong": "Thiếu đệm — trễ lặp lại.",
+              "feedbackWrong": "Thiếu đệm  —  trễ lặp lại.",
               "kind": "apply"
             },
             {
@@ -982,14 +984,14 @@
         },
         "2": {
           "hook": "Lan hứa 'mười phút là xong bài' rồi xem phim cùng gia đình — bài kéo gần một tiếng và Lan lỡ mất đoạn đầu phim.",
-          "story": "Tối thứ bảy, Lan ngồi bàn học với đồng hồ đếm ngược mười phút trong đầu. Bài toán khó hơn tưởng — Lan tra tài liệu, gọi bạn hỏi, nhìn lại đồng hồ đã gần năm mươi lăm phút. Cả nhà đã bật phim ở phòng khách; Lan vào giữa chừng, vừa xem vừa nghĩ bài chưa chắc. Bố nói nhẹ: ước lượng sai không xấu hổ — xấu là không sửa cho lần sau. Bố gợi ý việc mới hoặc khó nên nhân một phẩy năm hoặc đôi lần thời gian ban đầu. Lan mở sổ nhỏ: mỗi việc ghi 'dự kiến' và 'thực tế' — một tuần thấy môn toán hay dài hơn dự. Lan bật đồng hồ khi ngồi học để biết mình tập trung được bao lâu trước khi cần đứng dậy. Khi hẹn bạn ra công viên, Lan thêm mười phút đệm cho đường và tìm xe đạp. Một lần đến muộn vì tắc đường mà không tính trước — Lan học thêm 'thời gian đệm' vào mọi hẹn. Lan chia bài lớn: ước mỗi phần mười lăm phút thay vì 'làm một lúc' rồi bỏ giữa chừng. Cô giáo khen Lan nộp đúng giờ hơn vì không còn hứa ảo 'xong trong năm phút'.",
+          "story": "Tối thứ bảy, Lan ngồi bàn học với đồng hồ đếm ngược mười phút trong đầu. Bài toán khó hơn tưởng — Lan tra tài liệu, gọi bạn hỏi, nhìn lại đồng hồ đã gần năm mươi lăm phút. Cả nhà đã bật phim ở phòng khách; Lan vào giữa chừng, vừa xem vừa nghĩ bài chưa chắc.\n\nBố nói nhẹ: ước lượng sai không xấu hổ — xấu là không sửa cho lần sau. Bố gợi ý việc mới hoặc khó nên nhân một phẩy năm hoặc đôi lần thời gian ban đầu. Lan mở sổ nhỏ: mỗi việc ghi 'dự kiến' và 'thực tế' — một tuần thấy môn toán hay dài hơn dự.\n\nLan bật đồng hồ khi ngồi học để biết mình tập trung được bao lâu trước khi cần đứng dậy. Khi hẹn bạn ra công viên, Lan thêm mười phút đệm cho đường và tìm xe đạp. Một lần đến muộn vì tắc đường mà không tính trước — Lan học thêm 'thời gian đệm' vào mọi hẹn.\n\nLan chia bài lớn: ước mỗi phần mười lăm phút thay vì 'làm một lúc' rồi bỏ giữa chừng. Cô giáo khen Lan nộp đúng giờ hơn vì không còn hứa ảo 'xong trong năm phút'.",
           "explain": [
-            "Ước lượng sai rất phổ biến với việc mới, bài khó, hoặc việc hay trì hoãn.",
-            "Thời gian đệm là vài phút thêm giữa hai việc hoặc trên đường đi — giảm trễ và vội vàng.",
+            "Trong chuyện của Lan, ước lượng sai rất phổ biến với việc mới, bài khó, hoặc việc hay trì hoãn.",
+            "Em thử nhớ: Thời gian đệm là vài phút thêm giữa hai việc hoặc trên đường đi — giảm trễ và vội vàng.",
             "Ghi dự kiến và thực tế mỗi tuần giúp sửa số cho lần sau — như hiệu chỉnh la bàn.",
             "Đồng hồ khi học cho biết khả năng tập trung thật, không phải lý tưởng trong đầu.",
             "Chia nhỏ việc lớn và ước từng phần dễ hơn ước cả khối một lần.",
-            "Lạc quan 'nhanh lắm' khi chưa bắt đầu là nguyên nhân hay làm hỏng hẹn với người khác."
+            "Vì vậy, ước giờ thật và ghi lại giúp hẹn đúng với gia đình và bạn."
           ],
           "examples": [
             "Đi học thêm: thêm mười đến mười lăm phút đệm cho đường và tìm chỗ gửi xe.",
@@ -1004,7 +1006,7 @@
             {
               "type": "scenario",
               "id": "p1",
-              "prompt": "Bạn hỏi 'mười phút là xong mà' — em vừa thấy bài khó hơn. Em?",
+              "prompt": "Bạn hỏi 'mười phút là xong mà'  —  em vừa thấy bài khó hơn. Em?",
               "choices": [
                 "Hứa lại mười phút cho chắc",
                 "Nói cần thêm thời gian và ghi lại thực tế",
@@ -1020,48 +1022,48 @@
               "id": "p2",
               "prompt": "Giữ giờ ngủ giống giữ giờ vào lớp là một cách bảo vệ kế hoạch.",
               "answer": true,
-              "feedbackCorrect": "Đúng — ngủ đủ giúp ngày sau giữ khung.",
+              "feedbackCorrect": "Đúng  —  ngủ đủ giúp ngày sau giữ khung.",
               "feedbackWrong": "Mệt kéo dài làm mọi lịch trượt."
             }
           ],
-          "idea": "Ước lượng là kỹ năng luyện được: sai thì ghi lại và sửa số, không tự trách vô ích.",
-          "tryToday": "Chọn một việc — ghi phút dự đoán, bật đồng hồ, ghi phút thực tế; chênh bao nhiêu?",
+          "idea": "Ước giờ thật và ghi lại giúp hẹn đúng với gia đình và bạn.",
+          "tryToday": "Ở nhà (12 phút): ước và ghi thật cho hai việc học. Xong khi em nói được “lần sau cần thêm khoảng … phút”.",
           "cards": [
             {
               "id": "c1",
               "front": "Ước lượng",
-              "back": "Đoán trước việc mất bao lâu.",
+              "back": "Đoán trước việc mất bao lâu. Dùng khi em hẹn giờ với mẹ, bạn hoặc nhóm.",
               "hint": "10' → 55'"
             },
             {
               "id": "c2",
               "front": "Thời gian đệm",
-              "back": "Phút thêm cho đường, chuyển việc.",
+              "back": "Phút thêm cho đường, chuyển việc. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "+10' đi hẹn"
             },
             {
               "id": "c3",
               "front": "Sổ dự và thực",
-              "back": "Ghi hai cột để học từ sai số.",
+              "back": "Ghi hai cột để học từ sai số. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Mỗi tuần xem lại"
             },
             {
               "id": "c4",
               "front": "Nhân thời gian việc mới",
-              "back": "Lần đầu ước cao hơn 1,5–2 lần.",
+              "back": "Lần đầu ước cao hơn 1,5–2 lần. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Bài khó"
             },
             {
               "id": "c5",
               "front": "Đồng hồ học",
-              "back": "Đo tập trung thật, không đoán.",
+              "back": "Đo tập trung thật, không đoán. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Bật khi ngồi bàn"
             }
           ],
           "checks": [
             {
               "id": "q1",
-              "prompt": "Lan dự hai mươi phút mà mất năm mươi lăm — bài học chính?",
+              "prompt": "Lan dự hai mươi phút mà mất năm mươi lăm  —  bài học chính?",
               "choices": [
                 "Bỏ không ước nữa",
                 "Ước thấp, cần ghi log và sửa",
@@ -1075,7 +1077,7 @@
             },
             {
               "id": "q2",
-              "prompt": "Việc học mới, khó — lần đầu nên ước?",
+              "prompt": "Việc học mới, khó  —  lần đầu nên ước?",
               "choices": [
                 "Ít hơn lần trước",
                 "Cao hơn (nhân khoảng 1,5–2)",
@@ -1089,7 +1091,7 @@
             },
             {
               "id": "q3",
-              "prompt": "Hẹn bạn ra ngoài — thời gian đệm giúp gì?",
+              "prompt": "Hẹn bạn ra ngoài  —  thời gian đệm giúp gì?",
               "choices": [
                 "Làm muộn cố ý",
                 "Giảm trễ vì đường hoặc tìm đồ",
@@ -1098,7 +1100,7 @@
               ],
               "answer": 1,
               "feedbackCorrect": "Đường và chuẩn bị hay biến đổi.",
-              "feedbackWrong": "Thiếu đệm — trễ lặp lại.",
+              "feedbackWrong": "Thiếu đệm  —  trễ lặp lại.",
               "kind": "apply"
             },
             {
@@ -1119,14 +1121,15 @@
         },
         "3": {
           "hook": "Lan hứa 'mười phút là xong bài' rồi xem phim cùng gia đình — bài kéo gần một tiếng và Lan lỡ mất đoạn đầu phim.",
-          "story": "Tối thứ bảy, Lan ngồi bàn học với đồng hồ đếm ngược mười phút trong đầu. Bài toán khó hơn tưởng — Lan tra tài liệu, gọi bạn hỏi, nhìn lại đồng hồ đã gần năm mươi lăm phút. Cả nhà đã bật phim ở phòng khách; Lan vào giữa chừng, vừa xem vừa nghĩ bài chưa chắc. Bố nói nhẹ: ước lượng sai không xấu hổ — xấu là không sửa cho lần sau. Bố gợi ý việc mới hoặc khó nên nhân một phẩy năm hoặc đôi lần thời gian ban đầu. Lan mở sổ nhỏ: mỗi việc ghi 'dự kiến' và 'thực tế' — một tuần thấy môn toán hay dài hơn dự. Lan bật đồng hồ khi ngồi học để biết mình tập trung được bao lâu trước khi cần đứng dậy. Khi hẹn bạn ra công viên, Lan thêm mười phút đệm cho đường và tìm xe đạp. Một lần đến muộn vì tắc đường mà không tính trước — Lan học thêm 'thời gian đệm' vào mọi hẹn. Lan chia bài lớn: ước mỗi phần mười lăm phút thay vì 'làm một lúc' rồi bỏ giữa chừng. Cô giáo khen Lan nộp đúng giờ hơn vì không còn hứa ảo 'xong trong năm phút'. Cuốn sổ ghi chú: 'Toán thường thêm mười phút so với dự' — Lan đọc trước mỗi lần lên kế hoạch. Lan dán băng dính nhắc 'toán + mười phút' lên đồng hồ để mắt nhìn thấy. Một lần Lan đến đúng giờ nhờ đệm — bạn khen vì không phải chờ trong nắng nóng.",
+          "story": "Tối thứ bảy, Lan ngồi bàn học với đồng hồ đếm ngược mười phút trong đầu. Bài toán khó hơn tưởng — Lan tra tài liệu, gọi bạn hỏi, nhìn lại đồng hồ đã gần năm mươi lăm phút. Cả nhà đã bật phim ở phòng khách; Lan vào giữa chừng, vừa xem vừa nghĩ bài chưa chắc. Bố nói nhẹ: ước lượng sai không xấu hổ — xấu là không sửa cho lần sau.\n\nBố gợi ý việc mới hoặc khó nên nhân một phẩy năm hoặc đôi lần thời gian ban đầu. Lan mở sổ nhỏ: mỗi việc ghi 'dự kiến' và 'thực tế' — một tuần thấy môn toán hay dài hơn dự. Lan bật đồng hồ khi ngồi học để biết mình tập trung được bao lâu trước khi cần đứng dậy. Khi hẹn bạn ra công viên, Lan thêm mười phút đệm cho đường và tìm xe đạp.\n\nMột lần đến muộn vì tắc đường mà không tính trước — Lan học thêm 'thời gian đệm' vào mọi hẹn. Lan chia bài lớn: ước mỗi phần mười lăm phút thay vì 'làm một lúc' rồi bỏ giữa chừng. Cô giáo khen Lan nộp đúng giờ hơn vì không còn hứa ảo 'xong trong năm phút'. Cuốn sổ ghi chú: 'Toán thường thêm mười phút so với dự' — Lan đọc trước mỗi lần lên kế hoạch.\n\nLan dán băng dính nhắc 'toán + mười phút' lên đồng hồ để mắt nhìn thấy. Một lần Lan đến đúng giờ nhờ đệm — bạn khen vì không phải chờ trong nắng nóng.",
           "explain": [
-            "Ước lượng sai rất phổ biến với việc mới, bài khó, hoặc việc hay trì hoãn.",
-            "Thời gian đệm là vài phút thêm giữa hai việc hoặc trên đường đi — giảm trễ và vội vàng.",
+            "Trong chuyện của Lan, ước lượng sai rất phổ biến với việc mới, bài khó, hoặc việc hay trì hoãn.",
+            "Em thử nhớ: Thời gian đệm là vài phút thêm giữa hai việc hoặc trên đường đi — giảm trễ và vội vàng.",
             "Ghi dự kiến và thực tế mỗi tuần giúp sửa số cho lần sau — như hiệu chỉnh la bàn.",
             "Đồng hồ khi học cho biết khả năng tập trung thật, không phải lý tưởng trong đầu.",
             "Chia nhỏ việc lớn và ước từng phần dễ hơn ước cả khối một lần.",
-            "Lạc quan 'nhanh lắm' khi chưa bắt đầu là nguyên nhân hay làm hỏng hẹn với người khác."
+            "Lạc quan 'nhanh lắm' khi chưa bắt đầu là nguyên nhân hay làm hỏng hẹn với người khác.",
+            "Vì vậy, ước giờ thật và ghi lại giúp hẹn đúng với gia đình và bạn."
           ],
           "examples": [
             "Đi học thêm: thêm mười đến mười lăm phút đệm cho đường và tìm chỗ gửi xe.",
@@ -1141,7 +1144,7 @@
             {
               "type": "scenario",
               "id": "p1",
-              "prompt": "Bạn hỏi 'mười phút là xong mà' — em vừa thấy bài khó hơn. Em?",
+              "prompt": "Bạn hỏi 'mười phút là xong mà'  —  em vừa thấy bài khó hơn. Em?",
               "choices": [
                 "Hứa lại mười phút cho chắc",
                 "Nói cần thêm thời gian và ghi lại thực tế",
@@ -1155,7 +1158,7 @@
             {
               "type": "scenario",
               "id": "p2",
-              "prompt": "Mọi việc cùng gọi là gấp — em chọn thế nào?",
+              "prompt": "Mọi việc cùng gọi là gấp  —  em chọn thế nào?",
               "choices": [
                 "Làm việc ai hối to nhất",
                 "Hỏi việc nào có hạn và hậu quả lớn nhất",
@@ -1167,44 +1170,44 @@
               "feedbackWrong": "Gấp giả dễ lấn việc chính."
             }
           ],
-          "idea": "Ước lượng là kỹ năng luyện được: sai thì ghi lại và sửa số, không tự trách vô ích.",
-          "tryToday": "Chọn một việc — ghi phút dự đoán, bật đồng hồ, ghi phút thực tế; chênh bao nhiêu?",
+          "idea": "Ước giờ thật và ghi lại giúp hẹn đúng với gia đình và bạn.",
+          "tryToday": "Ở lớp hoặc nhà (15 phút): lập bảng ba cột ước–thật–chênh. Xong khi em sửa giờ hẹn với bạn hoặc mẹ.",
           "cards": [
             {
               "id": "c4",
               "front": "Nhân thời gian việc mới",
-              "back": "Lần đầu ước cao hơn 1,5–2 lần.",
+              "back": "Lần đầu ước cao hơn 1,5–2 lần. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Bài khó"
             },
             {
               "id": "c5",
               "front": "Đồng hồ học",
-              "back": "Đo tập trung thật, không đoán.",
+              "back": "Đo tập trung thật, không đoán. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Bật khi ngồi bàn"
             },
             {
               "id": "c6",
               "front": "Ước lượng",
-              "back": "Đoán trước việc mất bao lâu.",
+              "back": "Đoán trước việc mất bao lâu. Dùng khi em hẹn giờ với mẹ, bạn hoặc nhóm.",
               "hint": "10' → 55'"
             },
             {
               "id": "c7",
               "front": "Thời gian đệm",
-              "back": "Phút thêm cho đường, chuyển việc.",
+              "back": "Phút thêm cho đường, chuyển việc. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "+10' đi hẹn"
             },
             {
               "id": "c8",
               "front": "Sổ dự và thực",
-              "back": "Ghi hai cột để học từ sai số.",
+              "back": "Ghi hai cột để học từ sai số. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Mỗi tuần xem lại"
             }
           ],
           "checks": [
             {
               "id": "q1",
-              "prompt": "Lan dự hai mươi phút mà mất năm mươi lăm — bài học chính?",
+              "prompt": "Lan dự hai mươi phút mà mất năm mươi lăm  —  bài học chính?",
               "choices": [
                 "Bỏ không ước nữa",
                 "Ước thấp, cần ghi log và sửa",
@@ -1218,7 +1221,7 @@
             },
             {
               "id": "q2",
-              "prompt": "Việc học mới, khó — lần đầu nên ước?",
+              "prompt": "Việc học mới, khó  —  lần đầu nên ước?",
               "choices": [
                 "Ít hơn lần trước",
                 "Cao hơn (nhân khoảng 1,5–2)",
@@ -1232,7 +1235,7 @@
             },
             {
               "id": "q3",
-              "prompt": "Hẹn bạn ra ngoài — thời gian đệm giúp gì?",
+              "prompt": "Hẹn bạn ra ngoài  —  thời gian đệm giúp gì?",
               "choices": [
                 "Làm muộn cố ý",
                 "Giảm trễ vì đường hoặc tìm đồ",
@@ -1241,7 +1244,7 @@
               ],
               "answer": 1,
               "feedbackCorrect": "Đường và chuẩn bị hay biến đổi.",
-              "feedbackWrong": "Thiếu đệm — trễ lặp lại.",
+              "feedbackWrong": "Thiếu đệm  —  trễ lặp lại.",
               "kind": "apply"
             },
             {
@@ -1284,13 +1287,13 @@
       "durationMin": 8,
       "byLevel": {
         "1": {
-          "hook": "Minh nghe 'dự án khoa học ba tuần' và tưởng phải nuốt hết một lúc — thầy bảo cắt nhỏ thì thở được.",
-          "story": "Đầu học kỳ, nhóm Minh nhận đề tài thí nghiệm cây mầm — ba tuần nghe như một ngọn núi. Minh nhìn đề dài, muốn trì hoãn vì không biết bắt đầu từ đâu trong một đêm. Thầy vẽ bảng: tuần một tìm hiểu, tuần hai thí nghiệm, tuần ba poster và thuyết trình. Mỗi ngày chỉ một mục tiêu nhỏ: đọc hai trang, ghi ba ý, hoặc đo một lần thay vì 'làm hết dự án'. Nhóm dán bảng việc ba cột: chưa làm, đang làm, đã xong — thấy ô 'đã xong' tăng dần mỗi ngày. Bạn Hùng ôm làm poster một mình — kẹt, cãi nhau; chia lại: bốn phần, mỗi người một phần rõ. Minh thử quy tắc 'chỉ mười lăm phút bắt đầu' — mở vở dễ hơn nhiều so với hứa cả buổi.",
+          "hook": "Minh nghe “dự án ba tuần” và hoảng. Chia nhỏ từng tuần thì em thở được.",
+          "story": "Thầy giao dự án khoa học ba tuần. Minh tưởng phải làm hết một lúc.\n\nCô hướng dẫn: tuần một chọn đề, tuần hai làm thí nghiệm, tuần ba trình bày. Minh viết từng bước trên giấy.\n\nMỗi ngày Minh làm một mảnh nhỏ — dán nhãn “hôm nay: đọc tài liệu 20 phút”. Cuối tuần một Minh đã có đề, không còn trống trải.",
           "explain": [
-            "Cắt việc lớn nghĩa là chia thành bước nhỏ, mỗi bước làm được trong một ngày hoặc một buổi.",
-            "Mốc theo tuần hoặc ngày giúp nhìn tiến độ, không chỉ nhìn đích xa.",
+            "Trong chuyện của Minh, cắt việc lớn nghĩa là chia thành bước nhỏ, mỗi bước làm được trong một ngày hoặc một buổi.",
+            "Em thử nhớ: Mốc theo tuần hoặc ngày giúp nhìn tiến độ, không chỉ nhìn đích xa.",
             "Bắt đầu bằng mười hoặc mười lăm phút hạ rào cản — trì hoãn thường vì bước đầu quá to.",
-            "Bảng việc ba cột (chưa làm / đang / xong) giúp nhóm thấy ai làm gì, không đoán."
+            "Vì vậy, chia việc lớn thành bước nhỏ giúp em làm từng ngày, không đứng im."
           ],
           "examples": [
             "Ôn thi: mỗi ngày một chương hoặc mười câu, không 'ôn cả môn' một đêm.",
@@ -1306,35 +1309,35 @@
               "id": "p1",
               "prompt": "Chỉ vẽ kế hoạch đẹp mà không làm bước nhỏ hôm nay vẫn tiến.",
               "answer": false,
-              "feedbackCorrect": "Đúng — cắt nhỏ để hành động từng ngày.",
+              "feedbackCorrect": "Đúng  —  cắt nhỏ để hành động từng ngày.",
               "feedbackWrong": "Bước nhỏ hôm nay mới kéo dự án."
             }
           ],
-          "idea": "Việc lớn không nuốt một miếng — nó là chuỗi việc nhỏ, mỗi việc có chỗ trên lịch.",
-          "tryToday": "Lấy một việc đang trì hoãn — cắt thành ba bước nhỏ; làm xong bước một trong mười lăm phút.",
+          "idea": "Chia việc lớn thành bước nhỏ giúp em làm từng ngày, không đứng im.",
+          "tryToday": "Ở bàn học (10 phút): chọn việc lớn trong tuần, cắt thành ba bước nhỏ hôm nay. Xong khi bước một đã tick.",
           "cards": [
             {
               "id": "c1",
               "front": "Mảnh việc nhỏ",
-              "back": "Một bước làm được trong ngày.",
+              "back": "Một bước làm được trong ngày. Dùng khi em chia một bài dài hôm nay.",
               "hint": "2 trang tài liệu"
             },
             {
               "id": "c2",
               "front": "Mốc tuần",
-              "back": "Đích trung gian: tuần 1, 2, 3.",
+              "back": "Đích trung gian: tuần 1, 2, 3. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Thí nghiệm tuần 2"
             },
             {
               "id": "c3",
               "front": "Bảng ba cột",
-              "back": "Chưa làm / đang / đã xong.",
+              "back": "Chưa làm / đang / đã xong. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Nhóm dán tường"
             },
             {
               "id": "c4",
               "front": "Mười lăm phút bắt đầu",
-              "back": "Vào việc nhẹ để hết trì hoãn.",
+              "back": "Vào việc nhẹ để hết trì hoãn. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Chỉ mở vở"
             }
           ],
@@ -1378,7 +1381,7 @@
               ],
               "answer": 1,
               "feedbackCorrect": "Trực quan, bớt tranh cãi mơ hồ.",
-              "feedbackWrong": "Đã xong tăng dần — nhắc nhẹ động lực.",
+              "feedbackWrong": "Đã xong tăng dần  —  nhắc nhẹ động lực.",
               "kind": "apply"
             },
             {
@@ -1399,14 +1402,14 @@
         },
         "2": {
           "hook": "Minh nghe 'dự án khoa học ba tuần' và tưởng phải nuốt hết một lúc — thầy bảo cắt nhỏ thì thở được.",
-          "story": "Đầu học kỳ, nhóm Minh nhận đề tài thí nghiệm cây mầm — ba tuần nghe như một ngọn núi. Minh nhìn đề dài, muốn trì hoãn vì không biết bắt đầu từ đâu trong một đêm. Thầy vẽ bảng: tuần một tìm hiểu, tuần hai thí nghiệm, tuần ba poster và thuyết trình. Mỗi ngày chỉ một mục tiêu nhỏ: đọc hai trang, ghi ba ý, hoặc đo một lần thay vì 'làm hết dự án'. Nhóm dán bảng việc ba cột: chưa làm, đang làm, đã xong — thấy ô 'đã xong' tăng dần mỗi ngày. Bạn Hùng ôm làm poster một mình — kẹt, cãi nhau; chia lại: bốn phần, mỗi người một phần rõ. Minh thử quy tắc 'chỉ mười lăm phút bắt đầu' — mở vở dễ hơn nhiều so với hứa cả buổi. Cuối tuần hai thí nghiệm xong nhờ mỗi chiều một bước nhỏ, không nhồi cả tuần vào một đêm. Poster được chia: khung giấy, chữ tiêu đề, dán ảnh, kiểm tra lỗi chính tả — mỗi bước một chiều. Thuyết trình mượt vì nhóm không còn làm poster gấp đêm đầu tuần ba. Thầy khen tiến độ đều — Minh hiểu việc lớn chỉ là chuỗi việc nhỏ có ngày cụ thể.",
+          "story": "Đầu học kỳ, nhóm Minh nhận đề tài thí nghiệm cây mầm — ba tuần nghe như một ngọn núi. Minh nhìn đề dài, muốn trì hoãn vì không biết bắt đầu từ đâu trong một đêm. Thầy vẽ bảng: tuần một tìm hiểu, tuần hai thí nghiệm, tuần ba poster và thuyết trình.\n\nMỗi ngày chỉ một mục tiêu nhỏ: đọc hai trang, ghi ba ý, hoặc đo một lần thay vì 'làm hết dự án'. Nhóm dán bảng việc ba cột: chưa làm, đang làm, đã xong — thấy ô 'đã xong' tăng dần mỗi ngày. Bạn Hùng ôm làm poster một mình — kẹt, cãi nhau; chia lại: bốn phần, mỗi người một phần rõ.\n\nMinh thử quy tắc 'chỉ mười lăm phút bắt đầu' — mở vở dễ hơn nhiều so với hứa cả buổi. Cuối tuần hai thí nghiệm xong nhờ mỗi chiều một bước nhỏ, không nhồi cả tuần vào một đêm. Poster được chia: khung giấy, chữ tiêu đề, dán ảnh, kiểm tra lỗi chính tả — mỗi bước một chiều.\n\nThuyết trình mượt vì nhóm không còn làm poster gấp đêm đầu tuần ba. Thầy khen tiến độ đều — Minh hiểu việc lớn chỉ là chuỗi việc nhỏ có ngày cụ thể.",
           "explain": [
-            "Cắt việc lớn nghĩa là chia thành bước nhỏ, mỗi bước làm được trong một ngày hoặc một buổi.",
-            "Mốc theo tuần hoặc ngày giúp nhìn tiến độ, không chỉ nhìn đích xa.",
+            "Trong chuyện của Minh, cắt việc lớn nghĩa là chia thành bước nhỏ, mỗi bước làm được trong một ngày hoặc một buổi.",
+            "Em thử nhớ: Mốc theo tuần hoặc ngày giúp nhìn tiến độ, không chỉ nhìn đích xa.",
             "Bắt đầu bằng mười hoặc mười lăm phút hạ rào cản — trì hoãn thường vì bước đầu quá to.",
             "Bảng việc ba cột (chưa làm / đang / xong) giúp nhóm thấy ai làm gì, không đoán.",
             "Một người ôm hết dễ kẹt — chia phần rõ tên người và hạn nhỏ.",
-            "Cắt mà không làm từng mảnh vẫn trễ — chia nhỏ để hành động, không chỉ để đẹp giấy."
+            "Vì vậy, chia việc lớn thành bước nhỏ giúp em làm từng ngày, không đứng im."
           ],
           "examples": [
             "Ôn thi: mỗi ngày một chương hoặc mười câu, không 'ôn cả môn' một đêm.",
@@ -1423,7 +1426,7 @@
               "id": "p1",
               "prompt": "Chỉ vẽ kế hoạch đẹp mà không làm bước nhỏ hôm nay vẫn tiến.",
               "answer": false,
-              "feedbackCorrect": "Đúng — cắt nhỏ để hành động từng ngày.",
+              "feedbackCorrect": "Đúng  —  cắt nhỏ để hành động từng ngày.",
               "feedbackWrong": "Bước nhỏ hôm nay mới kéo dự án."
             },
             {
@@ -1431,41 +1434,41 @@
               "id": "p2",
               "prompt": "Giữ giờ ngủ giống giữ giờ vào lớp là một cách bảo vệ kế hoạch.",
               "answer": true,
-              "feedbackCorrect": "Đúng — ngủ đủ giúp ngày sau giữ khung.",
+              "feedbackCorrect": "Đúng  —  ngủ đủ giúp ngày sau giữ khung.",
               "feedbackWrong": "Mệt kéo dài làm mọi lịch trượt."
             }
           ],
-          "idea": "Việc lớn không nuốt một miếng — nó là chuỗi việc nhỏ, mỗi việc có chỗ trên lịch.",
-          "tryToday": "Lấy một việc đang trì hoãn — cắt thành ba bước nhỏ; làm xong bước một trong mười lăm phút.",
+          "idea": "Chia việc lớn thành bước nhỏ giúp em làm từng ngày, không đứng im.",
+          "tryToday": "Ở nhà (12 phút): chia bài tập dài thành mảnh 15–20 phút. Xong khi em làm xong một mảnh.",
           "cards": [
             {
               "id": "c1",
               "front": "Mảnh việc nhỏ",
-              "back": "Một bước làm được trong ngày.",
+              "back": "Một bước làm được trong ngày. Dùng khi em chia một bài dài hôm nay.",
               "hint": "2 trang tài liệu"
             },
             {
               "id": "c2",
               "front": "Mốc tuần",
-              "back": "Đích trung gian: tuần 1, 2, 3.",
+              "back": "Đích trung gian: tuần 1, 2, 3. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Thí nghiệm tuần 2"
             },
             {
               "id": "c3",
               "front": "Bảng ba cột",
-              "back": "Chưa làm / đang / đã xong.",
+              "back": "Chưa làm / đang / đã xong. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Nhóm dán tường"
             },
             {
               "id": "c4",
               "front": "Mười lăm phút bắt đầu",
-              "back": "Vào việc nhẹ để hết trì hoãn.",
+              "back": "Vào việc nhẹ để hết trì hoãn. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Chỉ mở vở"
             },
             {
               "id": "c5",
               "front": "Con voi từng miếng",
-              "back": "Ẩn dụ: dự án lớn ăn từng phần.",
+              "back": "Ẩn dụ: dự án lớn ăn từng phần. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Nhãn bàn học"
             }
           ],
@@ -1509,7 +1512,7 @@
               ],
               "answer": 1,
               "feedbackCorrect": "Trực quan, bớt tranh cãi mơ hồ.",
-              "feedbackWrong": "Đã xong tăng dần — nhắc nhẹ động lực.",
+              "feedbackWrong": "Đã xong tăng dần  —  nhắc nhẹ động lực.",
               "kind": "apply"
             },
             {
@@ -1530,14 +1533,15 @@
         },
         "3": {
           "hook": "Minh nghe 'dự án khoa học ba tuần' và tưởng phải nuốt hết một lúc — thầy bảo cắt nhỏ thì thở được.",
-          "story": "Đầu học kỳ, nhóm Minh nhận đề tài thí nghiệm cây mầm — ba tuần nghe như một ngọn núi. Minh nhìn đề dài, muốn trì hoãn vì không biết bắt đầu từ đâu trong một đêm. Thầy vẽ bảng: tuần một tìm hiểu, tuần hai thí nghiệm, tuần ba poster và thuyết trình. Mỗi ngày chỉ một mục tiêu nhỏ: đọc hai trang, ghi ba ý, hoặc đo một lần thay vì 'làm hết dự án'. Nhóm dán bảng việc ba cột: chưa làm, đang làm, đã xong — thấy ô 'đã xong' tăng dần mỗi ngày. Bạn Hùng ôm làm poster một mình — kẹt, cãi nhau; chia lại: bốn phần, mỗi người một phần rõ. Minh thử quy tắc 'chỉ mười lăm phút bắt đầu' — mở vở dễ hơn nhiều so với hứa cả buổi. Cuối tuần hai thí nghiệm xong nhờ mỗi chiều một bước nhỏ, không nhồi cả tuần vào một đêm. Poster được chia: khung giấy, chữ tiêu đề, dán ảnh, kiểm tra lỗi chính tả — mỗi bước một chiều. Thuyết trình mượt vì nhóm không còn làm poster gấp đêm đầu tuần ba. Thầy khen tiến độ đều — Minh hiểu việc lớn chỉ là chuỗi việc nhỏ có ngày cụ thể. Minh dán nhãn con voi trên bàn: 'ăn từng miếng' — nhắc khi thấy đề dài. Minh dán sticker con voi lên từng mảnh việc nhỏ trên tường phòng học. Nhóm rủ Minh chơi giữa chừng — Minh nói đang ở bước thí nghiệm, hẹn sau khi tick xong.",
+          "story": "Đầu học kỳ, nhóm Minh nhận đề tài thí nghiệm cây mầm — ba tuần nghe như một ngọn núi. Minh nhìn đề dài, muốn trì hoãn vì không biết bắt đầu từ đâu trong một đêm. Thầy vẽ bảng: tuần một tìm hiểu, tuần hai thí nghiệm, tuần ba poster và thuyết trình. Mỗi ngày chỉ một mục tiêu nhỏ: đọc hai trang, ghi ba ý, hoặc đo một lần thay vì 'làm hết dự án'.\n\nNhóm dán bảng việc ba cột: chưa làm, đang làm, đã xong — thấy ô 'đã xong' tăng dần mỗi ngày. Bạn Hùng ôm làm poster một mình — kẹt, cãi nhau; chia lại: bốn phần, mỗi người một phần rõ. Minh thử quy tắc 'chỉ mười lăm phút bắt đầu' — mở vở dễ hơn nhiều so với hứa cả buổi. Cuối tuần hai thí nghiệm xong nhờ mỗi chiều một bước nhỏ, không nhồi cả tuần vào một đêm.\n\nPoster được chia: khung giấy, chữ tiêu đề, dán ảnh, kiểm tra lỗi chính tả — mỗi bước một chiều. Thuyết trình mượt vì nhóm không còn làm poster gấp đêm đầu tuần ba. Thầy khen tiến độ đều — Minh hiểu việc lớn chỉ là chuỗi việc nhỏ có ngày cụ thể. Minh dán nhãn con voi trên bàn: 'ăn từng miếng' — nhắc khi thấy đề dài.\n\nMinh dán sticker con voi lên từng mảnh việc nhỏ trên tường phòng học. Nhóm rủ Minh chơi giữa chừng — Minh nói đang ở bước thí nghiệm, hẹn sau khi tick xong.",
           "explain": [
-            "Cắt việc lớn nghĩa là chia thành bước nhỏ, mỗi bước làm được trong một ngày hoặc một buổi.",
-            "Mốc theo tuần hoặc ngày giúp nhìn tiến độ, không chỉ nhìn đích xa.",
+            "Trong chuyện của Minh, cắt việc lớn nghĩa là chia thành bước nhỏ, mỗi bước làm được trong một ngày hoặc một buổi.",
+            "Em thử nhớ: Mốc theo tuần hoặc ngày giúp nhìn tiến độ, không chỉ nhìn đích xa.",
             "Bắt đầu bằng mười hoặc mười lăm phút hạ rào cản — trì hoãn thường vì bước đầu quá to.",
             "Bảng việc ba cột (chưa làm / đang / xong) giúp nhóm thấy ai làm gì, không đoán.",
             "Một người ôm hết dễ kẹt — chia phần rõ tên người và hạn nhỏ.",
-            "Cắt mà không làm từng mảnh vẫn trễ — chia nhỏ để hành động, không chỉ để đẹp giấy."
+            "Cắt mà không làm từng mảnh vẫn trễ — chia nhỏ để hành động, không chỉ để đẹp giấy.",
+            "Vì vậy, chia việc lớn thành bước nhỏ giúp em làm từng ngày, không đứng im."
           ],
           "examples": [
             "Ôn thi: mỗi ngày một chương hoặc mười câu, không 'ôn cả môn' một đêm.",
@@ -1554,13 +1558,13 @@
               "id": "p1",
               "prompt": "Chỉ vẽ kế hoạch đẹp mà không làm bước nhỏ hôm nay vẫn tiến.",
               "answer": false,
-              "feedbackCorrect": "Đúng — cắt nhỏ để hành động từng ngày.",
+              "feedbackCorrect": "Đúng  —  cắt nhỏ để hành động từng ngày.",
               "feedbackWrong": "Bước nhỏ hôm nay mới kéo dự án."
             },
             {
               "type": "scenario",
               "id": "p2",
-              "prompt": "Mọi việc cùng gọi là gấp — em chọn thế nào?",
+              "prompt": "Mọi việc cùng gọi là gấp  —  em chọn thế nào?",
               "choices": [
                 "Làm việc ai hối to nhất",
                 "Hỏi việc nào có hạn và hậu quả lớn nhất",
@@ -1572,37 +1576,37 @@
               "feedbackWrong": "Gấp giả dễ lấn việc chính."
             }
           ],
-          "idea": "Việc lớn không nuốt một miếng — nó là chuỗi việc nhỏ, mỗi việc có chỗ trên lịch.",
-          "tryToday": "Lấy một việc đang trì hoãn — cắt thành ba bước nhỏ; làm xong bước một trong mười lăm phút.",
+          "idea": "Chia việc lớn thành bước nhỏ giúp em làm từng ngày, không đứng im.",
+          "tryToday": "Ở nhóm học (15 phút): chia việc nhóm, mỗi người một mảnh hôm nay. Xong khi list có tên và hạn từng mảnh.",
           "cards": [
             {
               "id": "c4",
               "front": "Mười lăm phút bắt đầu",
-              "back": "Vào việc nhẹ để hết trì hoãn.",
+              "back": "Vào việc nhẹ để hết trì hoãn. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Chỉ mở vở"
             },
             {
               "id": "c5",
               "front": "Con voi từng miếng",
-              "back": "Ẩn dụ: dự án lớn ăn từng phần.",
+              "back": "Ẩn dụ: dự án lớn ăn từng phần. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Nhãn bàn học"
             },
             {
               "id": "c6",
               "front": "Mảnh việc nhỏ",
-              "back": "Một bước làm được trong ngày.",
+              "back": "Một bước làm được trong ngày. Dùng khi em chia một bài dài hôm nay.",
               "hint": "2 trang tài liệu"
             },
             {
               "id": "c7",
               "front": "Mốc tuần",
-              "back": "Đích trung gian: tuần 1, 2, 3.",
+              "back": "Đích trung gian: tuần 1, 2, 3. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Thí nghiệm tuần 2"
             },
             {
               "id": "c8",
               "front": "Bảng ba cột",
-              "back": "Chưa làm / đang / đã xong.",
+              "back": "Chưa làm / đang / đã xong. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Nhóm dán tường"
             }
           ],
@@ -1646,7 +1650,7 @@
               ],
               "answer": 1,
               "feedbackCorrect": "Trực quan, bớt tranh cãi mơ hồ.",
-              "feedbackWrong": "Đã xong tăng dần — nhắc nhẹ động lực.",
+              "feedbackWrong": "Đã xong tăng dần  —  nhắc nhẹ động lực.",
               "kind": "apply"
             },
             {
@@ -1689,13 +1693,13 @@
       "durationMin": 8,
       "byLevel": {
         "1": {
-          "hook": "Tú về nhà không có khung giờ — snack, game, rồi tối mới nhớ bài; mẹ cùng Tú phác lịch chiều và tuần bớt hỗn loạn.",
-          "story": "Tuần đầu sau nghỉ tết, Tú về nhà lúc hai giờ rưỡi, ăn vặt rồi chơi game đến khi trời tối. Đến tám giờ Tú mở vở gấp — mắt đỏ, mẹ lo, Tú hứa mai sửa nhưng lặp lại y chang. Mẹ không mắng dài — ngồi cùng Tú vẽ khung: hai giờ rưỡi đến ba giờ rưỡi nghỉ nhẹ, ba giờ rưỡi đến năm giờ học. Năm đến sáu giờ là khối tự do đã hẹn trước; sáu giờ rưỡi cả nhà ăn tối như mốc neo ngày. Tú dán lịch lên bảng từ — biết giờ chơi không chen vào giờ làm bài. Thứ tư có đá bóng ở sân trường — Tú dời phần học nặng sang sáng sớm, chiều chỉ ôn nhẹ. Tú hẹn bạn gọi video lúc năm giờ — khớp đúng khối tự do, không cắt giữa bài toán.",
+          "hook": "Tú chiều về nhà lướt snack, game — tối mới nhớ bài. Mẹ và Tú vẽ lịch chiều trên giấy.",
+          "story": "Tú về nhà không có khung giờ: mở tủ ăn snack, bật game, nói chuyện online. Trời tối bỗng nhớ bài Toán chưa làm.\n\nMẹ không mắng dài — ngồi cùng Tú vẽ ba khối trên giấy: học, nghỉ, chơi. Mỗi khối ghi giờ gần đúng. Tú dán giấy lên tủ lạnh để mắt nhìn thấy.\n\nChiều sau Tú học lúc 16–17 giờ, nghỉ mười phút đi lại, rồi mới chơi đúng giờ đã hẹn. Cả nhà bớt cãi vì ai cũng biết lúc nào là giờ học của Tú.",
           "explain": [
-            "Khối thời gian trong lịch gán một loại việc cho một khoảng giờ — chiều bớt trôi.",
-            "Khối tự do có slot riêng để chơi, gọi bạn — không tranh giờ học nữa.",
+            "Trong chuyện của Tú, khối thời gian trong lịch gán một loại việc cho một khoảng giờ — chiều bớt trôi.",
+            "Em thử nhớ: Khối tự do có slot riêng để chơi, gọi bạn — không tranh giờ học nữa.",
             "Lịch cần linh hoạt khi có câu lạc bộ, ốm, hoặc việc gia đình — đổi khối, không bỏ hết.",
-            "Mốc ăn tối giúp neo ngày — biết trước khi nào phải ngừng học để nghỉ bụng."
+            "Vì vậy, một lịch chiều ngắn giúp học và chơi không đá nhau."
           ],
           "examples": [
             "Năm đến sáu giờ chiều cố định chơi hoặc gọi bạn — học xong trước đó.",
@@ -1726,31 +1730,31 @@
               "feedbackWrong": "Chơi trước học dễ trôi đến tối."
             }
           ],
-          "idea": "Chiều có khung giờ giúp vừa học vừa chơi có chỗ — đỡ cãi nhau với chính mình mỗi ngày.",
-          "tryToday": "Phác ba khối chiều nay: nghỉ nhẹ, học, tự do — ghi giờ bắt đầu dự kiến cho mỗi khối.",
+          "idea": "Một lịch chiều ngắn giúp học và chơi không đá nhau.",
+          "tryToday": "Ở bàn bếp hoặc học (10 phút): vẽ ba khối chiều nay — học, nghỉ, chơi. Xong khi dán giấy nơi em thường nhìn.",
           "cards": [
             {
               "id": "c1",
               "front": "Khối giờ học",
-              "back": "Một khoảng chiều chỉ cho bài.",
+              "back": "Một khoảng chiều chỉ cho bài. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "15:30–17:00"
             },
             {
               "id": "c2",
               "front": "Khối tự do",
-              "back": "Giờ chơi, bạn bè đã hẹn trước.",
+              "back": "Giờ chơi, bạn bè đã hẹn trước. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "17:00–18:00"
             },
             {
               "id": "c3",
               "front": "Lịch linh hoạt",
-              "back": "Đổi khối khi có CLB hoặc ốm.",
+              "back": "Đổi khối khi có CLB hoặc ốm. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Sáng bù"
             },
             {
               "id": "c4",
               "front": "Tắt thông báo",
-              "back": "Giảm giật mình khi đang học.",
+              "back": "Giảm giật mình khi đang học. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Khối học"
             }
           ],
@@ -1785,7 +1789,7 @@
             },
             {
               "id": "q3",
-              "prompt": "Chiều đá bóng — học nặng nên?",
+              "prompt": "Chiều đá bóng  —  học nặng nên?",
               "choices": [
                 "Bỏ hẳn",
                 "Bù sáng hoặc ôn nhẹ chiều",
@@ -1815,14 +1819,14 @@
         },
         "2": {
           "hook": "Tú về nhà không có khung giờ — snack, game, rồi tối mới nhớ bài; mẹ cùng Tú phác lịch chiều và tuần bớt hỗn loạn.",
-          "story": "Tuần đầu sau nghỉ tết, Tú về nhà lúc hai giờ rưỡi, ăn vặt rồi chơi game đến khi trời tối. Đến tám giờ Tú mở vở gấp — mắt đỏ, mẹ lo, Tú hứa mai sửa nhưng lặp lại y chang. Mẹ không mắng dài — ngồi cùng Tú vẽ khung: hai giờ rưỡi đến ba giờ rưỡi nghỉ nhẹ, ba giờ rưỡi đến năm giờ học. Năm đến sáu giờ là khối tự do đã hẹn trước; sáu giờ rưỡi cả nhà ăn tối như mốc neo ngày. Tú dán lịch lên bảng từ — biết giờ chơi không chen vào giờ làm bài. Thứ tư có đá bóng ở sân trường — Tú dời phần học nặng sang sáng sớm, chiều chỉ ôn nhẹ. Tú hẹn bạn gọi video lúc năm giờ — khớp đúng khối tự do, không cắt giữa bài toán. Một ngày ốm nhẹ, Tú đổi học sang sáng hôm sau, không vứt cả khung tuần vì một chiều lệch. Trong giờ học Tú tắt thông báo game — ít bị giật mình giữa chừng. Chủ nhật Tú và mẹ xem lại lịch: chỗ nào trượt, sửa cho tuần tới (không chửi bản thân). Bạn Khang học theo mẫu lịch — lớp ít 'quên bài' hơn khi hỏi thăm nhau.",
+          "story": "Tuần đầu sau nghỉ tết, Tú về nhà lúc hai giờ rưỡi, ăn vặt rồi chơi game đến khi trời tối. Đến tám giờ Tú mở vở gấp — mắt đỏ, mẹ lo, Tú hứa mai sửa nhưng lặp lại y chang. Mẹ không mắng dài — ngồi cùng Tú vẽ khung: hai giờ rưỡi đến ba giờ rưỡi nghỉ nhẹ, ba giờ rưỡi đến năm giờ học.\n\nNăm đến sáu giờ là khối tự do đã hẹn trước; sáu giờ rưỡi cả nhà ăn tối như mốc neo ngày. Tú dán lịch lên bảng từ — biết giờ chơi không chen vào giờ làm bài. Thứ tư có đá bóng ở sân trường — Tú dời phần học nặng sang sáng sớm, chiều chỉ ôn nhẹ.\n\nTú hẹn bạn gọi video lúc năm giờ — khớp đúng khối tự do, không cắt giữa bài toán. Một ngày ốm nhẹ, Tú đổi học sang sáng hôm sau, không vứt cả khung tuần vì một chiều lệch. Trong giờ học Tú tắt thông báo game — ít bị giật mình giữa chừng.\n\nChủ nhật Tú và mẹ xem lại lịch: chỗ nào trượt, sửa cho tuần tới (không chửi bản thân). Bạn Khang học theo mẫu lịch — lớp ít 'quên bài' hơn khi hỏi thăm nhau.",
           "explain": [
-            "Khối thời gian trong lịch gán một loại việc cho một khoảng giờ — chiều bớt trôi.",
-            "Khối tự do có slot riêng để chơi, gọi bạn — không tranh giờ học nữa.",
+            "Trong chuyện của Tú, khối thời gian trong lịch gán một loại việc cho một khoảng giờ — chiều bớt trôi.",
+            "Em thử nhớ: Khối tự do có slot riêng để chơi, gọi bạn — không tranh giờ học nữa.",
             "Lịch cần linh hoạt khi có câu lạc bộ, ốm, hoặc việc gia đình — đổi khối, không bỏ hết.",
             "Mốc ăn tối giúp neo ngày — biết trước khi nào phải ngừng học để nghỉ bụng.",
             "Review cuối tuần sửa chỗ trượt — lịch sống cùng em, không phải bảng trang trí.",
-            "Lịch quá chặt không chừa nghỉ dễ bỏ cả khung — giữ chỗ thở và khối tự do."
+            "Vì vậy, một lịch chiều ngắn giúp học và chơi không đá nhau."
           ],
           "examples": [
             "Năm đến sáu giờ chiều cố định chơi hoặc gọi bạn — học xong trước đó.",
@@ -1858,41 +1862,41 @@
               "id": "p2",
               "prompt": "Giữ giờ ngủ giống giữ giờ vào lớp là một cách bảo vệ kế hoạch.",
               "answer": true,
-              "feedbackCorrect": "Đúng — ngủ đủ giúp ngày sau giữ khung.",
+              "feedbackCorrect": "Đúng  —  ngủ đủ giúp ngày sau giữ khung.",
               "feedbackWrong": "Mệt kéo dài làm mọi lịch trượt."
             }
           ],
-          "idea": "Chiều có khung giờ giúp vừa học vừa chơi có chỗ — đỡ cãi nhau với chính mình mỗi ngày.",
-          "tryToday": "Phác ba khối chiều nay: nghỉ nhẹ, học, tự do — ghi giờ bắt đầu dự kiến cho mỗi khối.",
+          "idea": "Một lịch chiều ngắn giúp học và chơi không đá nhau.",
+          "tryToday": "Ở nhà (12 phút): viết giờ bắt đầu từng khối và một báo nhắc. Xong khi em học đúng khối đầu.",
           "cards": [
             {
               "id": "c1",
               "front": "Khối giờ học",
-              "back": "Một khoảng chiều chỉ cho bài.",
+              "back": "Một khoảng chiều chỉ cho bài. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "15:30–17:00"
             },
             {
               "id": "c2",
               "front": "Khối tự do",
-              "back": "Giờ chơi, bạn bè đã hẹn trước.",
+              "back": "Giờ chơi, bạn bè đã hẹn trước. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "17:00–18:00"
             },
             {
               "id": "c3",
               "front": "Lịch linh hoạt",
-              "back": "Đổi khối khi có CLB hoặc ốm.",
+              "back": "Đổi khối khi có CLB hoặc ốm. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Sáng bù"
             },
             {
               "id": "c4",
               "front": "Tắt thông báo",
-              "back": "Giảm giật mình khi đang học.",
+              "back": "Giảm giật mình khi đang học. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Khối học"
             },
             {
               "id": "c5",
               "front": "Xem lại cuối tuần",
-              "back": "Sửa chỗ trượt cho tuần mới.",
+              "back": "Sửa chỗ trượt cho tuần mới. Dùng khi tối em buồn vì chưa xong.",
               "hint": "Không tự trách"
             }
           ],
@@ -1927,7 +1931,7 @@
             },
             {
               "id": "q3",
-              "prompt": "Chiều đá bóng — học nặng nên?",
+              "prompt": "Chiều đá bóng  —  học nặng nên?",
               "choices": [
                 "Bỏ hẳn",
                 "Bù sáng hoặc ôn nhẹ chiều",
@@ -1957,14 +1961,15 @@
         },
         "3": {
           "hook": "Tú về nhà không có khung giờ — snack, game, rồi tối mới nhớ bài; mẹ cùng Tú phác lịch chiều và tuần bớt hỗn loạn.",
-          "story": "Tuần đầu sau nghỉ tết, Tú về nhà lúc hai giờ rưỡi, ăn vặt rồi chơi game đến khi trời tối. Đến tám giờ Tú mở vở gấp — mắt đỏ, mẹ lo, Tú hứa mai sửa nhưng lặp lại y chang. Mẹ không mắng dài — ngồi cùng Tú vẽ khung: hai giờ rưỡi đến ba giờ rưỡi nghỉ nhẹ, ba giờ rưỡi đến năm giờ học. Năm đến sáu giờ là khối tự do đã hẹn trước; sáu giờ rưỡi cả nhà ăn tối như mốc neo ngày. Tú dán lịch lên bảng từ — biết giờ chơi không chen vào giờ làm bài. Thứ tư có đá bóng ở sân trường — Tú dời phần học nặng sang sáng sớm, chiều chỉ ôn nhẹ. Tú hẹn bạn gọi video lúc năm giờ — khớp đúng khối tự do, không cắt giữa bài toán. Một ngày ốm nhẹ, Tú đổi học sang sáng hôm sau, không vứt cả khung tuần vì một chiều lệch. Trong giờ học Tú tắt thông báo game — ít bị giật mình giữa chừng. Chủ nhật Tú và mẹ xem lại lịch: chỗ nào trượt, sửa cho tuần tới (không chửi bản thân). Bạn Khang học theo mẫu lịch — lớp ít 'quên bài' hơn khi hỏi thăm nhau. Tú viết trong nhật ký: lịch là khung mềm hướng dẫn, không phải nhà tù — có thể đổi khi có sự kiện. Tú ghi chú nhỏ khi khối trượt: 'mưa nên bài chuyển sáng' — không coi là thất bại. Cả nhà thống nhất mười phút im tiếng khi Tú học — Tú đổi lại dọn bàn sau bữa.",
+          "story": "Tuần đầu sau nghỉ tết, Tú về nhà lúc hai giờ rưỡi, ăn vặt rồi chơi game đến khi trời tối. Đến tám giờ Tú mở vở gấp — mắt đỏ, mẹ lo, Tú hứa mai sửa nhưng lặp lại y chang. Mẹ không mắng dài — ngồi cùng Tú vẽ khung: hai giờ rưỡi đến ba giờ rưỡi nghỉ nhẹ, ba giờ rưỡi đến năm giờ học. Năm đến sáu giờ là khối tự do đã hẹn trước; sáu giờ rưỡi cả nhà ăn tối như mốc neo ngày.\n\nTú dán lịch lên bảng từ — biết giờ chơi không chen vào giờ làm bài. Thứ tư có đá bóng ở sân trường — Tú dời phần học nặng sang sáng sớm, chiều chỉ ôn nhẹ. Tú hẹn bạn gọi video lúc năm giờ — khớp đúng khối tự do, không cắt giữa bài toán. Một ngày ốm nhẹ, Tú đổi học sang sáng hôm sau, không vứt cả khung tuần vì một chiều lệch.\n\nTrong giờ học Tú tắt thông báo game — ít bị giật mình giữa chừng. Chủ nhật Tú và mẹ xem lại lịch: chỗ nào trượt, sửa cho tuần tới (không chửi bản thân). Bạn Khang học theo mẫu lịch — lớp ít 'quên bài' hơn khi hỏi thăm nhau. Tú viết trong nhật ký: lịch là khung mềm hướng dẫn, không phải nhà tù — có thể đổi khi có sự kiện.\n\nTú ghi chú nhỏ khi khối trượt: 'mưa nên bài chuyển sáng' — không coi là thất bại. Cả nhà thống nhất mười phút im tiếng khi Tú học — Tú đổi lại dọn bàn sau bữa.",
           "explain": [
-            "Khối thời gian trong lịch gán một loại việc cho một khoảng giờ — chiều bớt trôi.",
-            "Khối tự do có slot riêng để chơi, gọi bạn — không tranh giờ học nữa.",
+            "Trong chuyện của Tú, khối thời gian trong lịch gán một loại việc cho một khoảng giờ — chiều bớt trôi.",
+            "Em thử nhớ: Khối tự do có slot riêng để chơi, gọi bạn — không tranh giờ học nữa.",
             "Lịch cần linh hoạt khi có câu lạc bộ, ốm, hoặc việc gia đình — đổi khối, không bỏ hết.",
             "Mốc ăn tối giúp neo ngày — biết trước khi nào phải ngừng học để nghỉ bụng.",
             "Review cuối tuần sửa chỗ trượt — lịch sống cùng em, không phải bảng trang trí.",
-            "Lịch quá chặt không chừa nghỉ dễ bỏ cả khung — giữ chỗ thở và khối tự do."
+            "Lịch quá chặt không chừa nghỉ dễ bỏ cả khung — giữ chỗ thở và khối tự do.",
+            "Vì vậy, một lịch chiều ngắn giúp học và chơi không đá nhau."
           ],
           "examples": [
             "Năm đến sáu giờ chiều cố định chơi hoặc gọi bạn — học xong trước đó.",
@@ -1998,7 +2003,7 @@
             {
               "type": "scenario",
               "id": "p2",
-              "prompt": "Mọi việc cùng gọi là gấp — em chọn thế nào?",
+              "prompt": "Mọi việc cùng gọi là gấp  —  em chọn thế nào?",
               "choices": [
                 "Làm việc ai hối to nhất",
                 "Hỏi việc nào có hạn và hậu quả lớn nhất",
@@ -2010,37 +2015,37 @@
               "feedbackWrong": "Gấp giả dễ lấn việc chính."
             }
           ],
-          "idea": "Chiều có khung giờ giúp vừa học vừa chơi có chỗ — đỡ cãi nhau với chính mình mỗi ngày.",
-          "tryToday": "Phác ba khối chiều nay: nghỉ nhẹ, học, tự do — ghi giờ bắt đầu dự kiến cho mỗi khối.",
+          "idea": "Một lịch chiều ngắn giúp học và chơi không đá nhau.",
+          "tryToday": "Ở nhà cả tuần (15 phút): thử lịch chiều ba ngày, ghi ngày trượt và vì sao. Xong khi có một điều sửa cho mai.",
           "cards": [
             {
               "id": "c4",
               "front": "Tắt thông báo",
-              "back": "Giảm giật mình khi đang học.",
+              "back": "Giảm giật mình khi đang học. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Khối học"
             },
             {
               "id": "c5",
               "front": "Xem lại cuối tuần",
-              "back": "Sửa chỗ trượt cho tuần mới.",
+              "back": "Sửa chỗ trượt cho tuần mới. Dùng khi tối em buồn vì chưa xong.",
               "hint": "Không tự trách"
             },
             {
               "id": "c6",
               "front": "Khối giờ học",
-              "back": "Một khoảng chiều chỉ cho bài.",
+              "back": "Một khoảng chiều chỉ cho bài. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "15:30–17:00"
             },
             {
               "id": "c7",
               "front": "Khối tự do",
-              "back": "Giờ chơi, bạn bè đã hẹn trước.",
+              "back": "Giờ chơi, bạn bè đã hẹn trước. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "17:00–18:00"
             },
             {
               "id": "c8",
               "front": "Lịch linh hoạt",
-              "back": "Đổi khối khi có CLB hoặc ốm.",
+              "back": "Đổi khối khi có CLB hoặc ốm. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Sáng bù"
             }
           ],
@@ -2075,7 +2080,7 @@
             },
             {
               "id": "q3",
-              "prompt": "Chiều đá bóng — học nặng nên?",
+              "prompt": "Chiều đá bóng  —  học nặng nên?",
               "choices": [
                 "Bỏ hẳn",
                 "Bù sáng hoặc ôn nhẹ chiều",
@@ -2127,13 +2132,13 @@
       "durationMin": 8,
       "byLevel": {
         "1": {
-          "hook": "Hà ôm sách ôn thi ba tiếng liền không đứng dậy — chiều đau đầu, tối không học được nữa; chị dạy nghỉ là phần của kế hoạch.",
-          "story": "Hai tuần trước kiểm tra, Hà tự nhủ 'nghỉ là lười' và ngồi bàn từ bốn giờ đến bảy giờ không nghỉ. Đầu nặng, đọc cùng một đoạn ba lần vẫn không nhớ — Hà tưởng mình 'kém cỏi'. Chị Hai ngồi cạnh: não cần nghỉ ngắn như chạy bộ cần hạ nhịp — thử hai mươi lăm phút học, năm phút nghỉ. Hà thử buổi chiều hôm sau — sau năm phút nghỉ uống nước, đứng vươn vai, block sau tỉnh hơn. Chị nhắc: nghỉ chất lượng không phải lướt điện thoại căng mắt — đổi không gian, hít thở, nhìn ra cửa sổ. Ở trường giờ ra chơi là nghỉ thật — Hà không còn ôm vở ra sân như trước. Một ngày thi đua ai học lâu hơn, Hà bỏ nghỉ — chiều đau đầu, kế hoạch block tối hủy hết.",
+          "hook": "Hà ôm sách ba tiếng không nghỉ — chiều đau đầu, tối không học thêm được.",
+          "story": "Trước kỳ kiểm tra, Hà ngồi một chỗ ôn ba tiếng liền, gần như không đứng dậy. Hà tưởng càng ngồi lâu càng nhớ bài.\n\nChiều Hà đau đầu, mắt mỏi, lưng cứng. Tối muốn ôn thêm nhưng đọc dòng chữ cứ trôi đi — Hà buồn vì đã “học hết sức” mà không vào.\n\nChị dạy: cứ 25 phút học, 5 phút đứng dậy uống nước, nhìn ra cửa sổ. Hà thử ngay — não bớt mệt, tối còn sức ôn nhẹ một chươn.",
           "explain": [
-            "Nghỉ ngắn sau một khối học giúp tập trung trở lại — marathon không nghỉ thường kém hiệu quả.",
-            "Chu kỳ hay dùng: khoảng hai mươi lăm phút học, năm phút nghỉ; hoặc bốn mươi lăm mười — tuỳ việc.",
+            "Trong chuyện của Hà, nghỉ ngắn sau một khối học giúp tập trung trở lại — marathon không nghỉ thường kém hiệu quả.",
+            "Em thử nhớ: Chu kỳ hay dùng: khoảng hai mươi lăm phút học, năm phút nghỉ; hoặc bốn mươi lăm mười — tuỳ việc.",
             "Nghỉ tốt: nước, vận động nhẹ, mắt nhìn xa; tránh lướt điện thoại khiến não vẫn căng.",
-            "Ngủ đủ là nghỉ bắt buộc — thiếu ngủ làm mọi khối học ngày sau đều yếu."
+            "Vì vậy, nghỉ ngắn có chủ đích giúp học lâu hơn, không phải lười."
           ],
           "examples": [
             "Năm phút nghỉ sau mỗi khối hai mươi lăm phút làm bài tập.",
@@ -2149,42 +2154,42 @@
               "id": "p1",
               "prompt": "Nghỉ ngắn giữa các khối học thường giúp nhớ tốt hơn ôm sách liền ba tiếng.",
               "answer": true,
-              "feedbackCorrect": "Đúng — não cần hồi phục nhẹ.",
+              "feedbackCorrect": "Đúng  —  não cần hồi phục nhẹ.",
               "feedbackWrong": "Kiệt sức làm giờ học kém chất."
             }
           ],
-          "idea": "Nghỉ đúng lúc không làm bạn kém đi — nó giúp giờ học thật sự đếm.",
-          "tryToday": "Học một khối hai mươi lăm phút — nghỉ năm phút không màn hình (nước, đi lại, nhìn xa).",
+          "idea": "Nghỉ ngắn có chủ đích giúp học lâu hơn, không phải lười.",
+          "tryToday": "Ở bàn học (25 phút): học 20 phút, nghỉ 5 phút đi lại uống nước. Xong khi em quay lại bàn cho khối hai.",
           "cards": [
             {
               "id": "c1",
               "front": "Nghỉ ngắn",
-              "back": "Vài phút giữa các khối học.",
+              "back": "Vài phút giữa các khối học. Dùng khi em học lâu mà đau đầu.",
               "hint": "5' sau 25'"
             },
             {
               "id": "c2",
               "front": "Nghỉ chất lượng",
-              "back": "Nước, vận động — không lướt căng mắt.",
+              "back": "Nước, vận động — không lướt căng mắt. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Đứng dậy"
             },
             {
               "id": "c3",
               "front": "Học quá không nghỉ",
-              "back": "Kiệt sức, nhớ kém, đau đầu.",
+              "back": "Kiệt sức, nhớ kém, đau đầu. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "3h liền"
             },
             {
               "id": "c4",
               "front": "Ngủ đủ",
-              "back": "Nghỉ lớn nhất mỗi đêm.",
+              "back": "Nghỉ lớn nhất mỗi đêm. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "~9 tiếng tuổi em"
             }
           ],
           "checks": [
             {
               "id": "q1",
-              "prompt": "Hà học ba tiếng không nghỉ — điều hay xảy ra?",
+              "prompt": "Hà học ba tiếng không nghỉ  —  điều hay xảy ra?",
               "choices": [
                 "Nhớ nhiều hơn",
                 "Mệt, hiệu quả giảm",
@@ -2242,14 +2247,14 @@
         },
         "2": {
           "hook": "Hà ôm sách ôn thi ba tiếng liền không đứng dậy — chiều đau đầu, tối không học được nữa; chị dạy nghỉ là phần của kế hoạch.",
-          "story": "Hai tuần trước kiểm tra, Hà tự nhủ 'nghỉ là lười' và ngồi bàn từ bốn giờ đến bảy giờ không nghỉ. Đầu nặng, đọc cùng một đoạn ba lần vẫn không nhớ — Hà tưởng mình 'kém cỏi'. Chị Hai ngồi cạnh: não cần nghỉ ngắn như chạy bộ cần hạ nhịp — thử hai mươi lăm phút học, năm phút nghỉ. Hà thử buổi chiều hôm sau — sau năm phút nghỉ uống nước, đứng vươn vai, block sau tỉnh hơn. Chị nhắc: nghỉ chất lượng không phải lướt điện thoại căng mắt — đổi không gian, hít thở, nhìn ra cửa sổ. Ở trường giờ ra chơi là nghỉ thật — Hà không còn ôm vở ra sân như trước. Một ngày thi đua ai học lâu hơn, Hà bỏ nghỉ — chiều đau đầu, kế hoạch block tối hủy hết. Hà đặt trong sổ: mỗi ba mươi phút kéo vai, nhìn xa màn ít nhất một phút cho mắt. Cuối tuần Hà để nửa ngày không ôm sách — đi bộ với mẹ, não lên kế hoạch tuần sau nhẹ hơn. Bố nhắc ngủ đủ chín tiếng là nghỉ lớn nhất — đêm ngắn thì block ngày sau co lại. Thầy chủ nhiệm nói nghỉ đúng lúc giúp học đúng lúc — Hà gật vì đã trải nghiệm.",
+          "story": "Hai tuần trước kiểm tra, Hà tự nhủ 'nghỉ là lười' và ngồi bàn từ bốn giờ đến bảy giờ không nghỉ. Đầu nặng, đọc cùng một đoạn ba lần vẫn không nhớ — Hà tưởng mình 'kém cỏi'. Chị Hai ngồi cạnh: não cần nghỉ ngắn như chạy bộ cần hạ nhịp — thử hai mươi lăm phút học, năm phút nghỉ.\n\nHà thử buổi chiều hôm sau — sau năm phút nghỉ uống nước, đứng vươn vai, block sau tỉnh hơn. Chị nhắc: nghỉ chất lượng không phải lướt điện thoại căng mắt — đổi không gian, hít thở, nhìn ra cửa sổ. Ở trường giờ ra chơi là nghỉ thật — Hà không còn ôm vở ra sân như trước.\n\nMột ngày thi đua ai học lâu hơn, Hà bỏ nghỉ — chiều đau đầu, kế hoạch block tối hủy hết. Hà đặt trong sổ: mỗi ba mươi phút kéo vai, nhìn xa màn ít nhất một phút cho mắt. Cuối tuần Hà để nửa ngày không ôm sách — đi bộ với mẹ, não lên kế hoạch tuần sau nhẹ hơn.\n\nBố nhắc ngủ đủ chín tiếng là nghỉ lớn nhất — đêm ngắn thì block ngày sau co lại. Thầy chủ nhiệm nói nghỉ đúng lúc giúp học đúng lúc — Hà gật vì đã trải nghiệm.",
           "explain": [
-            "Nghỉ ngắn sau một khối học giúp tập trung trở lại — marathon không nghỉ thường kém hiệu quả.",
-            "Chu kỳ hay dùng: khoảng hai mươi lăm phút học, năm phút nghỉ; hoặc bốn mươi lăm mười — tuỳ việc.",
+            "Trong chuyện của Hà, nghỉ ngắn sau một khối học giúp tập trung trở lại — marathon không nghỉ thường kém hiệu quả.",
+            "Em thử nhớ: Chu kỳ hay dùng: khoảng hai mươi lăm phút học, năm phút nghỉ; hoặc bốn mươi lăm mười — tuỳ việc.",
             "Nghỉ tốt: nước, vận động nhẹ, mắt nhìn xa; tránh lướt điện thoại khiến não vẫn căng.",
             "Ngủ đủ là nghỉ bắt buộc — thiếu ngủ làm mọi khối học ngày sau đều yếu.",
             "Lên lịch nghỉ trước khi kiệt sức, không đợi đau đầu mới dừng.",
-            "Cuối tuần có thời gian dài hơn không sách — tránh burnout trước kỳ thi."
+            "Vì vậy, nghỉ ngắn có chủ đích giúp học lâu hơn, không phải lười."
           ],
           "examples": [
             "Năm phút nghỉ sau mỗi khối hai mươi lăm phút làm bài tập.",
@@ -2266,7 +2271,7 @@
               "id": "p1",
               "prompt": "Nghỉ ngắn giữa các khối học thường giúp nhớ tốt hơn ôm sách liền ba tiếng.",
               "answer": true,
-              "feedbackCorrect": "Đúng — não cần hồi phục nhẹ.",
+              "feedbackCorrect": "Đúng  —  não cần hồi phục nhẹ.",
               "feedbackWrong": "Kiệt sức làm giờ học kém chất."
             },
             {
@@ -2274,48 +2279,48 @@
               "id": "p2",
               "prompt": "Giữ giờ ngủ giống giữ giờ vào lớp là một cách bảo vệ kế hoạch.",
               "answer": true,
-              "feedbackCorrect": "Đúng — ngủ đủ giúp ngày sau giữ khung.",
+              "feedbackCorrect": "Đúng  —  ngủ đủ giúp ngày sau giữ khung.",
               "feedbackWrong": "Mệt kéo dài làm mọi lịch trượt."
             }
           ],
-          "idea": "Nghỉ đúng lúc không làm bạn kém đi — nó giúp giờ học thật sự đếm.",
-          "tryToday": "Học một khối hai mươi lăm phút — nghỉ năm phút không màn hình (nước, đi lại, nhìn xa).",
+          "idea": "Nghỉ ngắn có chủ đích giúp học lâu hơn, không phải lười.",
+          "tryToday": "Ở nhà (30 phút): hai khối 25+5 khi ôn bài. Xong khi em tick hai khối trên giấy.",
           "cards": [
             {
               "id": "c1",
               "front": "Nghỉ ngắn",
-              "back": "Vài phút giữa các khối học.",
+              "back": "Vài phút giữa các khối học. Dùng khi em học lâu mà đau đầu.",
               "hint": "5' sau 25'"
             },
             {
               "id": "c2",
               "front": "Nghỉ chất lượng",
-              "back": "Nước, vận động — không lướt căng mắt.",
+              "back": "Nước, vận động — không lướt căng mắt. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Đứng dậy"
             },
             {
               "id": "c3",
               "front": "Học quá không nghỉ",
-              "back": "Kiệt sức, nhớ kém, đau đầu.",
+              "back": "Kiệt sức, nhớ kém, đau đầu. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "3h liền"
             },
             {
               "id": "c4",
               "front": "Ngủ đủ",
-              "back": "Nghỉ lớn nhất mỗi đêm.",
+              "back": "Nghỉ lớn nhất mỗi đêm. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "~9 tiếng tuổi em"
             },
             {
               "id": "c5",
               "front": "Nghỉ cuối tuần",
-              "back": "Thời gian dài không sách định kỳ.",
+              "back": "Thời gian dài không sách định kỳ. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Đi bộ"
             }
           ],
           "checks": [
             {
               "id": "q1",
-              "prompt": "Hà học ba tiếng không nghỉ — điều hay xảy ra?",
+              "prompt": "Hà học ba tiếng không nghỉ  —  điều hay xảy ra?",
               "choices": [
                 "Nhớ nhiều hơn",
                 "Mệt, hiệu quả giảm",
@@ -2373,14 +2378,15 @@
         },
         "3": {
           "hook": "Hà ôm sách ôn thi ba tiếng liền không đứng dậy — chiều đau đầu, tối không học được nữa; chị dạy nghỉ là phần của kế hoạch.",
-          "story": "Hai tuần trước kiểm tra, Hà tự nhủ 'nghỉ là lười' và ngồi bàn từ bốn giờ đến bảy giờ không nghỉ. Đầu nặng, đọc cùng một đoạn ba lần vẫn không nhớ — Hà tưởng mình 'kém cỏi'. Chị Hai ngồi cạnh: não cần nghỉ ngắn như chạy bộ cần hạ nhịp — thử hai mươi lăm phút học, năm phút nghỉ. Hà thử buổi chiều hôm sau — sau năm phút nghỉ uống nước, đứng vươn vai, block sau tỉnh hơn. Chị nhắc: nghỉ chất lượng không phải lướt điện thoại căng mắt — đổi không gian, hít thở, nhìn ra cửa sổ. Ở trường giờ ra chơi là nghỉ thật — Hà không còn ôm vở ra sân như trước. Một ngày thi đua ai học lâu hơn, Hà bỏ nghỉ — chiều đau đầu, kế hoạch block tối hủy hết. Hà đặt trong sổ: mỗi ba mươi phút kéo vai, nhìn xa màn ít nhất một phút cho mắt. Cuối tuần Hà để nửa ngày không ôm sách — đi bộ với mẹ, não lên kế hoạch tuần sau nhẹ hơn. Bố nhắc ngủ đủ chín tiếng là nghỉ lớn nhất — đêm ngắn thì block ngày sau co lại. Thầy chủ nhiệm nói nghỉ đúng lúc giúp học đúng lúc — Hà gật vì đã trải nghiệm. Hà dán dòng: nghỉ nằm trong lịch, không phải thưởng xa xỉ hay dấu hiệu lười. Hà dán miếng giấy 'nghỉ = học tiếp' bên đồng hồ để nhắc não. Sau kỳ thi Hà thấy điểm ổn hơn vì không ôm sách quá khuya cả tuần.",
+          "story": "Hai tuần trước kiểm tra, Hà tự nhủ 'nghỉ là lười' và ngồi bàn từ bốn giờ đến bảy giờ không nghỉ. Đầu nặng, đọc cùng một đoạn ba lần vẫn không nhớ — Hà tưởng mình 'kém cỏi'. Chị Hai ngồi cạnh: não cần nghỉ ngắn như chạy bộ cần hạ nhịp — thử hai mươi lăm phút học, năm phút nghỉ. Hà thử buổi chiều hôm sau — sau năm phút nghỉ uống nước, đứng vươn vai, block sau tỉnh hơn.\n\nChị nhắc: nghỉ chất lượng không phải lướt điện thoại căng mắt — đổi không gian, hít thở, nhìn ra cửa sổ. Ở trường giờ ra chơi là nghỉ thật — Hà không còn ôm vở ra sân như trước. Một ngày thi đua ai học lâu hơn, Hà bỏ nghỉ — chiều đau đầu, kế hoạch block tối hủy hết. Hà đặt trong sổ: mỗi ba mươi phút kéo vai, nhìn xa màn ít nhất một phút cho mắt.\n\nCuối tuần Hà để nửa ngày không ôm sách — đi bộ với mẹ, não lên kế hoạch tuần sau nhẹ hơn. Bố nhắc ngủ đủ chín tiếng là nghỉ lớn nhất — đêm ngắn thì block ngày sau co lại. Thầy chủ nhiệm nói nghỉ đúng lúc giúp học đúng lúc — Hà gật vì đã trải nghiệm. Hà dán dòng: nghỉ nằm trong lịch, không phải thưởng xa xỉ hay dấu hiệu lười.\n\nHà dán miếng giấy 'nghỉ = học tiếp' bên đồng hồ để nhắc não. Sau kỳ thi Hà thấy điểm ổn hơn vì không ôm sách quá khuya cả tuần.",
           "explain": [
-            "Nghỉ ngắn sau một khối học giúp tập trung trở lại — marathon không nghỉ thường kém hiệu quả.",
-            "Chu kỳ hay dùng: khoảng hai mươi lăm phút học, năm phút nghỉ; hoặc bốn mươi lăm mười — tuỳ việc.",
+            "Trong chuyện của Hà, nghỉ ngắn sau một khối học giúp tập trung trở lại — marathon không nghỉ thường kém hiệu quả.",
+            "Em thử nhớ: Chu kỳ hay dùng: khoảng hai mươi lăm phút học, năm phút nghỉ; hoặc bốn mươi lăm mười — tuỳ việc.",
             "Nghỉ tốt: nước, vận động nhẹ, mắt nhìn xa; tránh lướt điện thoại khiến não vẫn căng.",
             "Ngủ đủ là nghỉ bắt buộc — thiếu ngủ làm mọi khối học ngày sau đều yếu.",
             "Lên lịch nghỉ trước khi kiệt sức, không đợi đau đầu mới dừng.",
-            "Cuối tuần có thời gian dài hơn không sách — tránh burnout trước kỳ thi."
+            "Cuối tuần có thời gian dài hơn không sách — tránh burnout trước kỳ thi.",
+            "Vì vậy, nghỉ ngắn có chủ đích giúp học lâu hơn, không phải lười."
           ],
           "examples": [
             "Năm phút nghỉ sau mỗi khối hai mươi lăm phút làm bài tập.",
@@ -2397,13 +2403,13 @@
               "id": "p1",
               "prompt": "Nghỉ ngắn giữa các khối học thường giúp nhớ tốt hơn ôm sách liền ba tiếng.",
               "answer": true,
-              "feedbackCorrect": "Đúng — não cần hồi phục nhẹ.",
+              "feedbackCorrect": "Đúng  —  não cần hồi phục nhẹ.",
               "feedbackWrong": "Kiệt sức làm giờ học kém chất."
             },
             {
               "type": "scenario",
               "id": "p2",
-              "prompt": "Mọi việc cùng gọi là gấp — em chọn thế nào?",
+              "prompt": "Mọi việc cùng gọi là gấp  —  em chọn thế nào?",
               "choices": [
                 "Làm việc ai hối to nhất",
                 "Hỏi việc nào có hạn và hậu quả lớn nhất",
@@ -2415,44 +2421,44 @@
               "feedbackWrong": "Gấp giả dễ lấn việc chính."
             }
           ],
-          "idea": "Nghỉ đúng lúc không làm bạn kém đi — nó giúp giờ học thật sự đếm.",
-          "tryToday": "Học một khối hai mươi lăm phút — nghỉ năm phút không màn hình (nước, đi lại, nhìn xa).",
+          "idea": "Nghỉ ngắn có chủ đích giúp học lâu hơn, không phải lười.",
+          "tryToday": "Trước kiểm tra (15 phút): lên lịch nghỉ trong ngày ôn — không ôm ba tiếng liền. Xong khi em có ít nhất hai lần nghỉ.",
           "cards": [
             {
               "id": "c4",
               "front": "Ngủ đủ",
-              "back": "Nghỉ lớn nhất mỗi đêm.",
+              "back": "Nghỉ lớn nhất mỗi đêm. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "~9 tiếng tuổi em"
             },
             {
               "id": "c5",
               "front": "Nghỉ cuối tuần",
-              "back": "Thời gian dài không sách định kỳ.",
+              "back": "Thời gian dài không sách định kỳ. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Đi bộ"
             },
             {
               "id": "c6",
               "front": "Nghỉ ngắn",
-              "back": "Vài phút giữa các khối học.",
+              "back": "Vài phút giữa các khối học. Dùng khi em học lâu mà đau đầu.",
               "hint": "5' sau 25'"
             },
             {
               "id": "c7",
               "front": "Nghỉ chất lượng",
-              "back": "Nước, vận động — không lướt căng mắt.",
+              "back": "Nước, vận động — không lướt căng mắt. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Đứng dậy"
             },
             {
               "id": "c8",
               "front": "Học quá không nghỉ",
-              "back": "Kiệt sức, nhớ kém, đau đầu.",
+              "back": "Kiệt sức, nhớ kém, đau đầu. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "3h liền"
             }
           ],
           "checks": [
             {
               "id": "q1",
-              "prompt": "Hà học ba tiếng không nghỉ — điều hay xảy ra?",
+              "prompt": "Hà học ba tiếng không nghỉ  —  điều hay xảy ra?",
               "choices": [
                 "Nhớ nhiều hơn",
                 "Mệt, hiệu quả giảm",
@@ -2532,13 +2538,13 @@
       "durationMin": 8,
       "byLevel": {
         "1": {
-          "hook": "Nam trễ hai mươi phút họp nhóm thuyết trình — vào phòng ngượng nghịu; cả nhóm dạy cách báo, bù việc, sửa ước lượng.",
-          "story": "Chiều thứ sáu, nhóm Nam họp tại thư viện trường để chốt slide thuyết trình — Nam là phần mở đầu. Nam say game quên báo thức, rời nhà vội, tắc đường — vào lúc nhóm đã bàn xong phân công phần mở. Nam đỏ mặt xin lỗi; bạn Lan bình tĩnh: em tóm lại đã bàn gì, tối nay Nam làm phần bù nào. Trên đường đến, Nam nhắn nhóm: 'Em trễ khoảng hai mươi phút, xin lỗi, khoảng mấy giờ em tới' — nhóm bớt lo. Mẹ Nam tối gợi ý: chuẩn bị cặp và quần áo từ tối hôm trước, đặt báo sớm hơn giờ ra. Nam không quy hết cho tắc đường — thừa nhận quên tắt game và không để thời gian đệm đường. Tuần sau Nam đến sớm mười phút, giúp kê bàn và mở máy chiếu — bù uy tín bằng việc.",
+          "hook": "Nam trễ họp nhóm — vào phòng đỏ mặt. Nhóm dạy báo sớm, bù việc và sửa thói quen.",
+          "story": "Nam quên báo thức, tắc đường, trễ họp nhóm làm slide. Nhóm đã phân công phần mở.\n\nTrên đường Nam nhắn: “Em trễ khoảng 20 phút, em xin lỗi”. Nhóm bớt lo. Tối Nam làm phần bù và đặt báo sớm hơn.\n\nNam thừa nhận không chỉ do tắc đường — còn vì chơi quá giờ. Tuần sau Nam đến sớm mười phút giúp kê bàn.",
           "explain": [
-            "Báo trễ sớm bằng tin nhắn giúp nhóm biết chờ hay bắt đầu phần khác — giảm căng.",
-            "Đền bù bằng việc: làm phần slide, đến sớm lần sau setup — không chỉ nói xin lỗi.",
+            "Trong chuyện của Nam, báo trễ sớm bằng tin nhắn giúp nhóm biết chờ hay bắt đầu phần khác — giảm căng.",
+            "Em thử nhớ: Đền bù bằng việc: làm phần slide, đến sớm lần sau setup — không chỉ nói xin lỗi.",
             "Phân biệt nguyên nhân: tắc đường đôi khi không tránh được; game quên giờ là thói quen cần sửa.",
-            "Thời gian đệm đường và chuẩn bị đồ từ tối giảm trễ lặp lại."
+            "Vì vậy, trễ đôi khi xảy ra — báo sớm và bù việc quan trọng hơn im lặng."
           ],
           "examples": [
             "Nhắn nhóm: 'Em trễ khoảng mười lăm phút, xin lỗi, em đang trên đường'.",
@@ -2552,7 +2558,7 @@
             {
               "type": "scenario",
               "id": "p1",
-              "prompt": "Em trễ họp nhóm — đang trên đường. Em làm gì trước?",
+              "prompt": "Em trễ họp nhóm  —  đang trên đường. Em làm gì trước?",
               "choices": [
                 "Im đến nơi rồi xin lỗi",
                 "Nhắn nhóm khoảng mấy giờ tới",
@@ -2564,38 +2570,38 @@
               "feedbackWrong": "Im lặng khiến bạn lo không biết."
             }
           ],
-          "idea": "Trễ đôi khi xảy ra — cách báo, bù và sửa thói quen quan trọng hơn than vãn.",
-          "tryToday": "Nếu có hẹn hôm nay: thêm mười phút đệm đường và đặt một báo 'chuẩn bị ra khỏi nhà'.",
+          "idea": "Trễ đôi khi xảy ra — báo sớm và bù việc quan trọng hơn im lặng.",
+          "tryToday": "Ở nhà (5 phút): nếu hôm nay có hẹn, thêm 10 phút đệm và đặt báo “ra khỏi nhà”. Xong khi báo đã reo thử một lần.",
           "cards": [
             {
               "id": "c1",
               "front": "Giờ dự kiến đến",
-              "back": "Nói rõ khoảng mấy giờ tới được.",
+              "back": "Nói rõ khoảng mấy giờ tới được. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Báo cho nhóm"
             },
             {
               "id": "c2",
               "front": "Báo trễ sớm",
-              "back": "Nhắn trước khi đến muộn thêm.",
+              "back": "Nhắn trước khi đến muộn thêm. Dùng khi em biết sẽ vào họp hoặc hẹn muộn.",
               "hint": "Tin nhắn nhóm"
             },
             {
               "id": "c3",
               "front": "Đền bù việc",
-              "back": "Làm phần bù hoặc giúp setup.",
+              "back": "Làm phần bù hoặc giúp setup. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Slide tối"
             },
             {
               "id": "c4",
               "front": "Chịu trách nhiệm",
-              "back": "Sửa thói quen, không chỉ xin lỗi.",
+              "back": "Sửa thói quen, không chỉ xin lỗi. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Không lặp game"
             }
           ],
           "checks": [
             {
               "id": "q1",
-              "prompt": "Nam trễ mà không nhắn — nhóm thường?",
+              "prompt": "Nam trễ mà không nhắn  —  nhóm thường?",
               "choices": [
                 "Rất vui",
                 "Lo không biết có đến không",
@@ -2609,7 +2615,7 @@
             },
             {
               "id": "q2",
-              "prompt": "Trễ lần hai vì game — việc nên làm?",
+              "prompt": "Trễ lần hai vì game  —  việc nên làm?",
               "choices": [
                 "Tiếp tục chơi đến trễ",
                 "Sửa thói quen và giờ ra nhà",
@@ -2646,21 +2652,21 @@
               ],
               "answer": 1,
               "feedbackCorrect": "Ước sát thực tế để đỡ trễ lại.",
-              "feedbackWrong": "Thiếu đệm — lặp trễ.",
+              "feedbackWrong": "Thiếu đệm  —  lặp trễ.",
               "kind": "scenario"
             }
           ]
         },
         "2": {
           "hook": "Nam trễ hai mươi phút họp nhóm thuyết trình — vào phòng ngượng nghịu; cả nhóm dạy cách báo, bù việc, sửa ước lượng.",
-          "story": "Chiều thứ sáu, nhóm Nam họp tại thư viện trường để chốt slide thuyết trình — Nam là phần mở đầu. Nam say game quên báo thức, rời nhà vội, tắc đường — vào lúc nhóm đã bàn xong phân công phần mở. Nam đỏ mặt xin lỗi; bạn Lan bình tĩnh: em tóm lại đã bàn gì, tối nay Nam làm phần bù nào. Trên đường đến, Nam nhắn nhóm: 'Em trễ khoảng hai mươi phút, xin lỗi, khoảng mấy giờ em tới' — nhóm bớt lo. Mẹ Nam tối gợi ý: chuẩn bị cặp và quần áo từ tối hôm trước, đặt báo sớm hơn giờ ra. Nam không quy hết cho tắc đường — thừa nhận quên tắt game và không để thời gian đệm đường. Tuần sau Nam đến sớm mười phút, giúp kê bàn và mở máy chiếu — bù uy tín bằng việc. Một lần trễ lần nữa vì game — nhóm ghi nhẹ tên lên bảng phạt vui (giữ slide), không drama. Cô hướng dẫn học: trễ thì sửa hành vi, không chỉ xin lỗi lặp lại — đó là chịu trách nhiệm. Nam học tính giờ dự kiến đến = bây giờ + đường đi + thời gian đệm + vài phút chuẩn bị. Bố Nam đặt báo 'ra khỏi nhà' trước giờ hẹn mười lăm phút — trở thành thói quen.",
+          "story": "Chiều thứ sáu, nhóm Nam họp tại thư viện trường để chốt slide thuyết trình — Nam là phần mở đầu. Nam say game quên báo thức, rời nhà vội, tắc đường — vào lúc nhóm đã bàn xong phân công phần mở. Nam đỏ mặt xin lỗi; bạn Lan bình tĩnh: em tóm lại đã bàn gì, tối nay Nam làm phần bù nào.\n\nTrên đường đến, Nam nhắn nhóm: 'Em trễ khoảng hai mươi phút, xin lỗi, khoảng mấy giờ em tới' — nhóm bớt lo. Mẹ Nam tối gợi ý: chuẩn bị cặp và quần áo từ tối hôm trước, đặt báo sớm hơn giờ ra. Nam không quy hết cho tắc đường — thừa nhận quên tắt game và không để thời gian đệm đường.\n\nTuần sau Nam đến sớm mười phút, giúp kê bàn và mở máy chiếu — bù uy tín bằng việc. Một lần trễ lần nữa vì game — nhóm ghi nhẹ tên lên bảng phạt vui (giữ slide), không drama. Cô hướng dẫn học: trễ thì sửa hành vi, không chỉ xin lỗi lặp lại — đó là chịu trách nhiệm.\n\nNam học tính giờ dự kiến đến = bây giờ + đường đi + thời gian đệm + vài phút chuẩn bị. Bố Nam đặt báo 'ra khỏi nhà' trước giờ hẹn mười lăm phút — trở thành thói quen.",
           "explain": [
-            "Báo trễ sớm bằng tin nhắn giúp nhóm biết chờ hay bắt đầu phần khác — giảm căng.",
-            "Đền bù bằng việc: làm phần slide, đến sớm lần sau setup — không chỉ nói xin lỗi.",
+            "Trong chuyện của Nam, báo trễ sớm bằng tin nhắn giúp nhóm biết chờ hay bắt đầu phần khác — giảm căng.",
+            "Em thử nhớ: Đền bù bằng việc: làm phần slide, đến sớm lần sau setup — không chỉ nói xin lỗi.",
             "Phân biệt nguyên nhân: tắc đường đôi khi không tránh được; game quên giờ là thói quen cần sửa.",
             "Thời gian đệm đường và chuẩn bị đồ từ tối giảm trễ lặp lại.",
             "Chịu trách nhiệm nghĩa là thay đổi hành vi sau lần trễ, không lặp cùng lý do.",
-            "Im lặng khi trễ làm bạn bè lo không biết có đến không — thông tin là lịch sự."
+            "Vì vậy, trễ đôi khi xảy ra — báo sớm và bù việc quan trọng hơn im lặng."
           ],
           "examples": [
             "Nhắn nhóm: 'Em trễ khoảng mười lăm phút, xin lỗi, em đang trên đường'.",
@@ -2675,7 +2681,7 @@
             {
               "type": "scenario",
               "id": "p1",
-              "prompt": "Em trễ họp nhóm — đang trên đường. Em làm gì trước?",
+              "prompt": "Em trễ họp nhóm  —  đang trên đường. Em làm gì trước?",
               "choices": [
                 "Im đến nơi rồi xin lỗi",
                 "Nhắn nhóm khoảng mấy giờ tới",
@@ -2691,48 +2697,48 @@
               "id": "p2",
               "prompt": "Giữ giờ ngủ giống giữ giờ vào lớp là một cách bảo vệ kế hoạch.",
               "answer": true,
-              "feedbackCorrect": "Đúng — ngủ đủ giúp ngày sau giữ khung.",
+              "feedbackCorrect": "Đúng  —  ngủ đủ giúp ngày sau giữ khung.",
               "feedbackWrong": "Mệt kéo dài làm mọi lịch trượt."
             }
           ],
-          "idea": "Trễ đôi khi xảy ra — cách báo, bù và sửa thói quen quan trọng hơn than vãn.",
-          "tryToday": "Nếu có hẹn hôm nay: thêm mười phút đệm đường và đặt một báo 'chuẩn bị ra khỏi nhà'.",
+          "idea": "Trễ đôi khi xảy ra — báo sớm và bù việc quan trọng hơn im lặng.",
+          "tryToday": "Ở nhà (10 phút): viết kịch bản tin nhắn báo trễ và một việc bù. Xong khi em đọc to được tin nhắn.",
           "cards": [
             {
               "id": "c1",
               "front": "Giờ dự kiến đến",
-              "back": "Nói rõ khoảng mấy giờ tới được.",
+              "back": "Nói rõ khoảng mấy giờ tới được. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Báo cho nhóm"
             },
             {
               "id": "c2",
               "front": "Báo trễ sớm",
-              "back": "Nhắn trước khi đến muộn thêm.",
+              "back": "Nhắn trước khi đến muộn thêm. Dùng khi em biết sẽ vào họp hoặc hẹn muộn.",
               "hint": "Tin nhắn nhóm"
             },
             {
               "id": "c3",
               "front": "Đền bù việc",
-              "back": "Làm phần bù hoặc giúp setup.",
+              "back": "Làm phần bù hoặc giúp setup. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Slide tối"
             },
             {
               "id": "c4",
               "front": "Chịu trách nhiệm",
-              "back": "Sửa thói quen, không chỉ xin lỗi.",
+              "back": "Sửa thói quen, không chỉ xin lỗi. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Không lặp game"
             },
             {
               "id": "c5",
               "front": "Thời gian đệm đường",
-              "back": "Thêm phút cho đường và bất ngờ.",
+              "back": "Thêm phút cho đường và bất ngờ. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Tuần sau"
             }
           ],
           "checks": [
             {
               "id": "q1",
-              "prompt": "Nam trễ mà không nhắn — nhóm thường?",
+              "prompt": "Nam trễ mà không nhắn  —  nhóm thường?",
               "choices": [
                 "Rất vui",
                 "Lo không biết có đến không",
@@ -2746,7 +2752,7 @@
             },
             {
               "id": "q2",
-              "prompt": "Trễ lần hai vì game — việc nên làm?",
+              "prompt": "Trễ lần hai vì game  —  việc nên làm?",
               "choices": [
                 "Tiếp tục chơi đến trễ",
                 "Sửa thói quen và giờ ra nhà",
@@ -2783,21 +2789,22 @@
               ],
               "answer": 1,
               "feedbackCorrect": "Ước sát thực tế để đỡ trễ lại.",
-              "feedbackWrong": "Thiếu đệm — lặp trễ.",
+              "feedbackWrong": "Thiếu đệm  —  lặp trễ.",
               "kind": "scenario"
             }
           ]
         },
         "3": {
           "hook": "Nam trễ hai mươi phút họp nhóm thuyết trình — vào phòng ngượng nghịu; cả nhóm dạy cách báo, bù việc, sửa ước lượng.",
-          "story": "Chiều thứ sáu, nhóm Nam họp tại thư viện trường để chốt slide thuyết trình — Nam là phần mở đầu. Nam say game quên báo thức, rời nhà vội, tắc đường — vào lúc nhóm đã bàn xong phân công phần mở. Nam đỏ mặt xin lỗi; bạn Lan bình tĩnh: em tóm lại đã bàn gì, tối nay Nam làm phần bù nào. Trên đường đến, Nam nhắn nhóm: 'Em trễ khoảng hai mươi phút, xin lỗi, khoảng mấy giờ em tới' — nhóm bớt lo. Mẹ Nam tối gợi ý: chuẩn bị cặp và quần áo từ tối hôm trước, đặt báo sớm hơn giờ ra. Nam không quy hết cho tắc đường — thừa nhận quên tắt game và không để thời gian đệm đường. Tuần sau Nam đến sớm mười phút, giúp kê bàn và mở máy chiếu — bù uy tín bằng việc. Một lần trễ lần nữa vì game — nhóm ghi nhẹ tên lên bảng phạt vui (giữ slide), không drama. Cô hướng dẫn học: trễ thì sửa hành vi, không chỉ xin lỗi lặp lại — đó là chịu trách nhiệm. Nam học tính giờ dự kiến đến = bây giờ + đường đi + thời gian đệm + vài phút chuẩn bị. Bố Nam đặt báo 'ra khỏi nhà' trước giờ hẹn mười lăm phút — trở thành thói quen. Nam dán trong vở: báo sớm khi trễ + làm việc bù + sửa nguyên nhân (game hay đường khác nhau). Nam mời nhóm giao ca setup — ai đến sớm thì mở cửa, ai trễ thì nhắn trước. Một lần tắc vì mưa Nam vẫn đúng giờ vì đã để thời gian đệm lớn hơn.",
+          "story": "Chiều thứ sáu, nhóm Nam họp tại thư viện trường để chốt slide thuyết trình — Nam là phần mở đầu. Nam say game quên báo thức, rời nhà vội, tắc đường — vào lúc nhóm đã bàn xong phân công phần mở. Nam đỏ mặt xin lỗi; bạn Lan bình tĩnh: em tóm lại đã bàn gì, tối nay Nam làm phần bù nào. Trên đường đến, Nam nhắn nhóm: 'Em trễ khoảng hai mươi phút, xin lỗi, khoảng mấy giờ em tới' — nhóm bớt lo.\n\nMẹ Nam tối gợi ý: chuẩn bị cặp và quần áo từ tối hôm trước, đặt báo sớm hơn giờ ra. Nam không quy hết cho tắc đường — thừa nhận quên tắt game và không để thời gian đệm đường. Tuần sau Nam đến sớm mười phút, giúp kê bàn và mở máy chiếu — bù uy tín bằng việc. Một lần trễ lần nữa vì game — nhóm ghi nhẹ tên lên bảng phạt vui (giữ slide), không drama.\n\nCô hướng dẫn học: trễ thì sửa hành vi, không chỉ xin lỗi lặp lại — đó là chịu trách nhiệm. Nam học tính giờ dự kiến đến = bây giờ + đường đi + thời gian đệm + vài phút chuẩn bị. Bố Nam đặt báo 'ra khỏi nhà' trước giờ hẹn mười lăm phút — trở thành thói quen. Nam dán trong vở: báo sớm khi trễ + làm việc bù + sửa nguyên nhân (game hay đường khác nhau).\n\nNam mời nhóm giao ca setup — ai đến sớm thì mở cửa, ai trễ thì nhắn trước. Một lần tắc vì mưa Nam vẫn đúng giờ vì đã để thời gian đệm lớn hơn.",
           "explain": [
-            "Báo trễ sớm bằng tin nhắn giúp nhóm biết chờ hay bắt đầu phần khác — giảm căng.",
-            "Đền bù bằng việc: làm phần slide, đến sớm lần sau setup — không chỉ nói xin lỗi.",
+            "Trong chuyện của Nam, báo trễ sớm bằng tin nhắn giúp nhóm biết chờ hay bắt đầu phần khác — giảm căng.",
+            "Em thử nhớ: Đền bù bằng việc: làm phần slide, đến sớm lần sau setup — không chỉ nói xin lỗi.",
             "Phân biệt nguyên nhân: tắc đường đôi khi không tránh được; game quên giờ là thói quen cần sửa.",
             "Thời gian đệm đường và chuẩn bị đồ từ tối giảm trễ lặp lại.",
             "Chịu trách nhiệm nghĩa là thay đổi hành vi sau lần trễ, không lặp cùng lý do.",
-            "Im lặng khi trễ làm bạn bè lo không biết có đến không — thông tin là lịch sự."
+            "Im lặng khi trễ làm bạn bè lo không biết có đến không — thông tin là lịch sự.",
+            "Vì vậy, trễ đôi khi xảy ra — báo sớm và bù việc quan trọng hơn im lặng."
           ],
           "examples": [
             "Nhắn nhóm: 'Em trễ khoảng mười lăm phút, xin lỗi, em đang trên đường'.",
@@ -2812,7 +2819,7 @@
             {
               "type": "scenario",
               "id": "p1",
-              "prompt": "Em trễ họp nhóm — đang trên đường. Em làm gì trước?",
+              "prompt": "Em trễ họp nhóm  —  đang trên đường. Em làm gì trước?",
               "choices": [
                 "Im đến nơi rồi xin lỗi",
                 "Nhắn nhóm khoảng mấy giờ tới",
@@ -2826,7 +2833,7 @@
             {
               "type": "scenario",
               "id": "p2",
-              "prompt": "Mọi việc cùng gọi là gấp — em chọn thế nào?",
+              "prompt": "Mọi việc cùng gọi là gấp  —  em chọn thế nào?",
               "choices": [
                 "Làm việc ai hối to nhất",
                 "Hỏi việc nào có hạn và hậu quả lớn nhất",
@@ -2838,44 +2845,44 @@
               "feedbackWrong": "Gấp giả dễ lấn việc chính."
             }
           ],
-          "idea": "Trễ đôi khi xảy ra — cách báo, bù và sửa thói quen quan trọng hơn than vãn.",
-          "tryToday": "Nếu có hẹn hôm nay: thêm mười phút đệm đường và đặt một báo 'chuẩn bị ra khỏi nhà'.",
+          "idea": "Trễ đôi khi xảy ra — báo sớm và bù việc quan trọng hơn im lặng.",
+          "tryToday": "Trước họp nhóm (15 phút): chuẩn bị đồ và đường đi; thử đến sớm 10 phút một lần. Xong khi em giúp một việc setup.",
           "cards": [
             {
               "id": "c4",
               "front": "Chịu trách nhiệm",
-              "back": "Sửa thói quen, không chỉ xin lỗi.",
+              "back": "Sửa thói quen, không chỉ xin lỗi. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Không lặp game"
             },
             {
               "id": "c5",
               "front": "Thời gian đệm đường",
-              "back": "Thêm phút cho đường và bất ngờ.",
+              "back": "Thêm phút cho đường và bất ngờ. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Tuần sau"
             },
             {
               "id": "c6",
               "front": "Giờ dự kiến đến",
-              "back": "Nói rõ khoảng mấy giờ tới được.",
+              "back": "Nói rõ khoảng mấy giờ tới được. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Báo cho nhóm"
             },
             {
               "id": "c7",
               "front": "Báo trễ sớm",
-              "back": "Nhắn trước khi đến muộn thêm.",
+              "back": "Nhắn trước khi đến muộn thêm. Dùng khi em biết sẽ vào họp hoặc hẹn muộn.",
               "hint": "Tin nhắn nhóm"
             },
             {
               "id": "c8",
               "front": "Đền bù việc",
-              "back": "Làm phần bù hoặc giúp setup.",
+              "back": "Làm phần bù hoặc giúp setup. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Slide tối"
             }
           ],
           "checks": [
             {
               "id": "q1",
-              "prompt": "Nam trễ mà không nhắn — nhóm thường?",
+              "prompt": "Nam trễ mà không nhắn  —  nhóm thường?",
               "choices": [
                 "Rất vui",
                 "Lo không biết có đến không",
@@ -2889,7 +2896,7 @@
             },
             {
               "id": "q2",
-              "prompt": "Trễ lần hai vì game — việc nên làm?",
+              "prompt": "Trễ lần hai vì game  —  việc nên làm?",
               "choices": [
                 "Tiếp tục chơi đến trễ",
                 "Sửa thói quen và giờ ra nhà",
@@ -2926,7 +2933,7 @@
               ],
               "answer": 1,
               "feedbackCorrect": "Ước sát thực tế để đỡ trễ lại.",
-              "feedbackWrong": "Thiếu đệm — lặp trễ.",
+              "feedbackWrong": "Thiếu đệm  —  lặp trễ.",
               "kind": "scenario"
             },
             {
@@ -2940,7 +2947,7 @@
               ],
               "answer": 1,
               "feedbackCorrect": "Ước sát thực tế để đỡ trễ lại.",
-              "feedbackWrong": "Thiếu đệm — lặp trễ.",
+              "feedbackWrong": "Thiếu đệm  —  lặp trễ.",
               "kind": "scenario"
             }
           ]
@@ -2955,13 +2962,13 @@
       "durationMin": 8,
       "byLevel": {
         "1": {
-          "hook": "Trang hứa 'đọc sách mỗi ngày' suốt một tháng không mở trang — chị gợi ý chỉ năm phút sau đánh răng, sách để sẵn.",
-          "story": "Đầu năm Trang viết mục tiêu đọc hai mươi quyển — một tháng trôi, sách vẫn đóng nắp trên kệ. Trang thấy xấu hổ mỗi lần nhìn danh sách mục tiêu dài — càng tránh càng không đọc. Chị Nhi nói: thói quen quá to dễ bỏ; thử đọc năm phút ngay sau đánh răng sáng, sách để trên bàn sẵn. Trang đặt quyển truyện mỏng cạnh cốc — sáng sau đánh răng lấy sách, hẹn giờ năm phút, dừng đúng hạn. Mỗi ngày xong dán một sticker nhỏ trên lịch — vui nhẹ, không ganh với bạn. Sau hai tuần Trang gắn thêm: sau ăn tối kiểm tra cặp năm phút — xếp chồng sau thói quen có sẵn. Trang bỏ lỡ một ngày vì đi thăm họ — sáng hôm sau đọc lại, không nói 'từ tháng sau'.",
+          "hook": "Trang hứa đọc sách mỗi ngày nhưng một tháng không mở. Chị gợi ý chỉ năm phút sau đánh răng.",
+          "story": "Trang thích ý đọc sách mỗi ngày. Cứ tối lại em chọn video ngắn và nghĩ “mai đọc cũng được”. Một tháng trôi, gáy sách vẫn mới.\n\nChị không mắng. Chị hỏi: nếu chỉ năm phút ngay sau đánh răng thì sao? Trang đặt sách cạnh cốc, tối mở một trang, đọc xong, dán sticker lên lịch treo tường.\n\nNăm phút nhỏ lặp lại thành chuỗi ngày. Trang thấy không cần đọc cả tiếng mới giữ lời — quan trọng là bắt đầu đúng lúc quen thuộc.",
           "explain": [
-            "Thói quen siêu nhỏ quá dễ để từ chối — năm phút đọc, một dòng nhật ký, kiểm tra cặp nhanh.",
-            "Gắn thói quen mới ngay sau thói quen cũ (đánh răng, ăn tối) giúp não nhớ thứ tự.",
+            "Trong chuyện của Trang, thói quen siêu nhỏ quá dễ để từ chối — năm phút đọc, một dòng nhật ký, kiểm tra cặp nhanh.",
+            "Em thử nhớ: Gắn thói quen mới ngay sau thói quen cũ (đánh răng, ăn tối) giúp não nhớ thứ tự.",
             "Dấu hiệu nhắc: sách trên bàn, cặp ở cửa — mắt thấy tay làm.",
-            "Bỏ lỡ một ngày: quay lại ngày kế, tránh bỏ lỡ hai ngày liên tiếp."
+            "Vì vậy, thói quen nhỏ gắn vào việc sẵn có dễ bền hơn hứa quá lớn."
           ],
           "examples": [
             "Năm phút đọc sau đánh răng sáng — sách mở sẵn trang đánh dấu.",
@@ -2977,35 +2984,35 @@
               "id": "p1",
               "prompt": "Bỏ thói quen một ngày thì nên chờ đầu tháng mới bắt lại.",
               "answer": false,
-              "feedbackCorrect": "Đúng — quay lại ngày kế, không chờ mốc xa.",
+              "feedbackCorrect": "Đúng  —  quay lại ngày kế, không chờ mốc xa.",
               "feedbackWrong": "Một ngày lệch không hủy cả chuỗi dài."
             }
           ],
-          "idea": "Mỗi ngày một nhịp nhỏ lặp đủ lâu sẽ thành đường ray — không cần bước nhảy khổng lồ.",
-          "tryToday": "Chọn một thói quen năm phút và gắn sau việc em làm mỗi sáng hoặc tối (ví dụ sau đánh răng).",
+          "idea": "Thói quen nhỏ gắn vào việc sẵn có dễ bền hơn hứa quá lớn.",
+          "tryToday": "Ở nhà (5 phút): chọn thói quen nhỏ gắn sau việc sẵn có (sau đánh răng, sau cơm). Xong khi em làm một lần và dán sticker.",
           "cards": [
             {
               "id": "c1",
               "front": "Thói quen siêu nhỏ",
-              "back": "Ngắn đến mức khó bỏ qua.",
+              "back": "Ngắn đến mức khó bỏ qua. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "5' đọc"
             },
             {
               "id": "c2",
               "front": "Gắn sau thói quen cũ",
-              "back": "Làm mới ngay sau việc sẵn có.",
+              "back": "Làm mới ngay sau việc sẵn có. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Sau đánh răng"
             },
             {
               "id": "c3",
               "front": "Dấu hiệu nhắc",
-              "back": "Đồ để lộ, dễ thấy.",
+              "back": "Đồ để lộ, dễ thấy. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Sách trên bàn"
             },
             {
               "id": "c4",
               "front": "Chuỗi ngày",
-              "back": "Số ngày liên tiếp làm — vui, không ganh.",
+              "back": "Số ngày liên tiếp làm — vui, không ganh. Dùng khi em theo dõi đã làm mấy ngày liên tiếp.",
               "hint": "Sticker"
             }
           ],
@@ -3026,7 +3033,7 @@
             },
             {
               "id": "q2",
-              "prompt": "Trang bỏ một ngày vì đi chơi — nên?",
+              "prompt": "Trang bỏ một ngày vì đi chơi  —  nên?",
               "choices": [
                 "Bỏ luôn cả tháng",
                 "Quay lại ngày hôm sau",
@@ -3054,7 +3061,7 @@
             },
             {
               "id": "q4",
-              "prompt": "Hứa đọc một giờ mỗi ngày mà không đọc — hay vì?",
+              "prompt": "Hứa đọc một giờ mỗi ngày mà không đọc  —  hay vì?",
               "choices": [
                 "Sách xấu",
                 "Mục tiêu quá to, chưa có thói quen nhỏ",
@@ -3070,14 +3077,14 @@
         },
         "2": {
           "hook": "Trang hứa 'đọc sách mỗi ngày' suốt một tháng không mở trang — chị gợi ý chỉ năm phút sau đánh răng, sách để sẵn.",
-          "story": "Đầu năm Trang viết mục tiêu đọc hai mươi quyển — một tháng trôi, sách vẫn đóng nắp trên kệ. Trang thấy xấu hổ mỗi lần nhìn danh sách mục tiêu dài — càng tránh càng không đọc. Chị Nhi nói: thói quen quá to dễ bỏ; thử đọc năm phút ngay sau đánh răng sáng, sách để trên bàn sẵn. Trang đặt quyển truyện mỏng cạnh cốc — sáng sau đánh răng lấy sách, hẹn giờ năm phút, dừng đúng hạn. Mỗi ngày xong dán một sticker nhỏ trên lịch — vui nhẹ, không ganh với bạn. Sau hai tuần Trang gắn thêm: sau ăn tối kiểm tra cặp năm phút — xếp chồng sau thói quen có sẵn. Trang bỏ lỡ một ngày vì đi thăm họ — sáng hôm sau đọc lại, không nói 'từ tháng sau'. Điện thoại từng nằm đầu giường — Trang chuyển sang đồng hồ báo để khỏi lướt đêm. Lớp có bảng 'chuỗi ngày đọc năm phút' — ai cũng được, không phạt ai ngắt chuỗi. Một tháng rưỡi sau Trang đọc xong quyển mỏng đầu tiên và mở quyển thứ hai tự nhiên. Trang hiểu thói quen nhỏ lặp đủ lâu thành đường ray — không cần lời hứa siêu to đêm giao thừa.",
+          "story": "Đầu năm Trang viết mục tiêu đọc hai mươi quyển — một tháng trôi, sách vẫn đóng nắp trên kệ. Trang thấy xấu hổ mỗi lần nhìn danh sách mục tiêu dài — càng tránh càng không đọc. Chị Nhi nói: thói quen quá to dễ bỏ; thử đọc năm phút ngay sau đánh răng sáng, sách để trên bàn sẵn.\n\nTrang đặt quyển truyện mỏng cạnh cốc — sáng sau đánh răng lấy sách, hẹn giờ năm phút, dừng đúng hạn. Mỗi ngày xong dán một sticker nhỏ trên lịch — vui nhẹ, không ganh với bạn. Sau hai tuần Trang gắn thêm: sau ăn tối kiểm tra cặp năm phút — xếp chồng sau thói quen có sẵn.\n\nTrang bỏ lỡ một ngày vì đi thăm họ — sáng hôm sau đọc lại, không nói 'từ tháng sau'. Điện thoại từng nằm đầu giường — Trang chuyển sang đồng hồ báo để khỏi lướt đêm. Lớp có bảng 'chuỗi ngày đọc năm phút' — ai cũng được, không phạt ai ngắt chuỗi.\n\nMột tháng rưỡi sau Trang đọc xong quyển mỏng đầu tiên và mở quyển thứ hai tự nhiên. Trang hiểu thói quen nhỏ lặp đủ lâu thành đường ray — không cần lời hứa siêu to đêm giao thừa.",
           "explain": [
-            "Thói quen siêu nhỏ quá dễ để từ chối — năm phút đọc, một dòng nhật ký, kiểm tra cặp nhanh.",
-            "Gắn thói quen mới ngay sau thói quen cũ (đánh răng, ăn tối) giúp não nhớ thứ tự.",
+            "Trong chuyện của Trang, thói quen siêu nhỏ quá dễ để từ chối — năm phút đọc, một dòng nhật ký, kiểm tra cặp nhanh.",
+            "Em thử nhớ: Gắn thói quen mới ngay sau thói quen cũ (đánh răng, ăn tối) giúp não nhớ thứ tự.",
             "Dấu hiệu nhắc: sách trên bàn, cặp ở cửa — mắt thấy tay làm.",
             "Bỏ lỡ một ngày: quay lại ngày kế, tránh bỏ lỡ hai ngày liên tiếp.",
             "Phần thưởng nhẹ (sticker, tick) giúp não thích thói quen, không cần quà lớn.",
-            "Mục tiêu một giờ mỗi ngày khi chưa có nền thường dẫn tới bỏ hết — thu nhỏ trước."
+            "Vì vậy, thói quen nhỏ gắn vào việc sẵn có dễ bền hơn hứa quá lớn."
           ],
           "examples": [
             "Năm phút đọc sau đánh răng sáng — sách mở sẵn trang đánh dấu.",
@@ -3094,7 +3101,7 @@
               "id": "p1",
               "prompt": "Bỏ thói quen một ngày thì nên chờ đầu tháng mới bắt lại.",
               "answer": false,
-              "feedbackCorrect": "Đúng — quay lại ngày kế, không chờ mốc xa.",
+              "feedbackCorrect": "Đúng  —  quay lại ngày kế, không chờ mốc xa.",
               "feedbackWrong": "Một ngày lệch không hủy cả chuỗi dài."
             },
             {
@@ -3102,41 +3109,41 @@
               "id": "p2",
               "prompt": "Giữ giờ ngủ giống giữ giờ vào lớp là một cách bảo vệ kế hoạch.",
               "answer": true,
-              "feedbackCorrect": "Đúng — ngủ đủ giúp ngày sau giữ khung.",
+              "feedbackCorrect": "Đúng  —  ngủ đủ giúp ngày sau giữ khung.",
               "feedbackWrong": "Mệt kéo dài làm mọi lịch trượt."
             }
           ],
-          "idea": "Mỗi ngày một nhịp nhỏ lặp đủ lâu sẽ thành đường ray — không cần bước nhảy khổng lồ.",
-          "tryToday": "Chọn một thói quen năm phút và gắn sau việc em làm mỗi sáng hoặc tối (ví dụ sau đánh răng).",
+          "idea": "Thói quen nhỏ gắn vào việc sẵn có dễ bền hơn hứa quá lớn.",
+          "tryToday": "Ở nhà (10 phút): viết chuỗi 7 ngày thói quen 5 phút. Xong khi ngày một đã tick.",
           "cards": [
             {
               "id": "c1",
               "front": "Thói quen siêu nhỏ",
-              "back": "Ngắn đến mức khó bỏ qua.",
+              "back": "Ngắn đến mức khó bỏ qua. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "5' đọc"
             },
             {
               "id": "c2",
               "front": "Gắn sau thói quen cũ",
-              "back": "Làm mới ngay sau việc sẵn có.",
+              "back": "Làm mới ngay sau việc sẵn có. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Sau đánh răng"
             },
             {
               "id": "c3",
               "front": "Dấu hiệu nhắc",
-              "back": "Đồ để lộ, dễ thấy.",
+              "back": "Đồ để lộ, dễ thấy. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Sách trên bàn"
             },
             {
               "id": "c4",
               "front": "Chuỗi ngày",
-              "back": "Số ngày liên tiếp làm — vui, không ganh.",
+              "back": "Số ngày liên tiếp làm — vui, không ganh. Dùng khi em theo dõi đã làm mấy ngày liên tiếp.",
               "hint": "Sticker"
             },
             {
               "id": "c5",
               "front": "Bỏ một ngày",
-              "back": "Quay lại ngay, không chờ tháng mới.",
+              "back": "Quay lại ngay, không chờ tháng mới. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Không bỏ 2 ngày"
             }
           ],
@@ -3157,7 +3164,7 @@
             },
             {
               "id": "q2",
-              "prompt": "Trang bỏ một ngày vì đi chơi — nên?",
+              "prompt": "Trang bỏ một ngày vì đi chơi  —  nên?",
               "choices": [
                 "Bỏ luôn cả tháng",
                 "Quay lại ngày hôm sau",
@@ -3185,7 +3192,7 @@
             },
             {
               "id": "q4",
-              "prompt": "Hứa đọc một giờ mỗi ngày mà không đọc — hay vì?",
+              "prompt": "Hứa đọc một giờ mỗi ngày mà không đọc  —  hay vì?",
               "choices": [
                 "Sách xấu",
                 "Mục tiêu quá to, chưa có thói quen nhỏ",
@@ -3201,14 +3208,15 @@
         },
         "3": {
           "hook": "Trang hứa 'đọc sách mỗi ngày' suốt một tháng không mở trang — chị gợi ý chỉ năm phút sau đánh răng, sách để sẵn.",
-          "story": "Đầu năm Trang viết mục tiêu đọc hai mươi quyển — một tháng trôi, sách vẫn đóng nắp trên kệ. Trang thấy xấu hổ mỗi lần nhìn danh sách mục tiêu dài — càng tránh càng không đọc. Chị Nhi nói: thói quen quá to dễ bỏ; thử đọc năm phút ngay sau đánh răng sáng, sách để trên bàn sẵn. Trang đặt quyển truyện mỏng cạnh cốc — sáng sau đánh răng lấy sách, hẹn giờ năm phút, dừng đúng hạn. Mỗi ngày xong dán một sticker nhỏ trên lịch — vui nhẹ, không ganh với bạn. Sau hai tuần Trang gắn thêm: sau ăn tối kiểm tra cặp năm phút — xếp chồng sau thói quen có sẵn. Trang bỏ lỡ một ngày vì đi thăm họ — sáng hôm sau đọc lại, không nói 'từ tháng sau'. Điện thoại từng nằm đầu giường — Trang chuyển sang đồng hồ báo để khỏi lướt đêm. Lớp có bảng 'chuỗi ngày đọc năm phút' — ai cũng được, không phạt ai ngắt chuỗi. Một tháng rưỡi sau Trang đọc xong quyển mỏng đầu tiên và mở quyển thứ hai tự nhiên. Trang hiểu thói quen nhỏ lặp đủ lâu thành đường ray — không cần lời hứa siêu to đêm giao thừa. Trang viết bảng thói quen tuần mới: một việc năm phút + gắn sau việc sáng nào làm mỗi ngày. Trang dán lịch sticker cạnh gương — mỗi sáng thấy chuỗi ngày là động lực nhẹ. Tháng thứ hai Trang tăng lên mười phút đọc vì năm phút đã thành tự nhiên.",
+          "story": "Đầu năm Trang viết mục tiêu đọc hai mươi quyển — một tháng trôi, sách vẫn đóng nắp trên kệ. Trang thấy xấu hổ mỗi lần nhìn danh sách mục tiêu dài — càng tránh càng không đọc. Chị Nhi nói: thói quen quá to dễ bỏ; thử đọc năm phút ngay sau đánh răng sáng, sách để trên bàn sẵn. Trang đặt quyển truyện mỏng cạnh cốc — sáng sau đánh răng lấy sách, hẹn giờ năm phút, dừng đúng hạn.\n\nMỗi ngày xong dán một sticker nhỏ trên lịch — vui nhẹ, không ganh với bạn. Sau hai tuần Trang gắn thêm: sau ăn tối kiểm tra cặp năm phút — xếp chồng sau thói quen có sẵn. Trang bỏ lỡ một ngày vì đi thăm họ — sáng hôm sau đọc lại, không nói 'từ tháng sau'. Điện thoại từng nằm đầu giường — Trang chuyển sang đồng hồ báo để khỏi lướt đêm.\n\nLớp có bảng 'chuỗi ngày đọc năm phút' — ai cũng được, không phạt ai ngắt chuỗi. Một tháng rưỡi sau Trang đọc xong quyển mỏng đầu tiên và mở quyển thứ hai tự nhiên. Trang hiểu thói quen nhỏ lặp đủ lâu thành đường ray — không cần lời hứa siêu to đêm giao thừa. Trang viết bảng thói quen tuần mới: một việc năm phút + gắn sau việc sáng nào làm mỗi ngày.\n\nTrang dán lịch sticker cạnh gương — mỗi sáng thấy chuỗi ngày là động lực nhẹ. Tháng thứ hai Trang tăng lên mười phút đọc vì năm phút đã thành tự nhiên.",
           "explain": [
-            "Thói quen siêu nhỏ quá dễ để từ chối — năm phút đọc, một dòng nhật ký, kiểm tra cặp nhanh.",
-            "Gắn thói quen mới ngay sau thói quen cũ (đánh răng, ăn tối) giúp não nhớ thứ tự.",
+            "Trong chuyện của Trang, thói quen siêu nhỏ quá dễ để từ chối — năm phút đọc, một dòng nhật ký, kiểm tra cặp nhanh.",
+            "Em thử nhớ: Gắn thói quen mới ngay sau thói quen cũ (đánh răng, ăn tối) giúp não nhớ thứ tự.",
             "Dấu hiệu nhắc: sách trên bàn, cặp ở cửa — mắt thấy tay làm.",
             "Bỏ lỡ một ngày: quay lại ngày kế, tránh bỏ lỡ hai ngày liên tiếp.",
             "Phần thưởng nhẹ (sticker, tick) giúp não thích thói quen, không cần quà lớn.",
-            "Mục tiêu một giờ mỗi ngày khi chưa có nền thường dẫn tới bỏ hết — thu nhỏ trước."
+            "Mục tiêu một giờ mỗi ngày khi chưa có nền thường dẫn tới bỏ hết — thu nhỏ trước.",
+            "Vì vậy, thói quen nhỏ gắn vào việc sẵn có dễ bền hơn hứa quá lớn."
           ],
           "examples": [
             "Năm phút đọc sau đánh răng sáng — sách mở sẵn trang đánh dấu.",
@@ -3225,13 +3233,13 @@
               "id": "p1",
               "prompt": "Bỏ thói quen một ngày thì nên chờ đầu tháng mới bắt lại.",
               "answer": false,
-              "feedbackCorrect": "Đúng — quay lại ngày kế, không chờ mốc xa.",
+              "feedbackCorrect": "Đúng  —  quay lại ngày kế, không chờ mốc xa.",
               "feedbackWrong": "Một ngày lệch không hủy cả chuỗi dài."
             },
             {
               "type": "scenario",
               "id": "p2",
-              "prompt": "Mọi việc cùng gọi là gấp — em chọn thế nào?",
+              "prompt": "Mọi việc cùng gọi là gấp  —  em chọn thế nào?",
               "choices": [
                 "Làm việc ai hối to nhất",
                 "Hỏi việc nào có hạn và hậu quả lớn nhất",
@@ -3243,37 +3251,37 @@
               "feedbackWrong": "Gấp giả dễ lấn việc chính."
             }
           ],
-          "idea": "Mỗi ngày một nhịp nhỏ lặp đủ lâu sẽ thành đường ray — không cần bước nhảy khổng lồ.",
-          "tryToday": "Chọn một thói quen năm phút và gắn sau việc em làm mỗi sáng hoặc tối (ví dụ sau đánh răng).",
+          "idea": "Thói quen nhỏ gắn vào việc sẵn có dễ bền hơn hứa quá lớn.",
+          "tryToday": "Ở nhà (12 phút): sau một tuần thử, tăng nhẹ (thêm 5 phút) nếu đã quen. Xong khi em chọn mức mới trên giấy.",
           "cards": [
             {
               "id": "c4",
               "front": "Chuỗi ngày",
-              "back": "Số ngày liên tiếp làm — vui, không ganh.",
+              "back": "Số ngày liên tiếp làm — vui, không ganh. Dùng khi em theo dõi đã làm mấy ngày liên tiếp.",
               "hint": "Sticker"
             },
             {
               "id": "c5",
               "front": "Bỏ một ngày",
-              "back": "Quay lại ngay, không chờ tháng mới.",
+              "back": "Quay lại ngay, không chờ tháng mới. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Không bỏ 2 ngày"
             },
             {
               "id": "c6",
               "front": "Thói quen siêu nhỏ",
-              "back": "Ngắn đến mức khó bỏ qua.",
+              "back": "Ngắn đến mức khó bỏ qua. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "5' đọc"
             },
             {
               "id": "c7",
               "front": "Gắn sau thói quen cũ",
-              "back": "Làm mới ngay sau việc sẵn có.",
+              "back": "Làm mới ngay sau việc sẵn có. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Sau đánh răng"
             },
             {
               "id": "c8",
               "front": "Dấu hiệu nhắc",
-              "back": "Đồ để lộ, dễ thấy.",
+              "back": "Đồ để lộ, dễ thấy. Dùng khi em ôn lại trước khi làm bài tập hoặc lên kế hoạch.",
               "hint": "Sách trên bàn"
             }
           ],
@@ -3294,7 +3302,7 @@
             },
             {
               "id": "q2",
-              "prompt": "Trang bỏ một ngày vì đi chơi — nên?",
+              "prompt": "Trang bỏ một ngày vì đi chơi  —  nên?",
               "choices": [
                 "Bỏ luôn cả tháng",
                 "Quay lại ngày hôm sau",
@@ -3322,7 +3330,7 @@
             },
             {
               "id": "q4",
-              "prompt": "Hứa đọc một giờ mỗi ngày mà không đọc — hay vì?",
+              "prompt": "Hứa đọc một giờ mỗi ngày mà không đọc  —  hay vì?",
               "choices": [
                 "Sách xấu",
                 "Mục tiêu quá to, chưa có thói quen nhỏ",
@@ -3336,7 +3344,7 @@
             },
             {
               "id": "q4",
-              "prompt": "Hứa đọc một giờ mỗi ngày mà không đọc — hay vì?",
+              "prompt": "Hứa đọc một giờ mỗi ngày mà không đọc  —  hay vì?",
               "choices": [
                 "Sách xấu",
                 "Mục tiêu quá to, chưa có thói quen nhỏ",

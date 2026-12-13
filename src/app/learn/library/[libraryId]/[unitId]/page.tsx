@@ -7,6 +7,7 @@ import { AppShell } from "@/components/AppShell";
 import { Button } from "@/components/Button";
 import { RequireAuth } from "@/components/RequireAuth";
 import { SkillsPracticeBlock } from "@/components/SkillsPractice";
+import { SkillsProse } from "@/components/SkillsProse";
 import { getSkillsUnit, libraryCardItemId } from "@/lib/skills-library";
 import {
   getUnitProgress,
@@ -25,12 +26,30 @@ import { addManualCard, loadLearn, type TrackId } from "@/lib/learn-store";
 import { useI18n } from "@/lib/i18n";
 
 const STEPS = [
-  { id: 1, vi: "Khởi động", en: "Hook" },
-  { id: 2, vi: "Câu chuyện", en: "Story" },
-  { id: 3, vi: "Giải thích", en: "Explain" },
-  { id: 4, vi: "Thực hành", en: "Practice" },
-  { id: 5, vi: "Thẻ ghi nhớ", en: "Cards" },
-  { id: 6, vi: "Kiểm tra", en: "Check" },
+  { id: 1, vi: "Khởi động", en: "Hook", subVi: "Câu hỏi mở", subEn: "Open question" },
+  { id: 2, vi: "Câu chuyện", en: "Story", subVi: "Nghe kể", subEn: "Listen along" },
+  {
+    id: 3,
+    vi: "Giải thích",
+    en: "Explain",
+    subVi: "Hiểu chuyện hơn",
+    subEn: "Make sense of it",
+  },
+  {
+    id: 4,
+    vi: "Thực hành",
+    en: "Practice",
+    subVi: "Làm thử",
+    subEn: "Try it",
+  },
+  { id: 5, vi: "Thẻ ghi nhớ", en: "Cards", subVi: "Nhớ ý chính", subEn: "Remember" },
+  {
+    id: 6,
+    vi: "Kiểm tra",
+    en: "Check",
+    subVi: "Áp dụng",
+    subEn: "Apply",
+  },
 ] as const;
 
 export default function SkillsUnitPage() {
@@ -287,6 +306,7 @@ function UnitReader() {
           >
             <span className="num">{s.id}</span>
             <span className="label">{lang === "en" ? s.en : s.vi}</span>
+            <span className="sub">{lang === "en" ? s.subEn : s.subVi}</span>
           </button>
         ))}
       </nav>
@@ -294,6 +314,11 @@ function UnitReader() {
       {step === 1 ? (
         <section className="skills-section skills-step-panel">
           <h2>{lang === "en" ? "1. Hook" : "1. Khởi động"}</h2>
+          <p className="skills-step-lead">
+            {lang === "en"
+              ? "Think about this for a moment — then open the story."
+              : "Nghĩ một chút câu hỏi này — rồi mình cùng nghe chuyện."}
+          </p>
           <p className="skills-hook">{lesson.hook}</p>
           <div className="skills-step-actions">
             <Button type="button" onClick={() => goStep(2)}>
@@ -306,7 +331,12 @@ function UnitReader() {
       {step === 2 ? (
         <section className="skills-section skills-step-panel">
           <h2>{lang === "en" ? "2. Story" : "2. Câu chuyện"}</h2>
-          <p className="skills-prose">{lesson.story}</p>
+          <p className="skills-step-lead">
+            {lang === "en"
+              ? "Read slowly. Notice what the character chooses."
+              : "Đọc chậm thôi. Chú ý nhân vật chọn thế nào."}
+          </p>
+          <SkillsProse text={lesson.story} />
           <div className="skills-step-actions">
             <Button type="button" variant="secondary" onClick={() => goStep(1)}>
               {lang === "en" ? "← Back" : "← Quay lại"}
@@ -321,14 +351,24 @@ function UnitReader() {
       {step === 3 ? (
         <section className="skills-section skills-step-panel">
           <h2>{lang === "en" ? "3. Explain" : "3. Giải thích"}</h2>
-          <ol className="skills-explain-list">
+          <p className="skills-step-lead">
+            {lang === "en"
+              ? "Let’s look back at the story together — one idea at a time."
+              : "Cùng xem lại chuyện vừa rồi — từng ý một, dễ nắm."}
+          </p>
+          <div className="skills-explain-flow">
             {lesson.explain.map((line, i) => (
-              <li key={i}>{line}</li>
+              <div key={i} className="skills-explain-card">
+                <span className="skills-explain-tag">
+                  {lang === "en" ? `Idea ${i + 1}` : `Ý ${i + 1}`}
+                </span>
+                <p>{line}</p>
+              </div>
             ))}
-          </ol>
+          </div>
           {lesson.examples.length ? (
             <>
-              <h3>{lang === "en" ? "Examples" : "Ví dụ"}</h3>
+              <h3>{lang === "en" ? "Examples from real life" : "Ví dụ gần đời em"}</h3>
               <ul className="skills-bullet-list">
                 {lesson.examples.map((line, i) => (
                   <li key={i}>{line}</li>
@@ -338,7 +378,7 @@ function UnitReader() {
           ) : null}
           {lesson.watchOut.length ? (
             <>
-              <h3>{lang === "en" ? "Watch out" : "Hay hiểu lầm"}</h3>
+              <h3>{lang === "en" ? "Easy to mix up" : "Hay hiểu lầm"}</h3>
               <ul className="skills-bullet-list">
                 {lesson.watchOut.map((line, i) => (
                   <li key={i}>{line}</li>
@@ -348,9 +388,15 @@ function UnitReader() {
           ) : null}
           {lesson.idea ? (
             <p className="skills-takeaway">
-              <strong>{lang === "en" ? "Takeaway: " : "Ý mang đi: "}</strong>
+              <strong>{lang === "en" ? "Say it in one line: " : "Nói lại một câu: "}</strong>
               {lesson.idea}
             </p>
+          ) : null}
+          {lesson.tryToday ? (
+            <div className="skills-apply-box">
+              <h3>{lang === "en" ? "What you can do today" : "Việc em làm được hôm nay"}</h3>
+              <p>{lesson.tryToday}</p>
+            </div>
           ) : null}
           <div className="skills-step-actions">
             <Button type="button" variant="secondary" onClick={() => goStep(2)}>
@@ -369,6 +415,17 @@ function UnitReader() {
       {step === 4 ? (
         <section className="skills-section skills-step-panel">
           <h2>{lang === "en" ? "4. Practice" : "4. Thực hành"}</h2>
+          {lesson.tryToday ? (
+            <div className="skills-apply-box skills-apply-box-soft">
+              <h3>{lang === "en" ? "Remember today’s action" : "Nhắc lại việc hôm nay"}</h3>
+              <p>{lesson.tryToday}</p>
+            </div>
+          ) : null}
+          <p className="skills-step-lead">
+            {lang === "en"
+              ? "Try a short exercise — then you’re ready for the cards."
+              : "Làm thử bài ngắn — rồi sang phần thẻ nhớ."}
+          </p>
           {hasPractice ? (
             <SkillsPracticeBlock
               practice={lesson.practice}
@@ -379,18 +436,12 @@ function UnitReader() {
               }}
             />
           ) : (
-            <p className="skills-prose">
+            <p className="skills-prose-para">
               {lang === "en"
                 ? "No practice block for this level — continue to cards."
                 : "Bài này không có khối thực hành riêng — sang phần thẻ nhé."}
             </p>
           )}
-          {lesson.tryToday ? (
-            <p className="skills-try-today">
-              <strong>{lang === "en" ? "Try today: " : "Thử hôm nay: "}</strong>
-              {lesson.tryToday}
-            </p>
-          ) : null}
           <div className="skills-step-actions">
             <Button type="button" variant="secondary" onClick={() => goStep(3)}>
               {lang === "en" ? "← Back" : "← Quay lại"}

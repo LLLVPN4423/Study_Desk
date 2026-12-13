@@ -18,13 +18,13 @@
       "durationMin": 9,
       "byLevel": {
         "1": {
-          "hook": "Một túi kẹo không nuôi no cả lớp — phải chia.",
-          "story": "Chiều cuối tuần, bé Ly mở tủ thấy hai gói snack và cả nhà đều đói. Mẹ nói: đồ dùng được có giới hạn, không phải lúc nào cũng vô tận. Ly muốn mời bạn chơi game, nhưng wifi nhà chỉ mượt cho hai máy một lúc. Em trai xem hoạt hình trong khi Ly học — cùng một đường mạng. Cô giáo kể lớp chỉ có mười kính hiển vi, nên phải xếp lịch từng nhóm. Ly học câu: muốn nhiều thứ cùng lúc không có nghĩa đủ cho hết. Tối cả nhà chia snack theo lịch nhỏ, không giành một lần. Ly thấy chọn khôn bớt cãi vặt hơn là tức vì thiếu.",
+          "hook": "Tối nay nhà Ly chỉ còn hai gói snack — chia thế nào cho công bằng mà không cãi?",
+          "story": "Chiều cuối tuần, bé Ly mở tủ thấy hai gói snack và cả nhà đều đói. Mẹ nói đồ dùng được có giới hạn, không phải lúc nào cũng vô tận. Ly muốn mời bạn chơi game, nhưng wifi nhà chỉ mượt cho hai máy một lúc.\n\nEm trai xem hoạt hình trong khi Ly học — cùng một đường mạng. Cô giáo kể lớp chỉ có mười kính hiển vi, nên phải xếp lịch từng nhóm. Ly học câu: muốn nhiều thứ cùng lúc không có nghĩa đủ cho hết.\n\nTối cả nhà chia snack theo lịch nhỏ, không giành một lần. Ly thấy chọn khôn bớt cãi vặt hơn là tức vì thiếu.",
           "explain": [
-            "Nguồn lực: thời gian, tiền, đồ ăn, chỗ ngồi… thứ ta dùng được.",
-            "Muốn nhiều có ít: mong muốn thường nhiều hơn số có sẵn.",
-            "Khi thiếu, phải ưu tiên việc quan trọng trước.",
-            "Hiểu giới hạn giúp chia hợp lý, bớt tranh nhau."
+            "Trong chuyện của Ly, snack, wifi và kính hiển vi đều có giới hạn — những thứ đó gọi là nguồn lực.",
+            "Cả nhà đều muốn ăn và chơi; mong muốn nhiều hơn số có sẵn là chuyện bình thường (muốn nhiều có ít).",
+            "Khi pin điện thoại ít, việc gọi mẹ về muộn quan trọng hơn chơi thêm — đó là ưu tiên.",
+            "Vì vậy chia theo lịch nhỏ giúp mọi người bớt giận vì tưởng bị thiệt."
           ],
           "examples": [
             "Một sân cho ba lớp — xếp ca.",
@@ -59,31 +59,31 @@
               "feedbackWrong": "Game có thể chờ sau."
             }
           ],
-          "idea": "Thứ ta muốn thường nhiều hơn thứ ta có.",
-          "tryToday": "Kể ba việc em muốn tối nay và một việc phải bỏ vì không đủ thời gian.",
+          "idea": "Thứ ta muốn thường nhiều hơn thứ ta có; chọn khôn giúp bớt tranh.",
+          "tryToday": "Tối nay ở bàn học: em viết ba việc muốn làm và gạch một việc phải bỏ vì không đủ giờ — đọc to cho một người lớn nghe (khoảng mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Nguồn lực",
-              "back": "Thứ dùng làm việc hoặc đáp ứng nhu cầu.",
+              "back": "Thứ dùng làm việc hoặc đáp ứng nhu cầu. Dùng khi em giải thích vì sao không đủ snack, tiền hay chỗ cho mọi người.",
               "hint": "Snack, wifi"
             },
             {
               "id": "c2",
               "front": "Muốn nhiều có ít",
-              "back": "Mong muốn > sẵn có.",
+              "back": "Mong muốn > sẵn có. Dùng khi mong muốn nhiều hơn số mình có.",
               "hint": "Cả nhà đói"
             },
             {
               "id": "c3",
               "front": "Ưu tiên",
-              "back": "Làm việc quan trọng trước.",
+              "back": "Làm việc quan trọng trước. Dùng khi phải làm việc quan trọng trước (như gọi mẹ khi pin ít).",
               "hint": "Gọi mẹ"
             },
             {
               "id": "c4",
               "front": "Giới hạn",
-              "back": "Mức không vượt qua được.",
+              "back": "Mức không vượt qua được. Dùng khi nói về mức không vượt qua được (hai máy wifi, mười kính).",
               "hint": "Hai máy mạng"
             }
           ],
@@ -147,13 +147,13 @@
           ]
         },
         "2": {
-          "hook": "Ly học tính ngân sách thời gian — một buổi chỉ làm được số việc nhất định.",
-          "story": "Thứ Hai, Ly lập bảng: bài Toán, piano, chơi bạn — chỉ còn ba giờ rảnh. Mẹ hỏi nếu thêm phim hai giờ thì bỏ việc nào; Ly gạch chơi bạn chiều mai. Ở trường, giám thị phân ba lớp dùng một phòng tin học theo tiết. Bạn Nam than không đủ máy — Ly giải thích lịch giúp ai cũng có lượt. Cô dạy: kinh tế học bắt đầu từ câu hỏi ai dùng gì khi không đủ cho mọi người. Ly so sánh nhu cầu (ăn sáng) và mong muốn (thêm game) trên bảng. Buổi tối Ly chọn học trước vì kiểm tra sáng mai. Ly hiểu ưu tiên là quyết định kinh tế nhỏ mỗi ngày. Chị nhắc: giới hạn không xấu, chỉ nhắc ta chọn có chủ đích.",
+          "hook": "Ly còn ba giờ rảnh tối nay — thêm phim hai giờ thì phải bỏ việc gì?",
+          "story": "Thứ Hai, Ly lập bảng: bài Toán, piano, chơi bạn — chỉ còn ba giờ rảnh. Mẹ hỏi nếu thêm phim hai giờ thì bỏ việc nào; Ly gạch chơi bạn chiều mai. Ở trường, giám thị phân ba lớp dùng một phòng tin học theo tiết.\n\nBạn Nam than không đủ máy — Ly giải thích lịch giúp ai cũng có lượt. Cô dạy: khi không đủ cho mọi người, ta hỏi ai dùng gì trước. Ly so sánh nhu cầu ăn sáng và mong muốn thêm game trên bảng.\n\nBuổi tối Ly chọn học trước vì kiểm tra sáng mai. Ly hiểu ưu tiên là quyết định nhỏ mỗi ngày. Chị nhắc: giới hạn không xấu, chỉ nhắc ta chọn có chủ đích.",
           "explain": [
-            "Ngân sách thời gian cũng là nguồn lực — dùng chỗ này thì bỏ chỗ kia.",
-            "Nhu cầu khác mong muốn; ưu tiên nhu cầu trước khi thiếu.",
-            "Lịch chung giúp chia tài nguyên công cộng (máy, sân).",
-            "Ghi ra giúp thấy phần bỏ khi thêm việc mới."
+            "Trong bảng thời gian của Ly, mỗi giờ dùng vào việc này thì không còn cho việc kia — thời gian cũng là nguồn lực.",
+            "Ăn sáng là nhu cầu; thêm game là mong muốn — khi thiếu giờ, nhu cầu và bài kiểm tra được ưu tiên.",
+            "Lịch phòng tin học giúp ba lớp không tranh máy; quy tắc chung bảo vệ người ít lượt hơn.",
+            "Ghi ra giúp Ly thấy phần bỏ khi thêm phim; vì vậy chọn có chủ đích bớt hối hận."
           ],
           "examples": [
             "Thêm CLB = bỏ một buổi rảnh.",
@@ -194,30 +194,30 @@
             }
           ],
           "idea": "Khi thiếu, chọn có chủ đích hơn là tranh bốc đồng.",
-          "tryToday": "Lập bảng ba việc tối nay + một việc hoãn vì không đủ giờ.",
+          "tryToday": "Sau bữa tối, em lập bảng ba việc muốn làm và gạch một việc hoãn vì không đủ giờ — dán lên bàn học (mười lăm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Ngân sách giờ",
-              "back": "Thời gian chia cho việc.",
+              "back": "Thời gian chia cho việc. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "3 giờ rảnh"
             },
             {
               "id": "c2",
               "front": "Nhu cầu",
-              "back": "Cần để học/sống.",
+              "back": "Cần để học/sống. Dùng khi thứ thật sự cần để sống hoặc học.",
               "hint": "Bài kiểm"
             },
             {
               "id": "c3",
               "front": "Mong muốn",
-              "back": "Thích nhưng có thể chờ.",
+              "back": "Thích nhưng có thể chờ. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Phim"
             },
             {
               "id": "c4",
               "front": "Lịch chung",
-              "back": "Luật chia máy/sân.",
+              "back": "Luật chia máy/sân. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Phòng tin"
             }
           ],
@@ -295,13 +295,13 @@
           ]
         },
         "3": {
-          "hook": "Thảo luận lớp: nếu tài nguyên tăng gấp đôi, thói quen chọn có đổi không?",
-          "story": "Lớp 8 mô phỏng thành phố mini: mỗi tổ có điểm năng lượng và dự án. Nếu gấp đôi năng lượng, một tổ muốn mở thêm khu vui — tổ khác muốn thư viện. Giáo viên hỏi: nhu cầu mới hay chỉ mong muốn cũ được thỏa mãn nhiều hơn? Học sinh đọc sách mở rộng: dù tài nguyên tăng, con người vẫn đặt mục tiêu mới. Nhóm tranh miệng rồi chuyển sang biểu đồ ưu tiên có điểm số. Kết luận: hiếm buộc chọn; dư vẫn cần quy tắc vì mong muốn mở rộng. Một bạn nhắc kinh nghiệm gia đình: lương tăng vẫn phải lập ngân sách. Lớp viết: kinh tế học là khoa học về chọn lựa trong giới hạn, dù giới hạn lớn hay nhỏ. Sau giờ học, vài em áp dụng cho quỹ tiền Tết — không tiêu hết vì “giờ nhiều hơn”.",
+          "hook": "Lớp Ly tranh luận quỹ trip — không đủ tiền cho mọi ý, ai nhường gì?",
+          "story": "Lớp Ly thảo luận quỹ pin dự phòng cho trip — ngân sách không đủ cho mọi ý tưởng. Nhóm A muốn mua snack, nhóm B muốn thuê micro; cô yêu cầu nêu phần bỏ khi chọn.\n\nLy nhận ra cơ hội bị bỏ qua: việc hay nhất ta không lấy khi chọn điều khác. Bài đọc về thiên tai: chia nguồn lực khan hiếm cần quy tắc công khai.\n\nLy nối bài tập với gia đình: chỉ một bếp, ai nấu cơm trước theo lịch tuần. Cô hỏi: chính sách tốt nói rõ ai hy sinh chút nào — không chỉ hứa ngọt.\n\nLy viết đề xuất trip: ưu tiên an toàn trước trang trí. Buổi học kết thúc: chọn cho nhóm cũng cần nhìn người ít hơn mình.\n\nLy về nhà gợi ý mẹ công bố lịch wifi để em trai đỡ tưởng bị thiệt.",
           "explain": [
-            "Tài nguyên tăng không xóa vấn đề chọn — nhu cầu và mong muốn có thể mở rộng theo.",
-            "Công cụ ưu tiên (điểm, bảng) giảm tranh cảm tính.",
-            "So sánh kịch bản: hiếm vs dư — luật chia vẫn cần.",
-            "Liên hệ đời sống: thời gian rảnh hè cũng cần kế hoạch."
+            "Trong tranh luận quỹ trip, mỗi phương án đẹp đều có việc hay bỏ — gọi là cơ hội bị bỏ qua.",
+            "Chính sách tiết kiệm nước hay pin đều hỏi: ai chịu bớt tiện để cả nhóm được lợi chung.",
+            "Ly học nói thật phần khó, không chỉ hứa ngọt — minh bạch giúp bạn bớt tức.",
+            "Vì vậy chọn cho nhóm cũng cần nhìn người yếu hơn, không chỉ thích của mình."
           ],
           "examples": [
             "Petrol dư vẫn xếp chuyến đi.",
@@ -336,37 +336,37 @@
               "feedbackWrong": "Muốn vẫn có thể > có."
             }
           ],
-          "idea": "Kinh tế là học chọn lựa — không chỉ chuyện thiếu.",
-          "tryToday": "Viết hai mục tiêu nếu em có gấp đôi thời gian rảnh tuần này — chọn một làm thật.",
+          "idea": "Chọn có trách nhiệm là nói rõ ai hy sinh chút nào, kể cả trong nhóm.",
+          "tryToday": "Em viết năm dòng đề xuất một quy tắc tiết kiệm ở nhà — ghi lợi chung và ai bỏ gì (mười lăm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Kịch bản",
-              "back": "Giả định hiếm hoặc dư.",
+              "back": "Giả định hiếm hoặc dư. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Mô phỏng"
             },
             {
               "id": "c2",
               "front": "Ưu tiên có điểm",
-              "back": "So sánh dự án bằng tiêu chí.",
+              "back": "So sánh dự án bằng tiêu chí. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Bảng"
             },
             {
               "id": "c3",
               "front": "Nhu cầu mở rộng",
-              "back": "Tài nguyên tăng, mục tiêu mới.",
+              "back": "Tài nguyên tăng, mục tiêu mới. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Game vs thư viện"
             },
             {
               "id": "c4",
               "front": "Ngân sách",
-              "back": "Kế hoạch dùng nguồn lực.",
+              "back": "Kế hoạch dùng nguồn lực. Dùng khi lên kế hoạch tiền tiêu vặt trong tuần.",
               "hint": "Tết"
             },
             {
               "id": "c5",
               "front": "Cơ hội",
-              "back": "Việc làm khi có thêm lựa chọn.",
+              "back": "Việc làm khi có thêm lựa chọn. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "CLB mới"
             }
           ],
@@ -439,13 +439,13 @@
       "durationMin": 10,
       "byLevel": {
         "1": {
-          "hook": "80 nghìn không đủ mua cả sách lẫn đồ chơi — Lan phải chọn.",
-          "story": "Lan đứng giữa quầy sách và đồ chơi với tiền tiêu vặt tuần. Hai món đều đủ giá, nhưng mua cả hai thì thiếu. Mẹ nói chọn một là không lấy cái kia ngay — đó là cái giá. Lan chọn sách và biết tuần sau mới mua đồ lắp. Ở sân, Khoa tập bóng nên không vào CLB vẽ chiều đó. Lan ghi vào sổ: mỗi lần chọn, ghi mình bỏ gì. Tối Lan đọc sách xong bài, thấy đáng với việc chờ toy. Bạn hỏi sao không mua cả hai — Lan giải thích tiền một tuần chỉ đủ một quyết định lớn.",
+          "hook": "Lan cầm 80 nghìn — không đủ cả sách lẫn đồ chơi, phải chọn một.",
+          "story": "Lan đứng giữa quầy sách và đồ chơi với tiền tiêu vặt tuần. Hai món đều đủ giá, nhưng mua cả hai thì thiếu. Mẹ nói chọn một là không lấy cái kia ngay — đó là cái giá.\n\nLan chọn sách và biết tuần sau mới mua đồ lắp. Ở sân, Khoa tập bóng nên không vào CLB vẽ chiều đó. Lan ghi vào sổ: mỗi lần chọn, ghi mình bỏ gì.\n\nTối Lan đọc sách xong bài, thấy đáng với việc chờ toy. Bạn hỏi sao không mua cả hai — Lan giải thích tiền một tuần chỉ đủ một quyết định lớn.",
           "explain": [
-            "Chọn A thường nghĩa là không chọn B (ít nhất lúc này).",
-            "Có phần được và phần mất — nên so trước.",
-            "Thời gian cũng như tiền: dùng vào việc này thì bỏ việc kia.",
-            "Không có lựa chọn hoàn toàn miễn phí."
+            "Trong chuyện của Lan, mua sách nghĩa là không mua đồ chơi ngay — chọn một là bỏ một (hoặc chờ một).",
+            "Mỗi lựa chọn có cái giá: phần được và phần mất; so trước giúp đỡ hối.",
+            "Khoa tập bóng chiều đó không vào CLB vẽ — thời gian cũng đánh đổi như tiền.",
+            "Lan ghi sổ phần bỏ; vì vậy em hiểu quyết định của mình, không chỉ tiếc."
           ],
           "examples": [
             "Xem phim 1h = 1h không ôn.",
@@ -480,31 +480,31 @@
               "feedbackWrong": "Không liên quan tiền trong ví dụ."
             }
           ],
-          "idea": "Chọn một = bỏ một (hoặc chờ một).",
-          "tryToday": "Khi chọn một việc chiều nay, viết một dòng em đang bỏ việc gì.",
+          "idea": "Chọn một thường đồng nghĩa hoãn hoặc bỏ điều khác — đó là bình thường.",
+          "tryToday": "Khi chọn một việc chiều nay, em viết một dòng đang bỏ hoặc hoãn việc gì — đặt trên bàn học (năm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Lựa chọn",
-              "back": "Quyết lấy một phương án.",
+              "back": "Quyết lấy một phương án. Dùng khi em chốt một phương án trong ngày.",
               "hint": "Sách hoặc toy"
             },
             {
               "id": "c2",
               "front": "Cái giá",
-              "back": "Thứ trả hoặc từ bỏ.",
+              "back": "Thứ trả hoặc từ bỏ. Dùng khi nói thứ phải bỏ hoặc chờ sau khi chọn.",
               "hint": "Chờ toy"
             },
             {
               "id": "c3",
               "front": "Đánh đổi",
-              "back": "Đổi thứ này lấy thứ kia.",
+              "back": "Đổi thứ này lấy thứ kia. Dùng khi đổi thời gian này lấy việc khác.",
               "hint": "Bóng vs vẽ"
             },
             {
               "id": "c4",
               "front": "Ghi chú",
-              "back": "Viết phần bỏ để đỡ hối.",
+              "back": "Viết phần bỏ để đỡ hối. Dùng khi viết phần bỏ để đỡ hối hận.",
               "hint": "Sổ Lan"
             }
           ],
@@ -568,13 +568,13 @@
           ]
         },
         "2": {
-          "hook": "Cô dạy cơ hội bị bỏ qua — giá trị phương án tốt nhất ta không chọn.",
-          "story": "Lan liệt kê ba cách dùng 80k: sách, toy, gửi tiết kiệm. Cô hỏi nếu chọn sách, phương án nào mất ngay nhất trong hai kia. Nhóm thảo luận: cơ hội bị bỏ qua không phải lúc nào là món rẻ nhất. Minh chọn đi picnic thay ôn — cơ hội bị bỏ qua có thể là điểm cao hơn. Lan so sánh lợi ích dài: sách đọc cả tháng, toy vui vài tuần. Cô nhắc: 'không làm gì' cũng tốn thời gian — vẫn là chọn. Lan áp dụng cho mạng: học online hay game — ghi phần bỏ. Bài tập: vẽ cây chọn với nhánh bỏ qua. Lan hiểu hối hận giảm khi biết rõ phần đánh đổi.",
+          "hook": "Cô hỏi Lan: chọn sách thì mất ngay điều gì trong hai lựa chọn kia?",
+          "story": "Lan liệt kê ba cách dùng 80k: sách, toy, gửi tiết kiệm. Cô hỏi nếu chọn sách, phương án nào mất ngay nhất trong hai kia. Nhóm thảo luận: cơ hội bị bỏ qua không phải lúc nào là món rẻ nhất.\n\nMinh chọn đi picnic thay ôn — cơ hội bị bỏ qua có thể là điểm cao hơn. Lan so sánh lợi ích dài: sách đọc cả tháng, toy vui vài tuần. Cô nhắc: 'không làm gì' cũng tốn thời gian — vẫn là chọn.\n\nLan áp dụng cho mạng: học online hay game — ghi phần bỏ. Bài tập: vẽ cây chọn với nhánh bỏ qua. Lan hiểu hối hận giảm khi biết rõ phần đánh đổi.",
           "explain": [
-            "Cơ hội bị bỏ qua: giá trị phương án tốt nhất bị bỏ khi chọn điều khác.",
-            "Không phải lúc nào là tiền mà có thể là thời gian, điểm.",
-            "So sánh nhiều phương án trước khi chốt.",
-            "Hoãn khác bỏ hẳn — vẫn có giá thời gian chờ."
+            "Trong lớp, Lan liệt kê sách, đồ chơi, gửi tiết kiệm — mỗi nhánh có cơ hội bị bỏ qua riêng.",
+            "Cơ hội bị bỏ qua không luôn là tiền; có thể là điểm, thời gian ôn hoặc vui ngay.",
+            "So sánh lợi dài (sách cả tháng) với vui ngắn giúp Lan đỡ tiếc lung tung.",
+            "Vì vậy viết phần mất trước khi chốt làm giảm hối hận."
           ],
           "examples": [
             "Chọn ngủ muộn = bỏ sức sáng mai.",
@@ -614,31 +614,31 @@
               "feedbackWrong": "Im lặng cũng là lựa chọn."
             }
           ],
-          "idea": "Mọi chọn đều có phần mất hoặc hoãn.",
-          "tryToday": "Liệt kê ba phương án cho một quyết định tuần này và gạch phương án không chọn.",
+          "idea": "Mọi chọn đều có phần mất hoặc hoãn — nhìn thẳng sẽ khôn hơn.",
+          "tryToday": "Em liệt kê ba cách dùng tiền tiêu vặt tuần này và gạch phương án không chọn — trong sổ (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Cơ hội bị bỏ qua",
-              "back": "Phương án tốt nhất bị bỏ.",
+              "back": "Phương án tốt nhất bị bỏ. Dùng khi nói việc hay bỏ nếu chọn điều khác.",
               "hint": "Toy khi chọn sách"
             },
             {
               "id": "c2",
               "front": "So sánh",
-              "back": "Đặt phương án cạnh nhau.",
+              "back": "Đặt phương án cạnh nhau. Dùng khi đặt hai hoặc ba phương án cạnh nhau trước khi chốt.",
               "hint": "Sách vs toy vs gửi"
             },
             {
               "id": "c3",
               "front": "Lợi dài",
-              "back": "Lợi ích kéo dài.",
+              "back": "Lợi ích kéo dài. Dùng khi xét lợi ích kéo dài (sách đọc cả tháng).",
               "hint": "Sách cả tháng"
             },
             {
               "id": "c4",
               "front": "Hoãn",
-              "back": "Làm sau thay bỏ hẳn.",
+              "back": "Làm sau thay bỏ hẳn. Dùng khi làm sau thay vì bỏ hẳn.",
               "hint": "Toy tuần sau"
             }
           ],
@@ -716,13 +716,13 @@
           ]
         },
         "3": {
-          "hook": "Tranh luận nhóm: đánh giá chính sách tiết kiệm nước — ai chịu cơ hội bị bỏ qua?",
-          "story": "Lớp phân tích quy tắc: gia đình tắm ngắn để tiết điện/nước. Một nhóm nói nhàm; nhóm kia nói tiết kiệm cho chuyến đi chung. Cô đưa khái niệm: cơ hội bị bỏ qua của chính sách nhỏ cộng lại thành lợi chung. Học sinh đọc bài ngắn về lạm phát đồ chơi — đợi sale có giá từ bỏ vui ngay. Chuyển từ tiền sang môi trường: bỏ túi nilon một lần đổi lấy ít rác. Nhóm viết email thuyết phục phụ huynh — nêu rõ được gì / mất gì. Kết luận: chính sách tốt nói thật phần khó chịu, không chỉ hứa ngọt. Lan áp dụng cho quỹ lớp: góp tiền quà cô vs mua snack — minh bạch cơ hội bị bỏ qua. Buổi học kết thúc: chọn khôn là nhìn cả nhóm, không chỉ mình.",
+          "hook": "Lớp tranh luận tiết kiệm nước — ai bớt tiện để cả nhà được gì?",
+          "story": "Lớp phân tích quy tắc: gia đình tắm ngắn để tiết điện/nước. Một nhóm nói nhàm; nhóm kia nói tiết kiệm cho chuyến đi chung.\n\nCô đưa khái niệm: cơ hội bị bỏ qua của chính sách nhỏ cộng lại thành lợi chung. Học sinh đọc bài ngắn về lạm phát đồ chơi — đợi sale có giá từ bỏ vui ngay.\n\nChuyển từ tiền sang môi trường: bỏ túi nilon một lần đổi lấy ít rác. Nhóm viết email thuyết phục phụ huynh — nêu rõ được gì / mất gì.\n\nKết luận: chính sách tốt nói thật phần khó chịu, không chỉ hứa ngọt. Lan áp dụng cho quỹ lớp: góp tiền quà cô vs mua snack — minh bạch cơ hội bị bỏ qua.\n\nBuổi học kết thúc: chọn khôn là nhìn cả nhóm, không chỉ mình.",
           "explain": [
-            "Cơ hội bị bỏ qua phân tán: nhiều người bỏ chút vui để có lợi chung.",
-            "Chính sách cần nói rõ ai chịu phần khó.",
-            "Đợi sale: cơ hội bị bỏ qua là vui ngay.",
-            "Tư duy đa mục tiêu: tiền, môi trường, thời gian."
+            "Trong tranh luận chính sách, mọi người bỏ chút tiện tắm lâu để có lợi chung (tiền điện, chuyến đi).",
+            "Lan hiểu cơ hội bị bỏ qua có thể nhỏ ở từng người nhưng cộng lại lớn.",
+            "Thuyết phục tốt nêu cả phần khó chịu, không chỉ lợi ngọt — minh bạch giữ tin.",
+            "Vì vậy chọn cho nhóm phải nói rõ ai hy sinh gì."
           ],
           "examples": [
             "Thuế quỹ lớp — bỏ snack cá nhân.",
@@ -757,37 +757,37 @@
               "feedbackWrong": "Đa dạng giá trị."
             }
           ],
-          "idea": "Chọn có trách nhiệm = thừa nhận phần bỏ, kể cả khi chọn cho cả nhóm.",
-          "tryToday": "Viết đoạn ngắn thuyết phục gia đình một quy tắc tiết kiệm — nêu phần bỏ thật.",
+          "idea": "Chọn có trách nhiệm là thừa nhận phần bỏ, kể cả khi chọn cho cả nhóm.",
+          "tryToday": "Em viết đoạn ngắn thuyết phục gia đình một quy tắc tiết kiệm — nêu phần bỏ thật (mười lăm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Lợi chung",
-              "back": "Lợi cho nhiều người.",
+              "back": "Lợi cho nhiều người. Dùng khi lợi cho cả nhóm hoặc cả lớp.",
               "hint": "Chuyến đi"
             },
             {
               "id": "c2",
               "front": "Minh bạch",
-              "back": "Nói rõ đánh đổi.",
+              "back": "Nói rõ đánh đổi. Dùng khi nói rõ ai hy sinh gì trong quyết định chung.",
               "hint": "Email phụ huynh"
             },
             {
               "id": "c3",
               "front": "Chính sách",
-              "back": "Quy tắc nhóm/gia đình.",
+              "back": "Quy tắc nhóm/gia đình. Dùng khi nói quy tắc gia đình hoặc lớp.",
               "hint": "Tắm ngắn"
             },
             {
               "id": "c4",
               "front": "Đa mục tiêu",
-              "back": "Tiền + môi trường + time.",
+              "back": "Tiền + môi trường + time. Dùng khi cân tiền, thời gian và môi trường cùng lúc.",
               "hint": "Bỏ túi nilon"
             },
             {
               "id": "c5",
               "front": "Thuyết phục",
-              "back": "Lập luận có phần bỏ.",
+              "back": "Lập luận có phần bỏ. Dùng khi viết hoặc nói có nêu phần khó.",
               "hint": "Quỹ lớp"
             }
           ],
@@ -860,13 +860,13 @@
       "durationMin": 10,
       "byLevel": {
         "1": {
-          "hook": "Minh đổi tem lấy vở — không cần tiền vẫn trao đổi.",
-          "story": "Chủ nhật Minh đi chợ với bố mẹ. Minh đổi tem thưởng lấy quyển vở ở quầy trường, không dùng tiền mặt. Cô bán rau nhận tiền, bác thịt cũng vậy — mỗi người trao đổi theo cách riêng. Hai bạn đổi thẻ bóng vì mỗi bên thiếu một cầu thủ. Minh hỏi vì sao hộp sữa A 22k, B 25k dù giống nhau. Bố nói giá phản ánh lợi ích khách chịu trả. Quán nước ven hồ đắt hơn chợ vì chỗ ngồi và gió mát. Minh hiểu trao đổi là đổi thứ mình có lấy thứ cần. Tối Minh kể: tiền giúp trao đổi dễ vì ai cũng chấp nhận.",
+          "hook": "Minh đổi tem lấy vở — không cần tiền vẫn đổi được đồ.",
+          "story": "Chủ nhật Minh đi chợ với bố mẹ. Minh đổi tem thưởng lấy quyển vở ở quầy trường, không dùng tiền mặt. Cô bán rau nhận tiền, bác thịt cũng vậy — mỗi người trao đổi theo cách riêng.\n\nHai bạn đổi thẻ bóng vì mỗi bên thiếu một cầu thủ. Minh hỏi vì sao hộp sữa A 22k, B 25k dù giống nhau. Bố nói giá phản ánh lợi ích khách chịu trả.\n\nQuán nước ven hồ đắt hơn chợ vì chỗ ngồi và gió mát. Minh hiểu trao đổi là đổi thứ mình có lấy thứ cần. Tối Minh kể: tiền giúp trao đổi dễ vì ai cũng chấp nhận.",
           "explain": [
-            "Trao đổi: hai bên đổi hàng, dịch vụ hoặc quyền lợi.",
-            "Tiền là cách trao đổi phổ biến — không cần khớp đúng đồ.",
-            "Giá là mức người mua trả để có hàng/dịch vụ.",
-            "Giá đổi theo nơi, chất lượng, lúc nhiều người mua."
+            "Trong chuyện của Minh, đổi tem lấy vở và đổi thẻ bóng đều là trao đổi: đổi thứ có lấy thứ cần.",
+            "Tiền giúp trao đổi dễ vì nhiều người chấp nhận — không cần khớp đúng món đồ.",
+            "Giá 22k hay 25k cho hộp sữa phản ánh mức người mua chịu trả, có thể khác nơi bán.",
+            "Vì vậy em thử hỏi: em đổi tiền hay thời gian đi lấy gì, trước khi mua."
           ],
           "examples": [
             "Đổi tem lấy vở.",
@@ -902,30 +902,30 @@
             }
           ],
           "idea": "Trao đổi là đổi thứ có lấy thứ cần; giá là dấu hiệu thỏa thuận.",
-          "tryToday": "Trước khi mua nhỏ, hỏi: em trao đổi gì (tiền, thời gian đi) lấy gì?",
+          "tryToday": "Trước một lần mua nhỏ trong tuần, em viết một dòng: đổi gì (tiền, thời gian) lấy gì — trong điện thoại hoặc sổ (năm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Trao đổi",
-              "back": "Đổi thứ này lấy thứ kia.",
+              "back": "Đổi thứ này lấy thứ kia. Dùng khi hai bên đổi thứ cho nhau (tem lấy vở, thẻ bóng).",
               "hint": "Tem lấy vở"
             },
             {
               "id": "c2",
               "front": "Giá",
-              "back": "Mức trả để có hàng.",
+              "back": "Mức trả để có hàng. Dùng khi nói mức tiền trả để có hàng hoặc dịch vụ.",
               "hint": "22k sữa"
             },
             {
               "id": "c3",
               "front": "Cung",
-              "back": "Hàng có để bán.",
+              "back": "Hàng có để bán. Dùng khi nói lượng hàng có để bán.",
               "hint": "Ít hàng"
             },
             {
               "id": "c4",
               "front": "Cầu",
-              "back": "Người muốn mua.",
+              "back": "Người muốn mua. Dùng khi nói số người muốn mua.",
               "hint": "Xếp hàng"
             }
           ],
@@ -989,13 +989,13 @@
           ]
         },
         "2": {
-          "hook": "Minh vẽ sơ đồ cung–cầu đơn giản cho phiên chợ trường.",
-          "story": "Hội chợ trường: quầy handmade chỉ mang hai món hot. Đến giữa buổi, nhiều bạn xếp hàng — giá tình nguyện tăng chút để quyên lớp. Minh ghi: cầu tăng khi ít hàng còn. Quầy rau simulation: cuối ngày giảm vì muốn bán nhanh — cung muốn về. Cô giải thích giá là tín hiệu: cao báo hiếm hoặc được ưa thích. Minh so hai cửa pin online vs offline — cộng phí ship. Nhóm thảo luận: giá không số ma thuật, là thỏa thuận + hoàn cảnh. Minh nhớ flash sale là cách người bán đổi cầu. Buổi chiều Minh dạy em so giá trước khi xin mua. Em hiểu có khi đắt hơn vì tiện, không phải lừa.",
+          "hook": "Ở hội chợ trường, hàng hot ít mà nhiều bạn xếp hàng — giá có thể đổi thế nào?",
+          "story": "Hội chợ trường: quầy handmade chỉ mang hai món hot. Đến giữa buổi, nhiều bạn xếp hàng — giá tình nguyện tăng chút để quyên lớp. Minh ghi: cầu tăng khi ít hàng còn.\n\nQuầy rau simulation: cuối ngày giảm vì muốn bán nhanh — cung muốn về. Cô giải thích giá là tín hiệu: cao báo hiếm hoặc được ưa thích. Minh so hai cửa pin online vs offline — cộng phí ship.\n\nNhóm thảo luận: giá không số ma thuật, là thỏa thuận + hoàn cảnh. Minh nhớ flash sale là cách người bán đổi cầu. Buổi chiều Minh dạy em so giá trước khi xin mua.\n\nEm hiểu có khi đắt hơn vì tiện, không phải lừa.",
           "explain": [
-            "Cung: lượng bán; cầu: người muốn mua — ảnh hưởng giá.",
-            "Giá tín hiệu thông tin, không tự đúng mọi nơi.",
-            "So giá gồm phí ship, thời gian đi.",
-            "Sale có thể đổi cầu, không đổi nhu cầu thật."
+            "Trong hội chợ, cầu (nhiều người muốn) cao trong khi cung (hàng còn) thấp — giá có thể tăng nhẹ.",
+            "Cuối ngày chợ rau giảm vì người bán muốn bán nhanh — cung muốn về.",
+            "Giá là tín hiệu thông tin, không phải số ma thuật; cần cộng phí ship và thời gian đi.",
+            "Vì vậy so giá đủ chi phí thật trước khi nghĩ rẻ hay đắt."
           ],
           "examples": [
             "Vé concert hiếm — giá cao.",
@@ -1035,31 +1035,31 @@
               "feedbackWrong": "Cần so ngữ cảnh."
             }
           ],
-          "idea": "Giá kể câu về cung, cầu và trải nghiệm.",
-          "tryToday": "So hai nơi bán một món em cần — ghi cả tiền và thời gian.",
+          "idea": "Giá kể chuyện về cung, cầu và trải nghiệm kèm theo.",
+          "tryToday": "Em so hai chỗ bán một món cần mua — ghi giá, phí ship (nếu có) và thời gian đi (mười lăm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Tín hiệu giá",
-              "back": "Báo hiếm hoặc ưa thích.",
+              "back": "Báo hiếm hoặc ưa thích. Dùng khi giá báo hàng hiếm hoặc được nhiều người thích.",
               "hint": "Hàng hot"
             },
             {
               "id": "c2",
               "front": "Phí ship",
-              "back": "Phần thêm khi mua online.",
+              "back": "Phần thêm khi mua online. Dùng khi cộng thêm tiền giao hàng vào giá tờ.",
               "hint": "So pin"
             },
             {
               "id": "c3",
               "front": "Flash sale",
-              "back": "Giảm giới hạn giờ.",
+              "back": "Giảm giới hạn giờ. Dùng khi giảm giá trong thời gian ngắn để kích thích mua.",
               "hint": "Đổi cầu"
             },
             {
               "id": "c4",
               "front": "Thỏa thuận",
-              "back": "Mua–bán chấp nhận mức giá.",
+              "back": "Mua–bán chấp nhận mức giá. Dùng khi mọi người cùng bàn và chốt cách chia hoặc mua bán.",
               "hint": "Chợ trường"
             }
           ],
@@ -1137,13 +1137,13 @@
           ]
         },
         "3": {
-          "hook": "Thảo luận: giá công bằng trên mạng xã hội vs chợ thật.",
-          "story": "Lớp đọc comment tranh giá ship shopee tăng ngày lễ. Nhóm A: cầu tăng nên giá logistics hợp lý; nhóm B: cần minh bạch phụ phí. Minh tra giá lịch sử đơn giản (minh họa) — không tin một screenshot. Cô đưa khái niệm giá chỉ dẫn và giá thỏa thuận từng giao dịch. Học sinh so trách nhiệm người mua: đọc phí, đọc đánh giá dài. Tranh luận influencer 'giá tốt' — có thể nhận quảng cáo. Kết luận: hiểu cung–cầu không có nghĩa bao nhiêu cũng chấp nhận. Minh viết checklist mua online: giá, phí, đánh giá, nhu cầu. Áp dụng cho vé concert: vé phụ có rủi ro lừa — giá không chỉ số. Buổi học nhấn: trao đổi tự nguyện + minh bạch mới khỏe.",
+          "hook": "Screenshot giá 1k mà phí ship 50k — Minh học đọc trước khi trả tiền.",
+          "story": "Lớp đọc comment tranh giá ship shopee tăng ngày lễ. Nhóm A: cầu tăng nên giá logistics hợp lý; nhóm B: cần minh bạch phụ phí.\n\nMinh tra giá lịch sử đơn giản (minh họa) — không tin một screenshot. Cô đưa khái niệm giá chỉ dẫn và giá thỏa thuận từng giao dịch.\n\nHọc sinh so trách nhiệm người mua: đọc phí, đọc đánh giá dài. Tranh luận influencer 'giá tốt' — có thể nhận quảng cáo.\n\nKết luận: hiểu cung–cầu không có nghĩa bao nhiêu cũng chấp nhận. Minh viết checklist mua online: giá, phí, đánh giá, nhu cầu.\n\nÁp dụng cho vé concert: vé phụ có rủi ro lừa — giá không chỉ số. Buổi học nhấn: trao đổi tự nguyện + minh bạch mới khỏe.",
           "explain": [
-            "Giá thị trường chịu cung–cầu; phí phải hiện rõ.",
-            "Ảnh một giá không đủ — cần ngữ cảnh thời điểm.",
-            "Người quảng bá có thể thiên vị.",
-            "Người mua có quyền bỏ qua giao dịch."
+            "Trong bài lớp, giá online cần minh bạch phí — ẩn phí làm người mua tức và mất tin.",
+            "Influencer khen giá tốt có thể nhận quảng cáo — hỏi thiên vị trước khi tin.",
+            "Hiểu cung–cầu không bắt em phải mua; trao đổi tự nguyện, có thể bỏ qua.",
+            "Vì vậy checklist giá, phí, đánh giá, nhu cầu giúp quyết khôn."
           ],
           "examples": [
             "Phí ship lễ.",
@@ -1179,36 +1179,36 @@
             }
           ],
           "idea": "Giá là thông tin để quyết — không phải lệnh phải trả.",
-          "tryToday": "Viết checklist 4 dòng trước khi mua online lần tới.",
+          "tryToday": "Em viết checklist bốn dòng trước lần mua online tới — dán cạnh máy tính (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Minh bạch",
-              "back": "Phí hiện trước thanh toán.",
+              "back": "Phí hiện trước thanh toán. Dùng khi nói rõ ai hy sinh gì trong quyết định chung.",
               "hint": "Ship lễ"
             },
             {
               "id": "c2",
               "front": "Giá chỉ dẫn",
-              "back": "Mức tham khảo, không bắt buộc.",
+              "back": "Mức tham khảo, không bắt buộc. Dùng khi nói mức tham khảo, không bắt buộc.",
               "hint": "Niêm yết"
             },
             {
               "id": "c3",
               "front": "Tự nguyện",
-              "back": "Có thể bỏ giao dịch.",
+              "back": "Có thể bỏ giao dịch. Dùng khi nhắc có thể không mua nếu không hợp.",
               "hint": "Không mua"
             },
             {
               "id": "c4",
               "front": "Thiên vị quảng cáo",
-              "back": "Người khen có thể được trả.",
+              "back": "Người khen có thể được trả. Dùng khi người khen có thể được trả tiền quảng bá.",
               "hint": "Influencer"
             },
             {
               "id": "c5",
               "front": "Vé phụ",
-              "back": "Rủi ro giả/lừa.",
+              "back": "Rủi ro giả/lừa. Dùng khi cảnh báo rủi ro vé rẻ lạ.",
               "hint": "Concert"
             }
           ],
@@ -1281,13 +1281,13 @@
       "durationMin": 11,
       "byLevel": {
         "1": {
-          "hook": "Heo đất mập dần — Hương chờ xe đạp từng tuần một.",
-          "story": "Hương muốn xe đạp mới nhưng chỉ có 30 nghìn tiêu vặt mỗi tuần. Bố gợi ý: gửi 20k, tiêu 10k — vài tháng sẽ đủ. Hương dán bảng tiến độ, mỗi Chủ nhật bỏ tiền và ghi số dư. Tuần lễ, bạn rủ ăn quà — Hương vẫn giữ phần gửi. Sticker hot làm Hương nhắc: xe dùng cả năm, sticker vui một tuần. Ngân hàng trường mô phỏng lãi nhỏ — chờ có thêm chút. Hai tháng sau đủ tiền, cả nhà chọn xe. Hương viết: để dành là trao quyền cho tương lai mình.",
+          "hook": "Hùng muốn mua truyện mới — sổ tiết kiệm gợi ý chờ thêm hai tuần.",
+          "story": "Hương muốn xe đạp mới nhưng chỉ có 30 nghìn tiêu vặt mỗi tuần. Bố gợi ý: gửi 20k, tiêu 10k — vài tháng sẽ đủ. Hương dán bảng tiến độ, mỗi Chủ nhật bỏ tiền và ghi số dư.\n\nTuần lễ, bạn rủ ăn quà — Hương vẫn giữ phần gửi. Sticker hot làm Hương nhắc: xe dùng cả năm, sticker vui một tuần. Ngân hàng trường mô phỏng lãi nhỏ — chờ có thêm chút.\n\nHai tháng sau đủ tiền, cả nhà chọn xe. Hương viết: để dành là trao quyền cho tương lai mình.",
           "explain": [
-            "Tiết kiệm: giữ lại, không tiêu hết ngay.",
-            "Mục tiêu rõ giúp chịu cám dỡ.",
-            "Lãi nhỏ là thưởng kiên nhẫn (nếu có).",
-            "Vay snack lặp dễ thiếu tuần sau."
+            "Trong chuyện của Hùng, tiết kiệm là không tiêu hết ngay để dành cho mục tiêu sau.",
+            "Có mục tiêu rõ (tên truyện, giá) giúp kiên nhẫn bớt cay khi bạn mua liền.",
+            "Cám dỗ mua snack nhỏ có thể làm lệch quỹ — bảng tiến độ nhắc em đã đi được bao xa.",
+            "Vì vậy chờ có kế hoạch là chọn khôn, không phải thua."
           ],
           "examples": [
             "5k/ngày vào ống mua sách.",
@@ -1322,31 +1322,31 @@
               "feedbackWrong": "Vui ngắn có thể sau."
             }
           ],
-          "idea": "Để dành hôm nay để làm điều lớn hơn mai.",
-          "tryToday": "Ghi mục tiêu nhỏ và số tiền gửi mỗi tuần.",
+          "idea": "Để dành là trả lời câu hỏi ‘sau này cần gì’ trước khi tiêu hết.",
+          "tryToday": "Em vẽ thanh tiến độ tiết kiệm cho một món muốn mua — tô thêm một ô khi tiết kiệm thêm (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Tiết kiệm",
-              "back": "Giữ không tiêu ngay.",
+              "back": "Giữ không tiêu ngay. Dùng khi để dành thay vì tiêu hết ngay.",
               "hint": "20/30k"
             },
             {
               "id": "c2",
               "front": "Mục tiêu",
-              "back": "Thứ muốn đạt.",
+              "back": "Thứ muốn đạt. Dùng khi nói thứ em đang hướng tới (mua sách, quà).",
               "hint": "Xe"
             },
             {
               "id": "c3",
               "front": "Kiên nhẫn",
-              "back": "Chịu chờ không đổi ý liên tục.",
+              "back": "Chịu chờ không đổi ý liên tục. Dùng khi phải chờ đủ tiền hoặc đủ thời gian.",
               "hint": "Hai tháng"
             },
             {
               "id": "c4",
               "front": "Cám dỗ",
-              "back": "Thứ hấp dẫn ngắn hạn.",
+              "back": "Thứ hấp dẫn ngắn hạn. Dùng khi thứ hấp dẫn làm em quên kế hoạch.",
               "hint": "Sticker"
             }
           ],
@@ -1410,13 +1410,13 @@
           ]
         },
         "2": {
-          "hook": "Hương so sánh lãi suất trường và quà tức thì — học trade-off thời gian.",
-          "story": "Thầy mô phỏng: gửi 100k ảo, lãi 1%/tháng vs mua quà ngay. Nhóm tính sau 6 tháng — lãi nhỏ nhưng thêm được phụ kiện xe. Hương thấy bạn vay liên tục không đủ quà sinh nhật. Cô dạy: mục tiêu SMART — đo được, có hạn. Hương đặt mốc 25% heo mỗi tháng trên bảng. Gia đình khuyên dự phòng 10k khẩn cấp trong heo. Hương học delayed gratification: chờ để đủ chất lượng. So giá xe khi đủ tiền — không mua vội hàng kém. Buổi học kết: chờ khó nhưng an toàn hơn vay. Hương dạy em gái bỏ xu mỗi ngày.",
+          "hook": "Nhóm lớp góp quỹ quà cô — Hùng học chờ sale thay vì mua giá cao ngay.",
+          "story": "Thầy mô phỏng: gửi 100k ảo, lãi 1%/tháng vs mua quà ngay. Nhóm tính sau 6 tháng — lãi nhỏ nhưng thêm được phụ kiện xe. Hương thấy bạn vay liên tục không đủ quà sinh nhật.\n\nCô dạy: mục tiêu SMART — đo được, có hạn. Hương đặt mốc 25% heo mỗi tháng trên bảng. Gia đình khuyên dự phòng 10k khẩn cấp trong heo.\n\nHương học delayed gratification: chờ để đủ chất lượng. So giá xe khi đủ tiền — không mua vội hàng kém. Buổi học kết: chờ khó nhưng an toàn hơn vay.\n\nHương dạy em gái bỏ xu mỗi ngày.",
           "explain": [
-            "Lãi (dù nhỏ) thưởng kiên nhẫn — minh họa tăng trưởng.",
-            "Mục tiêu đo được giữ cam kết.",
-            "Quỹ khẩn cấp nhỏ tránh vay gấp.",
-            "Đủ tiền vẫn so chất lượng."
+            "Trong quỹ lớp, chờ đủ số hoặc chờ sale là cơ hội bị bỏ qua vui ngay để có giá tốt sau.",
+            "Lãi suất minh họa đơn giản: tiền gửi thêm chút vì chờ — đổi thời gian lấy thêm ít tiền.",
+            "Hùng so kế hoạch với bạn hay mua nợ: nợ nhỏ lặp cũng là cái giá.",
+            "Vì vậy kiên nhẫn có bảng kế hoạch dễ theo hơn ý chí một lần."
           ],
           "examples": [
             "Heo đạt 50% — ăn mừng không tiêu hết.",
@@ -1456,31 +1456,31 @@
               "feedbackWrong": "Không phải ngân hàng thật."
             }
           ],
-          "idea": "Chờ đủ và đúng chất thường đáng hơn vui tức thì.",
-          "tryToday": "Vẽ bảng % hoàn thành mục tiêu tiết kiệm tháng này.",
+          "idea": "Chờ đúng cách là biết mục tiêu và nhắc mình vì sao chờ.",
+          "tryToday": "Em ghi mục tiêu tiết kiệm tháng này + số cần thêm mỗi tuần — trong sổ (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Lãi",
-              "back": "Phần thêm khi gửi lâu.",
+              "back": "Phần thêm khi gửi lâu. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "1%/tháng mô phỏng"
             },
             {
               "id": "c2",
               "front": "Mục tiêu đo được",
-              "back": "Có số và hạn.",
+              "back": "Có số và hạn. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "SMART"
             },
             {
               "id": "c3",
               "front": "Khẩn cấp",
-              "back": "Quỹ nhỏ không đụng heo chính.",
+              "back": "Quỹ nhỏ không đụng heo chính. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "10k"
             },
             {
               "id": "c4",
               "front": "Delayed gratification",
-              "back": "Chờ để đủ hơn.",
+              "back": "Chờ để đủ hơn. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Xe chất"
             }
           ],
@@ -1558,13 +1558,13 @@
           ]
         },
         "3": {
-          "hook": "Thuyết trình: tiết kiệm vs đầu tư rủi ro — phù hợp tuổi học sinh.",
-          "story": "Lớp nghe podcast ngắn về lạm phát giá trị đồng tiền. Hương nhóm: gửi an toàn vs mua cổ phiếu game — rủi ro cao. Cô nhấn: với tuổi em, ưu tiên học kỹ năng + tiết kiệm mục tiêu. Thảo luận scam 'đầu tư chắc lãi' — đỏ với tiết kiệm chậm. Hương liên hệ heo đất vs app lừa 'nhân đôi tiền'. Kế hoạch: 70% mục tiêu xe, 20% học, 10% vui có kiểm soát. Phụ huynh ký cam kết giám sát tài khoản nếu có. Kết: chờ và học trước khi đụng đầu tư phức tạp. Hương viết blog nhỏ cho lớp về heo an toàn. Cả lớp hiểu tiết kiệm là nền trước mọi chuyện khôn hơn.",
+          "hook": "Gia đình Hùng bàn quỹ du lịch — ai hy sinh chi tiêu nhỏ để cả nhà đi chơn?",
+          "story": "Lớp nghe podcast ngắn về lạm phát giá trị đồng tiền. Hương nhóm: gửi an toàn vs mua cổ phiếu game — rủi ro cao.\n\nCô nhấn: với tuổi em, ưu tiên học kỹ năng + tiết kiệm mục tiêu. Thảo luận scam 'đầu tư chắc lãi' — đỏ với tiết kiệm chậm.\n\nHương liên hệ heo đất vs app lừa 'nhân đôi tiền'. Kế hoạch: 70% mục tiêu xe, 20% học, 10% vui có kiểm soát.\n\nPhụ huynh ký cam kết giám sát tài khoản nếu có. Kết: chờ và học trước khi đụng đầu tư phức tạp.\n\nHương viết blog nhỏ cho lớp về heo an toàn. Cả lớp hiểu tiết kiệm là nền trước mọi chuyện khôn hơn.",
           "explain": [
-            "Lạm phát: tiền giữ lâu mua được ít hơn — vẫn cần kế hoạch.",
-            "Rủi ro cao không cho ngân sách nhỏ tuổi.",
-            "Scam hứa nhân đôi — đỏ tuyệt đối.",
-            "Phân bổ % giúp cân mục tiêu."
+            "Trong kế hoạch du lịch, nhiều người bỏ vui nhỏ để có quỹ chung — lợi dài lớn hơn.",
+            "Minh bạch ai góp bao nhiêu tránh tranh cảm giác bất công.",
+            "Chờ mua lớn khi đủ quỹ an toàn hơn trả góp bừa khi chưa rõ thu nhập.",
+            "Vì vậy tiết kiệm nhóm cần quy tắc và nhắc lại mục tiêu chung."
           ],
           "examples": [
             "Giá kẹo tăng dần.",
@@ -1599,37 +1599,37 @@
               "feedbackWrong": "Rủi ro lớn sau này."
             }
           ],
-          "idea": "Tiết kiệm an toàn + kỹ năng là đầu tư vào bản thân đầu tiên.",
-          "tryToday": "Viết % phân bổ tiền lì xì (hoặc tiêu vặt) cho mục tiêu/học/vui.",
+          "idea": "Tiết kiệm dài hạn là chọn lợi chung và an toàn trước vui ngắn.",
+          "tryToday": "Cùng người lớn, em viết ba quy tắc chi tiêu nhỏ giúp quỹ gia đình — đọc to một lần (mười lăm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Lạm phát",
-              "back": "Giá tăng, tiền mua ít hơn.",
+              "back": "Giá tăng, tiền mua ít hơn. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Kẹo đắt dần"
             },
             {
               "id": "c2",
               "front": "Rủi ro",
-              "back": "Có thể mất phần gốc.",
+              "back": "Có thể mất phần gốc. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Cổ phiếu game"
             },
             {
               "id": "c3",
               "front": "Scam",
-              "back": "Hứa lãi phi thực.",
+              "back": "Hứa lãi phi thực. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Nhân đôi"
             },
             {
               "id": "c4",
               "front": "Phân bổ %",
-              "back": "Chia mục tiêu rõ.",
+              "back": "Chia mục tiêu rõ. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "70-20-10"
             },
             {
               "id": "c5",
               "front": "Nền tảng",
-              "back": "Kỹ năng trước sản phẩm phức tạp.",
+              "back": "Kỹ năng trước sản phẩm phức tạp. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Heo an toàn"
             }
           ],
@@ -1702,13 +1702,13 @@
       "durationMin": 9,
       "byLevel": {
         "1": {
-          "hook": "Hội chợ lớp: chia quầy theo điểm mạnh — nhanh hơn ôm hết.",
-          "story": "Lớp Nam có quầy bánh, game, trang trí. Đầu mỗi bạn làm hết một quầy — chậm và vất vả. Cô chia: nhóm vẽ trang trí, khéo tay làm bánh, nhanh tay game. Một tiếng sau mọi quầy gọn. Nam nhớ picnic: bố lái, mẹ nấu, Nam xếp ghế. Cô kể nông dân, thợ may, tài xế đổi sản phẩm với nhau. Nếu ai cũng làm y hệt — ít hàng hơn. Hội chợ thành công nhờ biết ai giỏi việc gì.",
+          "hook": "Picnic lớp — ai nấu, ai dựng lều, ai kể chuyện an toàn?",
+          "story": "Lớp Nam có quầy bánh, game, trang trí. Đầu mỗi bạn làm hết một quầy — chậm và vất vả. Cô chia: nhóm vẽ trang trí, khéo tay làm bánh, nhanh tay game.\n\nMột tiếng sau mọi quầy gọn. Nam nhớ picnic: bố lái, mẹ nấu, Nam xếp ghế. Cô kể nông dân, thợ may, tài xế đổi sản phẩm với nhau.\n\nNếu ai cũng làm y hệt — ít hàng hơn. Hội chợ thành công nhờ biết ai giỏi việc gì.",
           "explain": [
-            "Phân công: mỗi người phần hợp kỹ năng.",
-            "Chuyên môn hóa: làm nhanh, ít lỗi hơn solo.",
-            "Sau khi phân công, trao đổi lại nếu ai đó thấy việc quá nặng.",
-            "Chia trách nhiệm tránh trùng/bỏ sót."
+            "Trong picnic, phân công theo việc mỗi người làm tốt hơn — đó là chuyên môn nhỏ.",
+            "Một người giỏi nấu không nhất thiết giỏi dựng lều; chia đúng giúp nhanh và vui.",
+            "Hợp tác là làm phần mình và tin phần bạn, không giành hết việc hay lười.",
+            "Vì vậy nhóm khôn hỏi ‘ai làm gì tốt nhất’ trước khi bắt tay vào."
           ],
           "examples": [
             "Nhóm học: tóm tắt, hỏi, kiểm tra.",
@@ -1743,31 +1743,31 @@
               "feedbackWrong": "Cân tải."
             }
           ],
-          "idea": "Chia theo điểm mạnh giúp nhóm có nhiều hơn solo.",
-          "tryToday": "Ghi ai làm phần nào trong một việc nhóm hôm nay.",
+          "idea": "Ai làm việc nấu phù hợp giúp nhóm nhanh và đỡ cãi.",
+          "tryToday": "Khi chia việc nhóm ở lớp, em viết ba việc và ghi tên người phù hợp — trong vở (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Phân công",
-              "back": "Chia việc từng người.",
+              "back": "Chia việc từng người. Dùng khi chia việc theo sở trường trong nhóm.",
               "hint": "Ba quầy"
             },
             {
               "id": "c2",
               "front": "Chuyên môn",
-              "back": "Tập trung việc giỏi.",
+              "back": "Tập trung việc giỏi. Dùng khi nhờ người giỏi việc đó làm.",
               "hint": "Nhóm vẽ"
             },
             {
               "id": "c3",
               "front": "Hiệu quả",
-              "back": "Nhiều hơn cùng thời gian.",
+              "back": "Nhiều hơn cùng thời gian. Dùng khi làm đúng người đúng việc nhanh hơn.",
               "hint": "1 giờ gọn"
             },
             {
               "id": "c4",
               "front": "Hợp tác",
-              "back": "Cùng mục tiêu.",
+              "back": "Cùng mục tiêu. Dùng khi cùng làm và tôn trọng phần việc của nhau.",
               "hint": "Picnic"
             }
           ],
@@ -1831,13 +1831,13 @@
           ]
         },
         "2": {
-          "hook": "Dự án Khoa học xã hội: so sánh phân công trong gia đình và xưởng mini.",
-          "story": "Nhóm nghiên cứu xưởng bánh nhỏ: người nhào, người nướng, người đóng gói. Mỗi bước chuyên sâu giảm lỗi hơn một người làm cả ba. So với gia đình: ai giỏi Excel chi tiêu, ai sửa đồ điện. Cô giới thiệu lợi thế so sánh — không phải ai cũng giỏi mọi việc. Thảo luận công bằng: chia theo sức, không phân biệt định kiến. Nhóm lập biểu công việc tuần lớp: trực nhật, báo cáo, IT. Một bạn muốn đổi vai để học kỹ năng mới — luân phiên hợp lý. Kết: phân công + luân phiên giữ nhóm khỏe. Nam trình bày poster 'ai làm việc nào trong thành phố'. Lớp hiểu xã hội hiện đại dựa trên chia việc và trao đổi.",
+          "hook": "Dự án môn Khoa học — nhóm Nam tranh vì hai bạn cùng muốn làm slide.",
+          "story": "Nhóm nghiên cứu xưởng bánh nhỏ: người nhào, người nướng, người đóng gói. Mỗi bước chuyên sâu giảm lỗi hơn một người làm cả ba. So với gia đình: ai giỏi Excel chi tiêu, ai sửa đồ điện.\n\nCô giới thiệu lợi thế so sánh — không phải ai cũng giỏi mọi việc. Thảo luận công bằng: chia theo sức, không phân biệt định kiến. Nhóm lập biểu công việc tuần lớp: trực nhật, báo cáo, IT.\n\nMột bạn muốn đổi vai để học kỹ năng mới — luân phiên hợp lý. Kết: phân công + luân phiên giữ nhóm khỏe. Nam trình bày poster 'ai làm việc nào trong thành phố'.\n\nLớp hiểu xã hội hiện đại dựa trên chia việc và trao đổi.",
           "explain": [
-            "Lợi thế so sánh: làm việc mình hiệu quả hơn.",
-            "Chuỗi sản xuất nhiều bước.",
-            "Công bằng: theo sức/kỹ năng, không phân biệt.",
-            "Luân phiên học kỹ năng mới."
+            "Trong dự án, trùng vai làm lãng phí; phân công rõ ai research, ai slide, ai thuyết trình.",
+            "Hiệu quả tăng khi người khéo việc đó nhận việc đó, có thời hạn ngắn để kiểm.",
+            "Trao đổi vai nếu không kịp — hợp tác là linh hoạt có chủ đích, không im lặng.",
+            "Vì vậy bảng phân công treo tường giúp cả lớp thấy tiến độ."
           ],
           "examples": [
             "Nhà máy ráp xe.",
@@ -1877,31 +1877,31 @@
               "feedbackWrong": "Đổi vai có chủ đích."
             }
           ],
-          "idea": "Xã hội khỏe khi chia việc rõ và trao đổi công bằng.",
-          "tryToday": "Vẽ sơ đồ ba vai trong một dự án nhóm tuần này.",
+          "idea": "Phân công rõ là chọn lợi cho cả nhóm, không phải ganh ghế.",
+          "tryToday": "Em vẽ bảng ba cột việc – người – hạn cho một bài nhóm tuần này (mười lăm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Lợi thế so sánh",
-              "back": "Làm việc mình hiệu quả hơn.",
+              "back": "Làm việc mình hiệu quả hơn. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Nhào bột"
             },
             {
               "id": "c2",
               "front": "Chuỗi sản xuất",
-              "back": "Nhiều bước liên tiếp.",
+              "back": "Nhiều bước liên tiếp. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Bánh"
             },
             {
               "id": "c3",
               "front": "Luân phiên",
-              "back": "Đổi vai học thêm.",
+              "back": "Đổi vai học thêm. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Trực nhật"
             },
             {
               "id": "c4",
               "front": "Công bằng lao động",
-              "back": "Chia theo sức/kỹ năng.",
+              "back": "Chia theo sức/kỹ năng. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Không định kiến"
             }
           ],
@@ -1979,13 +1979,13 @@
           ]
         },
         "3": {
-          "hook": "Phản biện: phân công toàn cầu — ai làm gì trong chuỗi cung ứng điện thoại?",
-          "story": "Lớp xem video ngắn chuỗi cung chip đến máy. Nhiều nước làm khâu khác — thiết kế, sản xuất, vận chuyển. Thảo luận đạo đức: lao động trẻ em, môi trường — không chỉ hiệu quả. Nam nhóm: phân công tốt nhưng cần quy tắc công bằng. Liên hệ mua đồ: giá rẻ có thể ẩn chi phí xã hội. Không giải pháp đơn giản — nhận thức đa góc. Em có thể: biết nguồn gốc, chọn nơi uy tín khi có thể. Dự án kết thúc: poster 'việc của em' trong chuỗi học tập. Cô nhấn: kinh tế gắn đạo đức và môi trường. Nam cam kết chia việc nhóm công bằng sau giờ học.",
+          "hook": "Cửa hàng gia đình nhỏ — bố mẹ phân vai bán hàng và giao hàng cuối tuần.",
+          "story": "Lớp xem video ngắn chuỗi cung chip đến máy. Nhiều nước làm khâu khác — thiết kế, sản xuất, vận chuyển.\n\nThảo luận đạo đức: lao động trẻ em, môi trường — không chỉ hiệu quả. Nam nhóm: phân công tốt nhưng cần quy tắc công bằng.\n\nLiên hệ mua đồ: giá rẻ có thể ẩn chi phí xã hội. Không giải pháp đơn giản — nhận thức đa góc.\n\nEm có thể: biết nguồn gốc, chọn nơi uy tín khi có thể. Dự án kết thúc: poster 'việc của em' trong chuỗi học tập.\n\nCô nhấn: kinh tế gắn đạo đức và môi trường. Nam cam kết chia việc nhóm công bằng sau giờ học.",
           "explain": [
-            "Chuỗi cung ứng: nhiều quốc gia/khâu.",
-            "Hiệu quả không đủ — cần công bằng.",
-            "Người mua có thể hỏi nguồn gốc.",
-            "Phân công trong học tập cũng là kỹ năng đời."
+            "Trong cửa hàng nhỏ, chia công theo giờ rảnh và kỹ năng giúp không ai quá tải.",
+            "Hiệu quả không chỉ là nhanh mà còn công bằng: không đẩy hết việc cho một người.",
+            "Thỏa thuận đổi ca khi bận thi — hợp tác gia đình cũng là kinh tế nhỏ.",
+            "Vì vậy nói rõ kỳ vọng tránh giận ‘sao mình làm hoài’."
           ],
           "examples": [
             "Quần áo may xong kiểm.",
@@ -2020,37 +2020,37 @@
               "feedbackWrong": "Có liên hệ mua bán."
             }
           ],
-          "idea": "Phân công lớn đặt câu hỏi công bằng — không chỉ nhanh.",
-          "tryToday": "Liệt kê hai khâu trong chuỗi một món đồ em đang dùng.",
+          "idea": "Chia việc khôn trong nhóm giống chia nguồn lực có hạn.",
+          "tryToday": "Em đề xuất phân việc cuối tuần ở nhà với một bảng nhỏ — trình bày mười phút cho người lớn.",
           "cards": [
             {
               "id": "c1",
               "front": "Chuỗi cung ứng",
-              "back": "Nhiều bước/nơi.",
+              "back": "Nhiều bước/nơi. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Điện thoại"
             },
             {
               "id": "c2",
               "front": "Chi phí ẩn",
-              "back": "Lao động/môi trường.",
+              "back": "Lao động/môi trường. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Giá rẻ"
             },
             {
               "id": "c3",
               "front": "Nguồn gốc",
-              "back": "Biết hàng từ đâu.",
+              "back": "Biết hàng từ đâu. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Nhãn"
             },
             {
               "id": "c4",
               "front": "Đạo đức kinh tế",
-              "back": "Hiệu quả + công bằng.",
+              "back": "Hiệu quả + công bằng. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Poster"
             },
             {
               "id": "c5",
               "front": "Người tiêu",
-              "back": "Quyết có thông tin.",
+              "back": "Quyết có thông tin. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Em"
             }
           ],
@@ -2123,13 +2123,13 @@
       "durationMin": 10,
       "byLevel": {
         "1": {
-          "hook": "Phúc tiêu dồn đầu tuần — giữa tuần hết tiền trà sữa.",
-          "story": "Phúc nhận 50k tiêu vặt, mua snack 25k + toy 20k còn 5k. Thứ Tư bạn rủ trà sữa — Phúc không đủ, ngượng. Mẹ ngồi chia 5 phần 10k mỗi ngày học. Phúc để 10k túi sáng, phần còn lại hộp không đụng. Cuối tuần còn 15k mua sách sale. Cô dạy ghi 3 dòng: ngày, việc, tiền. Phúc hỏi 'cần hay thích' trước khi mua. Tuần sau có kẹo nhưng không cạn ví giữa tuần.",
+          "hook": "Tuần này Phú có 50 nghìn — muốn cả trà sữa lẫn sticker, không đủ.",
+          "story": "Phúc nhận 50k tiêu vặt, mua snack 25k + toy 20k còn 5k. Thứ Tư bạn rủ trà sữa — Phúc không đủ, ngượng. Mẹ ngồi chia 5 phần 10k mỗi ngày học.\n\nPhúc để 10k túi sáng, phần còn lại hộp không đụng. Cuối tuần còn 15k mua sách sale. Cô dạy ghi 3 dòng: ngày, việc, tiền.\n\nPhúc hỏi 'cần hay thích' trước khi mua. Tuần sau có kẹo nhưng không cạn ví giữa tuần.",
           "explain": [
-            "Ngân sách: chia tổng theo ngày/mục.",
-            "Chi dồn đầu tuần → thiếu sau.",
-            "Ghi chép chi tiêu giúp nhìn ra thói quen đang tốn tiền.",
-            "Cần vs thích trước khi trả."
+            "Trong chuyện của Phú, ngân sách là kế hoạch tiền tiêu vặt; hết tuần là hết quỹ.",
+            "Chia nhỏ theo ngày giúp thấy sớm nếu đang tiêu quá nhanh.",
+            "Ghi chép chi tiêu nhắc Phú vì sao quỹ còn ít — không đoán mò.",
+            "Cần (ăn trưa thiếu) khác thích (sticker); vì vậy ưu tiên trước khi hết tiền."
           ],
           "examples": [
             "10k/ngày snack.",
@@ -2164,31 +2164,31 @@
               "feedbackWrong": "Tránh bốc đồng."
             }
           ],
-          "idea": "Tiền có kế hoạch thì vừa vui vừa không khóc ví giữa tuần.",
-          "tryToday": "Chia tiền/tiền giải trí còn tuần này thành phần nhỏ.",
+          "idea": "Tiền tiêu vặt có hạn — ghi và chia nhỏ giúp em làm chủ tuần.",
+          "tryToday": "Em ghi mọi khoản tiêu hôm nay vào sổ hoặc app — tối rà lại trong mười phút.",
           "cards": [
             {
               "id": "c1",
               "front": "Ngân sách",
-              "back": "Kế hoạch trong giới hạn.",
+              "back": "Kế hoạch trong giới hạn. Dùng khi lên kế hoạch tiền tiêu vặt trong tuần.",
               "hint": "50k/tuần"
             },
             {
               "id": "c2",
               "front": "Chia nhỏ",
-              "back": "5×10k",
+              "back": "5×10k. Dùng khi chia tiền theo ngày hoặc theo mục.",
               "hint": "Mỗi ngày"
             },
             {
               "id": "c3",
               "front": "Ghi chép",
-              "back": "Ngày–việc–tiền",
+              "back": "Ngày–việc–tiền. Dùng khi viết chi tiêu để nhớ.",
               "hint": "3 dòng"
             },
             {
               "id": "c4",
               "front": "Cần vs thích",
-              "back": "Lọc trước mua.",
+              "back": "Lọc trước mua. Dùng khi phân biệt thứ thật sự cần và thứ muốn thêm.",
               "hint": "Hỏi Phúc"
             }
           ],
@@ -2252,13 +2252,13 @@
           ]
         },
         "2": {
-          "hook": "Phúc lập bảng thu–chi và quỹ khẩn cấp mini.",
-          "story": "Giờ Đạo đức kinh tế: mỗi em vẽ bảng thu–chi tuần. Thu: tiêu vặt + quà lẻ; chi: ăn, học, tiết kiệm, vui. Phúc đặt trần 30% cho vui, không dưới 20% tiết kiệm. Mô phỏng 'mưa' — chi phí photocopy bất ngờ 5k từ quỹ khẩn. Cô so sánh hai bạn: ghi chép vs không ghi — ai bớt hối. Phúc thử envelope method: mỗi phong nhãn một mục. Thảo luận: uy tín với bạn khi vay — phải trả đúng hẹn. Ứng dụng: không mua vì FOMO nhóm chat. Phúc review cuối tuần trên bảng. Mẹ khen vì Phúc tự đề xuất giảm snack nếu muốn sách.",
+          "hook": "Phú lỡ mua quà sinh nhật bạn — tuần sau ăn sáng thế nào cho khỏi vượt quỹ?",
+          "story": "Giờ Đạo đức kinh tế: mỗi em vẽ bảng thu–chi tuần. Thu: tiêu vặt + quà lẻ; chi: ăn, học, tiết kiệm, vui. Phúc đặt trần 30% cho vui, không dưới 20% tiết kiệm.\n\nMô phỏng 'mưa' — chi phí photocopy bất ngờ 5k từ quỹ khẩn. Cô so sánh hai bạn: ghi chép vs không ghi — ai bớt hối. Phúc thử envelope method: mỗi phong nhãn một mục.\n\nThảo luận: uy tín với bạn khi vay — phải trả đúng hẹn. Ứng dụng: không mua vì FOMO nhóm chat. Phúc review cuối tuần trên bảng.\n\nMẹ khen vì Phúc tự đề xuất giảm snack nếu muốn sách.",
           "explain": [
-            "Bảng thu–chi nhìn toàn cảnh.",
-            "Để một quỹ khẩn cấp nhỏ giúp tránh phải vay khi gấp.",
-            "Đặt trần phần trăm cho từng mục để khỏi vượt ngân sách.",
-            "Uy tín vay bạn quan trọng."
+            "Trong tuần khó, Phú điều chỉnh ngân sách: bớt thích tạm để giữ nhu cầu.",
+            "Quỹ cuối tuần còn 15k đủ cho một nhu cầu nhỏ, không đủ cho cả loạt thích.",
+            "Ghi chép giúp thấy mẫu ‘hay mua gì khi vui’ để sửa sớm.",
+            "Vì vậy xin người lớn trước khi dùng tiền ngoài quỹ là chọn có trách nhiệm."
           ],
           "examples": [
             "Envelope 4 phong.",
@@ -2298,31 +2298,31 @@
               "feedbackWrong": "Hỏi cần/thích."
             }
           ],
-          "idea": "Ngân sách sống được khi có quỹ khẩn và trần rõ.",
-          "tryToday": "Vẽ bảng thu–chi tuần và đánh dấu quỹ khẩn.",
+          "idea": "Sửa ngân sách khi lệch là kỹ năng, không phải thất bại.",
+          "tryToday": "Em chia 50k (hoặc quỹ thật) thành bốn phần cho bốn ngày còn lại của tuần — viết ra giấy (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Thu–chi",
-              "back": "Dòng tiền vào/ra.",
+              "back": "Dòng tiền vào/ra. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Bảng"
             },
             {
               "id": "c2",
               "front": "Trần %",
-              "back": "Giới hạn từng mục.",
+              "back": "Giới hạn từng mục. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "30% vui"
             },
             {
               "id": "c3",
               "front": "Quỹ khẩn",
-              "back": "Chi bất ngờ có chỗ.",
+              "back": "Chi bất ngờ có chỗ. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Photocopy"
             },
             {
               "id": "c4",
               "front": "FOMO",
-              "back": "Sợ bỏ lỡ — dễ chi quá.",
+              "back": "Sợ bỏ lỡ — dễ chi quá. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Group chat"
             }
           ],
@@ -2400,13 +2400,13 @@
           ]
         },
         "3": {
-          "hook": "Hội thảo mini: tiêu vặt vs tiết kiệm môi trường — ngân sách xanh.",
-          "story": "Lớp tính chi phí túi nilon vs túi vải dài hạn. Phúc nhóm: mua chai nước liên tục vs bình tái sử dụng. Kết luận: đầu tư bình đắt hơn một lần nhưng rẻ hơn sau vài tuần. Liên hệ ngân sách: chi trước cho chất lượng giảm chi lặp. Thảo luận marketing 'xanh giả' — so nhãn thật. Phúc đặt mục tiêu 10% ngân sách 'xanh' có kế hoạch. Không moralize nghèo — chọn trong khả năng. Cô nhấn: tiền thông minh gắn hành vi bền vững khi phù hợp. Presentation Phúc: bảng hoàn vốn bình nước. Lớp cam kết một thay đổi chi nhỏ tháng này.",
+          "hook": "Hội thảo tiểu thương nhí — Phú pitch kế hoạch tiết kiệm cho quà từ thiện.",
+          "story": "Lớp tính chi phí túi nilon vs túi vải dài hạn. Phúc nhóm: mua chai nước liên tục vs bình tái sử dụng.\n\nKết luận: đầu tư bình đắt hơn một lần nhưng rẻ hơn sau vài tuần. Liên hệ ngân sách: chi trước cho chất lượng giảm chi lặp.\n\nThảo luận marketing 'xanh giả' — so nhãn thật. Phúc đặt mục tiêu 10% ngân sách 'xanh' có kế hoạch.\n\nKhông moralize nghèo — chọn trong khả năng. Cô nhấn: tiền thông minh gắn hành vi bền vững khi phù hợp.\n\nPresentation Phúc: bảng hoàn vốn bình nước. Lớp cam kết một thay đổi chi nhỏ tháng này.",
           "explain": [
-            "Chi phí dài hạn vs ngắn hạn.",
-            "Hoàn vốn: sau X tuần tiết kiệm dần.",
-            "Nhãn xanh giả có thể đánh lừa — hãy đọc kỹ thông tin sản phẩm.",
-            "Ngân sách phản ánh giá trị cá nhân."
+            "Trong pitch, Phú nêu nhu cầu, thích và mục tiêu từ thiện — minh bạch quỹ lớp.",
+            "Đặt trần chi tiêu ‘vui’ giúp không ăn vào tiền cần cho sách.",
+            "So sánh với bạn khoe mua liều: kế hoạch bảo vệ Phú khỏi nợ nhỏ.",
+            "Vì vậy tiền tiêu vặt khôn là cân cả tuần, không chỉ một lần mua."
           ],
           "examples": [
             "Bình nước vs chai.",
@@ -2441,37 +2441,37 @@
               "feedbackWrong": "Không moralize."
             }
           ],
-          "idea": "Tiền thông minh nhìn cả tháng, không chỉ một ly trà sữa.",
-          "tryToday": "Tính hoàn vốn một món 'đắt hơn lần đầu' em đang cân nhắc.",
+          "idea": "Quản lý tiền nhỏ là luyện chọn cho mục tiêu lớn hơn sau này.",
+          "tryToday": "Em viết kế hoạch tiêu vặt tuần sau: nhu cầu, thích, tiết kiệm — một trang (mười lăm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Hoàn vốn",
-              "back": "Thời điểm lợi vốn.",
+              "back": "Thời điểm lợi vốn. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "20 ngày bình"
             },
             {
               "id": "c2",
               "front": "Chi lặp",
-              "back": "Mua nhỏ nhiều lần.",
+              "back": "Mua nhỏ nhiều lần. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Chai 5k"
             },
             {
               "id": "c3",
               "front": "Xanh giả",
-              "back": "Quảng cáo không đúng.",
+              "back": "Quảng cáo không đúng. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Đọc nhãn"
             },
             {
               "id": "c4",
               "front": "Giá trị",
-              "back": "Điều em ưu tiên trong ngân sách.",
+              "back": "Điều em ưu tiên trong ngân sách. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "10% xanh"
             },
             {
               "id": "c5",
               "front": "Dài hạn",
-              "back": "Kế hoạch nhiều tuần.",
+              "back": "Kế hoạch nhiều tuần. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Túi vải"
             }
           ],
@@ -2544,13 +2544,13 @@
       "durationMin": 11,
       "byLevel": {
         "1": {
-          "hook": "Poster robot 'giảm 30%' — Trang nhận ra robot nhà vẫn chạy tốt.",
-          "story": "Trang thấy poster đồ chơi 'chỉ hôm nay'. Muốn mua vì sợ hết dù robot cũ vẫn ổn. Mẹ hỏi: cần robot mới để làm gì cụ thể? Trang im — chỉ thấy poster đẹp. Cô dạy quảng cáo trả tiền để em chú ý, không vì em thiếu. Nhu cầu thật: giày thể dục chật. Trang lên kế hoạch giày, bỏ flash robot. Video influencer 'link mô tả' — nhớ là quảng cáo. Cuối tuần mua giày đúng size, không hối robot.",
+          "hook": "Poster robot mới đỏ rực — Trang vẫn dùng robot cũ chạy tốt.",
+          "story": "Trang thấy poster đồ chơi 'chỉ hôm nay'. Muốn mua vì sợ hết dù robot cũ vẫn ổn. Mẹ hỏi: cần robot mới để làm gì cụ thể?\n\nTrang im — chỉ thấy poster đẹp. Cô dạy quảng cáo trả tiền để em chú ý, không vì em thiếu. Nhu cầu thật: giày thể dục chật.\n\nTrang lên kế hoạch giày, bỏ flash robot. Video influencer 'link mô tả' — nhớ là quảng cáo. Cuối tuần mua giày đúng size, không hối robot.",
           "explain": [
-            "Quảng cáo bán, không liệt kê nhu cầu em.",
-            "Giảm giá có hạn thường tạo cảm giác phải mua vội.",
-            "Phân biệt thứ thật sự cần với thứ chỉ muốn thêm.",
-            "Hỏi 'không mua thì tuần này khó gì?'"
+            "Trong chuyện của Trang, quảng cáo kêu gọi mua; nhu cầu là thứ thật sự cần để học hoặc chơi an toàn.",
+            "Khẩn cấp giả dọa ‘hết hàng’ để em mua vội — hỏi nhu cầu trước.",
+            "Influencer khen sản phẩm có thể được trả tiền — không xấu, nhưng cần biết.",
+            "Vì vậy robot cũ còn tốt thì không cần đổi chỉ vì poster đẹp."
           ],
           "examples": [
             "Poster kẹo cổng trường.",
@@ -2585,31 +2585,31 @@
               "feedbackWrong": "Robot còn chạy."
             }
           ],
-          "idea": "Quảng cáo nói mua; nhu cầu hỏi em có thiếu không.",
-          "tryToday": "Gặp một quảng cáo hôm nay — viết nhu cầu thật có khớp không.",
+          "idea": "Học phân biệt quảng cáo và nhu cầu giúp tiền tiêu vặt đi đúng chỗ.",
+          "tryToday": "Em chọn một quảng cáo vừa thấy và viết: nó muốn em mua gì? Em có thật sự cần không? (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Quảng cáo",
-              "back": "Thu hút mua.",
+              "back": "Thu hút mua. Dùng khi nói lời kêu gọi mua từ shop hoặc video.",
               "hint": "Giảm 30%"
             },
             {
               "id": "c2",
               "front": "Nhu cầu",
-              "back": "Vấn đề cần giải.",
+              "back": "Vấn đề cần giải. Dùng khi thứ thật sự cần để sống hoặc học.",
               "hint": "Giày chật"
             },
             {
               "id": "c3",
               "front": "Khẩn cấp giả",
-              "back": "Đồng hồ đếm vội.",
+              "back": "Đồng hồ đếm vội. Dùng khi quảng cáo dọa phải mua ngay mà không thật cấp.",
               "hint": "Flash"
             },
             {
               "id": "c4",
               "front": "Influencer",
-              "back": "Quảng bá có trả phí.",
+              "back": "Quảng bá có trả phí. Dùng khi người nổi tiếng mạng khen sản phẩm.",
               "hint": "Link mô tả"
             }
           ],
@@ -2673,13 +2673,13 @@
           ]
         },
         "2": {
-          "hook": "Trang lập thẻ 'quảng cáo → nhu cầu → kế hoạch' cho một tuần.",
-          "story": "Mỗi em cắt 3 quảng cáo tuần: app, ngoài đường, livestream. Ghi: họ nói gì, em cần gì thật, có khớp không. Một livestream 'miễn phí' có phí ship 40k — phát hiện chữ nhỏ. Thảo luận dark pattern: nút to 'mua', nhỏ 'bỏ qua'. Trang đặt quy tắc 24h: thấy thích chờ một ngày rồi mới quyết. So kế hoạch giày với robot sale — chọn giày. Cô liên hệ kinh tế hành vi: mặc định dễ bốc đồng. Trang dạy em: đọc to khẩu 'cần hay muốn'. Cuối tuần ít hối hơn nhờ thẻ. Nhóm trình bày một dark pattern tìm được.",
+          "hook": "Clip ‘ai cũng mua’ — Trang đếm xem bạn trong lớp có thật sự cần không.",
+          "story": "Mỗi em cắt 3 quảng cáo tuần: app, ngoài đường, livestream. Ghi: họ nói gì, em cần gì thật, có khớp không. Một livestream 'miễn phí' có phí ship 40k — phát hiện chữ nhỏ.\n\nThảo luận dark pattern: nút to 'mua', nhỏ 'bỏ qua'. Trang đặt quy tắc 24h: thấy thích chờ một ngày rồi mới quyết. So kế hoạch giày với robot sale — chọn giày.\n\nCô liên hệ kinh tế hành vi: mặc định dễ bốc đồng. Trang dạy em: đọc to khẩu 'cần hay muốn'. Cuối tuần ít hối hơn nhờ thẻ.\n\nNhóm trình bày một dark pattern tìm được.",
           "explain": [
-            "Dark pattern: thiết kế ép click.",
-            "Quy tắc 24h giảm bốc đồng.",
-            "Chữ nhỏ phí ship quan trọng.",
-            "Thẻ 3 cột liên kết marketing–ngân sách."
+            "Trong lớp, áp lực bạn bè không tạo nhu cầu; nó tạo cảm giác thiếu thốn.",
+            "Trang lập câu hỏi: mua xong dùng bao lâu? Còn gì đang hoạt động tốt?",
+            "So giá sau khi hỏi nhu cầu — tránh mua thêm hộp decor không dùng.",
+            "Vì vậy nói ‘em chưa cần’ là chọn có lý do, không phải keo kiệt."
           ],
           "examples": [
             "Nút đăng ký to.",
@@ -2719,31 +2719,31 @@
               "feedbackWrong": "Đọc điều khoản."
             }
           ],
-          "idea": "Chậm một ngày thường rẻ hơn vội một phút.",
-          "tryToday": "Làm thẻ 3 cột cho một quảng cáo em thấy tuần này.",
+          "idea": "Nhu cầu thật sống lâu hơn trend một tuần.",
+          "tryToday": "Trước khi xin mua online, em viết hai câu chứng minh mình cần — đọc cho mẹ hoặc bố (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Dark pattern",
-              "back": "UI ép mua.",
+              "back": "UI ép mua. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Nút to"
             },
             {
               "id": "c2",
               "front": "24h rule",
-              "back": "Chờ trước quyết.",
+              "back": "Chờ trước quyết. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Trang"
             },
             {
               "id": "c3",
               "front": "Chữ nhỏ",
-              "back": "Phí ẩn.",
+              "back": "Phí ẩn. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Ship 40k"
             },
             {
               "id": "c4",
               "front": "Khớp nhu cầu",
-              "back": "QC vs việc thật.",
+              "back": "QC vs việc thật. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Thẻ"
             }
           ],
@@ -2821,13 +2821,13 @@
           ]
         },
         "3": {
-          "hook": "Seminar: quảng cáo ảnh hưởng tiêu dùng xanh và tiêu dùng lối xác?",
-          "story": "Lớp đọc case study ngắn tiêu dùng quá mức fast fashion. Quảng cáo tạo nhu cầu mới cho áo 'hot tuần'. Trang nhóm: tiêu dùng bền vững vs FOMO — không đạo đức giả. Phân tích ad targeting: app biết em thích gì — càng phải có kế hoạch. Đề xuất chính sách gia đình: list mua trước Tết. Liên hệ macro: cầu nhân tạo từ QC. Trang thuyết trình slide '3 câu hỏi trước checkout'. Kết: em không cấm QC nhưng có khiên critical + ngân sách. Phụ huynh tham gia Q&A 10 phút. Lớp cam kết một quy tắc checkout chung.",
+          "hook": "Thảo luận quảng cáo trẻ em — Trang đề xuất nhãn ‘quảng cáo’ trên video.",
+          "story": "Lớp đọc case study ngắn tiêu dùng quá mức fast fashion. Quảng cáo tạo nhu cầu mới cho áo 'hot tuần'.\n\nTrang nhóm: tiêu dùng bền vững vs FOMO — không đạo đức giả. Phân tích ad targeting: app biết em thích gì — càng phải có kế hoạch.\n\nĐề xuất chính sách gia đình: list mua trước Tết. Liên hệ macro: cầu nhân tạo từ QC.\n\nTrang thuyết trình slide '3 câu hỏi trước checkout'. Kết: em không cấm QC nhưng có khiên critical + ngân sách.\n\nPhụ huynh tham gia Q&A 10 phút. Lớp cam kết một quy tắc checkout chung.",
           "explain": [
-            "QC có thể tạo cầu mới không có trước.",
-            "Targeting mạnh hơn — cần list mua.",
-            "Fast fashion ↔ môi trường.",
-            "Tiêu dùng có ý thức ≠ kiêu ngạo."
+            "Trong thảo luận, minh bạch quảng cáo giúp trẻ em so nhu cầu, không bị dụ bởi nhãn bạn bè.",
+            "Trang phân tích khẩn cấp giả và cam kết ‘chữa bệnh’ — hỏi nguồn chuyên gia.",
+            "Luật thỏa thuận gia đình: mua trên X nghìn cần chờ một đêm — giảm mua bốc đồng.",
+            "Vì vậy hiểu quảng cáo là luyện tự chủ, không cấm mua hẳn."
           ],
           "examples": [
             "Săn sale áo không mặc.",
@@ -2862,37 +2862,37 @@
               "feedbackWrong": "Kinh tế marketing."
             }
           ],
-          "idea": "Biết QC tạo cầu giúp em giữ ngân sách và giá trị.",
-          "tryToday": "Soạn list mua tháng tới — chỉ checkout nếu khớp list.",
+          "idea": "Biết quảng cáo đang làm gì giúp em là chủ nhân quyết định của mình.",
+          "tryToday": "Em đề xuất một quy tắc mua sắm cho gia đình (ví dụ chờ một đêm) — viết năm dòng (mười lăm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Cầu nhân tạo",
-              "back": "QC gợi mong muốn mới.",
+              "back": "QC gợi mong muốn mới. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Hot tuần"
             },
             {
               "id": "c2",
               "front": "Targeting",
-              "back": "QC theo sở thích.",
+              "back": "QC theo sở thích. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "App gợi ý"
             },
             {
               "id": "c3",
               "front": "List mua",
-              "back": "Kế hoạch trước checkout.",
+              "back": "Kế hoạch trước checkout. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Tết"
             },
             {
               "id": "c4",
               "front": "Fast fashion",
-              "back": "Mua nhiều, bỏ nhanh.",
+              "back": "Mua nhiều, bỏ nhanh. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Môi trường"
             },
             {
               "id": "c5",
               "front": "Checkout shield",
-              "back": "3 câu hỏi trước trả.",
+              "back": "3 câu hỏi trước trả. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Seminar"
             }
           ],
@@ -2965,13 +2965,13 @@
       "durationMin": 12,
       "byLevel": {
         "1": {
-          "hook": "Học nhóm: Hà ốm cần thêm sữa — chia đều chưa đủ công bằng.",
-          "story": "Bốn bạn có một hộp bánh và hai ly sữa. Ban đầu chia mỗi người nửa ly cho đều. Linh nhắc Hà ốm cần bù sữa; bánh vẫn chia bốn. Hà uống một ly, ly còn lại chia nhóm. Hà hứa mang quà nhỏ tuần sau. Giám thị xếp lịch sân thay tranh chen. Cô nói chia sẻ cần luật chung + nghe nhu cầu. Nhóm không cãi vì hiểu lý do.",
+          "hook": "Chia bánh sinh nhật — chia đều hay ai đói hơn được thêm?",
+          "story": "Bốn bạn có một hộp bánh và hai ly sữa. Ban đầu chia mỗi người nửa ly cho đều. Linh nhắc Hà ốm cần bù sữa; bánh vẫn chia bốn.\n\nHà uống một ly, ly còn lại chia nhóm. Hà hứa mang quà nhỏ tuần sau. Giám thị xếp lịch sân thay tranh chen.\n\nCô nói chia sẻ cần luật chung + nghe nhu cầu. Nhóm không cãi vì hiểu lý do.",
           "explain": [
-            "Chia đều: phần bằng nhau.",
-            "Công bằng: nhu cầu + luật chung.",
-            "Nói rõ cách chia trước khi bắt đầu dùng chung.",
-            "Nhường có chừng, không ai hy sinh mãi."
+            "Trong chuyện chia bánh, chia đều là mỗi người một phần bằng nhau khi nhu cầu giống nhau.",
+            "Công bằng có lúc xét ai đói hơn hoặc ai giúp việc nặng — không luôn giống chia đều.",
+            "Thỏa thuận trước khi chia giúp bớt cãi ‘sao bạn được nhiều’.",
+            "Vì vậy hỏi cả nhóm trước khi cắt bánh là bước khôn."
           ],
           "examples": [
             "Lịch sân bóng.",
@@ -3006,31 +3006,31 @@
               "feedbackWrong": "Không sở thích."
             }
           ],
-          "idea": "Công bằng = quy tắc rõ + quan tâm nhu cầu, không chỉ cắt đôi.",
-          "tryToday": "Khi chia đồ chung, hỏi: chia đều hay theo nhu cầu?",
+          "idea": "Công bằng là mọi người thấy lý do phần mình — không chỉ chia máy.",
+          "tryToday": "Khi chia đồ chơi chung, em hỏi một người bạn: chia đều hay công bằng hơn cho hôm nay? — ghi ý (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Chia đều",
-              "back": "Mỗi người bằng nhau.",
+              "back": "Mỗi người bằng nhau. Dùng khi mỗi người một phần bằng nhau.",
               "hint": "Bánh 4 phần"
             },
             {
               "id": "c2",
               "front": "Công bằng",
-              "back": "Xét nhu cầu + luật.",
+              "back": "Xét nhu cầu + luật. Dùng khi phần chia xét nhu cầu hoặc công sức.",
               "hint": "Hà sữa"
             },
             {
               "id": "c3",
               "front": "Thỏa thuận",
-              "back": "Quy tắc trước.",
+              "back": "Quy tắc trước. Dùng khi mọi người cùng bàn và chốt cách chia hoặc mua bán.",
               "hint": "Lịch sân"
             },
             {
               "id": "c4",
               "front": "Đền bù",
-              "back": "Trả sau khi được giúp.",
+              "back": "Trả sau khi được giúp. Dùng khi trả lại hoặc bù nếu lỡ lấy nhầm phần.",
               "hint": "Quà tuần sau"
             }
           ],
@@ -3094,13 +3094,13 @@
           ]
         },
         "2": {
-          "hook": "Linh thiết kế 'hợp đồng chia' cho quỹ lớp và đồ dùng chung.",
-          "story": "Lớp góp quỹ mua dụng cụ — tranh ai được mượn trước. Linh đề xuất hợp đồng: mượn–trả, phạt nhẹ trễ, ưu tiên dự án chung. So sánh chia đều tiền góp vs góp theo khả năng (tự nguyện). Cô giới thiệu progressive: người có thể góp nhiều hơn không bắt buộc. Thử nghiệm một tuần — ít tranh hơn. Liên hệ thuế đơn giản: ai dùng dịch vụ chung đóng góp. Linh ghi nguyên tắc: minh bạch sổ quỹ. Một bạn trễ trả máy — áp dụng phạt đã thoả thuận, không cãi. Quỹ mua thêm pin dự phòng cho cả lớp. Buổi học: chia công bằng cần luật + tin tưởng.",
+          "hook": "Nhóm chơi game — một bạn cho mượn tay cầm, chia thời gian thế nào?",
+          "story": "Lớp góp quỹ mua dụng cụ — tranh ai được mượn trước. Linh đề xuất hợp đồng: mượn–trả, phạt nhẹ trễ, ưu tiên dự án chung. So sánh chia đều tiền góp vs góp theo khả năng (tự nguyện).\n\nCô giới thiệu progressive: người có thể góp nhiều hơn không bắt buộc. Thử nghiệm một tuần — ít tranh hơn. Liên hệ thuế đơn giản: ai dùng dịch vụ chung đóng góp.\n\nLinh ghi nguyên tắc: minh bạch sổ quỹ. Một bạn trễ trả máy — áp dụng phạt đã thoả thuận, không cãi. Quỹ mua thêm pin dự phòng cho cả lớp.\n\nBuổi học: chia công bằng cần luật + tin tưởng.",
           "explain": [
-            "Hợp đồng nhóm giảm hiểu nhầm.",
-            "Sổ quỹ minh bạch giúp cả nhóm tin cách chia tiền.",
-            "Góp theo khả năng (tự nguyện).",
-            "Phạt nhẹ đã thoả thuận ≠ trừng phạt oan."
+            "Trong nhóm chơi, chia thời gian tay cầm là công bằng khi ai cũng muốn chơi.",
+            "Đền bù khi lỡ chơi quá giờ: nhường lượt sau hoặc làm nhiệm vụ phụ.",
+            "Chia đều không hợp nếu một bạn vừa giúp setup cả buổi — công bằng xét công sức.",
+            "Vì vậy timer nhỏ hoặc hẹn giờ giảm tranh."
           ],
           "examples": [
             "Mượn sách thư viện lớp.",
@@ -3140,31 +3140,31 @@
               "feedbackWrong": "Tự nguyện + minh bạch."
             }
           ],
-          "idea": "Luật rõ + sổ mở là nền chia công bằng trong nhóm.",
-          "tryToday": "Viết 3 dòng hợp đồng chia đồ/tiền cho nhóm em.",
+          "idea": "Chia trong nhóm cần quy tắc rõ và sửa nhanh khi lỡ.",
+          "tryToday": "Em đặt hẹn giờ mười phút/lượt cho đồ dùng chung tối nay — báo trước cho anh chị em (mười phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Hợp đồng nhóm",
-              "back": "Quy tắc mượn–trả.",
+              "back": "Quy tắc mượn–trả. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Linh"
             },
             {
               "id": "c2",
               "front": "Minh bạch quỹ",
-              "back": "Sổ công khai.",
+              "back": "Sổ công khai. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Biên lai"
             },
             {
               "id": "c3",
               "front": "Góp theo khả năng",
-              "back": "Không ép bằng nhau.",
+              "back": "Không ép bằng nhau. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Tự nguyện"
             },
             {
               "id": "c4",
               "front": "Phạt thoả thuận",
-              "back": "Trễ trả có quy tắc.",
+              "back": "Trễ trả có quy tắc. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Máy mượn"
             }
           ],
@@ -3242,13 +3242,13 @@
           ]
         },
         "3": {
-          "hook": "Hội thảo: công bằng phân phối trong game thiết kế và đời thật.",
-          "story": "Lớp chơi game tài nguyên giả lập — ban đầu chia đều, sau có sự kiện bão. Một tổ mất kho — thảo luận chia lại có hỗ trợ. Không có đáp án một — cần nguyên tắc: tối thiểu sống còn, đóng góp lại sau. Liên hệ thực tế: cứu trợ, học bổng, thuế progressive. Linh nhóm phản biện chia đều khi khởi điểm khác nhau. Đạo đức: công bằng không đồng nghĩa giống hệt. Kết thúc: mỗi em một nguyên tắc chia em tin. Áp dụng gia đình: chia việc nhà theo sức tuổi. Cô nhắc lắng nghe người yếu thế hơn trong nhóm nhỏ. Lớp viết manifesto chia sẻ 5 dòng.",
+          "hook": "Quỹ lớp tranh cách chia phần thưởng — ai đóng góp nhiều có khác không?",
+          "story": "Lớp chơi game tài nguyên giả lập — ban đầu chia đều, sau có sự kiện bão. Một tổ mất kho — thảo luận chia lại có hỗ trợ.\n\nKhông có đáp án một — cần nguyên tắc: tối thiểu sống còn, đóng góp lại sau. Liên hệ thực tế: cứu trợ, học bổng, thuế progressive.\n\nLinh nhóm phản biện chia đều khi khởi điểm khác nhau. Đạo đức: công bằng không đồng nghĩa giống hệt.\n\nKết thúc: mỗi em một nguyên tắc chia em tin. Áp dụng gia đình: chia việc nhà theo sức tuổi.\n\nCô nhắc lắng nghe người yếu thế hơn trong nhóm nhỏ. Lớp viết manifesto chia sẻ 5 dòng.",
           "explain": [
-            "Khởi điểm khác — chia đều có thể thiếu công bằng.",
-            "Cứu trợ: nguyên tắc tối thiểu.",
-            "Trò chơi mô phỏng giúp luyện kỹ năng đàm phán công bằng.",
-            "Gia đình: sức tuổi khác việc khác."
+            "Trong quỹ lớp, công bằng có thể kết hợp chia đều và ghi nhận công sức — cần thỏa thuận.",
+            "Ẩn cách chia làm mất tin; minh bạch giúp bạn chấp nhận kể cả khi không được nhất.",
+            "Đền bù khi lấy nhầm phần người khác — giữ tình bạn và quỹ.",
+            "Vì vậy họp nhóm ngắn trước khi chia phần thưởng là kỹ năng lớp học."
           ],
           "examples": [
             "Học bổng theo hoàn cảnh.",
@@ -3283,37 +3283,37 @@
               "feedbackWrong": "Lớp thảo luận."
             }
           ],
-          "idea": "Chia khôn: nguyên tắc rõ, lắng nghe, điều chỉnh khi hoàn cảnh đổi.",
-          "tryToday": "Viết manifesto 5 dòng về chia công bằng cho nhóm/lớp em.",
+          "idea": "Chia cho nhóm khôn là nói rõ tiêu chí, không đoán trong im lặng.",
+          "tryToday": "Em viết ba tiêu chí chia công bằng cho một hoạt động lớp — đọc trong tổ (mười lăm phút).",
           "cards": [
             {
               "id": "c1",
               "front": "Khởi điểm khác",
-              "back": "Không chia đều mù quáng.",
+              "back": "Không chia đều mù quáng. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Game bão"
             },
             {
               "id": "c2",
               "front": "Tối thiểu",
-              "back": "Đảm bảo cơ bản.",
+              "back": "Đảm bảo cơ bản. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Cứu trợ"
             },
             {
               "id": "c3",
               "front": "Progressive",
-              "back": "Góp theo khả năng.",
+              "back": "Góp theo khả năng. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Thuế đơn giản"
             },
             {
               "id": "c4",
               "front": "Manifesto",
-              "back": "Nguyên tắc nhóm.",
+              "back": "Nguyên tắc nhóm. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "5 dòng"
             },
             {
               "id": "c5",
               "front": "Đối thoại",
-              "back": "Nghe người yếu thế hơn.",
+              "back": "Nghe người yếu thế hơn. Dùng khi em nhắc lại bài hoặc giải thích với bạn trong lớp.",
               "hint": "Hội thảo"
             }
           ],
