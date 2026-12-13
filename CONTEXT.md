@@ -2,8 +2,8 @@
 
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
-**Last updated:** 2026-12-13 (Unified Office Workspace shipped)
-**HEAD at last note:** `95f6871`
+**Last updated:** 2026-12-13 (Vercel build fix for BetterOffice CSS)
+**HEAD at last note:** `e75a01e`
 
 ---
 
@@ -95,6 +95,11 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 ---
 
 ## Changelog
+
+### 2026-12-13 — Fix Vercel build (Office CSS + exclude spikes)
+- **Why:** Deploy #1 failed on missing xlsx/pptx `styles.css`; #2 failed typechecking `spikes/**` (no vite on Vercel).
+- **Change:** Drop those CSS imports; `tsconfig.json` excludes `spikes`.
+- **Files:** `BetterOfficeXlsxPanel.tsx`, `BetterOfficePptxPanel.tsx`, spike `main.tsx`, `tsconfig.json`, `CONTEXT.md`
 
 ### 2026-12-13 — Office engines default on
 - **Why:** User wants one complete Desk without toggling Office on first.
