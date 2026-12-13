@@ -18,6 +18,7 @@ import Image from "@tiptap/extension-image";
 import { Table, TableRow, TableHeader, TableCell } from "@tiptap/extension-table";
 import { Markdown } from "@tiptap/markdown";
 import type { TextEditFormat } from "@/lib/desk-formats";
+import { setBridgePlainText, setBridgeSelection } from "@/lib/desk-office/content-bridge";
 import { sanitizeEditorHtml } from "@/lib/sanitize-editor-html";
 
 export type StudioRichHandle = {
@@ -219,6 +220,12 @@ export const StudioRichEditor = forwardRef<StudioRichHandle, Props>(
           } else {
             onChangeRef.current(ed.getHTML());
           }
+          setBridgePlainText(ed.getText().slice(0, 50_000));
+        },
+        onSelectionUpdate: ({ editor: ed }) => {
+          const { from, to, empty } = ed.state.selection;
+          const text = empty ? "" : ed.state.doc.textBetween(from, to, " ");
+          setBridgeSelection(text.replace(/\s+/g, " ").trim());
         },
       },
       [format],

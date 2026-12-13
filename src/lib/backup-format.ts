@@ -219,7 +219,14 @@ export function validateBackupPayload(
 
 /** Kinds that must have a primary blob to open after restore. */
 export function kindNeedsPrimaryBlob(kind: unknown): boolean {
-  return kind === "pdf" || kind === "audio" || kind === "image" || kind === "doc";
+  return (
+    kind === "pdf" ||
+    kind === "audio" ||
+    kind === "image" ||
+    kind === "doc" ||
+    kind === "sheet" ||
+    kind === "slides"
+  );
 }
 
 /**

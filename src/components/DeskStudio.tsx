@@ -50,6 +50,12 @@ import {
 } from "@/lib/card-provenance";
 import { canListen, listenOnce } from "@/lib/speech";
 import { CompanionHost } from "@/components/CompanionHost";
+import {
+  clearBridge,
+  effectiveSelection,
+  subscribeBridge,
+} from "@/lib/desk-office";
+import { shouldUseOfficeBinary } from "@/lib/desk-office/use-office";
 
 const StudioRichEditor = dynamic(
   () => import("@/components/StudioRichEditor").then((m) => m.StudioRichEditor),
@@ -65,6 +71,24 @@ const StudioPdfViewer = dynamic(
     ssr: false,
     loading: () => <div className="studio-rich-loading">Đang mở PDF…</div>,
   },
+);
+
+const BetterOfficeDocxPanel = dynamic(
+  () =>
+    import("@/lib/desk-office/BetterOfficeDocxPanel").then((m) => m.BetterOfficeDocxPanel),
+  { ssr: false, loading: () => <div className="studio-rich-loading">Đang mở Word Office…</div> },
+);
+
+const BetterOfficeXlsxPanel = dynamic(
+  () =>
+    import("@/lib/desk-office/BetterOfficeXlsxPanel").then((m) => m.BetterOfficeXlsxPanel),
+  { ssr: false, loading: () => <div className="studio-rich-loading">Đang mở Sheet…</div> },
+);
+
+const BetterOfficePptxPanel = dynamic(
+  () =>
+    import("@/lib/desk-office/BetterOfficePptxPanel").then((m) => m.BetterOfficePptxPanel),
+  { ssr: false, loading: () => <div className="studio-rich-loading">Đang mở Slides…</div> },
 );
 
 type Props = {
@@ -94,7 +118,7 @@ function fileIconClass(kind: DeskFileKind) {
   if (kind === "audio") return "audio";
   if (kind === "note") return "note";
   if (kind === "image") return "image";
-  if (kind === "doc") return "doc";
+  if (kind === "doc" || kind === "sheet" || kind === "slides") return "doc";
   return "file";
 }
 
@@ -124,8 +148,10 @@ export function DeskStudio({
   const [draftAnchor, setDraftAnchor] = useState<SourceAnchor | null>(null);
   const [track, setTrack] = useState<TrackId>("jp");
   const [msg, setMsg] = useState<string | null>(null);
+  const [bridgeTick, setBridgeTick] = useState(0);
   const highlightTried = useRef<string | null>(null);
   const [saveState, setSaveState] = useState<"idle" | "dirty" | "saving" | "saved">("idle");
+  const officeBinary = shouldUseOfficeBinary(file);
   const [imgZoom, setImgZoom] = useState(100);
   const [imgRotate, setImgRotate] = useState(0);
   const [sideTab, setSideTab] = useState<SideTab>("learn");
@@ -161,6 +187,41 @@ export function DeskStudio({
 
   deskLive.current = desk;
   const { listeningId, play, stop } = music;
+
+  useEffect(() => {
+    clearBridge();
+    return subscribeBridge(() => setBridgeTick((n) => n + 1));
+  }, [activeId]);
+
+  async function saveOfficeDataUrl(dataUrl: string) {
+    if (!file) return;
+    const approx = Math.max(file.size, Math.floor((dataUrl.length * 3) / 4));
+    const next = patchFile(deskLive.current, file.id, {
+      dataUrl,
+      size: approx,
+      updatedAt: new Date().toISOString(),
+    });
+    deskLive.current = next;
+    setSaveState("saving");
+    try {
+      const latest = next.files.find((f) => f.id === file.id);
+      if (latest) await persistFileBlobs(latest);
+    } catch {
+      /* persist still via onUpdate */
+    }
+    const result = await Promise.resolve(onUpdate(next));
+    if (result && typeof result === "object" && "ok" in result && result.ok === false) {
+      setSaveState("dirty");
+      setMsg(result.reason || "Không lưu được Office lên bàn học.");
+      return;
+    }
+    editDirtyRef.current = false;
+    setSaveState("saved");
+    if (savedFlashTimer.current) window.clearTimeout(savedFlashTimer.current);
+    savedFlashTimer.current = window.setTimeout(() => setSaveState("idle"), 1600);
+    setMsg("Đã lưu file Office trên bàn học.");
+  }
+
   function persist(next: DeskState) {
     deskLive.current = next;
     setSaveState("saving");
@@ -323,6 +384,29 @@ export function DeskStudio({
       return next.files.find((f) => f.id === file.id) || null;
     }
 
+    if (file.kind === "sheet" || file.kind === "slides" || officeBinary) {
+      if (saveTimer.current) {
+        window.clearTimeout(saveTimer.current);
+        saveTimer.current = null;
+      }
+      pending.current = null;
+      const next = patchFile(deskLive.current, file.id, { notes });
+      const latest = next.files.find((f) => f.id === file.id)!;
+      try {
+        await persistFileBlobs(latest);
+      } catch (blobErr) {
+        setSaveState("dirty");
+        setMsg(
+          blobErr instanceof Error
+            ? blobErr.message
+            : "Không ghi được file Office vào IndexedDB.",
+        );
+        return null;
+      }
+      persist(next);
+      return latest;
+    }
+
     if (file.kind === "doc") {
       const liveContent = liveEditorContent();
       setContent(liveContent);
@@ -418,7 +502,12 @@ export function DeskStudio({
     if (!file) return;
     setSaveState("saving");
     let latest: DeskFile | null = null;
-    if (file.kind === "pdf" || file.kind === "doc") {
+    if (
+      file.kind === "pdf" ||
+      file.kind === "doc" ||
+      file.kind === "sheet" ||
+      file.kind === "slides"
+    ) {
       latest = await commitBinaryEdits();
     } else {
       const liveContent = liveEditorContent();
@@ -471,7 +560,12 @@ export function DeskStudio({
     setSaveState("saving");
     let latest: DeskFile | null = null;
 
-    if (file.kind === "pdf" || file.kind === "doc") {
+    if (
+      file.kind === "pdf" ||
+      file.kind === "doc" ||
+      file.kind === "sheet" ||
+      file.kind === "slides"
+    ) {
       latest = await commitBinaryEdits();
     } else {
       const liveContent = liveEditorContent();
@@ -505,7 +599,13 @@ export function DeskStudio({
 
   async function downloadEdited() {
     if (!file) return;
-    if (file.kind === "pdf" || file.kind === "doc" || file.kind === "note") {
+    if (
+      file.kind === "pdf" ||
+      file.kind === "doc" ||
+      file.kind === "note" ||
+      file.kind === "sheet" ||
+      file.kind === "slides"
+    ) {
       const latest = await commitBinaryEdits();
       if (latest) downloadDeskFile(latest);
       return;
@@ -614,6 +714,8 @@ export function DeskStudio({
         (linkedToDisk ||
           file.kind === "note" ||
           file.kind === "doc" ||
+          file.kind === "sheet" ||
+          file.kind === "slides" ||
           file.kind === "pdf"));
 
     if (!shouldPrompt) {
@@ -635,7 +737,11 @@ export function DeskStudio({
   const needsDiskLinkOnLeave =
     Boolean(file) &&
     !linkedToDisk &&
-    (file?.kind === "note" || file?.kind === "doc" || file?.kind === "pdf");
+    (file?.kind === "note" ||
+      file?.kind === "doc" ||
+      file?.kind === "sheet" ||
+      file?.kind === "slides" ||
+      file?.kind === "pdf");
 
   /** Lưu bàn + ghi máy (Save As nếu chưa gắn), rồi mới rời. */
   function confirmSaveToDiskAndLeave() {
@@ -644,7 +750,12 @@ export function DeskStudio({
     void (async () => {
       setSaveState("saving");
       let latest: DeskFile | null = null;
-      if (file?.kind === "pdf" || file?.kind === "doc") {
+      if (
+        file?.kind === "pdf" ||
+        file?.kind === "doc" ||
+        file?.kind === "sheet" ||
+        file?.kind === "slides"
+      ) {
         latest = await commitBinaryEdits();
       } else if (file) {
         const liveContent = liveEditorContent();
@@ -851,11 +962,13 @@ export function DeskStudio({
         all: "All",
         pdf: "PDF",
         doc: "DOC",
+        sheet: "SHEET",
+        slides: "SLIDES",
         note: "Text",
         audio: "Audio",
         image: "Ảnh",
       } as const
-    )[sourceFilter];
+    )[sourceFilter] ?? sourceFilter;
 
   function addStudioTask() {
     const title = window.prompt("Việc cần làm");
@@ -1160,6 +1273,8 @@ export function DeskStudio({
                     ["all", "All"],
                     ["pdf", "PDF"],
                     ["doc", "DOC"],
+                    ["sheet", "SHEET"],
+                    ["slides", "SLIDES"],
                     ["note", "Text"],
                     ["audio", "Audio"],
                     ["image", "Ảnh"],
@@ -1285,6 +1400,8 @@ export function DeskStudio({
                           {!linkedToDisk &&
                           (file.kind === "pdf" ||
                             file.kind === "doc" ||
+                            file.kind === "sheet" ||
+                            file.kind === "slides" ||
                             file.kind === "note") ? (
                             <button
                               type="button"
@@ -1318,12 +1435,19 @@ export function DeskStudio({
                               void downloadEdited();
                             }}
                           >
-                            {file.kind === "pdf" || file.kind === "doc" || file.kind === "note"
+                            {file.kind === "pdf" ||
+                            file.kind === "doc" ||
+                            file.kind === "sheet" ||
+                            file.kind === "slides" ||
+                            file.kind === "note"
                               ? "Tải bản sửa"
                               : "Tải về"}
                           </button>
                           {(file.sourceDataUrl || file.dataUrl) &&
-                          (file.kind === "doc" || file.kind === "pdf") ? (
+                          (file.kind === "doc" ||
+                            file.kind === "sheet" ||
+                            file.kind === "slides" ||
+                            file.kind === "pdf") ? (
                             <button
                               type="button"
                               role="menuitem"
@@ -1373,7 +1497,48 @@ export function DeskStudio({
               </div>
 
               <div className="studio-work-body">
-                {file.kind === "note" || file.kind === "doc" ? (
+                {officeBinary && file.kind === "doc" && file.dataUrl ? (
+                  <BetterOfficeDocxPanel
+                    key={`${file.id}-bo-docx`}
+                    fileName={file.name}
+                    dataUrl={file.dataUrl}
+                    onDirty={() => {
+                      editDirtyRef.current = true;
+                      setSaveState("dirty");
+                    }}
+                    onSaveBytes={(url) => void saveOfficeDataUrl(url)}
+                  />
+                ) : officeBinary && file.kind === "sheet" && file.dataUrl ? (
+                  <BetterOfficeXlsxPanel
+                    key={`${file.id}-bo-xlsx`}
+                    fileName={file.name}
+                    dataUrl={file.dataUrl}
+                    onDirty={() => {
+                      editDirtyRef.current = true;
+                      setSaveState("dirty");
+                    }}
+                    onSaveBytes={(url) => void saveOfficeDataUrl(url)}
+                  />
+                ) : officeBinary && file.kind === "slides" && file.dataUrl ? (
+                  <BetterOfficePptxPanel
+                    key={`${file.id}-bo-pptx`}
+                    fileName={file.name}
+                    dataUrl={file.dataUrl}
+                    onDirty={() => {
+                      editDirtyRef.current = true;
+                      setSaveState("dirty");
+                    }}
+                    onSaveBytes={(url) => void saveOfficeDataUrl(url)}
+                  />
+                ) : file.kind === "sheet" || file.kind === "slides" ? (
+                  <div className="studio-empty">
+                    <h2>{file.kind === "sheet" ? "Bảng tính" : "Trình chiếu"}</h2>
+                    <p>
+                      Không mở được engine Office — kiểm tra Cài đặt (Office engines đang tắt?)
+                      hoặc mở lại / tạo mới file .xlsx / .pptx từ Desk.
+                    </p>
+                  </div>
+                ) : file.kind === "note" || file.kind === "doc" ? (
                   <StudioRichEditor
                     key={`${file.id}-${textFormat}`}
                     ref={richRef}
@@ -1531,11 +1696,15 @@ export function DeskStudio({
             surface="desk"
             track={track}
             className="desk-studio-companion"
-            selection={
-              snippet.trim() ||
-              richRef.current?.getSelectedText?.() ||
-              ""
-            }
+            selection={effectiveSelection(
+              // bridgeTick re-renders when Office/PDF selection publishes
+              bridgeTick >= 0
+                ? snippet.trim() ||
+                    richRef.current?.getSelectedText?.() ||
+                    pdfRef.current?.getSelectedText?.() ||
+                    ""
+                : "",
+            )}
             openFileId={file?.id}
             openFileName={file?.name}
             onUseCard={useAssistCard}

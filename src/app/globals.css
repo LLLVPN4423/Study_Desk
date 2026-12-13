@@ -4262,6 +4262,25 @@ input[type="checkbox"]:checked::after {
   min-height: 0;
   height: 100%;
 }
+.studio-office-host {
+  flex: 1;
+  min-height: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--paper) 92%, var(--ink) 8%);
+}
+.studio-office-host > * {
+  flex: 1;
+  min-height: 420px;
+}
+.studio-office-fallback {
+  padding: 24px 18px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
 .studio-pane {
   background: var(--paper);
   border: 1px solid var(--line);

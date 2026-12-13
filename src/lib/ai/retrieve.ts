@@ -1,4 +1,5 @@
 import { deskSearchSnippet, filterDeskFilesByQuery } from "@/lib/desk-search";
+import { getBridgePlainText, getBridgeStructuredHint } from "@/lib/desk-office/content-bridge";
 import { loadDesk, type DeskFile } from "@/lib/desk-store";
 import type { DeskCitation } from "./types";
 
@@ -38,7 +39,15 @@ function scoreFile(file: DeskFile, q: string, openFileId?: string | null): numbe
     idx = at + lower.length;
   }
   score += hits * 8;
-  if (file.kind === "note" || file.kind === "doc") score += 4;
+  if (
+    file.kind === "note" ||
+    file.kind === "doc" ||
+    file.kind === "sheet" ||
+    file.kind === "slides" ||
+    file.kind === "pdf"
+  ) {
+    score += 4;
+  }
   return score;
 }
 
@@ -65,7 +74,11 @@ export function retrieveDeskChunks(input: RetrieveInput): DeskCitation[] {
   const query = (input.query || input.selection || "").trim();
   const out: DeskCitation[] = [];
 
-  const selection = (input.selection || "").trim();
+  const selection = (
+    input.selection ||
+    (typeof window !== "undefined" ? getBridgeStructuredHint() || getBridgePlainText() : "") ||
+    ""
+  ).trim();
   if (selection) {
     out.push({
       fileId: input.openFileId ?? null,

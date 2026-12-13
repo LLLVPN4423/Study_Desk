@@ -61,6 +61,7 @@ import {
   kindLabel as formatKindLabel,
   readAsDataUrl,
 } from "@/lib/desk-formats";
+import { createOfficeBlankFile, csvTextToXlsxDataUrl } from "@/lib/desk-office";
 import { FREE_LIMITS } from "@/lib/freemium";
 import { deskSearchSnippet, filterDeskFilesByQuery } from "@/lib/desk-search";
 import { useI18n, type Lang } from "@/lib/i18n";
@@ -95,7 +96,7 @@ function fileIconClass(kind: DeskFile["kind"]) {
   if (kind === "audio") return "audio";
   if (kind === "note") return "note";
   if (kind === "image") return "image";
-  if (kind === "doc") return "doc";
+  if (kind === "doc" || kind === "sheet" || kind === "slides") return "doc";
   return "file";
 }
 
@@ -314,6 +315,47 @@ function DeskContent({ userName }: { userName: string }) {
           content,
           notes: "",
         });
+      } else if (kind === "sheet") {
+        const lower = file.name.toLowerCase();
+        let dataUrl: string;
+        let size = file.size;
+        let name = file.name;
+        if (lower.endsWith(".csv") || file.type === "text/csv") {
+          const text = await file.text();
+          dataUrl = await csvTextToXlsxDataUrl(text);
+          size = Math.floor((dataUrl.length * 3) / 4);
+          name = file.name.replace(/\.csv$/i, "") + ".xlsx";
+        } else {
+          dataUrl = await readAsDataUrl(file);
+        }
+        nextFiles.unshift({
+          id,
+          name,
+          kind,
+          size,
+          tag: defaultTagForKind(kind),
+          folderId,
+          createdAt: new Date().toISOString(),
+          updatedAt: new Date().toISOString(),
+          dataUrl,
+          sourceDataUrl: dataUrl,
+          notes: "",
+        });
+      } else if (kind === "slides") {
+        const dataUrl = await readAsDataUrl(file);
+        nextFiles.unshift({
+          id,
+          name: file.name,
+          kind,
+          size: file.size,
+          tag: defaultTagForKind(kind),
+          folderId,
+          createdAt: new Date().toISOString(),
+          updatedAt: new Date().toISOString(),
+          dataUrl,
+          sourceDataUrl: dataUrl,
+          notes: "",
+        });
       } else {
         const dataUrl = await readAsDataUrl(file);
         nextFiles.unshift({
@@ -450,6 +492,42 @@ function DeskContent({ userName }: { userName: string }) {
     });
     update({ ...desk, files: [note, ...desk.files] });
     openStudio(note.id);
+  }
+
+  async function createOffice(kind: "doc" | "sheet" | "slides") {
+    if (!desk) return;
+    const check = canUpload(desk.files, 8_000);
+    if (!check.ok) {
+      setUploadError(check.reason);
+      return;
+    }
+    const defaults = {
+      doc: lang === "en" ? "Document" : "Văn bản",
+      sheet: lang === "en" ? "Sheet" : "Bảng tính",
+      slides: lang === "en" ? "Slides" : "Trình chiếu",
+    };
+    const name = window.prompt(
+      lang === "en" ? "File name" : "Tên file",
+      defaults[kind],
+    );
+    if (name === null) return;
+    try {
+      const file = await createOfficeBlankFile({
+        kind,
+        name: name.trim() || defaults[kind],
+        folderId: folderFilter === "all" ? null : folderFilter,
+      });
+      await update({ ...desk, files: [file, ...desk.files] });
+      openStudio(file.id);
+    } catch (err) {
+      setUploadError(
+        err instanceof Error
+          ? err.message
+          : lang === "en"
+            ? "Could not create Office file."
+            : "Không tạo được file Office.",
+      );
+    }
   }
 
   function renameFile(f: DeskFile) {
@@ -655,6 +733,15 @@ function DeskContent({ userName }: { userName: string }) {
             <div className="file-toolbar">
               <Button variant="secondary" icon="plus" onClick={createNote}>
                 {t("newNote")}
+              </Button>
+              <Button variant="ghost" onClick={() => void createOffice("doc")}>
+                Word
+              </Button>
+              <Button variant="ghost" onClick={() => void createOffice("sheet")}>
+                Excel
+              </Button>
+              <Button variant="ghost" onClick={() => void createOffice("slides")}>
+                PPT
               </Button>
               <Button variant="primary" icon="upload" onClick={() => void onOpenFromDisk()}>
                 Mở từ máy

@@ -26,6 +26,10 @@ import {
 } from "@/lib/ai";
 import { downloadBackup, restoreBackupAsync } from "@/lib/backup";
 import type { CompanionDensity } from "@/lib/device-tier";
+import {
+  isOfficeEnginesEnabled,
+  setOfficeEnginesEnabled,
+} from "@/lib/desk-office/flag";
 import { useI18n } from "@/lib/i18n";
 import { clearSession, loadSession, saveSession, type SessionUser } from "@/lib/session";
 
@@ -54,6 +58,7 @@ function SettingsContent({ user }: { user: SessionUser }) {
   const [keyMsg, setKeyMsg] = useState<string | null>(null);
   const [serverStatus, setServerStatus] = useState<ServerAiStatus | null>(null);
   const [aiRuntime, setAiRuntime] = useState("");
+  const [officeEngines, setOfficeEngines] = useState(true);
   const fileRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
@@ -62,6 +67,7 @@ function SettingsContent({ user }: { user: SessionUser }) {
     setChatMode(getCompanionChatMode());
     setKeys(loadCompanionAiKeys());
     setAiRuntime(describeAiRuntime());
+    setOfficeEngines(isOfficeEnginesEnabled());
     void fetchServerAiStatus().then(setServerStatus);
   }, [lang]);
 
@@ -328,6 +334,44 @@ function SettingsContent({ user }: { user: SessionUser }) {
         </div>
 
         <p style={{ marginTop: 12, fontSize: 12, color: "var(--muted)" }}>{aiRuntime}</p>
+      </section>
+
+      <section className="settings-companion-section" style={{ marginTop: 40, maxWidth: 560 }}>
+        <h2 style={{ fontSize: 24, marginBottom: 10 }}>
+          {lang === "en" ? "Office engines" : "Office engines"}
+        </h2>
+        <p style={{ color: "var(--muted)", fontSize: 13, marginBottom: 12 }}>
+          {lang === "en"
+            ? "Desk Studio opens Word (.docx), Excel (.xlsx/CSV), and PowerPoint (.pptx) with BetterOffice by default — same shell as notes and PDF. Turn off only if the first WASM load is too heavy on a weak device."
+            : "Studio mặc định mở Word (.docx), Excel (.xlsx/CSV) và PowerPoint (.pptx) bằng BetterOffice — cùng khung với ghi chú/PDF. Chỉ tắt nếu máy yếu, lần tải WASM đầu nặng."}
+        </p>
+        <div className="segmented" role="group" aria-label="Office engines">
+          <button
+            type="button"
+            className={!officeEngines ? "active" : ""}
+            onClick={() => {
+              setOfficeEnginesEnabled(false);
+              setOfficeEngines(false);
+            }}
+          >
+            {lang === "en" ? "Off" : "Tắt"}
+          </button>
+          <button
+            type="button"
+            className={officeEngines ? "active" : ""}
+            onClick={() => {
+              setOfficeEnginesEnabled(true);
+              setOfficeEngines(true);
+            }}
+          >
+            {lang === "en" ? "On" : "Bật"}
+          </button>
+        </div>
+        <p style={{ marginTop: 8, fontSize: 12, color: "var(--muted)" }}>
+          {lang === "en"
+            ? "First Office open may download WASM (~tens of MB once). Escape hatch only: studydesk.officeEngines=0."
+            : "Lần mở Office đầu có thể tải WASM (~vài chục MB, một lần). Chỉ tắt khi cần: studydesk.officeEngines=0."}
+        </p>
       </section>
 
       <section style={{ marginTop: 40, maxWidth: 560 }}>

@@ -2,7 +2,7 @@
 
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
-**Last updated:** 2026-12-13 (Help / Companion usage guide)
+**Last updated:** 2026-12-13 (Office engines default on)
 **HEAD at last note:** `0693e93`
 
 ---
@@ -37,6 +37,7 @@ Personal study **web app** (Premium Digital Library UI — Ivory Library / Midni
 | App Router pages | `src/app/**` |
 | UI shell / studio | `src/components/**` (esp. `DeskStudio.tsx`) |
 | Desk + blobs | `src/lib/desk-store.ts`, `desk-blobs.ts`, `desk-integrity.ts` |
+| Office UDW (flag) | `src/lib/desk-office/*`, `docs/OFFICE_UDW_CONTRACT.md` — BetterOffice DOCX/XLSX/PPTX |
 | Backup / restore | `src/lib/backup.ts`, `backup-format.ts`, `restore-v2-core.ts` |
 | Learn / FSRS / queue | `src/lib/learn-store*.ts`, `fsrs.ts`, `study-queue.ts`, `card-provenance.ts` |
 | Study Companion (AI) | `src/lib/ai/*`, `StudyAssistPanel.tsx`, `CompanionChatPanel.tsx` — coach + hybrid chat |
@@ -61,7 +62,7 @@ Personal study **web app** (Premium Digital Library UI — Ivory Library / Midni
 | 5 | Culture → card `origin: culture` + `cultureItemId` | Shipped |
 | 6 | Playwright smoke + axe serious/critical; Rooms LiveKit dead control; clock contrast | Shipped (`ce89a18`) |
 
-**Deferred / backlog:** EN gloss/license matrix, Rooms LiveKit realtime, Neon/Better Auth, Desk Office unified shell (BetterOffice-fit), Ollama optional, full ESLint cleanup (~42 errors / many warnings baseline).
+**Deferred / backlog:** EN gloss/license matrix, Rooms LiveKit realtime, Neon/Better Auth, Ollama optional, full ESLint cleanup (~42 errors / many warnings baseline).
 
 **Shipped local UX (no backend):** Desk search (name/notes/content), Learn “Today” panel, Error notebook (`/learn/errors`), Skills libraries (`/learn/library`, 6 packs), Study Companion (deterministic Assist).
 
@@ -95,6 +96,17 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 
 ## Changelog
 
+### 2026-12-13 — Office engines default on
+- **Why:** User wants one complete Desk without toggling Office on first.
+- **Change:** `isOfficeEnginesEnabled()` true unless localStorage is `"0"`; Settings/help/contract copy updated.
+- **Files:** `desk-office/flag.ts`, `settings/page.tsx`, `help-content.ts`, `OFFICE_UDW_CONTRACT.md`, `CONTEXT.md`
+
+### 2026-12-13 — Unified Office Workspace (BetterOffice path)
+- **Why:** Free forever UDW — one Desk Studio shell for notes/PDF/DOCX/XLSX/PPTX; Companion via ContentBridge; no OnlyOffice server.
+- **Change:** `DeskFileKind` += `sheet`/`slides`; flag `studydesk.officeEngines` (default **on**); adapters under `src/lib/desk-office/*`; Desk create Word/Excel/PPT + CSV→XLSX; Settings escape-hatch; PDF/TipTap selection → bridge; spike `spikes/betteroffice-udw`; contract + help.
+- **Files:** `desk-store.ts`, `desk-formats.ts`, `desk-office/**`, `DeskStudio.tsx`, `StudioRichEditor.tsx`, `StudioPdfViewer.tsx`, `desk/page.tsx`, `settings/page.tsx`, `desk-integrity.ts`, `backup-format.ts`, `file-handles.ts`, `retrieve.ts`, `help-content.ts`, `globals.css`, `docs/OFFICE_UDW_CONTRACT.md`, `public/office-templates/*`, `spikes/betteroffice-udw/**`, `CONTEXT.md`
+- **Gates:** `npx tsc --noEmit` ✅ · `npm run smoke:precommit` ✅ · `smoke:integrity` ✅ · `smoke:backup` ✅
+
 ### 2026-12-13 — Refresh in-app usage guide (Companion latest)
 - **Why:** User asked for latest how-to after WebLLM removal and Companion UX changes.
 - **Change:** `/help` + tour + README — Desk Companion placement, modes Offline/Auto/Cloud, chat examples, Settings/BYOK; no Private/WebGPU.
@@ -106,7 +118,7 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 - **Change:** Gỡ `@mlc-ai/web-llm` + adapter; mode `Private` → `Offline`; Auto = server→BYOK→offline; deterministic + system prompt đúng track JP/ZH/EN; Settings/Help cập nhật.
 - **Files:** `gateway.ts`, `chat-deterministic.ts`, `keys.ts`, `types.ts`, `CompanionChatPanel.tsx`, `settings/page.tsx`, `CompanionHost.tsx`, `help-content.ts`, `package.json`, `CONTEXT.md`
 - **Gates:** `npx tsc --noEmit` ✅
-- **Office note:** Desk Office đa năng (BetterOffice-fit) vẫn backlog — ưu tiên Companion trước.
+- **Office note:** UDW BetterOffice shipped same day (flag off by default).
 
 ### 2026-12-13 — Attach free server AI (Gemini / Groq / OpenRouter)
 - **Why:** User muốn gắn AI free dùng được trên web deploy — key không lộ trình duyệt.

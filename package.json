@@ -30,6 +30,9 @@
     "test:e2e:ui": "playwright test --ui"
   },
   "dependencies": {
+    "@betteroffice/docx-react": "^0.6.1",
+    "@betteroffice/pptx-react": "^0.6.1",
+    "@betteroffice/xlsx-react": "^0.6.1",
     "@inkbar/core": "^0.8.0",
     "@inkbar/react": "^0.8.0",
     "@inkbar/theme": "^0.8.0",
@@ -65,6 +68,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.5.0",
     "google-translate-api-x": "^10.7.3",
+    "jszip": "^3.10.2",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

@@ -27,6 +27,7 @@ import {
 import "@inkbar/theme/theme.css";
 import { Button } from "@/components/Button";
 import { ensureMapGetOrInsertComputed } from "@/lib/map-polyfill";
+import { setBridgePlainText, setBridgeSelection } from "@/lib/desk-office/content-bridge";
 
 // Inkbar/pdfjs may call Map.getOrInsertComputed (Chrome 145+). Scope polyfill
 // to PDF studio only — not a global app boot patch.
@@ -116,6 +117,12 @@ export const StudioPdfViewer = forwardRef<StudioPdfHandle, Props>(function Studi
     return (sel || "").replace(/\s+/g, " ").trim();
   }
 
+  useEffect(() => {
+    const onSel = () => setBridgeSelection(readDomSelection());
+    document.addEventListener("selectionchange", onSel);
+    return () => document.removeEventListener("selectionchange", onSel);
+  }, [fileId]);
+
   useImperativeHandle(ref, () => ({
     getAnnotations: () => localAnnRef.current,
     flush: () => {
@@ -176,7 +183,7 @@ export const StudioPdfViewer = forwardRef<StudioPdfHandle, Props>(function Studi
         const page = await doc.getPage(i);
         const content = await page.getTextContent();
         const text = content.items
-          .map((it) => ("str" in it ? String(it.str) : ""))
+          .map((it) => ("str" in it ? String((it as { str: string }).str) : ""))
           .join(" ")
           .replace(/\s+/g, " ")
           .trim();
@@ -187,6 +194,7 @@ export const StudioPdfViewer = forwardRef<StudioPdfHandle, Props>(function Studi
         return;
       }
       const block = parts.join("\n\n");
+      setBridgePlainText(block.slice(0, 120_000));
       onPageNotes(`${pageNotes}${pageNotes.trim() ? "\n\n" : ""}${block}`);
       setMsg(`Đã trích ${parts.length} trang → Ghi chú (tab Học).`);
     } catch {

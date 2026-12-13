@@ -19,6 +19,8 @@ export const STORAGE_KEYS = {
   companionChatMode: "studydesk.companionChatMode",
   /** BYOK keys JSON { gemini, groq, openrouter } — local only, never sync */
   companionAiKeys: "studydesk.companionAiKeys",
+  /** Unified Office engines (BetterOffice): "1" on · "0"/missing off */
+  officeEngines: "studydesk.officeEngines",
 } as const;
 
 /** Legacy theme ids — still accepted on load and mapped to bgSolid. */

@@ -20,7 +20,14 @@ import {
   type WallpaperId,
 } from "./storage-keys";
 
-export type DeskFileKind = "pdf" | "note" | "audio" | "image" | "doc";
+export type DeskFileKind =
+  | "pdf"
+  | "note"
+  | "audio"
+  | "image"
+  | "doc"
+  | "sheet"
+  | "slides";
 
 export type DeskOutput = {
   id: string;
@@ -793,7 +800,15 @@ export function deleteFolder(state: DeskState, folderId: string): DeskState {
 }
 
 function normalizeStoredKind(kind: string): DeskFileKind {
-  if (kind === "pdf" || kind === "note" || kind === "audio" || kind === "image" || kind === "doc") {
+  if (
+    kind === "pdf" ||
+    kind === "note" ||
+    kind === "audio" ||
+    kind === "image" ||
+    kind === "doc" ||
+    kind === "sheet" ||
+    kind === "slides"
+  ) {
     return kind;
   }
   return "note";
@@ -811,6 +826,10 @@ export function defaultTagForKind(kind: DeskFileKind) {
       return "Image";
     case "doc":
       return "Document";
+    case "sheet":
+      return "Sheet";
+    case "slides":
+      return "Slides";
     default:
       return "File";
   }

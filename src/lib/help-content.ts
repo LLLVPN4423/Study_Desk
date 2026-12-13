@@ -34,8 +34,10 @@ export function helpSections(lang: Lang): HelpSection[] {
         bullets: [
           "Open from disk (recommended): keeps a write handle so Ctrl+S can overwrite the real file",
           "Studio: edit notes/DOC, annotate PDF, listen to audio in the background",
-          "Select text in a note → open Companion Chat → ask to explain / split cards",
-          "Leave with unsaved edits → save prompt for text/PDF/DOC",
+          "One Studio for notes, PDF, Word (.docx), Excel (.xlsx/CSV), PowerPoint (.pptx) — Office engines on by default (Settings can turn off on weak PCs)",
+          "Create Word / Excel / PPT from the Desk toolbar, or open OOXML from disk",
+          "Select text in a note / Office / PDF → Companion Chat → explain / split cards",
+          "Leave with unsaved edits → save prompt for text/PDF/Office",
           "Tasks: add on the overview or inside Studio → Focus tab",
           "Sources panel: search by name + type filter dropdown",
           "Theme: background color picker (solid/gradient) + wallpaper presets / your image",
@@ -124,6 +126,7 @@ export function helpSections(lang: Lang): HelpSection[] {
         ],
         bullets: [
           "Companion: Auto / Offline / Cloud · check Site free AI status · BYOK keys optional",
+          "Office engines: BetterOffice for DOCX/XLSX/PPTX (on by default; optional off)",
           "No WebLLM/WebGPU — removed for quality",
           "Export backup JSON regularly (v2 includes IndexedDB blobs)",
           "Import only from files you trust",
@@ -156,8 +159,10 @@ export function helpSections(lang: Lang): HelpSection[] {
       bullets: [
         "Mở từ máy (nên dùng): giữ quyền ghi để Ctrl+S ghi đè file gốc",
         "Studio: sửa ghi chú/DOC, annotate PDF, nghe audio nền",
-        "Bôi đen đoạn trong ghi chú → mở Companion · Chat → hỏi giải thích / tách thẻ",
-        "Rời trang khi chưa lưu → hộp thoại lưu (text/PDF/DOC)",
+        "Một Studio cho ghi chú, PDF, Word (.docx), Excel (.xlsx/CSV), PowerPoint (.pptx) — Office engines mặc định bật (Cài đặt có thể tắt trên máy yếu)",
+        "Tạo Word / Excel / PPT từ thanh Desk, hoặc mở OOXML từ máy",
+        "Bôi đen trong ghi chú / Office / PDF → Companion · Chat → giải thích / tách thẻ",
+        "Rời trang khi chưa lưu → hộp thoại lưu (text/PDF/Office)",
         "Tasks: thêm ở tổng quan hoặc trong Studio → tab Focus",
         "Nguồn: tìm theo tên + lọc loại file",
         "Theme: chọn màu nền (đồng nhất/gradient) + hình nền / ảnh của bạn",
@@ -244,6 +249,7 @@ export function helpSections(lang: Lang): HelpSection[] {
       ],
       bullets: [
         "Companion: Auto / Offline / Cloud · xem trạng thái AI free site · BYOK tùy chọn",
+        "Office engines: BetterOffice cho DOCX/XLSX/PPTX (mặc định bật; tắt tùy chọn)",
         "Không còn WebLLM/WebGPU",
         "Xuất backup JSON thường xuyên (v2 gồm blob IndexedDB)",
         "Chỉ import file bạn tin cậy",

@@ -186,8 +186,11 @@ export function blobFromEditedDeskFile(file: {
 }): Blob | null {
   const lower = file.name.toLowerCase();
 
-  // Word: luôn ưu tiên bytes .docx đã bake
-  if (file.kind === "doc" && file.dataUrl?.startsWith("data:")) {
+  // Word / sheet / slides: ưu tiên bytes OOXML đã bake
+  if (
+    (file.kind === "doc" || file.kind === "sheet" || file.kind === "slides") &&
+    file.dataUrl?.startsWith("data:")
+  ) {
     return dataUrlToBlob(file.dataUrl);
   }
 
@@ -243,6 +246,26 @@ function pickerTypesFor(name: string, kind: string): SavePickerType[] {
         description: "Word",
         accept: {
           "application/vnd.openxmlformats-officedocument.wordprocessingml.document": [".docx"],
+        },
+      },
+    ];
+  }
+  if (kind === "sheet" || lower.endsWith(".xlsx") || lower.endsWith(".xls")) {
+    return [
+      {
+        description: "Excel",
+        accept: {
+          "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": [".xlsx"],
+        },
+      },
+    ];
+  }
+  if (kind === "slides" || lower.endsWith(".pptx") || lower.endsWith(".ppt")) {
+    return [
+      {
+        description: "PowerPoint",
+        accept: {
+          "application/vnd.openxmlformats-officedocument.presentationml.presentation": [".pptx"],
         },
       },
     ];

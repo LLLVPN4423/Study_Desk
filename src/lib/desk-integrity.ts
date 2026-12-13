@@ -19,7 +19,14 @@ export function sourceBlobKey(id: string) {
 }
 
 export function kindNeedsPrimaryBlob(kind: unknown): boolean {
-  return kind === "pdf" || kind === "audio" || kind === "image" || kind === "doc";
+  return (
+    kind === "pdf" ||
+    kind === "audio" ||
+    kind === "image" ||
+    kind === "doc" ||
+    kind === "sheet" ||
+    kind === "slides"
+  );
 }
 
 export type IntegrityDeskFile = {
