@@ -4,8 +4,6 @@ import { DocxEditor } from "@betteroffice/docx-react";
 import { XlsxEditor } from "@betteroffice/xlsx-react";
 import { PptxEditor } from "@betteroffice/pptx-react";
 import "@betteroffice/docx-react/styles.css";
-import "@betteroffice/xlsx-react/styles.css";
-import "@betteroffice/pptx-react/styles.css";
 
 type Tab = "docx" | "xlsx" | "pptx";
 

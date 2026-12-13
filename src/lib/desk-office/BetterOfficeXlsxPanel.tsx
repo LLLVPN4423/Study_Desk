@@ -2,7 +2,6 @@
 
 import { useEffect, useMemo, useRef } from "react";
 import { XlsxEditor } from "@betteroffice/xlsx-react";
-import "@betteroffice/xlsx-react/styles.css";
 import { bufferToUint8Array, dataUrlToUint8Array, MIME, uint8ArrayToDataUrl } from "./bytes";
 import { publishBridge, readDomSelection, setBridgeSelection } from "./content-bridge";
 

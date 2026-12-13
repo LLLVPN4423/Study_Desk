@@ -2,7 +2,6 @@
 
 import { useEffect, useMemo, useRef } from "react";
 import { PptxEditor } from "@betteroffice/pptx-react";
-import "@betteroffice/pptx-react/styles.css";
 import { bufferToUint8Array, dataUrlToUint8Array, MIME, uint8ArrayToDataUrl } from "./bytes";
 import { publishBridge, readDomSelection, setBridgeSelection } from "./content-bridge";
 
