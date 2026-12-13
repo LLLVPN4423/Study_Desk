@@ -3,8 +3,8 @@ import type { TrackId } from "@/lib/learn-store-core";
 /** Assist / engine preference. Default `auto` = deterministic + optional local later. */
 export type AiProviderId = "auto" | "none" | "webllm" | "ollama" | "gemini" | "groq" | "openrouter";
 
-/** Chat privacy / routing mode. */
-export type CompanionChatMode = "auto" | "private" | "cloud";
+/** Chat routing: Auto = server→BYOK→offline · Offline = grounded only · Cloud = server/BYOK. */
+export type CompanionChatMode = "auto" | "offline" | "cloud";
 
 /** Where Companion is mounted — shapes coaching priority. */
 export type CompanionSurface = "learn" | "desk" | "culture" | "generic";

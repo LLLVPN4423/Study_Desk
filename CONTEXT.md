@@ -23,7 +23,7 @@ Personal study **web app** (Premium Digital Library UI — Ivory Library / Midni
 
 - **Local-first:** `localStorage` + IndexedDB blobs; optional Vercel deploy.
 - **Not:** official JLPT/IELTS; not paid cloud AI tutor; not multi-subject PKM yet.
-- **AI (Companion hybrid chat):** Offline coach + chat (FTS grounded); optional server free env (`/api/companion/*`, Gemini→Groq→OpenRouter); BYOK; Private WebLLM; Lite density; no paid mandatory API.
+- **AI (Companion hybrid chat):** Offline coach + chat (track-aware FSRS/Desk); optional server free env (`/api/companion/*`); BYOK; **WebLLM/WebGPU removed**; modes Auto/Offline/Cloud; Lite density.
 - **Vision (aspirational):** Personal Adaptive Learning Workspace — knowledge + adaptive path + local AI companions; Study Desk is the language+desk MVP slice.
 
 **Live:** https://study-desk-livid.vercel.app · **Repo:** https://github.com/LLLVPN4423/Study_Desk
@@ -61,7 +61,7 @@ Personal study **web app** (Premium Digital Library UI — Ivory Library / Midni
 | 5 | Culture → card `origin: culture` + `cultureItemId` | Shipped |
 | 6 | Playwright smoke + axe serious/critical; Rooms LiveKit dead control; clock contrast | Shipped (`ce89a18`) |
 
-**Deferred / backlog:** EN gloss/license matrix, Rooms LiveKit realtime, Neon/Better Auth, WebLLM/Ollama adapters (Phase B/C), full ESLint cleanup (~42 errors / many warnings baseline).
+**Deferred / backlog:** EN gloss/license matrix, Rooms LiveKit realtime, Neon/Better Auth, Desk Office unified shell (BetterOffice-fit), Ollama optional, full ESLint cleanup (~42 errors / many warnings baseline).
 
 **Shipped local UX (no backend):** Desk search (name/notes/content), Learn “Today” panel, Error notebook (`/learn/errors`), Skills libraries (`/learn/library`, 6 packs), Study Companion (deterministic Assist).
 
@@ -94,6 +94,13 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 ---
 
 ## Changelog
+
+### 2026-12-13 — Drop WebLLM/WebGPU; harden Companion chat
+- **Why:** On-device WebLLM trả lời lệch (vd. «học tiếng Nhật» → lan man tiếng Việt); user muốn Companion hiệu quả, khớp web hiện tại.
+- **Change:** Gỡ `@mlc-ai/web-llm` + adapter; mode `Private` → `Offline`; Auto = server→BYOK→offline; deterministic + system prompt đúng track JP/ZH/EN; Settings/Help cập nhật.
+- **Files:** `gateway.ts`, `chat-deterministic.ts`, `keys.ts`, `types.ts`, `CompanionChatPanel.tsx`, `settings/page.tsx`, `CompanionHost.tsx`, `help-content.ts`, `package.json`, `CONTEXT.md`
+- **Gates:** `npx tsc --noEmit` ✅
+- **Office note:** Desk Office đa năng (BetterOffice-fit) vẫn backlog — ưu tiên Companion trước.
 
 ### 2026-12-13 — Attach free server AI (Gemini / Groq / OpenRouter)
 - **Why:** User muốn gắn AI free dùng được trên web deploy — key không lộ trình duyệt.

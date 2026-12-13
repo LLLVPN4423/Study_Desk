@@ -1,6 +1,6 @@
 # Study Desk AI — Zero-mandatory-cost architecture brief
 
-**Status:** Hybrid chat **shipped** — deterministic coach + FTS chat always; optional **server free env** (`GEMINI_API_KEY` / `GROQ_API_KEY` / `OPENROUTER_API_KEY` via `/api/companion/*`, keys never in browser); Cloud BYOK; Private WebLLM (lazy). Zero keys still works offline.  
+**Status:** Hybrid chat **shipped** — deterministic coach + FTS chat always (track-aware JP/ZH/EN); optional **server free env** + BYOK. **WebLLM/WebGPU removed** (unreliable small models). Zero keys still works offline.  
 **Date:** 2026-12-13  
 **Constraints (override):** 100% free mandatory path · reuse existing Study Desk · no paid APIs / trials-as-product · Win11 · 8GB RAM · NVIDIA GTX · Vercel public demo must remain usable without local AI.
 
@@ -187,12 +187,10 @@ Legend: **D** = deterministic (no LLM) · **B** = browser WebLLM · **L** = loca
 4. **Analytics / planner polish** using existing evidence (no model). (Companion surfaces due/weak/mastery/advice) ✅ partial  
 5. Docs: Settings + Help — offline Companion vs optional Local AI. ✅
 
-### Phase B — Browser inference (optional, progressive enhancement)
+### Phase B — Browser inference (retired)
 
-1. Lazy-load `@mlc-ai/web-llm` only after user opt-in. ✅ (`adapters/webllm.ts`, chat Private/Auto)  
-2. Default model: **≤1.5B q4** (Qwen2.5-0.5B class); hard cap context. ✅  
-3. Features: chat grounded on selection + Desk FTS + study context. ✅  
-4. Graceful fallback UI when WebGPU missing / OOM. ✅  
+1. `@mlc-ai/web-llm` / WebGPU path **removed** (2026-12-13) — quality too poor for study coaching.  
+2. Prefer server free env + BYOK + strengthened offline deterministic.  
 
 ### Phase B2 — Cloud BYOK (user-owned free keys)
 

@@ -14,7 +14,9 @@ const EMPTY_KEYS: CompanionAiKeys = { gemini: "", groq: "", openrouter: "" };
 export function getCompanionChatMode(): CompanionChatMode {
   if (typeof window === "undefined") return "auto";
   const v = localStorage.getItem(STORAGE_KEYS.companionChatMode);
-  if (v === "private" || v === "cloud" || v === "auto") return v;
+  if (v === "cloud" || v === "auto" || v === "offline") return v;
+  // Legacy "private" (WebLLM) → offline grounded coach
+  if (v === "private") return "offline";
   return "auto";
 }
 

@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import {
-  detectWebGpu,
   fetchServerAiStatus,
   getCompanionChatMode,
   hasAnyByokKey,
@@ -124,8 +123,6 @@ export function CompanionChatPanel({
         surface,
         mode,
         signal: ac.signal,
-        onWebLlmProgress: (p) =>
-          setProgress(`${Math.round((p.progress || 0) * 100)}% ${p.text || ""}`.trim()),
       });
       setLast(result);
       setMessages((prev) =>
@@ -161,7 +158,6 @@ export function CompanionChatPanel({
     }
   }
 
-  const gpu = typeof window !== "undefined" ? detectWebGpu() : { ok: false };
   const hasKeys = typeof window !== "undefined" ? hasAnyByokKey() : false;
 
   const showBody = embedded || open;
@@ -192,7 +188,7 @@ export function CompanionChatPanel({
             {(
               [
                 ["auto", "Auto"],
-                ["private", "Private"],
+                ["offline", "Offline"],
                 ["cloud", "Cloud"],
               ] as const
             ).map(([id, label]) => (
@@ -207,21 +203,19 @@ export function CompanionChatPanel({
             ))}
           </div>
           <p className="companion-chat-mode-hint">
-            {mode === "private"
-              ? gpu.ok
-                ? "Private: WebLLM trên máy (tải model lần đầu)."
-                : "Private: máy này không WebGPU — sẽ trả lời offline."
+            {mode === "offline"
+              ? "Offline: coach FSRS + Desk — đúng track (JP/ZH/EN), không WebGPU."
               : mode === "cloud"
                 ? serverOn
                   ? hasKeys
-                    ? "Cloud: AI free site → BYOK (Gemini/Groq/OpenRouter)."
-                    : "Cloud: AI free của site (server). BYOK tùy chọn ở Cài đặt."
+                    ? "Cloud: AI free site → BYOK."
+                    : "Cloud: AI free site (server). BYOK tùy chọn ở Cài đặt."
                   : hasKeys
-                    ? "Cloud: BYOK Gemini → Groq → OpenRouter (key local)."
+                    ? "Cloud: BYOK Gemini → Groq → OpenRouter."
                     : "Cloud: cần server env hoặc API key ở Cài đặt."
                 : serverOn
-                  ? "Auto: server free → BYOK → WebLLM → offline."
-                  : "Auto: BYOK → WebLLM → offline (chưa gắn AI server)."}
+                  ? "Auto: server → BYOK → Offline (đã tắt WebLLM)."
+                  : "Auto: BYOK → Offline (chưa gắn AI server; đã tắt WebLLM)."}
           </p>
 
           <div className="companion-chat-prompts">

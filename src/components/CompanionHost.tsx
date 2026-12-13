@@ -157,7 +157,7 @@ export function CompanionHost({
           </div>
 
           <p className="companion-drawer-foot">
-            Offline luôn sẵn · Private WebLLM / Cloud BYOK tùy chọn ·{" "}
+            Offline (FSRS) luôn sẵn · Cloud server/BYOK tùy chọn ·{" "}
             <a href="/settings">Cài đặt</a>
           </p>
         </aside>

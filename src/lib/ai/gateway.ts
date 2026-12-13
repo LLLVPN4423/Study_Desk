@@ -6,7 +6,6 @@ import {
 import { STORAGE_KEYS } from "@/lib/storage-keys";
 import { chatWithByokKeys } from "./adapters/openai-compatible";
 import { chatWithServerRoute, fetchServerAiStatus } from "./adapters/server";
-import { chatWithWebLlm, detectWebGpu, getWebLlmStatus } from "./adapters/webllm";
 import {
   buildChatSystemPrompt,
   buildDeterministicChat,
@@ -33,9 +32,10 @@ import type { TrackId } from "@/lib/learn-store-core";
 export function getAiProviderPref(): AiProviderId {
   if (typeof window === "undefined") return "auto";
   const v = localStorage.getItem(STORAGE_KEYS.aiProvider);
+  // webllm removed — treat as offline-only
+  if (v === "webllm") return "none";
   if (
     v === "none" ||
-    v === "webllm" ||
     v === "ollama" ||
     v === "auto" ||
     v === "gemini" ||
@@ -49,7 +49,8 @@ export function getAiProviderPref(): AiProviderId {
 
 export function setAiProviderPref(id: AiProviderId) {
   if (typeof window === "undefined") return;
-  localStorage.setItem(STORAGE_KEYS.aiProvider, id);
+  const next = id === "webllm" ? "none" : id;
+  localStorage.setItem(STORAGE_KEYS.aiProvider, next);
 }
 
 export function getCompanionDensity(): CompanionDensity {
@@ -115,7 +116,6 @@ export type CompanionChatInput = {
   /** Override stored mode for this turn */
   mode?: CompanionChatMode;
   signal?: AbortSignal;
-  onWebLlmProgress?: (p: { progress: number; text: string }) => void;
 };
 
 function lastUserText(messages: CompanionChatMessage[]): string {
@@ -142,8 +142,10 @@ function toApiMessages(
 }
 
 /**
- * Hybrid chat: server free env → BYOK → WebLLM (auto) · Private = WebLLM only ·
- * Cloud = server + BYOK. Always ends with deterministic grounded fallback.
+ * Chat routing (WebLLM/WebGPU removed):
+ * Auto → server free → BYOK → offline grounded
+ * Offline → deterministic only
+ * Cloud → server → BYOK
  */
 export async function runCompanionChat(input: CompanionChatInput): Promise<CompanionChatResult> {
   const density = getCompanionDensity();
@@ -175,20 +177,28 @@ export async function runCompanionChat(input: CompanionChatInput): Promise<Compa
     buildDeterministicChat({ userMessage, ctx, citations });
 
   const mode = input.mode || getCompanionChatMode();
+  if (mode === "offline") {
+    return fallback();
+  }
+
   const keys = loadCompanionAiKeys();
   const system = buildChatSystemPrompt(ctx, citations);
-  const apiMessages = toApiMessages(system, input.messages.length ? input.messages : [
-    {
-      id: "u0",
-      role: "user",
-      content: userMessage,
-      at: Date.now(),
-    },
-  ]);
+  const apiMessages = toApiMessages(
+    system,
+    input.messages.length
+      ? input.messages
+      : [
+          {
+            id: "u0",
+            role: "user",
+            content: userMessage,
+            at: Date.now(),
+          },
+        ],
+  );
 
   const tryServer = mode === "cloud" || mode === "auto";
   const tryByok = mode === "cloud" || mode === "auto";
-  const tryPrivate = mode === "private" || mode === "auto";
 
   if (tryServer) {
     try {
@@ -202,11 +212,7 @@ export async function runCompanionChat(input: CompanionChatInput): Promise<Compa
           provider: result.provider,
           usedModel: true,
           engineNote: `Server free · ${result.provider}`,
-          warning:
-            result.warning ||
-            (result.provider === "gemini"
-              ? "Server Gemini free — cân nhắc Private cho tài liệu rất riêng."
-              : undefined),
+          warning: result.warning,
         };
       }
     } catch (e) {
@@ -217,11 +223,10 @@ export async function runCompanionChat(input: CompanionChatInput): Promise<Compa
           ...base,
           warning:
             msg === "RATE_LIMIT" || msg === "ALL_RATE_LIMITED"
-              ? "Hết hạn mức server AI hôm nay — thêm BYOK ở Cài đặt hoặc thử ngày mai."
-              : `Server AI lỗi — offline. (${msg.slice(0, 80)})`,
+              ? "Hết hạn mức server AI hôm nay — thêm BYOK ở Cài đặt hoặc dùng Offline."
+              : `Server AI lỗi — chuyển Offline. (${msg.slice(0, 80)})`,
         };
       }
-      /* auto / cloud with BYOK: fall through */
     }
   }
 
@@ -235,11 +240,7 @@ export async function runCompanionChat(input: CompanionChatInput): Promise<Compa
         provider: result.provider,
         usedModel: true,
         engineNote: `Cloud BYOK · ${result.provider}`,
-        warning:
-          result.warning ||
-          (result.provider === "gemini"
-            ? "Gemini free có thể dùng nội dung để cải thiện dịch vụ — cân nhắc Private cho tài liệu riêng."
-            : undefined),
+        warning: result.warning,
       };
     } catch (e) {
       const msg = e instanceof Error ? e.message : "";
@@ -249,13 +250,12 @@ export async function runCompanionChat(input: CompanionChatInput): Promise<Compa
           ...base,
           warning:
             msg === "ALL_RATE_LIMITED"
-              ? "Hết quota cloud (429) trên mọi key — trả lời offline."
+              ? "Hết quota cloud (429) — trả lời Offline."
               : msg === "NO_KEYS"
-                ? "Chưa có API key — trả lời offline. Thêm key ở Cài đặt."
-                : `Cloud lỗi — offline. (${msg.slice(0, 80)})`,
+                ? "Chưa có API key — Offline. Thêm key ở Cài đặt."
+                : `Cloud lỗi — Offline. (${msg.slice(0, 80)})`,
         };
       }
-      /* auto: fall through to WebLLM / deterministic */
     }
   }
 
@@ -264,47 +264,8 @@ export async function runCompanionChat(input: CompanionChatInput): Promise<Compa
     return {
       ...base,
       warning:
-        "Chế độ Cloud cần server env (GEMINI/GROQ/OPENROUTER) hoặc API key BYOK ở Cài đặt.",
+        "Cloud cần server env (GEMINI/GROQ/OPENROUTER) hoặc API key BYOK. Đang dùng Offline.",
     };
-  }
-
-  if (tryPrivate) {
-    const gpu = detectWebGpu();
-    if (gpu.ok) {
-      try {
-        const { content } = await chatWithWebLlm(apiMessages, {
-          onProgress: input.onWebLlmProgress,
-        });
-        const base = fallback();
-        return {
-          ...base,
-          answer: content,
-          provider: "webllm",
-          usedModel: true,
-          engineNote: "Private · WebLLM (trên máy)",
-          warning: undefined,
-        };
-      } catch {
-        if (mode === "private") {
-          const base = fallback();
-          const st = getWebLlmStatus();
-          return {
-            ...base,
-            engineNote: base.engineNote,
-            warning:
-              st.state === "unsupported"
-                ? `WebGPU không khả dụng — dùng offline. ${st.reason}`
-                : "WebLLM chưa sẵn sàng — trả lời offline.",
-          };
-        }
-      }
-    } else if (mode === "private") {
-      const base = fallback();
-      return {
-        ...base,
-        warning: `Chế độ Private cần WebGPU. ${gpu.reason || ""} Đang dùng offline.`,
-      };
-    }
   }
 
   return fallback();
@@ -315,16 +276,15 @@ export function describeAiRuntime(): string {
   const density = getCompanionDensity();
   const profile = getDeviceProfile(density);
   const device = describeDeviceProfile(profile);
-  const gpu = detectWebGpu();
   const keys = hasAnyByokKey();
   const parts = [
     chatMode === "cloud"
-      ? "Chat: Cloud (server/BYOK)"
-      : chatMode === "private"
-        ? "Chat: Private"
-        : "Chat: Auto (server→BYOK→WebLLM)",
-    gpu.ok ? "WebGPU ok" : "no WebGPU",
+      ? "Chat: Cloud"
+      : chatMode === "offline"
+        ? "Chat: Offline"
+        : "Chat: Auto (server→BYOK→offline)",
     keys ? "có BYOK" : "không BYOK",
+    "no WebLLM",
     device,
   ];
   return parts.join(" · ");

@@ -63,7 +63,7 @@ export function helpSections(lang: Lang): HelpSection[] {
         title: "Study Companion (AI layer)",
         href: "/settings",
         paragraphs: [
-          "A real study companion across Desk, Learn, and Culture — coach suggestions plus optional chat. Offline core always works; Auto can use site free AI (server Gemini/Groq/OpenRouter env), your BYOK keys, or Private WebLLM.",
+          "A real study companion across Desk, Learn, and Culture — coach suggestions plus optional chat. Offline is track-aware (JP/ZH/EN); Auto uses site free AI then BYOK. On-device WebLLM/WebGPU was removed (unreliable).",
         ],
         bullets: [
           "Coach: greeting + “do this now” + session plan from FSRS / path / selection",
@@ -120,7 +120,7 @@ export function helpSections(lang: Lang): HelpSection[] {
           "Account/session, plan hint, Companion preference, backup & restore of local data.",
         ],
         bullets: [
-          "Study Companion: choose Auto / Offline only (WebLLM & Ollama prefs are reserved)",
+          "Study Companion: Auto / Offline / Cloud — no WebGPU model",
           "Export backup JSON regularly",
           "Import only from files you trust",
           "Sign out clears the local session (desk data may remain until you clear site data)",
@@ -181,7 +181,7 @@ export function helpSections(lang: Lang): HelpSection[] {
       title: "Study Companion (lớp AI)",
       href: "/settings",
       paragraphs: [
-        "Companion thật xuyên Desk, Learn và Culture — coach gợi ý kèm chat tùy chọn. Phần lõi offline luôn chạy; Auto có thể dùng AI free của site (env Gemini/Groq/OpenRouter), key BYOK của bạn, hoặc Private WebLLM.",
+        "Companion thật xuyên Desk, Learn và Culture — coach gợi ý kèm chat. Offline đúng track JP/ZH/EN; Auto dùng AI free site rồi BYOK. Đã bỏ WebLLM/WebGPU trên máy (chất lượng kém).",
       ],
       bullets: [
         "Coach: lời chào + việc nên làm ngay + kế hoạch từ FSRS / lộ trình / đoạn chọn",
@@ -236,7 +236,7 @@ export function helpSections(lang: Lang): HelpSection[] {
         "Phiên đăng nhập, gợi ý gói, tùy chọn Companion, sao lưu & khôi phục dữ liệu local.",
       ],
       bullets: [
-        "Study Companion: chọn Tự động / Chỉ offline (WebLLM & Ollama dành chỗ sau)",
+        "Study Companion: Auto / Offline / Cloud — không còn model WebGPU",
         "Xuất backup JSON thường xuyên",
         "Chỉ import file bạn tin cậy",
         "Đăng xuất xóa phiên (dữ liệu desk có thể còn đến khi xóa dữ liệu site)",

@@ -22,7 +22,6 @@ export {
 } from "./keys";
 export { loadCompanionMemory, rememberCompanionFocus } from "./memory";
 export { retrieveDeskChunks } from "./retrieve";
-export { detectWebGpu, ensureWebLlm, getWebLlmStatus } from "./adapters/webllm";
 export { testByokKey } from "./adapters/openai-compatible";
 export { fetchServerAiStatus, type ServerAiStatus } from "./adapters/server";
 export type {

@@ -23,7 +23,7 @@ Calm personal study workspace — **Desk** (files / PDF / notes / audio) + **Lea
 | **Culture JP** | ~115 stories (Japan Heritage + Study Desk notes) · 8 regions |
 | **Culture CN** | ~116 stories (UNESCO Atlas + Study Desk notes) · 7 regions |
 | **Skills** | Vietnamese beginner libraries (`/learn/library`) |
-| **Companion** | Offline coach + chat (Desk FTS); optional site free AI (server env Gemini·Groq·OpenRouter), BYOK, or Private WebLLM — no paid APIs required |
+| **Companion** | Offline coach + chat (track-aware); optional site free AI (server Gemini·Groq·OpenRouter) or BYOK — WebLLM/WebGPU removed |
 | **Settings** | Companion preference · backup / restore v2 (localStorage + IndexedDB blobs) |
 | **Rooms** | Meet/Zoom URL (LiveKit stub only) |
 

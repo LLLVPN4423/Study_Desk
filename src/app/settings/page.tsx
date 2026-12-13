@@ -8,12 +8,10 @@ import { Button } from "@/components/Button";
 import { RequireAuth } from "@/components/RequireAuth";
 import {
   describeAiRuntime,
-  detectWebGpu,
   fetchServerAiStatus,
   getAiProviderPref,
   getCompanionChatMode,
   getCompanionDensity,
-  getWebLlmStatus,
   loadCompanionAiKeys,
   saveCompanionAiKeys,
   setAiProviderPref,
@@ -54,7 +52,6 @@ function SettingsContent({ user }: { user: SessionUser }) {
   const [chatMode, setChatMode] = useState<CompanionChatMode>("auto");
   const [keys, setKeys] = useState<CompanionAiKeys>({ gemini: "", groq: "", openrouter: "" });
   const [keyMsg, setKeyMsg] = useState<string | null>(null);
-  const [webStatus, setWebStatus] = useState("");
   const [serverStatus, setServerStatus] = useState<ServerAiStatus | null>(null);
   const [aiRuntime, setAiRuntime] = useState("");
   const fileRef = useRef<HTMLInputElement>(null);
@@ -65,19 +62,6 @@ function SettingsContent({ user }: { user: SessionUser }) {
     setChatMode(getCompanionChatMode());
     setKeys(loadCompanionAiKeys());
     setAiRuntime(describeAiRuntime());
-    const gpu = detectWebGpu();
-    const st = getWebLlmStatus();
-    setWebStatus(
-      !gpu.ok
-        ? lang === "en"
-          ? `WebGPU unavailable — ${gpu.reason || "use offline / cloud BYOK"}`
-          : `Không có WebGPU — ${gpu.reason || "dùng offline / cloud BYOK"}`
-        : st.state === "ready"
-          ? `WebLLM ready · ${st.modelId}`
-          : lang === "en"
-            ? "WebGPU OK — WebLLM loads on first Private chat"
-            : "WebGPU OK — WebLLM tải khi chat Private lần đầu",
-    );
     void fetchServerAiStatus().then(setServerStatus);
   }, [lang]);
 
@@ -197,8 +181,8 @@ function SettingsContent({ user }: { user: SessionUser }) {
         <h2 style={{ fontSize: 24, marginBottom: 10 }}>Study Companion</h2>
         <p style={{ color: "var(--muted)", fontSize: 13, marginBottom: 12 }}>
           {lang === "en"
-            ? "Offline coach always works. Auto prefers site free AI (server env) → your BYOK keys → Private WebLLM — never required for core study."
-            : "Coach offline luôn chạy. Auto ưu tiên AI free của site (env server) → key BYOK của bạn → Private WebLLM — không bắt buộc để học."}
+            ? "Offline coach always works (track-aware JP/ZH/EN). Auto: site free AI → BYOK → offline. WebLLM/WebGPU removed — it was too unreliable."
+            : "Coach offline luôn chạy (đúng track JP/ZH/EN). Auto: AI free site → BYOK → offline. Đã bỏ WebLLM/WebGPU — chất lượng kém."}
         </p>
 
         <div className="settings-companion-block">
@@ -227,7 +211,7 @@ function SettingsContent({ user }: { user: SessionUser }) {
             {(
               [
                 ["auto", "Auto"],
-                ["private", "Private"],
+                ["offline", "Offline"],
                 ["cloud", "Cloud"],
               ] as const
             ).map(([id, label]) => (
@@ -241,7 +225,11 @@ function SettingsContent({ user }: { user: SessionUser }) {
               </button>
             ))}
           </div>
-          <p style={{ marginTop: 8, fontSize: 12, color: "var(--muted)" }}>{webStatus}</p>
+          <p style={{ marginTop: 8, fontSize: 12, color: "var(--muted)" }}>
+            {lang === "en"
+              ? "Offline = FSRS + Desk keywords. Cloud/Auto = server or your keys. No on-device WebGPU model."
+              : "Offline = FSRS + từ khóa Desk. Cloud/Auto = server hoặc key của bạn. Không còn model WebGPU trên máy."}
+          </p>
         </div>
 
         <div className="settings-companion-block">
@@ -251,14 +239,12 @@ function SettingsContent({ user }: { user: SessionUser }) {
               [
                 ["auto", lang === "en" ? "Auto" : "Tự động"],
                 ["none", lang === "en" ? "Offline only" : "Chỉ offline"],
-                ["webllm", "WebLLM"],
-                ["ollama", "Ollama"],
               ] as const
             ).map(([id, label]) => (
               <button
                 key={id}
                 type="button"
-                className={aiPref === id ? "active" : ""}
+                className={aiPref === id || (aiPref === "webllm" && id === "none") ? "active" : ""}
                 onClick={() => onAiPref(id)}
               >
                 {label}
@@ -271,8 +257,8 @@ function SettingsContent({ user }: { user: SessionUser }) {
           <h3>{lang === "en" ? "Cloud keys (BYOK)" : "API key cloud (BYOK)"}</h3>
           <p style={{ color: "var(--muted)", fontSize: 13, marginBottom: 8 }}>
             {lang === "en"
-              ? "Keys stay in this browser only. Gemini free may use prompts to improve Google products — prefer Private for personal notes."
-              : "Key chỉ lưu trên trình duyệt. Gemini free có thể dùng nội dung để cải thiện dịch vụ — dùng Private cho ghi chú riêng."}
+              ? "Keys stay in this browser only. Prefer Offline for personal notes if you do not want prompts leaving the device."
+              : "Key chỉ lưu trên trình duyệt. Dùng Offline nếu không muốn gửi đoạn học lên cloud."}
           </p>
           <div className="settings-key-grid">
             {(
