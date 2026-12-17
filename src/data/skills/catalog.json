@@ -2,73 +2,73 @@
   {
     "id": "econ-basics",
     "title": "Kinh tế quanh em",
-    "blurb": "Khám phá chọn lựa, tiền tiêu vặt, trao đổi và chia sẻ — qua chuyện chợ, nhà và lớp học, từng bước một.",
+    "blurb": "Qua chuyện ở nhà, ở lớp và ngoài chợ, em hiểu vì sao phải chọn, mỗi lựa chọn mất gì, vì sao có tiền và giá cả, cách để dành, chia việc, tiêu tiền tiêu vặt, nhìn quảng cáo và chia sẻ công bằng.",
     "readingAge": "7–16",
     "unitCount": 8,
     "goals": [
-      "Thấy nguồn lực có hạn và luyện chọn có chủ đích.",
-      "Hiểu giá–trao đổi–tiết kiệm bằng ví dụ đời thường.",
-      "Chia sẻ và chi tiêu khôn hơn một chút mỗi tuần."
+      "Hiểu đồ dùng, tiền và thời gian đều có hạn nên mình phải chọn.",
+      "Hiểu trao đổi, giá cả và để dành bằng ví dụ đời thường.",
+      "Tiêu tiền có kế hoạch, tỉnh táo trước quảng cáo và chia sẻ công bằng."
     ]
   },
   {
     "id": "logic",
     "title": "Tư duy logic",
-    "blurb": "Học quan sát, tìm quy luật, nhân–quả, trình tự, tách sự thật–suy đoán, kết luận từ bằng chứng, nhiều cách giải, và nhận lỗi lập luận — qua chuyện và thực hành.",
+    "blurb": "Em học quan sát kỹ, tìm quy luật, phân biệt nguyên nhân với chuyện xảy ra trước sau, xếp đúng trình tự, tách điều thấy với điều đoán, kết luận vừa đủ bằng chứng, tìm nhiều cách giải và nhận ra lỗi lập luận.",
     "readingAge": "7–16",
     "unitCount": 8,
     "goals": [
-      "Quan sát và suy theo bước thay vì đoán bừa.",
-      "Tách sự thật, suy đoán và mức chắc của kết luận.",
-      "Nhận vài lỗi lập luận phổ biến và hỏi lại lịch sự."
+      "Quan sát và suy nghĩ theo từng bước thay vì đoán bừa.",
+      "Tách điều mình thấy với điều mình đoán, và nói rõ mình chắc đến đâu.",
+      "Nhận ra vài lỗi lập luận hay gặp và hỏi lại một cách lịch sự."
     ]
   },
   {
     "id": "critical",
     "title": "Đọc thế giới khôn ngoan",
-    "blurb": "Hỏi ai nói, cần bằng chứng gì, phân biệt cảm xúc–tin đồn — bình tĩnh, không tin mù.",
+    "blurb": "Như một thám tử nhỏ, em học hỏi ai đang nói, bằng chứng ở đâu, chậm lại trước tin đồn và quảng cáo hứa quá, tách cảm xúc với sự thật, nghe đủ các phía, hỏi cho đúng và đổi ý khi có bằng chứng mới.",
     "readingAge": "7–16",
     "unitCount": 8,
     "goals": [
-      "Tìm nguồn và hỏi bằng chứng trước khi tin.",
-      "Tách cảm xúc, quảng cáo và sự thật kiểm được.",
-      "Đổi ý khi có chứng mới — không xấu hổ."
+      "Hỏi ai nói và bằng chứng ở đâu trước khi tin hay chia sẻ.",
+      "Tách cảm xúc, lời quảng cáo và điều kiểm tra được.",
+      "Nghe đủ các phía và sẵn sàng đổi ý khi có bằng chứng mới."
     ]
   },
   {
     "id": "ai-intro",
     "title": "Làm quen AI an toàn",
-    "blurb": "AI đoán theo mẫu, có thể sai mà vẫn trông chắc — học hỏi an toàn, giữ bí mật, để người quyết định cuối.",
+    "blurb": "Em làm quen trí tuệ nhân tạo (AI): máy đoán chữ theo mẫu, học từ ví dụ và có thể sai mà vẫn nói chắc. Em học cách hỏi rõ, giữ bí mật, từ chối gợi ý nguy hiểm, tự quyết định cùng người lớn và dùng AI để học cho đúng.",
     "readingAge": "7–16",
     "unitCount": 8,
     "goals": [
-      "Hiểu AI dự đoán mẫu, không “biết hết”.",
-      "Không đưa thông tin riêng tư vào câu hỏi.",
-      "Kiểm lại và tự quyết định thay vì tin mù."
+      "Hiểu AI đoán theo mẫu nên có thể sai, và biết tự kiểm tra.",
+      "Không đưa thông tin riêng của mình hay người khác cho AI.",
+      "Dùng AI như người gợi ý; em và người lớn là người quyết định."
     ]
   },
   {
     "id": "time-basics",
     "title": "Biết bơi trong biển thời gian",
-    "blurb": "Một ngày không thêm giờ — học chọn việc, ước lượng, chia nhỏ, lên lịch chiều, nghỉ đúng lúc và giữ thói quen nhỏ mỗi ngày. Phù hợp từ khoảng 7 đến 16 tuổi, từng bước nhẹ.",
+    "blurb": "Một ngày chỉ có hai mươi bốn giờ. Em học cách xem mình còn bao nhiêu giờ tự chọn, đoán việc mất bao lâu, chia việc lớn thành bước nhỏ, xếp lịch buổi chiều, nghỉ đúng lúc và giữ thói quen nhỏ mỗi ngày.",
     "readingAge": "7–16",
     "unitCount": 8,
     "goals": [
-      "Biết mình còn bao nhiêu giờ tự chọn và dùng vàng cho việc quan trọng.",
-      "Ước lượng, chia nhỏ việc và khung chiều — không ôm quá sức.",
-      "Nghỉ có chủ đích, sửa khi trễ và giữ thói quen nhỏ bền vững."
+      "Biết mình còn bao nhiêu giờ tự chọn và dành chúng cho việc quan trọng.",
+      "Đoán thời gian, chia nhỏ việc và xếp lịch chiều vừa sức.",
+      "Nghỉ có kế hoạch, biết sửa khi bị trễ và giữ thói quen nhỏ."
     ]
   },
   {
     "id": "plan-basics",
     "title": "Lên kế hoạch",
-    "blurb": "Học mục tiêu một câu, ghi việc ra ngoài, xếp thứ tự, phân biệt gấp và quan trọng, khung ngày-tuần ngắn, chuẩn bị đồ tối và nhìn lại cuối ngày — không cần bảng phức tạp, từng bước cho khoảng 7–16 tuổi.",
+    "blurb": "Em học viết một câu mục tiêu cho ngày, ghi hết việc ra giấy, xếp thứ tự, phân biệt việc quan trọng với việc gấp, lên khung ngày và tuần, chuẩn bị đồ từ tối và nhìn lại cuối ngày.",
     "readingAge": "7–16",
     "unitCount": 8,
     "goals": [
-      "Có neo rõ mỗi ngày — mục tiêu một câu và list gọn.",
-      "Xếp thứ tự và phân biệt quan trọng với gấp trước tiếng chuông.",
-      "Khung ngày-tuần, chuẩn bị tối và xem lại cuối ngày để sửa dần."
+      "Mỗi ngày có một mục tiêu rõ và một danh sách việc gọn.",
+      "Xếp thứ tự việc và biết việc nào quan trọng, việc nào chỉ gấp.",
+      "Chuẩn bị từ tối, nhìn lại cuối ngày để mai làm tốt hơn."
     ]
   }
 ]

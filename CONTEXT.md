@@ -2,7 +2,7 @@
 
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
-**Last updated:** 2026-12-13 (Skills voice: tiểu học hiểu + áp dụng)
+**Last updated:** 2026-12-17 (Skills content rebuild, viết tay + lint)
 **HEAD at last note:** `3527b16`
 
 ---
@@ -95,6 +95,13 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 ---
 
 ## Changelog
+
+### 2026-12-17 — Skills content rebuild (viết tay, khung sư phạm, lint chống văn mẫu)
+- **Why:** Bản polish 12-13 dùng script chèn câu mẫu → câu lặp, sai tên nhân vật giữa story/explain, câu cụt, jargon tiếng Anh; người học khó tiếp thu.
+- **Change:** `SKILLS_VOICE_GUIDE.md` thành guide soạn bài (truyện một nhân vật → làm mẫu → cùng làm → tự làm, 3 mức tuổi, bài mẫu chuẩn, nguồn ý tưởng). Viết tay lại 48 unit × L1–L3 (giữ unit/card id; L3 check `q4` trùng → `q5`; vài L1 thêm practice `p2`). Pack blurb/goals/attribution mới (ghi nguồn ý tưởng: CFPB, FDIC, Fed, Harvard EF, CASEL, CS Unplugged, Civic Online Reasoning, Be Internet Awesome, AI4K12, UNICEF — chỉ lấy ý tưởng, không chép). Audit thêm: cụm văn mẫu cấm, ký hiệu trong văn, tiếng Anh ở L1, câu L1 quá dài, tên nhân vật không có trong story, câu lặp ≥3 bài, feedback < 20 ký tự; hỗ trợ `SKILLS_DATA_DIR` + lọc pack.
+- **Note:** `src/data/skills/*.json` là nguồn thật; `npm run build:skills-packs` (từ `scripts/pack-*.mjs`) đã cũ — **không chạy**, sẽ ghi đè nội dung mới.
+- **Files:** `docs/SKILLS_VOICE_GUIDE.md`, `scripts/audit-skills-quality.mjs`, `src/data/skills/*.json`, `CONTEXT.md`
+- **Gates:** `audit:skills` ✅ (0 issue, trước đó >1.100) · `smoke:skills-library` ✅ · `tsc --noEmit` ✅
 
 ### 2026-12-13 — Skills voice polish (tiểu học hiểu + áp dụng)
 - **Why:** Nội dung chủ đề ổn nhưng kể/giải thích máy móc; cần học sinh tiểu học hiểu và làm được ngay.
