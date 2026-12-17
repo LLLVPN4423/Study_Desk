@@ -3,7 +3,7 @@
 **Purpose:** Short project brain for Cursor agents. Read this **before** exploring the tree. Append every meaningful change to **Changelog** (newest first). Prefer this file + linked docs over re-scanning the whole repo.
 
 **Last updated:** 2026-12-17 (Skills content rebuild, viết tay + lint)
-**HEAD at last note:** `3527b16`
+**HEAD at last note:** `2b16398`
 
 ---
 
@@ -102,6 +102,7 @@ npm run test:e2e          # build + Playwright (needs: npx playwright install ch
 - **Note:** `src/data/skills/*.json` là nguồn thật; `npm run build:skills-packs` (từ `scripts/pack-*.mjs`) đã cũ — **không chạy**, sẽ ghi đè nội dung mới.
 - **Files:** `docs/SKILLS_VOICE_GUIDE.md`, `scripts/audit-skills-quality.mjs`, `src/data/skills/*.json`, `CONTEXT.md`
 - **Gates:** `audit:skills` ✅ (0 issue, trước đó >1.100) · `smoke:skills-library` ✅ · `tsc --noEmit` ✅
+- **Commit:** `2b16398`
 
 ### 2026-12-13 — Skills voice polish (tiểu học hiểu + áp dụng)
 - **Why:** Nội dung chủ đề ổn nhưng kể/giải thích máy móc; cần học sinh tiểu học hiểu và làm được ngay.
